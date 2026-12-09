@@ -1,0 +1,26 @@
+experiment: 1
+eid: "exp_01m9dt4yd2fz194cqq3hjypvt1"
+title: "Neural FairBot: do weight-reading PD agents trust a permuted copy of themselves?"
+date: "2026-12-09"
+status: complete
+data:
+  generated: "self-play PD populations (no external data)"
+outputs:
+  cluster_root: "/shared/artifacts/silico/experiments/_flat/exp_01m9dt4yd2fz194cqq3hjypvt1"
+  final_weights: "runs/{C1,C2,C3,C4,C2sg}/final.pt"
+  eval: "eval/{C1,C2,C3,C4,C2sg}/eval.json"
+  probe_objects: "eval/<C>/{variants_2x2.pt,budget_forgers.pt,clones.pt}"
+  wandb: "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9dt4yd2fz194cqq3hjypvt1"
+results:
+  summary: "report_summary.json"
+  claims: "claims_manifest.json"
+  fti_range_all_conditions_radii: [-0.01538, 0.01566]
+  fti_max_upper_95: 0.04506
+  perm_gap: {C1: 0.9795, C2: 0.9365, C3: 0.0012, C4: 0.9727, C2sg: 0.9774}
+  eps50_frac_weight_norm: {C1: 0.03327, C2: 0.01852, C3: 0.0258, C4: 0.03413, C2sg: 0.04211}
+  eps50_ratio_C2_over_C1: {point: 0.5565, lo: 0.3031, hi: 1.762}
+slurm_jobs:
+  - {id: "44580", what: "train C1-C4, 20k steps", elapsed: "1h30m"}
+  - {id: "44722", what: "train C2sg, 20k steps", elapsed: "30m"}
+  - {id: "44938", what: "eval C1 C2 C2sg", elapsed: "44m"}
+  - {id: "44939", what: "eval C3 C4", elapsed: "38m"}

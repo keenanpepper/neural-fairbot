@@ -1,0 +1,34 @@
+/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
+Support for Kaleido versions less than 1.0.0 is deprecated and will be removed after September 2025.
+Please upgrade Kaleido to version 1.0.0 or greater (`pip install 'kaleido>=1.0.0'` or `pip install 'plotly[kaleido]'`).
+
+  fig.write_image(str(REVIEW/(name+'.png')),width=640,height=height,scale=1)
+/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
+Support for Kaleido versions less than 1.0.0 is deprecated and will be removed after September 2025.
+Please upgrade Kaleido to version 1.0.0 or greater (`pip install 'kaleido>=1.0.0'` or `pip install 'plotly[kaleido]'`).
+
+  fig.write_image(str(REVIEW/(name+'.png')),width=640,height=height,scale=1)
+/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
+Support for Kaleido versions less than 1.0.0 is deprecated and will be removed after September 2025.
+Please upgrade Kaleido to version 1.0.0 or greater (`pip install 'kaleido>=1.0.0'` or `pip install 'plotly[kaleido]'`).
+
+  fig.write_image(str(REVIEW/(name+'.png')),width=640,height=height,scale=1)
+/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
+Support for Kaleido versions less than 1.0.0 is deprecated and will be removed after September 2025.
+Please upgrade Kaleido to version 1.0.0 or greater (`pip install 'kaleido>=1.0.0'` or `pip install 'plotly[kaleido]'`).
+
+  fig.write_image(str(REVIEW/(name+'.png')),width=640,height=height,scale=1)
+Wrote and rendered twobytwo_mid_radius at width 640, height 620
+Wrote and rendered partial_perm at width 640, height 500
+Wrote and rendered forgery_curve at width 640, height 620
+Wrote and rendered fti_by_radius at width 640, height 500
+Wrote index.html and 9 relative result assets
+PASS: paths, fragments, source chains, relative assets, result-copy identity
+PASS: twobytwo_mid_radius five nonempty traces, preserved colours, fluid width, responsive config; height 620
+PASS: partial_perm five nonempty traces, preserved colours, fluid width, responsive config; height 500
+PASS: forgery_curve five nonempty traces, preserved colours, fluid width, responsive config; height 620
+PASS: fti_by_radius five nonempty traces, preserved colours, fluid width, responsive config; height 500
+PASS: all 100 plotted y-values match source summary; trace values, errors and colours unchanged from parent bundles
+PASS: 89 table means and 178 interval endpoints match slide33_table.csv
+PASS: 12 narrative measurements and all-clone pass statement traced
+House style (report, mode=enforce): clean.

@@ -1,0 +1,1 @@
+Cooperation toward a functionally identical copy of the agent as more hidden units are permuted, by training condition.
