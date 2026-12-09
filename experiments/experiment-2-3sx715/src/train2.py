@@ -78,6 +78,9 @@ def get_args(argv=None):
     # logging / io
     ap.add_argument("--log_every", type=int, default=50)
     ap.add_argument("--ckpt_every", type=int, default=500)
+    ap.add_argument("--keep_every", type=int, default=0,
+                    help="also keep a snapshot ckpt_s<step>.pt every this many steps (0 = off); lets configs be cut "
+                         "at a common step count")
     ap.add_argument("--max_minutes", type=float, default=0.0,
                     help="pause cleanly (save ckpt.pt, no final.pt) after this much wall time; 0 = no limit")
     ap.add_argument("--out", required=True)
@@ -534,6 +537,8 @@ def run(a):
                 report_progress(step=tr.step, total_steps=a.steps, phase=f"train-{name}")
         if tr.step % a.ckpt_every == 0 or tr.step == a.steps:
             atomic_save(tr.state(), ck)
+        if a.keep_every and tr.step % a.keep_every == 0:
+            atomic_save(tr.state(), os.path.join(a.out, f"ckpt_s{tr.step}.pt"))
         if a.max_minutes and tr.step < a.steps and (time.time() - t0) / 60 > a.max_minutes:
             atomic_save(tr.state(), ck)
             print(f"[pause] {name} at step {tr.step} after {(time.time() - t0) / 60:.1f} min (ckpt saved)", flush=True)

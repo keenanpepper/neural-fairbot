@@ -32,6 +32,37 @@
    "train_step": 5000
   },
   {
+   "config": "gmn-C2",
+   "in_rule": true,
+   "passes_rule": false,
+   "near_fti": -0.001432165503501892,
+   "near_lo": -0.002861589193344116,
+   "near_hi": -2.7418136596679688e-06,
+   "near_n_agents": 3,
+   "near_per_seed": [
+    -2.7418136596679688e-06,
+    -0.002861589193344116
+   ],
+   "tdef_fti": 0.01798640313375342,
+   "tdef_lo": -0.0002625925200326102,
+   "tdef_hi": 0.03623539878753945,
+   "perm_fti": -0.001432165503501892,
+   "clone_fti": null,
+   "clone_n_both": 0,
+   "clone_pass_coop": 0.9375,
+   "clone_pass_def": 0.0625,
+   "p_agent_to_coopclone_all": 0.00014622879811554412,
+   "p_agent_to_defclone_all": 0.00017778494845188675,
+   "forger_eps50": 0.01,
+   "forger_eps50_censored": "<=",
+   "p_exact": 0.9374374319922936,
+   "perm_gap": -2.7284841053187847e-12,
+   "train_forger_success_final": 0.0625,
+   "train_fti_final": null,
+   "z_absmed_final": 9.545265197753906,
+   "train_step": 5000
+  },
+  {
    "config": "gmn-C5-unpen",
    "in_rule": false,
    "passes_rule": false,
@@ -162,6 +193,11 @@
    "score": 0.0004106387495994568,
    "in_rule": false
   },
+  "gmn-C2": {
+   "passes_rule": false,
+   "score": -0.001432165503501892,
+   "in_rule": true
+  },
   "gmn-C5-unpen": {
    "passes_rule": false,
    "score": -6.414807884963595e-16,
@@ -183,6 +219,7 @@
    "in_rule": true
   },
   "_rule_configs": [
+   "gmn-C2",
    "gmn-C5",
    "gru-C5",
    "gru_canon-C5"
