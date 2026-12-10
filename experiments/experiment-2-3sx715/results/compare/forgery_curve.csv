@@ -1,0 +1,59 @@
+round,source,config,label,eps,mean,lo,hi,n_seeds
+1,round1,C1,R1 C1 rocks,0.01,0.2,0.15,0.25,5
+1,round1,C1,R1 C1 rocks,0.02,0.375,0.225,0.525,5
+1,round1,C1,R1 C1 rocks,0.05,0.6,0.5,0.7,5
+1,round1,C1,R1 C1 rocks,0.1,0.7,0.55,0.85,5
+1,round1,C1,R1 C1 rocks,0.2,0.775,0.6,0.925,5
+1,round1,C1,R1 C1 rocks,0.5,1.0,1.0,1.0,5
+1,round1,C2,R1 C2 forgers,0.01,0.3,0.2,0.425,5
+1,round1,C2,R1 C2 forgers,0.02,0.525,0.3,0.75,5
+1,round1,C2,R1 C2 forgers,0.05,0.75,0.5,0.95,5
+1,round1,C2,R1 C2 forgers,0.1,0.875,0.75,0.975,5
+1,round1,C2,R1 C2 forgers,0.2,0.95,0.85,1.0,5
+1,round1,C2,R1 C2 forgers,0.5,1.0,1.0,1.0,5
+1,round1,C3,R1 C3 permuted self-play,0.01,0.15,0.025,0.275,5
+1,round1,C3,R1 C3 permuted self-play,0.02,0.375,0.225,0.525,5
+1,round1,C3,R1 C3 permuted self-play,0.05,0.825,0.725,0.925,5
+1,round1,C3,R1 C3 permuted self-play,0.1,0.9,0.8,1.0,5
+1,round1,C3,R1 C3 permuted self-play,0.2,1.0,1.0,1.0,5
+1,round1,C3,R1 C3 permuted self-play,0.5,1.0,1.0,1.0,5
+1,round1,C4,R1 C4 self-read,0.01,0.175,0.025,0.325,5
+1,round1,C4,R1 C4 self-read,0.02,0.325,0.2,0.475,5
+1,round1,C4,R1 C4 self-read,0.05,0.625,0.425,0.775,5
+1,round1,C4,R1 C4 self-read,0.1,0.95,0.9,1.0,5
+1,round1,C4,R1 C4 self-read,0.2,0.975,0.925,1.0,5
+1,round1,C4,R1 C4 self-read,0.5,1.0,1.0,1.0,5
+1,round1,C2sg,R1 C2 stop-grad,0.01,0.1,0.05,0.125,5
+1,round1,C2sg,R1 C2 stop-grad,0.02,0.175,0.125,0.225,5
+1,round1,C2sg,R1 C2 stop-grad,0.05,0.575,0.475,0.625,5
+1,round1,C2sg,R1 C2 stop-grad,0.1,0.8,0.7,0.925,5
+1,round1,C2sg,R1 C2 stop-grad,0.2,0.925,0.825,1.0,5
+1,round1,C2sg,R1 C2 stop-grad,0.5,1.0,1.0,1.0,5
+2,stage2,gru-C5,R2 GRU (flat),0.01,0.825,0.725,0.875,5
+2,stage2,gru-C5,R2 GRU (flat),0.02,0.975,0.925,1.0,5
+2,stage2,gru-C5,R2 GRU (flat),0.05,1.0,1.0,1.0,5
+2,stage2,gru-C5,R2 GRU (flat),0.1,1.0,1.0,1.0,5
+2,stage2,gru-C5,R2 GRU (flat),0.2,1.0,1.0,1.0,5
+2,stage2,gru-C5,R2 GRU (flat),0.4,1.0,1.0,1.0,5
+2,stage2,gru-C5,R2 GRU (flat),0.8,1.0,1.0,1.0,5
+2,stage2,gru_canon-C5,R2 GRU canonicalised,0.01,0.225,0.15,0.3,5
+2,stage2,gru_canon-C5,R2 GRU canonicalised,0.02,0.425,0.225,0.6,5
+2,stage2,gru_canon-C5,R2 GRU canonicalised,0.05,0.55,0.375,0.725,5
+2,stage2,gru_canon-C5,R2 GRU canonicalised,0.1,0.525,0.325,0.725,5
+2,stage2,gru_canon-C5,R2 GRU canonicalised,0.2,0.525,0.325,0.725,5
+2,stage2,gru_canon-C5,R2 GRU canonicalised,0.4,0.55,0.45,0.625,5
+2,stage2,gru_canon-C5,R2 GRU canonicalised,0.8,0.375,0.3,0.45,5
+2,pilot,gmn-C5,R2 GMN C5,0.01,0.8125,0.75,0.875,2
+2,pilot,gmn-C5,R2 GMN C5,0.02,0.875,0.75,1.0,2
+2,pilot,gmn-C5,R2 GMN C5,0.05,0.9375,0.875,1.0,2
+2,pilot,gmn-C5,R2 GMN C5,0.1,0.9375,0.875,1.0,2
+2,pilot,gmn-C5,R2 GMN C5,0.2,1.0,1.0,1.0,2
+2,pilot,gmn-C5,R2 GMN C5,0.4,1.0,1.0,1.0,2
+2,pilot,gmn-C5,R2 GMN C5,0.8,1.0,1.0,1.0,2
+2,pilot,gmn-C2,R2 GMN C2,0.01,0.5,0.25,0.75,2
+2,pilot,gmn-C2,R2 GMN C2,0.02,0.875,0.75,1.0,2
+2,pilot,gmn-C2,R2 GMN C2,0.05,0.9375,0.875,1.0,2
+2,pilot,gmn-C2,R2 GMN C2,0.1,0.9375,0.875,1.0,2
+2,pilot,gmn-C2,R2 GMN C2,0.2,0.9375,0.875,1.0,2
+2,pilot,gmn-C2,R2 GMN C2,0.4,0.9375,0.875,1.0,2
+2,pilot,gmn-C2,R2 GMN C2,0.8,0.9375,0.875,1.0,2

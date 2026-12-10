@@ -1,0 +1,1 @@
+Two panels of cooperation probability versus weight distance: preserving variants are trusted near the agent and less with distance, blind defectors are refused beyond 0.15, targeted defectors are partly trusted, and functionally matched clones at distance about 1.08 get cooperation probability near zero.

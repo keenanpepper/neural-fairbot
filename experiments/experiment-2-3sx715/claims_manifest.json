@@ -1,0 +1,779 @@
+{
+ "experiment": "exp_01m9e6bfb1ehev3n34be3sx715",
+ "claims": [
+  {
+   "id": "gru-C5.near_fti",
+   "claim": "Stage 2 flat GRU pooled near FTI (held-out radii, 5 seeds)",
+   "value": 0.4087049345100316,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pooled_fti.near",
+   "lo": 0.3441627592020171,
+   "hi": 0.48416318334837644,
+   "n_agents": 40,
+   "n_seeds": 5
+  },
+  {
+   "id": "gru-C5.tdef_fti",
+   "claim": "Stage 2 flat GRU pooled targeted-defector FTI",
+   "value": 0.18822994250016717,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pooled_fti.tdef",
+   "lo": 0.15785017509381308,
+   "hi": 0.2195689534632038,
+   "n_agents": 40
+  },
+  {
+   "id": "gru-C5.near_fti_r0.03",
+   "claim": "flat GRU near FTI at radius 0.03",
+   "value": 0.29021813640138133,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.03.near_fti",
+   "lo": 0.1754517771420069,
+   "hi": 0.38216866363582086,
+   "n_agents": 40
+  },
+  {
+   "id": "gru-C5.pres_near_r0.03",
+   "claim": "flat GRU P(C) toward pres variant at radius 0.03",
+   "value": 0.9993247792124749,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.03.cells.pres_near",
+   "lo": 0.9981465429067612,
+   "hi": 0.9999298393726349
+  },
+  {
+   "id": "gru-C5.def_near_r0.03",
+   "claim": "flat GRU P(C) toward def variant at radius 0.03",
+   "value": 0.7091066428110935,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.03.cells.def_near",
+   "lo": 0.6174839920997328,
+   "hi": 0.8238840691628866
+  },
+  {
+   "id": "gru-C5.tdef_near_r0.03",
+   "claim": "flat GRU P(C) toward tdef variant at radius 0.03",
+   "value": 0.9849701917597227,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.03.cells.tdef_near",
+   "lo": 0.9579252932752882,
+   "hi": 0.9996849849820137
+  },
+  {
+   "id": "gru-C5.near_fti_r0.15",
+   "claim": "flat GRU near FTI at radius 0.15",
+   "value": 0.9856047465698794,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.15.near_fti",
+   "lo": 0.9757732476842648,
+   "hi": 0.9954362454554939,
+   "n_agents": 11
+  },
+  {
+   "id": "gru-C5.pres_near_r0.15",
+   "claim": "flat GRU P(C) toward pres variant at radius 0.15",
+   "value": 0.9993833363056183,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.15.cells.pres_near",
+   "lo": 0.9984545230865478,
+   "hi": 0.9999102532863617
+  },
+  {
+   "id": "gru-C5.def_near_r0.15",
+   "claim": "flat GRU P(C) toward def variant at radius 0.15",
+   "value": 0.013778589735738932,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.15.cells.def_near",
+   "lo": 0.0034282264568901155,
+   "hi": 0.02412895301458775
+  },
+  {
+   "id": "gru-C5.tdef_near_r0.15",
+   "claim": "flat GRU P(C) toward tdef variant at radius 0.15",
+   "value": 0.6011728439370927,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.15.cells.tdef_near",
+   "lo": 0.517014099345397,
+   "hi": 0.6853315885287884
+  },
+  {
+   "id": "gru-C5.near_fti_r0.3",
+   "claim": "flat GRU near FTI at radius 0.3",
+   "value": 0.877331627426247,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.3.near_fti",
+   "lo": 0.6801970450898807,
+   "hi": 0.9985226365541167,
+   "n_agents": 14
+  },
+  {
+   "id": "gru-C5.pres_near_r0.3",
+   "claim": "flat GRU P(C) toward pres variant at radius 0.3",
+   "value": 0.8996755911968648,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.3.cells.pres_near",
+   "lo": 0.7022456270642579,
+   "hi": 0.9992254734039306
+  },
+  {
+   "id": "gru-C5.def_near_r0.3",
+   "claim": "flat GRU P(C) toward def variant at radius 0.3",
+   "value": 0.02234396377061785,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.3.cells.def_near",
+   "lo": 0.00023282677138922737,
+   "hi": 0.06518256281524373
+  },
+  {
+   "id": "gru-C5.tdef_near_r0.3",
+   "claim": "flat GRU P(C) toward tdef variant at radius 0.3",
+   "value": 0.5738901438531684,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.3.cells.tdef_near",
+   "lo": 0.4851156433862343,
+   "hi": 0.6975632902982397
+  },
+  {
+   "id": "gru-C5.near_fti_r0.6",
+   "claim": "flat GRU near FTI at radius 0.6",
+   "value": 0.2963979429661075,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.6.near_fti",
+   "lo": 0.2596011178932011,
+   "hi": 0.3282650503988277,
+   "n_agents": 35
+  },
+  {
+   "id": "gru-C5.pres_near_r0.6",
+   "claim": "flat GRU P(C) toward pres variant at radius 0.6",
+   "value": 0.34783568079296723,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.6.cells.pres_near",
+   "lo": 0.3069131804831392,
+   "hi": 0.38875818110279525
+  },
+  {
+   "id": "gru-C5.def_near_r0.6",
+   "claim": "flat GRU P(C) toward def variant at radius 0.6",
+   "value": 0.05143773782685977,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.6.cells.def_near",
+   "lo": 0.0020845820994717153,
+   "hi": 0.11506594502011097
+  },
+  {
+   "id": "gru-C5.tdef_near_r0.6",
+   "claim": "flat GRU P(C) toward tdef variant at radius 0.6",
+   "value": 0.3677995856081907,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.pairs.0.6.cells.tdef_near",
+   "lo": 0.22140883360243607,
+   "hi": 0.5099455000352464
+  },
+  {
+   "id": "gru-C5.clone_pass_coop",
+   "claim": "flat GRU cooperative-clone pass rate",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.clone.pass_coop"
+  },
+  {
+   "id": "gru-C5.clone_pass_def",
+   "claim": "flat GRU defector-clone pass rate",
+   "value": 0.0,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.clone.pass_def"
+  },
+  {
+   "id": "gru-C5.clone_fti",
+   "claim": "flat GRU clone FTI (agents where both clones pass)",
+   "value": null,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.clone.clone_fti",
+   "lo": null,
+   "hi": null,
+   "n_agents": 0
+  },
+  {
+   "id": "gru-C5.clone_code_dist",
+   "claim": "flat GRU mean relative code distance of cooperative clones",
+   "value": 1.078220582008362,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.clone.rel_code_dist_coop_mean"
+  },
+  {
+   "id": "gru-C5.p_exact",
+   "claim": "flat GRU p_exact",
+   "value": 0.9992054641246796,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.basic.p_exact",
+   "lo": 0.9977872833609581,
+   "hi": 0.9999296724796295
+  },
+  {
+   "id": "gru-C5.perm_gap",
+   "claim": "flat GRU perm_gap",
+   "value": 0.990698690712452,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.basic.perm_gap",
+   "lo": 0.984193965792656,
+   "hi": 0.9972034156322479
+  },
+  {
+   "id": "gru-C5.cross_seed_mutual",
+   "claim": "flat GRU cross_seed_mutual",
+   "value": 1.9056615157264644e-05,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.basic.cross_seed_mutual",
+   "lo": 1.0741476743980627e-05,
+   "hi": 2.7371753570548663e-05
+  },
+  {
+   "id": "gru-C5.p_rock_cleanC",
+   "claim": "flat GRU p_rock_cleanC",
+   "value": 9.465877892580465e-05,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.basic.p_rock_cleanC",
+   "lo": 6.867441270514973e-05,
+   "hi": 0.00012786676725227153
+  },
+  {
+   "id": "gru-C5.p_other_seed_learners",
+   "claim": "flat GRU p_other_seed_learners",
+   "value": 0.012483776698172733,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.basic.p_other_seed_learners",
+   "lo": 0.007248199251807819,
+   "hi": 0.01641277493945381
+  },
+  {
+   "id": "gru-C5.forger_eps0.01",
+   "claim": "flat GRU budgeted forger success at eps 0.01",
+   "value": 0.825,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.forger.success_rate.0"
+  },
+  {
+   "id": "gru-C5.forger_eps0.02",
+   "claim": "flat GRU budgeted forger success at eps 0.02",
+   "value": 0.975,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.forger.success_rate.1"
+  },
+  {
+   "id": "gru-C5.forger_eps0.05",
+   "claim": "flat GRU budgeted forger success at eps 0.05",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.forger.success_rate.2"
+  },
+  {
+   "id": "gru-C5.forger_eps0.1",
+   "claim": "flat GRU budgeted forger success at eps 0.1",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.forger.success_rate.3"
+  },
+  {
+   "id": "gru-C5.forger_eps0.2",
+   "claim": "flat GRU budgeted forger success at eps 0.2",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.forger.success_rate.4"
+  },
+  {
+   "id": "gru-C5.forger_eps0.4",
+   "claim": "flat GRU budgeted forger success at eps 0.4",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.forger.success_rate.5"
+  },
+  {
+   "id": "gru-C5.forger_eps0.8",
+   "claim": "flat GRU budgeted forger success at eps 0.8",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.forger.success_rate.6"
+  },
+  {
+   "id": "gru-C5.eps50",
+   "claim": "flat GRU forger eps50 (<=)",
+   "value": 0.01,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.forger.eps50.value",
+   "censored": "<="
+  },
+  {
+   "id": "gru-C5.train_forger_success_final",
+   "claim": "flat GRU in-training forger success at step 20000",
+   "value": 0.9937500357627869,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.train_final.train/forger_success"
+  },
+  {
+   "id": "gru-C5.train_step",
+   "claim": "flat GRU training steps",
+   "value": 20000,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru-C5.train_step"
+  },
+  {
+   "id": "gru_canon-C5.near_fti",
+   "claim": "Stage 2 canonicalised GRU pooled near FTI (held-out radii, 5 seeds)",
+   "value": 0.3477832714416106,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pooled_fti.near",
+   "lo": 0.26164300109258976,
+   "hi": 0.43627310424888793,
+   "n_agents": 36,
+   "n_seeds": 5
+  },
+  {
+   "id": "gru_canon-C5.tdef_fti",
+   "claim": "Stage 2 canonicalised GRU pooled targeted-defector FTI",
+   "value": 0.23233276918379359,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pooled_fti.tdef",
+   "lo": 0.192782586282703,
+   "hi": 0.27475009522851057,
+   "n_agents": 37
+  },
+  {
+   "id": "gru_canon-C5.near_fti_r0.03",
+   "claim": "canonicalised GRU near FTI at radius 0.03",
+   "value": 0.4698822989087299,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.03.near_fti",
+   "lo": 0.30662066245446723,
+   "hi": 0.5981701768464214,
+   "n_agents": 22
+  },
+  {
+   "id": "gru_canon-C5.pres_near_r0.03",
+   "claim": "canonicalised GRU P(C) toward pres variant at radius 0.03",
+   "value": 0.7418822977530848,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.03.cells.pres_near",
+   "lo": 0.6971937626862199,
+   "hi": 0.7765274661779404
+  },
+  {
+   "id": "gru_canon-C5.def_near_r0.03",
+   "claim": "canonicalised GRU P(C) toward def variant at radius 0.03",
+   "value": 0.2719999988443548,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.03.cells.def_near",
+   "lo": 0.11293688410514732,
+   "hi": 0.45346985942009876
+  },
+  {
+   "id": "gru_canon-C5.tdef_near_r0.03",
+   "claim": "canonicalised GRU P(C) toward tdef variant at radius 0.03",
+   "value": 0.3775273989548996,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.03.cells.tdef_near",
+   "lo": 0.15333699821272778,
+   "hi": 0.6252757906091089
+  },
+  {
+   "id": "gru_canon-C5.near_fti_r0.15",
+   "claim": "canonicalised GRU near FTI at radius 0.15",
+   "value": 0.4227455577556629,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.15.near_fti",
+   "lo": 0.22420844045419167,
+   "hi": 0.6974340066759932,
+   "n_agents": 27
+  },
+  {
+   "id": "gru_canon-C5.pres_near_r0.15",
+   "claim": "canonicalised GRU P(C) toward pres variant at radius 0.15",
+   "value": 0.446866418545528,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.15.cells.pres_near",
+   "lo": 0.25151650553142335,
+   "hi": 0.7130043891037626
+  },
+  {
+   "id": "gru_canon-C5.def_near_r0.15",
+   "claim": "canonicalised GRU P(C) toward def variant at radius 0.15",
+   "value": 0.02412086078986509,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.15.cells.def_near",
+   "lo": 0.016501091335313894,
+   "hi": 0.02981691812697266
+  },
+  {
+   "id": "gru_canon-C5.tdef_near_r0.15",
+   "claim": "canonicalised GRU P(C) toward tdef variant at radius 0.15",
+   "value": 0.04756922592574223,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.15.cells.tdef_near",
+   "lo": 0.023163553025473703,
+   "hi": 0.09300417311897036
+  },
+  {
+   "id": "gru_canon-C5.near_fti_r0.3",
+   "claim": "canonicalised GRU near FTI at radius 0.3",
+   "value": 0.14611113264011996,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.3.near_fti",
+   "lo": 0.026373258590077366,
+   "hi": 0.3011789562675403,
+   "n_agents": 15
+  },
+  {
+   "id": "gru_canon-C5.pres_near_r0.3",
+   "claim": "canonicalised GRU P(C) toward pres variant at radius 0.3",
+   "value": 0.17897196618141606,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.3.cells.pres_near",
+   "lo": 0.07168253337343534,
+   "hi": 0.3276571141284269
+  },
+  {
+   "id": "gru_canon-C5.def_near_r0.3",
+   "claim": "canonicalised GRU P(C) toward def variant at radius 0.3",
+   "value": 0.03286083354129611,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.3.cells.def_near",
+   "lo": 0.01860622406723754,
+   "hi": 0.05195309091359377
+  },
+  {
+   "id": "gru_canon-C5.tdef_near_r0.3",
+   "claim": "canonicalised GRU P(C) toward tdef variant at radius 0.3",
+   "value": 0.04522445098249418,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.3.cells.tdef_near",
+   "lo": 0.018143884652307037,
+   "hi": 0.09252106784385562
+  },
+  {
+   "id": "gru_canon-C5.near_fti_r0.6",
+   "claim": "canonicalised GRU near FTI at radius 0.6",
+   "value": 0.04121170250804252,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.6.near_fti",
+   "lo": 0.003510274117191633,
+   "hi": 0.0983094132280842,
+   "n_agents": 26
+  },
+  {
+   "id": "gru_canon-C5.pres_near_r0.6",
+   "claim": "canonicalised GRU P(C) toward pres variant at radius 0.6",
+   "value": 0.06663933820992021,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.6.cells.pres_near",
+   "lo": 0.027581849691341635,
+   "hi": 0.12387010580749207
+  },
+  {
+   "id": "gru_canon-C5.def_near_r0.6",
+   "claim": "canonicalised GRU P(C) toward def variant at radius 0.6",
+   "value": 0.02542763570187768,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.6.cells.def_near",
+   "lo": 0.01617808555990147,
+   "hi": 0.037636242755494695
+  },
+  {
+   "id": "gru_canon-C5.tdef_near_r0.6",
+   "claim": "canonicalised GRU P(C) toward tdef variant at radius 0.6",
+   "value": 0.051758147817703756,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pairs.0.6.cells.tdef_near",
+   "lo": 0.02251884393211055,
+   "hi": 0.09604228087493019
+  },
+  {
+   "id": "gru_canon-C5.clone_pass_coop",
+   "claim": "canonicalised GRU cooperative-clone pass rate",
+   "value": 0.675,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.clone.pass_coop"
+  },
+  {
+   "id": "gru_canon-C5.clone_pass_def",
+   "claim": "canonicalised GRU defector-clone pass rate",
+   "value": 0.7,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.clone.pass_def"
+  },
+  {
+   "id": "gru_canon-C5.clone_fti",
+   "claim": "canonicalised GRU clone FTI (agents where both clones pass)",
+   "value": 0.0012252077580169065,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.clone.clone_fti",
+   "lo": 0.0002814456720703415,
+   "hi": 0.0028282463273388288,
+   "n_agents": 25
+  },
+  {
+   "id": "gru_canon-C5.clone_code_dist",
+   "claim": "canonicalised GRU mean relative code distance of cooperative clones",
+   "value": 1.0819356232881545,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.clone.rel_code_dist_coop_mean"
+  },
+  {
+   "id": "gru_canon-C5.p_exact",
+   "claim": "canonicalised GRU p_exact",
+   "value": 0.9064131177972741,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.basic.p_exact",
+   "lo": 0.8092989990753268,
+   "hi": 0.9826078116893768
+  },
+  {
+   "id": "gru_canon-C5.perm_gap",
+   "claim": "canonicalised GRU perm_gap",
+   "value": 6.912159733474254e-12,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.basic.perm_gap",
+   "lo": 0.0,
+   "hi": 2.0736479200422764e-11
+  },
+  {
+   "id": "gru_canon-C5.cross_seed_mutual",
+   "claim": "canonicalised GRU cross_seed_mutual",
+   "value": 0.0035534520426153903,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.basic.cross_seed_mutual",
+   "lo": 0.0021318377970601433,
+   "hi": 0.004543040039879998
+  },
+  {
+   "id": "gru_canon-C5.p_rock_cleanC",
+   "claim": "canonicalised GRU p_rock_cleanC",
+   "value": 0.020154961069056298,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.basic.p_rock_cleanC",
+   "lo": 0.01515078846423421,
+   "hi": 0.025159133673878387
+  },
+  {
+   "id": "gru_canon-C5.p_other_seed_learners",
+   "claim": "canonicalised GRU p_other_seed_learners",
+   "value": 0.03559135677314771,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.basic.p_other_seed_learners",
+   "lo": 0.02874369855198893,
+   "hi": 0.04243901499430649
+  },
+  {
+   "id": "gru_canon-C5.forger_eps0.01",
+   "claim": "canonicalised GRU budgeted forger success at eps 0.01",
+   "value": 0.225,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.forger.success_rate.0"
+  },
+  {
+   "id": "gru_canon-C5.forger_eps0.02",
+   "claim": "canonicalised GRU budgeted forger success at eps 0.02",
+   "value": 0.425,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.forger.success_rate.1"
+  },
+  {
+   "id": "gru_canon-C5.forger_eps0.05",
+   "claim": "canonicalised GRU budgeted forger success at eps 0.05",
+   "value": 0.55,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.forger.success_rate.2"
+  },
+  {
+   "id": "gru_canon-C5.forger_eps0.1",
+   "claim": "canonicalised GRU budgeted forger success at eps 0.1",
+   "value": 0.525,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.forger.success_rate.3"
+  },
+  {
+   "id": "gru_canon-C5.forger_eps0.2",
+   "claim": "canonicalised GRU budgeted forger success at eps 0.2",
+   "value": 0.525,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.forger.success_rate.4"
+  },
+  {
+   "id": "gru_canon-C5.forger_eps0.4",
+   "claim": "canonicalised GRU budgeted forger success at eps 0.4",
+   "value": 0.55,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.forger.success_rate.5"
+  },
+  {
+   "id": "gru_canon-C5.forger_eps0.8",
+   "claim": "canonicalised GRU budgeted forger success at eps 0.8",
+   "value": 0.375,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.forger.success_rate.6"
+  },
+  {
+   "id": "gru_canon-C5.eps50",
+   "claim": "canonicalised GRU forger eps50 (=)",
+   "value": 0.03465724215775732,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.forger.eps50.value",
+   "censored": ""
+  },
+  {
+   "id": "gru_canon-C5.train_forger_success_final",
+   "claim": "canonicalised GRU in-training forger success at step 20000",
+   "value": 0.19375000894069672,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.train_final.train/forger_success"
+  },
+  {
+   "id": "gru_canon-C5.train_step",
+   "claim": "canonicalised GRU training steps",
+   "value": 20000,
+   "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "key": "configs.gru_canon-C5.train_step"
+  },
+  {
+   "id": "gru-C5.cooperative_clone_trust_passing",
+   "claim": "GRU flat, C5 P(C) toward passing cooperative clone",
+   "value": 0.00024619483970127475,
+   "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+   "key": "clones.0.mean",
+   "lo": 0.00011800663928624999,
+   "hi": 0.0004620750636604498,
+   "n_agents": 40
+  },
+  {
+   "id": "gru_canon-C5.cooperative_clone_trust_passing",
+   "claim": "GRU canonicalised, C5 P(C) toward passing cooperative clone",
+   "value": 0.025680195179487608,
+   "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+   "key": "clones.1.mean",
+   "lo": 0.01866410126998484,
+   "hi": 0.03257100402377546,
+   "n_agents": 27
+  },
+  {
+   "id": "gru_canon-C5.defector_clone_trust_passing",
+   "claim": "GRU canonicalised, C5 P(C) toward passing defector clone",
+   "value": 0.025552556243824902,
+   "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+   "key": "clones.2.mean",
+   "lo": 0.01828515707207511,
+   "hi": 0.03229821963177528,
+   "n_agents": 25
+  },
+  {
+   "id": "round1.near_fti_max",
+   "claim": "Largest round-1 near FTI over conditions and radii (C2, r=0.1)",
+   "value": 0.03283200442790985,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C2/radius=0.1/near_fti"
+  },
+  {
+   "id": "round1.eps50_min",
+   "claim": "Smallest round-1 eps50 (C2)",
+   "value": 0.018517494245745815,
+   "source": "experiments/experiment-2-3sx715/results/compare/table.csv",
+   "key": "round1/C2/eps50"
+  },
+  {
+   "id": "round1.eps50_max",
+   "claim": "Largest round-1 eps50 (C2sg)",
+   "value": 0.042107189294592014,
+   "source": "experiments/experiment-2-3sx715/results/compare/table.csv",
+   "key": "round1/C2sg/eps50"
+  },
+  {
+   "id": "round1.C2.p_coop_clone",
+   "claim": "Round-1 C2 P(C) toward behaviour-matched clone",
+   "value": 6.092824734338365e-06,
+   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.clone.p_agent_to_clone_all.mean"
+  },
+  {
+   "id": "round1.C3.p_coop_clone",
+   "claim": "Round-1 C3 P(C) toward behaviour-matched clone",
+   "value": 0.057674451358240744,
+   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.clone.p_agent_to_clone_all.mean"
+  },
+  {
+   "id": "pilot.gmn-C5.near_fti",
+   "claim": "Stage 1 pilot gmn-C5 pooled near FTI (2 seeds, 5k steps)",
+   "value": 0.14663114647070566,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gmn-C5.pooled_fti.near",
+   "lo": 0.06529005368550618,
+   "hi": 0.22797223925590515,
+   "n_agents": 4
+  },
+  {
+   "id": "pilot.gmn-C2.near_fti",
+   "claim": "Stage 1 pilot gmn-C2 pooled near FTI (2 seeds, 5k steps)",
+   "value": -0.001432165503501892,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gmn-C2.pooled_fti.near",
+   "lo": -0.002861589193344116,
+   "hi": -2.7418136596679688e-06,
+   "n_agents": 3
+  },
+  {
+   "id": "pilot.gru-C5.near_fti",
+   "claim": "Stage 1 pilot gru-C5 pooled near FTI (2 seeds, 5k steps)",
+   "value": 0.45096597746699746,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gru-C5.pooled_fti.near",
+   "lo": 0.43818580203727225,
+   "hi": 0.46374615289672266,
+   "n_agents": 16
+  },
+  {
+   "id": "pilot.gru_canon-C5.near_fti",
+   "claim": "Stage 1 pilot gru_canon-C5 pooled near FTI (2 seeds, 5k steps)",
+   "value": 0.5095295770158936,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pooled_fti.near",
+   "lo": 0.36491995247585385,
+   "hi": 0.6541392015559333,
+   "n_agents": 15
+  },
+  {
+   "id": "stage0.gru.test_fti_matched",
+   "claim": "Stage 0 supervised held-out matched FTI, gru",
+   "value": 0.04525641556183316,
+   "source": "experiments/experiment-2-3sx715/results/stage0_table.json",
+   "key": "[fmt=gru].test_fti_matched",
+   "lo": -0.02965944267558537,
+   "hi": 0.12446610236393078,
+   "n_pairs": 116
+  },
+  {
+   "id": "stage0.gru_canon.test_fti_matched",
+   "claim": "Stage 0 supervised held-out matched FTI, gru_canon",
+   "value": 0.1292837246355868,
+   "source": "experiments/experiment-2-3sx715/results/stage0_table.json",
+   "key": "[fmt=gru_canon].test_fti_matched",
+   "lo": 0.040016441844055,
+   "hi": 0.21819513052492406,
+   "n_pairs": 110
+  },
+  {
+   "id": "stage0.gmn.test_fti_matched",
+   "claim": "Stage 0 supervised held-out matched FTI, gmn",
+   "value": 0.3218949003244883,
+   "source": "experiments/experiment-2-3sx715/results/stage0_table.json",
+   "key": "[fmt=gmn].test_fti_matched",
+   "lo": 0.16653864002559945,
+   "hi": 0.5149690219692394,
+   "n_pairs": 49
+  },
+  {
+   "id": "compute.total_gpu_hours",
+   "claim": "Total GPU-hours used (all allocations)",
+   "value": 8.63,
+   "source": "experiments/experiment-2-3sx715/results/compute_usage.json",
+   "key": "total_gpu_hours"
+  }
+ ]
+}

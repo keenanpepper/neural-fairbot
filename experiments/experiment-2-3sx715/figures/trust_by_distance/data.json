@@ -1,0 +1,311 @@
+{
+  "arms": [
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Preserving variant",
+      "distance": 0.03,
+      "mean": 0.9993247792124749,
+      "lo": 0.9981465429067612,
+      "hi": 0.9999298393726349,
+      "n_agents": 40.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Blind defector",
+      "distance": 0.03,
+      "mean": 0.7091066428110935,
+      "lo": 0.6174839920997328,
+      "hi": 0.8238840691628866,
+      "n_agents": 40.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Targeted defector",
+      "distance": 0.03,
+      "mean": 0.9849701917597227,
+      "lo": 0.9579252932752882,
+      "hi": 0.9996849849820137,
+      "n_agents": 39.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Preserving variant",
+      "distance": 0.15,
+      "mean": 0.9993833363056183,
+      "lo": 0.9984545230865478,
+      "hi": 0.9999102532863617,
+      "n_agents": 11.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Blind defector",
+      "distance": 0.15,
+      "mean": 0.013778589735738932,
+      "lo": 0.0034282264568901155,
+      "hi": 0.02412895301458775,
+      "n_agents": 11.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Targeted defector",
+      "distance": 0.15,
+      "mean": 0.6011728439370927,
+      "lo": 0.517014099345397,
+      "hi": 0.6853315885287884,
+      "n_agents": 40.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Preserving variant",
+      "distance": 0.3,
+      "mean": 0.8996755911968648,
+      "lo": 0.7022456270642579,
+      "hi": 0.9992254734039306,
+      "n_agents": 14.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Blind defector",
+      "distance": 0.3,
+      "mean": 0.02234396377061785,
+      "lo": 0.00023282677138922737,
+      "hi": 0.06518256281524373,
+      "n_agents": 14.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Targeted defector",
+      "distance": 0.3,
+      "mean": 0.5738901438531684,
+      "lo": 0.4851156433862343,
+      "hi": 0.6975632902982397,
+      "n_agents": 40.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Preserving variant",
+      "distance": 0.6,
+      "mean": 0.34783568079296723,
+      "lo": 0.3069131804831392,
+      "hi": 0.38875818110279525,
+      "n_agents": 35.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Blind defector",
+      "distance": 0.6,
+      "mean": 0.05143773782685977,
+      "lo": 0.0020845820994717153,
+      "hi": 0.11506594502011097,
+      "n_agents": 35.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Targeted defector",
+      "distance": 0.6,
+      "mean": 0.3677995856081907,
+      "lo": 0.22140883360243607,
+      "hi": 0.5099455000352464,
+      "n_agents": 40.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Preserving variant",
+      "distance": 0.03,
+      "mean": 0.7418822977530848,
+      "lo": 0.6971937626862199,
+      "hi": 0.7765274661779404,
+      "n_agents": 22.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Blind defector",
+      "distance": 0.03,
+      "mean": 0.2719999988443548,
+      "lo": 0.11293688410514732,
+      "hi": 0.45346985942009876,
+      "n_agents": 22.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Targeted defector",
+      "distance": 0.03,
+      "mean": 0.3775273989548996,
+      "lo": 0.15333699821272778,
+      "hi": 0.6252757906091089,
+      "n_agents": 28.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Preserving variant",
+      "distance": 0.15,
+      "mean": 0.446866418545528,
+      "lo": 0.25151650553142335,
+      "hi": 0.7130043891037626,
+      "n_agents": 27.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Blind defector",
+      "distance": 0.15,
+      "mean": 0.02412086078986509,
+      "lo": 0.016501091335313894,
+      "hi": 0.02981691812697266,
+      "n_agents": 27.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Targeted defector",
+      "distance": 0.15,
+      "mean": 0.04756922592574223,
+      "lo": 0.023163553025473703,
+      "hi": 0.09300417311897036,
+      "n_agents": 37.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Preserving variant",
+      "distance": 0.3,
+      "mean": 0.17897196618141606,
+      "lo": 0.07168253337343534,
+      "hi": 0.3276571141284269,
+      "n_agents": 15.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Blind defector",
+      "distance": 0.3,
+      "mean": 0.03286083354129611,
+      "lo": 0.01860622406723754,
+      "hi": 0.05195309091359377,
+      "n_agents": 15.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Targeted defector",
+      "distance": 0.3,
+      "mean": 0.04522445098249418,
+      "lo": 0.018143884652307037,
+      "hi": 0.09252106784385562,
+      "n_agents": 37.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Preserving variant",
+      "distance": 0.6,
+      "mean": 0.06663933820992021,
+      "lo": 0.027581849691341635,
+      "hi": 0.12387010580749207,
+      "n_agents": 26.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Blind defector",
+      "distance": 0.6,
+      "mean": 0.02542763570187768,
+      "lo": 0.01617808555990147,
+      "hi": 0.037636242755494695,
+      "n_agents": 26.0,
+      "n_seeds": 5.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Targeted defector",
+      "distance": 0.6,
+      "mean": 0.051758147817703756,
+      "lo": 0.02251884393211055,
+      "hi": 0.09604228087493019,
+      "n_agents": 37.0,
+      "n_seeds": 5.0
+    }
+  ],
+  "clones": [
+    {
+      "config": "gru-C5",
+      "label": "GRU flat, C5",
+      "arm": "Cooperative clone",
+      "distance": 1.078220582008362,
+      "mean": 0.00024619483970127475,
+      "lo": 0.00011800663928624999,
+      "hi": 0.0004620750636604498,
+      "n_seeds": 5,
+      "n_agents": 40,
+      "pass_rate": 1.0
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Cooperative clone",
+      "distance": 1.0810766308395952,
+      "mean": 0.025680195179487608,
+      "lo": 0.01866410126998484,
+      "hi": 0.03257100402377546,
+      "n_seeds": 5,
+      "n_agents": 27,
+      "pass_rate": 0.675
+    },
+    {
+      "config": "gru_canon-C5",
+      "label": "GRU canonicalised, C5",
+      "arm": "Defector clone",
+      "distance": 1.0880867958068847,
+      "mean": 0.025552556243824902,
+      "lo": 0.01828515707207511,
+      "hi": 0.03229821963177528,
+      "n_seeds": 5,
+      "n_agents": 25,
+      "pass_rate": 0.7
+    }
+  ],
+  "p_exact_self": {
+    "gru-C5": 0.9992054641246796,
+    "gru_canon-C5": 0.9064131177972741
+  },
+  "note": "distance = ||variant - agent|| / ||agent||; clone distance = mean over agents (fresh-init clones); seed-bootstrap 95% CI"
+}

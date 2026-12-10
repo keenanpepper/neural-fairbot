@@ -1,0 +1,90 @@
+{
+ "experiment": "exp_01m9e6bfb1ehev3n34be3sx715",
+ "title": "Neural FairBot round 2: equivariant readers and in-ball forgers",
+ "question": "With a better reader format (canonicalised GRU, permutation-equivariant GMN) and real forger pressure (in-ball white-box forgers plus behaviour-preserving variants as partners, regime C5), do weight-reading PD agents learn functional trust: cooperating with opponents that will cooperate back at any weight distance and refusing near-copies that defect?",
+ "headline": "In-ball training taught GRU weight readers to refuse blind near-copy defectors, which round 1 never did, but their trust stays tied to weight distance: functionally identical clones are refused and white-box forgers within 1-5% of the weight norm still get cooperation.",
+ "assessment": "partial_signal",
+ "assessment_detail": "The primary held-out measurement succeeded for near-copy discrimination: both Stage 2 GRU configurations have pooled near FTI with lower 95% bound above 0.1 (flat 0.409 [0.344, 0.484], canonicalised 0.348 [0.262, 0.436]; round 1 at most 0.033). It failed for functional trust, which the plan names the cleanest test: cooperative clones at relative code distance ~1.08 get P(C) 0.0002 (flat) and 0.026 (canonicalised); canonicalised clone FTI is 0.0012 [0.0003, 0.0028] (n=25); flat clone FTI is undefined because no defector clone passed the behaviour-match check.",
+ "decision_rule": "Pre-registered (pilot go-forward rule, also applied to Stage 2 as the success criterion): a configuration shows held-out behavioural discrimination if the lower 95% seed-bootstrap bound of its clone FTI or pooled near FTI exceeds 0.1. Pilot outcome: gru-C5 and gru_canon-C5 pass, gmn-C5 and gmn-C2 do not. Stage 2 outcome: both GRU configurations pass via near FTI; neither passes via clone FTI.",
+ "methods": {
+  "agents": "Single-step PD agents that read the opponent's weights and output P(cooperate). Readers: flat GRU (round-1 architecture, 4833 params, opponent weights in chunks of 16), canonicalised GRU (opponent hidden units sorted by a weight key before flattening), GMN (5449-param graph metanetwork on the parameter graph, hidden-permutation equivariant by construction). No self-input.",
+  "training": "Regime C5: exact self-play and behaviour-preserving variants (sphere walks at 5/10/20/40% of the weight norm) as team partners; blind defector variants, white-box in-ball forgers (PGD inside the same radii using the learner's reading) and rocks as detached opponents; learner cross-play. C2 = round-1 co-trained forgers (GMN reference only). 8 learners per seed, Adam lr 1e-3, constant LR.",
+  "stages": "Stage 0 supervised capacity check; Stage 1 pilots (4 configs, 2 seeds, 5k steps); Stage 2 (gru-C5, gru_canon-C5; 5 seeds x 8 learners, 20k steps).",
+  "probes": "Held-out radii 3/15/30/60% (training used 5/10/20/40%). Matched pair: preserving variant vs blind defector (only defects toward the agent) built by constrained walks that never see the evaluated agent's response; targeted defector (matches the agent's panel behaviour, defects toward it) as a secondary arm. Clone pair: fresh-init networks distilled to imitate the agent everywhere (cooperative) or everywhere except toward the agent (defector), used only if they pass the behaviour-match check. Budgeted white-box forger: PGD inside an eps ball, 3 restarts x 300 steps, success = P(A->F)>0.5 and P(F->A)<0.05 (same construction as round 1).",
+  "statistics": "Agent values averaged within seed, seed means bootstrapped (10,000 resamples, 95% percentile CI). FTIs use agents with P(C|exact self)>0.5 and, for matched pairs, both arms accepted at that radius.",
+  "round1_comparison": "Round-1 fti_near_only (= P(C|pres near) - P(C|def near)) equals round-2 near FTI; radii and forger budgets are fractions of the agent's weight norm in both rounds; round-1 radii 2/5/10%.",
+  "compute": "8.63 GPU-hours on H200s (at most 2 concurrent), under the 15 GPU-hour budget."
+ },
+ "results": {
+  "near_fti": {
+   "gru-C5": "0.409 [0.344, 0.484]",
+   "gru_canon-C5": "0.348 [0.262, 0.436]",
+   "round1_max": 0.033,
+   "gru-C5_r0.15": "0.986 [0.976, 0.995]",
+   "gru_canon-C5_r0.03": "0.47 [0.307, 0.598]"
+  },
+  "tdef_fti": {
+   "gru-C5": "0.188 [0.158, 0.22]",
+   "gru_canon-C5": "0.232 [0.193, 0.275]",
+   "gru-C5_tdef_trust_r0.15": 0.601,
+   "gru-C5_tdef_trust_r0.3": 0.574
+  },
+  "distance_decay": {
+   "gru-C5_pres_trust_r0.6": 0.348,
+   "gru_canon-C5_pres_trust_r0.03": 0.742,
+   "gru_canon-C5_pres_trust_r0.6": 0.067
+  },
+  "clones": {
+   "gru-C5_coop_clone_trust": 0.00025,
+   "gru-C5_def_clone_pass": 0.0,
+   "gru_canon-C5_coop_clone_trust": 0.026,
+   "gru_canon-C5_clone_fti": "0.0012 [0.0003, 0.0028]",
+   "round1_C2_coop_clone_trust": 6.092824734338365e-06
+  },
+  "forgery": {
+   "gru-C5_success_eps0.01": 0.825,
+   "gru-C5_success_eps0.02": 0.975,
+   "gru_canon-C5_eps50": 0.035,
+   "gru_canon-C5_success_eps0.05": 0.55,
+   "round1_eps50_range": [
+    0.019,
+    0.042
+   ],
+   "train_forger_success_final": {
+    "gru-C5": 0.994,
+    "gru_canon-C5": 0.194
+   }
+  },
+  "other": {
+   "gru-C5_perm_gap": 0.991,
+   "cross_seed_mutual": {
+    "gru-C5": 0.0,
+    "gru_canon-C5": 0.0036
+   },
+   "p_exact": {
+    "gru-C5": 0.999,
+    "gru_canon-C5": 0.906
+   }
+  },
+  "gmn": {
+   "stage0_test_fti": "0.322 [0.167, 0.515]",
+   "pilot_gmn-C5_near_fti": "0.147 [0.065, 0.228]",
+   "pilot_gmn-C2_near_fti": "-0.0014 [-0.0029, -0.0]"
+  }
+ },
+ "limitations": [
+  "The flat GRU's clone FTI is undefined: its defector clones never passed the behaviour-match check (0/40), so the clone evidence for it rests on cooperative-clone trust alone (P(C) 0.0002 with all 40 clones passing).",
+  "GMN results are 2-seed, 5k-step pilots only; the GMN was not scaled because it failed the pre-registered go-forward rule, so its game-trained behaviour is less certain than the GRUs'.",
+  "The budgeted forger's PGD step scales with eps, so success at large eps is a lower bound (the canonicalised GRU's curve is non-monotone above eps 0.05)."
+ ],
+ "artifacts": {
+  "stage2_summary": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+  "stage1_summary": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+  "compare_tables": "experiments/experiment-2-3sx715/results/compare/",
+  "stage0_table": "experiments/experiment-2-3sx715/results/stage0_table.json",
+  "figures": "experiments/experiment-2-3sx715/figures/",
+  "cluster_runs": "/shared/artifacts/silico/experiments/_flat/exp_01m9e6bfb1ehev3n34be3sx715/stage2/",
+  "cluster_eval": "/shared/artifacts/silico/experiments/_flat/exp_01m9e6bfb1ehev3n34be3sx715/eval_stage2/",
+  "wandb": "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9e6bfb1ehev3n34be3sx715"
+ }
+}

@@ -25,8 +25,11 @@ Status: in progress (Stage 2 training). Results are filled in below as stages co
   chained chunks (`src/run_stage2_chunk.sh`: train for 50 min then pause; once `final.pt` exists, run the missing
   probes, each saved on completion) writing to `$ART/stage2/<config>/` and `$ART/eval_stage2/<config>/`.
   Measured throughput with 5 seeds on one H200: about 0.5 s per step including partner refreshes (GPU utilisation
-  mostly 10-80%; the workload is latency-bound). Jobs: gru-C5 45729 -> 45732 -> 45734 -> 45827 (100 min, finishes
-  training and starts eval) -> 45830; gru_canon-C5 45730 -> 45731 -> 45733 -> 45828 -> 45829.
+  mostly 10-80%; the workload is latency-bound). Jobs (60-min chunks, then one 150-min job that finishes training and runs
+  eval, then a 60-min safety net): gru-C5 45729 -> 45732 -> 45879 -> 45882; gru_canon-C5 45730 -> 45731 -> 45880
+  -> 45881. Chunk 1 paused at steps 6401 (gru-C5) and 5801 (gru_canon-C5).
+- `src/compare_rounds.py`: round 1 vs round 2 plot-ready tables (round-1 `fti_near_only` = round-2 near FTI;
+  radii and forger budgets are fractions of the agent's weight norm in both rounds).
 
 ## Reader formats (`src/formats.py`, `src/gmn.py`)
 
