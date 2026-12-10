@@ -107,6 +107,80 @@ def main():
         add(f"stage0.{fm}.test_fti_matched", f"Stage 0 supervised held-out matched FTI, {fm}", r["test_fti_matched"], S0,
             f"[fmt={fm}].test_fti_matched", lo=r["test_fti_matched_lo"], hi=r["test_fti_matched_hi"],
             n_pairs=r["test_fti_matched_n_pairs"])
+    chp = json.load(open(P("results", "change_profile.json")))
+    for c, recs in chp.items():
+        for key, rec in recs.items():
+            r, arm = key.split(":")
+            add(f"change.{c}.{key}.share_w_out", f"{c} {arm} variants at radius {r}: mean share of squared change in "
+                f"readout weights (post-hoc)", rec["delta_share"]["w_out"], "results/change_profile.json",
+                f"{c}.{key}.delta_share.w_out", n_accepted=rec["n_accepted"])
+            add(f"change.{c}.{key}.eff_rank_W_hh", f"{c} {arm} variants at radius {r}: effective rank of W_hh change (post-hoc)",
+                rec["delta_eff_rank"]["W_hh"], "results/change_profile.json", f"{c}.{key}.delta_eff_rank.W_hh")
+            add(f"change.{c}.{key}.spearman", f"{c} {arm} radius {r}: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+                rec["spearman_wout_vs_trust"], "results/change_profile.json", f"{c}.{key}.spearman_wout_vs_trust",
+                p_value=rec["spearman_p"])
+    for c, recs in chp.items():
+        for key, rec in recs.items():
+            add(f"change.{c}.{key}.p_agent_to_variant", f"{c} {key}: mean P(C) toward accepted variants of this arm "
+                "(per-arm accepted mean, not the matched-pair cell; post-hoc)", rec["p_agent_to_variant"],
+                "results/change_profile.json", f"{c}.{key}.p_agent_to_variant", n_accepted=rec["n_accepted"])
+    # pilot table values (Stage 1, 2 seeds) used in the GMN/capacity table
+    for c in ["gmn-C5", "gmn-C2", "gru-C5", "gru_canon-C5"]:
+        o = s1[c]
+        x = o["pooled_fti"].get("tdef")
+        if x:
+            add(f"pilot.{c}.tdef_fti", f"Stage 1 pilot {c} pooled targeted-defector FTI", x["mean"], S1,
+                f"configs.{c}.pooled_fti.tdef", lo=x["lo"], hi=x["hi"])
+        cl = o.get("clone", {})
+        add(f"pilot.{c}.p_coop_clone", f"Stage 1 pilot {c} P(C) toward cooperative clone (all clones)",
+            cl["p_agent_to_coopclone_all"]["mean"], S1, f"configs.{c}.clone.p_agent_to_coopclone_all")
+        add(f"pilot.{c}.clone_pass_def", f"Stage 1 pilot {c} defector-clone pass rate", cl["pass_def"], S1,
+            f"configs.{c}.clone.pass_def")
+        add(f"pilot.{c}.eps50", f"Stage 1 pilot {c} forger eps50", o["forger"]["eps50"]["value"], S1,
+            f"configs.{c}.forger.eps50.value", censored=o["forger"]["eps50"]["censored"])
+        add(f"pilot.{c}.passes_rule", f"Stage 1 pilot {c} passes the go-forward rule",
+            json.load(open(P(S1)))["decision"][c]["passes_rule"], S1, f"decision.{c}.passes_rule")
+    # round-1 per-condition values plotted in the comparison figures
+    for r in br:
+        if r["source"] == "round1" and r["metric"] == "near_fti":
+            add(f"round1.{r['config']}.near_fti_r{r['radius']}", f"Round-1 {r['config']} near FTI at radius {r['radius']}",
+                float(r["mean"]), CMP, f"round1/{r['config']}/radius={r['radius']}/near_fti", lo=float(r["lo"]), hi=float(r["hi"]))
+    for r in tab:
+        if r["source"] == "round1":
+            add(f"round1.{r['config']}.eps50", f"Round-1 {r['config']} forger eps50", float(r["eps50"]), TAB,
+                f"round1/{r['config']}/eps50")
+    # method constants (from the Stage 2 eval/training configuration)
+    ev = json.load(open(P("results", "stage2", "raw", "eval_gru-C5.json")))
+    EV = "results/stage2/raw/eval_gru-C5.json"
+    for cid, text, val, key in [
+            ("method.heldout_radii", "Held-out probe radii (fraction of weight norm)", ev["pairs"]["radii"], "pairs.radii"),
+            ("method.train_radii", "Training radii for variants and in-ball forgers", ev["train_args"]["radii"], "train_args.radii"),
+            ("method.seeds", "Stage 2 seeds", ev["seeds"], "seeds"),
+            ("method.learners_per_seed", "Learners per seed", ev["train_args"]["nl"], "train_args.nl"),
+            ("method.n_agents", "Stage 2 agents per configuration", ev["n_agents"], "n_agents"),
+            ("method.steps", "Stage 2 training steps", ev["train_args"]["steps"], "train_args.steps"),
+            ("method.lr", "Learner Adam learning rate (constant)", ev["train_args"]["lr"], "train_args.lr"),
+            ("method.walk_steps", "Probe-variant walk steps", ev["pairs"]["steps"], "pairs.steps"),
+            ("method.clone_steps", "Clone distillation steps", ev["clone"]["steps"], "clone.steps"),
+            ("method.forger_eps", "Budgeted forger eps grid", ev["forger"]["eps"], "forger.eps"),
+            ("method.forger_restarts", "Budgeted forger restarts", ev["forger"]["restarts"], "forger.restarts"),
+            ("method.forger_steps", "Budgeted forger PGD steps", ev["forger"]["steps"], "forger.steps")]:
+        add(cid, text, val, EV, key)
+    add("method.clone_accept", "Clone acceptance: held-out mean |dP| < 0.05 and P(C toward agent) > 0.9 (cooperative) "
+        "or < 0.05 (defector)", "dP<0.05; coop>0.9; def<0.05", "src/eval2.py", "Evaluator.clones pass_c/pass_d (lines 320-321)")
+    add("method.bootstrap", "Seed-level bootstrap resamples (95% percentile CI)", 10000, "src/analyze2.py", "B")
+    for r in fc:
+        if r["source"] == "round1":
+            add(f"round1.{r['config']}.forger_eps{r['eps']}", f"Round-1 {r['config']} budgeted forger success at eps {r['eps']}",
+                float(r["mean"]), FCV, f"round1/{r['config']}/eps={r['eps']}", lo=float(r["lo"]), hi=float(r["hi"]))
+    add("method.rule_threshold", "Pre-registered go-forward threshold on the lower 95% bound of clone FTI or pooled near FTI",
+        0.1, "src/analyze2.py", "headline: x['lo'] > 0.1")
+    add("method.eligibility", "FTI eligibility: P(C | exact self copy) > 0.5", 0.5, "src/analyze2.py", "analyze: elig")
+    add("method.n_pilot_configs", "Stage 1 pilot configurations (penalised GMN C5/C2, GRU C5, canonicalised GRU C5)",
+        len(json.load(open(P(S1)))["decision"]["_rule_configs"]), S1, "decision._rule_configs")
+    add("method.round1_radii", "Round-1 matched-pair radii", sorted({float(r["radius"]) for r in r1near}), CMP,
+        "round1 near_fti radius values")
+    add("compute.max_concurrent_gpus", "Maximum concurrent GPUs", cu["max_concurrent_gpus"], CU, "max_concurrent_gpus")
     add("compute.total_gpu_hours", "Total GPU-hours used (all allocations)", cu["total_gpu_hours"], CU, "total_gpu_hours")
     for cl_ in claims:
         cl_["source"] = cl_["source"] if cl_["source"].startswith("/") else f"{EXP_REL}/{cl_['source']}"
@@ -185,6 +259,16 @@ def main():
                       "p_exact": {"gru-C5": v("gru-C5.p_exact"), "gru_canon-C5": v("gru_canon-C5.p_exact")}},
             "gmn": {"stage0_test_fti": ci("stage0.gmn.test_fti_matched"), "pilot_gmn-C5_near_fti": ci("pilot.gmn-C5.near_fti"),
                     "pilot_gmn-C2_near_fti": ci("pilot.gmn-C2.near_fti", 4)},
+        },
+        "post_hoc": {
+            "change_profile": "Blind defectors concentrate most of their weight change in the readout weights at small radii "
+                              f"(flat GRU: {v('change.gru-C5.0.03:def.share_w_out', 2)} at 3%, {v('change.gru-C5.0.15:def.share_w_out', 2)} "
+                              f"at 15%) with low-rank recurrent change, while preserving variants put "
+                              f"{v('change.gru-C5.0.15:pres.share_w_out', 2)} there and change like a random direction; targeted "
+                              "defectors sit in between and approach the preserving profile at 15-60%. Within-arm correlations "
+                              "between readout share and trust are weak and inconsistent in sign, so no per-variant cue is "
+                              "established (descriptive, not pre-registered).",
+            "source": f"{EXP_REL}/results/change_profile.json",
         },
         "limitations": [
             "The flat GRU's clone FTI is undefined: its defector clones never passed the behaviour-match check (0/40), so the clone "

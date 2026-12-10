@@ -2,8 +2,28 @@ experiment: 2
 eid: "exp_01m9e6bfb1ehev3n34be3sx715"
 title: "Neural FairBot round 2: equivariant readers and in-ball forgers, prototype first"
 date: "2026-12-09"
-status: in-progress
-data: {}
-outputs: {}
-results: {}
-slurm_jobs: []
+status: complete
+follows: "exp_01m9dt4yd2fz194cqq3hjypvt1"
+data:
+  round1_results: "/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/results"
+  round1_populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9dt4yd2fz194cqq3hjypvt1/runs"
+outputs:
+  stage2_populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9e6bfb1ehev3n34be3sx715/stage2/{gru-C5,gru_canon-C5}/final.pt"
+  stage2_probe_outputs: "/shared/artifacts/silico/experiments/_flat/exp_01m9e6bfb1ehev3n34be3sx715/eval_stage2/{gru-C5,gru_canon-C5}/"
+  pilots: "/shared/artifacts/silico/experiments/_flat/exp_01m9e6bfb1ehev3n34be3sx715/{pilot,pilotz,eval_pilot,eval_pilotz}/"
+  stage0: "/shared/artifacts/silico/experiments/_flat/exp_01m9e6bfb1ehev3n34be3sx715/stage0/"
+  results: "results/ (stage0_table.*, stage1/, stage2/, compare/, change_profile.*, compute_usage.json)"
+  figures: "figures/{fti_by_config,near_fti_by_radius,trust_by_distance,forgery_curve_rounds}/"
+  evidence: "report_summary.json, claims_manifest.json"
+  report: "/srv/silico-state/_shared/silico/experiments/exp_01m9e6bfb1ehev3n34be3sx715/apps/index.html"
+  wandb: "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9e6bfb1ehev3n34be3sx715"
+results:
+  assessment: partial_signal
+  near_fti_pooled: {gru-C5: "0.409 [0.344, 0.484]", gru_canon-C5: "0.348 [0.262, 0.436]", round1_max: 0.033}
+  tdef_fti_pooled: {gru-C5: "0.188 [0.158, 0.220]", gru_canon-C5: "0.232 [0.193, 0.275]"}
+  coop_clone_trust: {gru-C5: 0.0002, gru_canon-C5: 0.026}
+  clone_fti: {gru-C5: "undefined (defector clones 0/40 pass)", gru_canon-C5: "0.0012 [0.0003, 0.0028], n=25"}
+  forger: {gru-C5: "success 0.825 at eps 0.01, eps50 <= 0.01", gru_canon-C5: "eps50 0.035", round1_eps50: "0.019-0.042"}
+  gmn: {stage0_fti: "0.322 [0.167, 0.515]", pilot_C5_near_fti: "0.147 [0.065, 0.228]", pilot_C2_near_fti: "-0.0014"}
+  gpu_hours: 8.63
+slurm_jobs: [45322, 45523, 45524, 45729, 45730, 45731, 45732, 45879, 45880, 45881, 45882]

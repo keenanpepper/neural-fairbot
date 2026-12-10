@@ -33,7 +33,7 @@ for s in dict.fromkeys(r["series"] for r in rows if r["source"] == "stage2"):
                      arrayminus=[r["mean"] - r["lo"] for r in rr], color=col, thickness=1.5, width=4),
         customdata=[[s, r["lo"], r["hi"], int(r["n_agents"])] for r in rr],
         hovertemplate="%{customdata[0]}<br>radius %{x}<br>near FTI %{y:.3f} [%{customdata[1]:.3f}, %{customdata[2]:.3f}]<br>agents %{customdata[3]}<extra></extra>"))
-add_reference_line(fig, y=0.0, label="no discrimination", label_position="right")
+add_reference_line(fig, y=0.0)
 fig.update_xaxes(type="log", title_text="Probe radius (fraction of agent weight norm)", tickvals=[0.02, 0.03, 0.05, 0.1, 0.15, 0.3, 0.6])
 fig.update_yaxes(title_text="Near FTI (P(C | preserving) − P(C | defector))", range=[-0.1, 1.05])
 apply_theme(fig, height=440, legend="top")

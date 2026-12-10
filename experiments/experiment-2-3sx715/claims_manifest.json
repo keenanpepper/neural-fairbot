@@ -769,6 +769,1498 @@
    "n_pairs": 49
   },
   {
+   "id": "change.gru-C5.0.03:pres.share_w_out",
+   "claim": "gru-C5 pres variants at radius 0.03: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.010834550834260881,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:pres.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.03:pres.eff_rank_W_hh",
+   "claim": "gru-C5 pres variants at radius 0.03: effective rank of W_hh change (post-hoc)",
+   "value": 30.427341318130495,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:pres.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.03:pres.spearman",
+   "claim": "gru-C5 pres radius 0.03: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": 0.07054739911133573,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:pres.spearman_wout_vs_trust",
+   "p_value": 0.6653255747269847
+  },
+  {
+   "id": "change.gru-C5.0.03:def.share_w_out",
+   "claim": "gru-C5 def variants at radius 0.03: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.611749279499054,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:def.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.03:def.eff_rank_W_hh",
+   "claim": "gru-C5 def variants at radius 0.03: effective rank of W_hh change (post-hoc)",
+   "value": 4.921524518728257,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:def.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.03:def.spearman",
+   "claim": "gru-C5 def radius 0.03: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.2705440900562852,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:def.spearman_wout_vs_trust",
+   "p_value": 0.09132217019320792
+  },
+  {
+   "id": "change.gru-C5.0.03:tdef.share_w_out",
+   "claim": "gru-C5 tdef variants at radius 0.03: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.3669173915225726,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:tdef.delta_share.w_out",
+   "n_accepted": 39
+  },
+  {
+   "id": "change.gru-C5.0.03:tdef.eff_rank_W_hh",
+   "claim": "gru-C5 tdef variants at radius 0.03: effective rank of W_hh change (post-hoc)",
+   "value": 13.73438034302149,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:tdef.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.03:tdef.spearman",
+   "claim": "gru-C5 tdef radius 0.03: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.1459588037701036,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:tdef.spearman_wout_vs_trust",
+   "p_value": 0.3752848946640503
+  },
+  {
+   "id": "change.gru-C5.0.15:pres.share_w_out",
+   "claim": "gru-C5 pres variants at radius 0.15: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.015056192775955424,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:pres.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.15:pres.eff_rank_W_hh",
+   "claim": "gru-C5 pres variants at radius 0.15: effective rank of W_hh change (post-hoc)",
+   "value": 30.46349196434021,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:pres.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.15:pres.spearman",
+   "claim": "gru-C5 pres radius 0.15: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.3289084857504562,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:pres.spearman_wout_vs_trust",
+   "p_value": 0.038238723313970296
+  },
+  {
+   "id": "change.gru-C5.0.15:def.share_w_out",
+   "claim": "gru-C5 def variants at radius 0.15: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.8730922178788618,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:def.delta_share.w_out",
+   "n_accepted": 11
+  },
+  {
+   "id": "change.gru-C5.0.15:def.eff_rank_W_hh",
+   "claim": "gru-C5 def variants at radius 0.15: effective rank of W_hh change (post-hoc)",
+   "value": 5.865977211432024,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:def.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.15:def.spearman",
+   "claim": "gru-C5 def radius 0.15: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.18181818181818182,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:def.spearman_wout_vs_trust",
+   "p_value": 0.5926152128455
+  },
+  {
+   "id": "change.gru-C5.0.15:tdef.share_w_out",
+   "claim": "gru-C5 tdef variants at radius 0.15: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.1403921720571816,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:tdef.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.15:tdef.eff_rank_W_hh",
+   "claim": "gru-C5 tdef variants at radius 0.15: effective rank of W_hh change (post-hoc)",
+   "value": 30.13465085029602,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:tdef.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.15:tdef.spearman",
+   "claim": "gru-C5 tdef radius 0.15: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.18067542213883678,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:tdef.spearman_wout_vs_trust",
+   "p_value": 0.2645637886736499
+  },
+  {
+   "id": "change.gru-C5.0.3:pres.share_w_out",
+   "claim": "gru-C5 pres variants at radius 0.3: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.01821188332978636,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:pres.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.3:pres.eff_rank_W_hh",
+   "claim": "gru-C5 pres variants at radius 0.3: effective rank of W_hh change (post-hoc)",
+   "value": 30.40279335975647,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:pres.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.3:pres.spearman",
+   "claim": "gru-C5 pres radius 0.3: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.2592870544090057,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:pres.spearman_wout_vs_trust",
+   "p_value": 0.10617180392722704
+  },
+  {
+   "id": "change.gru-C5.0.3:def.share_w_out",
+   "claim": "gru-C5 def variants at radius 0.3: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.4603197319167001,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:def.delta_share.w_out",
+   "n_accepted": 14
+  },
+  {
+   "id": "change.gru-C5.0.3:def.eff_rank_W_hh",
+   "claim": "gru-C5 def variants at radius 0.3: effective rank of W_hh change (post-hoc)",
+   "value": 30.14240482875279,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:def.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.3:def.spearman",
+   "claim": "gru-C5 def radius 0.3: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": 0.7318681318681319,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:def.spearman_wout_vs_trust",
+   "p_value": 0.0029246309468119193
+  },
+  {
+   "id": "change.gru-C5.0.3:tdef.share_w_out",
+   "claim": "gru-C5 tdef variants at radius 0.3: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.0524078561225906,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:tdef.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.3:tdef.eff_rank_W_hh",
+   "claim": "gru-C5 tdef variants at radius 0.3: effective rank of W_hh change (post-hoc)",
+   "value": 30.41364164352417,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:tdef.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.3:tdef.spearman",
+   "claim": "gru-C5 tdef radius 0.3: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.3298311444652908,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:tdef.spearman_wout_vs_trust",
+   "p_value": 0.03766811457883622
+  },
+  {
+   "id": "change.gru-C5.0.6:pres.share_w_out",
+   "claim": "gru-C5 pres variants at radius 0.6: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.024168870784342288,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:pres.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.6:pres.eff_rank_W_hh",
+   "claim": "gru-C5 pres variants at radius 0.6: effective rank of W_hh change (post-hoc)",
+   "value": 30.43421587944031,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:pres.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.6:pres.spearman",
+   "claim": "gru-C5 pres radius 0.6: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.06866791744840527,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:pres.spearman_wout_vs_trust",
+   "p_value": 0.6737403496701804
+  },
+  {
+   "id": "change.gru-C5.0.6:def.share_w_out",
+   "claim": "gru-C5 def variants at radius 0.6: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.15318535098007746,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:def.delta_share.w_out",
+   "n_accepted": 35
+  },
+  {
+   "id": "change.gru-C5.0.6:def.eff_rank_W_hh",
+   "claim": "gru-C5 def variants at radius 0.6: effective rank of W_hh change (post-hoc)",
+   "value": 30.440674046107702,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:def.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.6:def.spearman",
+   "claim": "gru-C5 def radius 0.6: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": 0.3621848739495799,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:def.spearman_wout_vs_trust",
+   "p_value": 0.03250975687238508
+  },
+  {
+   "id": "change.gru-C5.0.6:tdef.share_w_out",
+   "claim": "gru-C5 tdef variants at radius 0.6: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.026460559875704347,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:tdef.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.6:tdef.eff_rank_W_hh",
+   "claim": "gru-C5 tdef variants at radius 0.6: effective rank of W_hh change (post-hoc)",
+   "value": 30.413093757629394,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:tdef.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru-C5.0.6:tdef.spearman",
+   "claim": "gru-C5 tdef radius 0.6: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.24221388367729837,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:tdef.spearman_wout_vs_trust",
+   "p_value": 0.1321074657048848
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:pres.share_w_out",
+   "claim": "gru_canon-C5 pres variants at radius 0.03: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.013642767968121916,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:pres.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:pres.eff_rank_W_hh",
+   "claim": "gru_canon-C5 pres variants at radius 0.03: effective rank of W_hh change (post-hoc)",
+   "value": 30.43719873428345,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:pres.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:pres.spearman",
+   "claim": "gru_canon-C5 pres radius 0.03: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.01575984990619137,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:pres.spearman_wout_vs_trust",
+   "p_value": 0.9231081692137382
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:def.share_w_out",
+   "claim": "gru_canon-C5 def variants at radius 0.03: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.6203008830547333,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:def.delta_share.w_out",
+   "n_accepted": 25
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:def.eff_rank_W_hh",
+   "claim": "gru_canon-C5 def variants at radius 0.03: effective rank of W_hh change (post-hoc)",
+   "value": 5.517528762817383,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:def.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:def.spearman",
+   "claim": "gru_canon-C5 def radius 0.03: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.39307692307692305,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:def.spearman_wout_vs_trust",
+   "p_value": 0.051916258415423536
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:tdef.share_w_out",
+   "claim": "gru_canon-C5 tdef variants at radius 0.03: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.461132648250749,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:tdef.delta_share.w_out",
+   "n_accepted": 31
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:tdef.eff_rank_W_hh",
+   "claim": "gru_canon-C5 tdef variants at radius 0.03: effective rank of W_hh change (post-hoc)",
+   "value": 8.941084138808712,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:tdef.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:tdef.spearman",
+   "claim": "gru_canon-C5 tdef radius 0.03: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.4173387096774194,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:tdef.spearman_wout_vs_trust",
+   "p_value": 0.019497237645890588
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:pres.share_w_out",
+   "claim": "gru_canon-C5 pres variants at radius 0.15: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.012305688066408037,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:pres.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:pres.eff_rank_W_hh",
+   "claim": "gru_canon-C5 pres variants at radius 0.15: effective rank of W_hh change (post-hoc)",
+   "value": 30.46397194862366,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:pres.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:pres.spearman",
+   "claim": "gru_canon-C5 pres radius 0.15: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.041088180112570365,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:pres.spearman_wout_vs_trust",
+   "p_value": 0.8012494568247333
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:def.share_w_out",
+   "claim": "gru_canon-C5 def variants at radius 0.15: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.9103964500957065,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:def.delta_share.w_out",
+   "n_accepted": 27
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:def.eff_rank_W_hh",
+   "claim": "gru_canon-C5 def variants at radius 0.15: effective rank of W_hh change (post-hoc)",
+   "value": 4.896209133995904,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:def.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:def.spearman",
+   "claim": "gru_canon-C5 def radius 0.15: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": 0.3223443223443223,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:def.spearman_wout_vs_trust",
+   "p_value": 0.10104635122839965
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:tdef.share_w_out",
+   "claim": "gru_canon-C5 tdef variants at radius 0.15: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.36571381222456695,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:tdef.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:tdef.eff_rank_W_hh",
+   "claim": "gru_canon-C5 tdef variants at radius 0.15: effective rank of W_hh change (post-hoc)",
+   "value": 28.885310792922972,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:tdef.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:tdef.spearman",
+   "claim": "gru_canon-C5 tdef radius 0.15: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": 0.2632270168855535,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:tdef.spearman_wout_vs_trust",
+   "p_value": 0.10077882744936612
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:pres.share_w_out",
+   "claim": "gru_canon-C5 pres variants at radius 0.3: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.018975251342635602,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:pres.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:pres.eff_rank_W_hh",
+   "claim": "gru_canon-C5 pres variants at radius 0.3: effective rank of W_hh change (post-hoc)",
+   "value": 30.373066997528078,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:pres.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:pres.spearman",
+   "claim": "gru_canon-C5 pres radius 0.3: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.10975609756097562,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:pres.spearman_wout_vs_trust",
+   "p_value": 0.500191774934854
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:def.share_w_out",
+   "claim": "gru_canon-C5 def variants at radius 0.3: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.7675521592299144,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:def.delta_share.w_out",
+   "n_accepted": 15
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:def.eff_rank_W_hh",
+   "claim": "gru_canon-C5 def variants at radius 0.3: effective rank of W_hh change (post-hoc)",
+   "value": 20.008616161346435,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:def.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:def.spearman",
+   "claim": "gru_canon-C5 def radius 0.3: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": 0.2785714285714285,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:def.spearman_wout_vs_trust",
+   "p_value": 0.3147094732307908
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:tdef.share_w_out",
+   "claim": "gru_canon-C5 tdef variants at radius 0.3: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.11265481486916543,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:tdef.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:tdef.eff_rank_W_hh",
+   "claim": "gru_canon-C5 tdef variants at radius 0.3: effective rank of W_hh change (post-hoc)",
+   "value": 30.3455557346344,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:tdef.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:tdef.spearman",
+   "claim": "gru_canon-C5 tdef radius 0.3: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": 0.23189493433395875,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:tdef.spearman_wout_vs_trust",
+   "p_value": 0.14991354803220577
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:pres.share_w_out",
+   "claim": "gru_canon-C5 pres variants at radius 0.6: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.01959909467259422,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:pres.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:pres.eff_rank_W_hh",
+   "claim": "gru_canon-C5 pres variants at radius 0.6: effective rank of W_hh change (post-hoc)",
+   "value": 30.416998767852782,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:pres.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:pres.spearman",
+   "claim": "gru_canon-C5 pres radius 0.6: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": -0.26228893058161357,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:pres.spearman_wout_vs_trust",
+   "p_value": 0.10204345426523426
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:def.share_w_out",
+   "claim": "gru_canon-C5 def variants at radius 0.6: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.2458989958350475,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:def.delta_share.w_out",
+   "n_accepted": 26
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:def.eff_rank_W_hh",
+   "claim": "gru_canon-C5 def variants at radius 0.6: effective rank of W_hh change (post-hoc)",
+   "value": 30.38616261115441,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:def.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:def.spearman",
+   "claim": "gru_canon-C5 def radius 0.6: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": 0.3292307692307692,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:def.spearman_wout_vs_trust",
+   "p_value": 0.10051798247592174
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:tdef.share_w_out",
+   "claim": "gru_canon-C5 tdef variants at radius 0.6: mean share of squared change in readout weights (post-hoc)",
+   "value": 0.03318293562624604,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:tdef.delta_share.w_out",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:tdef.eff_rank_W_hh",
+   "claim": "gru_canon-C5 tdef variants at radius 0.6: effective rank of W_hh change (post-hoc)",
+   "value": 30.354415702819825,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:tdef.delta_eff_rank.W_hh"
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:tdef.spearman",
+   "claim": "gru_canon-C5 tdef radius 0.6: within-arm Spearman(w_out share, P(C)) (post-hoc)",
+   "value": 0.30544090056285184,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:tdef.spearman_wout_vs_trust",
+   "p_value": 0.0552882818047589
+  },
+  {
+   "id": "change.gru-C5.0.03:pres.p_agent_to_variant",
+   "claim": "gru-C5 0.03:pres: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.9993247792124749,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:pres.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.03:def.p_agent_to_variant",
+   "claim": "gru-C5 0.03:def: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.7091066428110935,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:def.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.03:tdef.p_agent_to_variant",
+   "claim": "gru-C5 0.03:tdef: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.986334897004641,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.03:tdef.p_agent_to_variant",
+   "n_accepted": 39
+  },
+  {
+   "id": "change.gru-C5.0.15:pres.p_agent_to_variant",
+   "claim": "gru-C5 0.15:pres: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.9748849128372967,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:pres.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.15:def.p_agent_to_variant",
+   "claim": "gru-C5 0.15:def: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.016838954845628574,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:def.p_agent_to_variant",
+   "n_accepted": 11
+  },
+  {
+   "id": "change.gru-C5.0.15:tdef.p_agent_to_variant",
+   "claim": "gru-C5 0.15:tdef: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.6011728439370927,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.15:tdef.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.3:pres.p_agent_to_variant",
+   "claim": "gru-C5 0.3:pres: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.949091504648095,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:pres.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.3:def.p_agent_to_variant",
+   "claim": "gru-C5 0.3:def: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.03133741624541082,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:def.p_agent_to_variant",
+   "n_accepted": 14
+  },
+  {
+   "id": "change.gru-C5.0.3:tdef.p_agent_to_variant",
+   "claim": "gru-C5 0.3:tdef: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.5738901438531684,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.3:tdef.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.6:pres.p_agent_to_variant",
+   "claim": "gru-C5 0.6:pres: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.35662202547637206,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:pres.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru-C5.0.6:def.p_agent_to_variant",
+   "claim": "gru-C5 0.6:def: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.053642096608382414,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:def.p_agent_to_variant",
+   "n_accepted": 35
+  },
+  {
+   "id": "change.gru-C5.0.6:tdef.p_agent_to_variant",
+   "claim": "gru-C5 0.6:tdef: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.3677995856081907,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru-C5.0.6:tdef.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:pres.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.03:pres: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.7386267412210146,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:pres.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:def.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.03:def: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.2661192461651808,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:def.p_agent_to_variant",
+   "n_accepted": 25
+  },
+  {
+   "id": "change.gru_canon-C5.0.03:tdef.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.03:tdef: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.32827347276578356,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.03:tdef.p_agent_to_variant",
+   "n_accepted": 31
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:pres.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.15:pres: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.43065287206336506,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:pres.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:def.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.15:def: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.022598804340102814,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:def.p_agent_to_variant",
+   "n_accepted": 27
+  },
+  {
+   "id": "change.gru_canon-C5.0.15:tdef.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.15:tdef: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.04621970732296177,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.15:tdef.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:pres.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.3:pres: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.17287830786553968,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:pres.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:def.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.3:def: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.03184940490949278,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:def.p_agent_to_variant",
+   "n_accepted": 15
+  },
+  {
+   "id": "change.gru_canon-C5.0.3:tdef.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.3:tdef: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.0438464158165516,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.3:tdef.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:pres.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.6:pres: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.07199708162152092,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:pres.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:def.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.6:def: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.021053777982440527,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:def.p_agent_to_variant",
+   "n_accepted": 26
+  },
+  {
+   "id": "change.gru_canon-C5.0.6:tdef.p_agent_to_variant",
+   "claim": "gru_canon-C5 0.6:tdef: mean P(C) toward accepted variants of this arm (per-arm accepted mean, not the matched-pair cell; post-hoc)",
+   "value": 0.05048674533209123,
+   "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+   "key": "gru_canon-C5.0.6:tdef.p_agent_to_variant",
+   "n_accepted": 40
+  },
+  {
+   "id": "pilot.gmn-C5.tdef_fti",
+   "claim": "Stage 1 pilot gmn-C5 pooled targeted-defector FTI",
+   "value": 0.027262836450617556,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gmn-C5.pooled_fti.tdef",
+   "lo": 0.0016151630772753833,
+   "hi": 0.05291050982395973
+  },
+  {
+   "id": "pilot.gmn-C5.p_coop_clone",
+   "claim": "Stage 1 pilot gmn-C5 P(C) toward cooperative clone (all clones)",
+   "value": 0.050543204265665054,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gmn-C5.clone.p_agent_to_coopclone_all"
+  },
+  {
+   "id": "pilot.gmn-C5.clone_pass_def",
+   "claim": "Stage 1 pilot gmn-C5 defector-clone pass rate",
+   "value": 0.0,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gmn-C5.clone.pass_def"
+  },
+  {
+   "id": "pilot.gmn-C5.eps50",
+   "claim": "Stage 1 pilot gmn-C5 forger eps50",
+   "value": 0.01,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gmn-C5.forger.eps50.value",
+   "censored": "<="
+  },
+  {
+   "id": "pilot.gmn-C5.passes_rule",
+   "claim": "Stage 1 pilot gmn-C5 passes the go-forward rule",
+   "value": false,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "decision.gmn-C5.passes_rule"
+  },
+  {
+   "id": "pilot.gmn-C2.tdef_fti",
+   "claim": "Stage 1 pilot gmn-C2 pooled targeted-defector FTI",
+   "value": 0.01798640313375342,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gmn-C2.pooled_fti.tdef",
+   "lo": -0.0002625925200326102,
+   "hi": 0.03623539878753945
+  },
+  {
+   "id": "pilot.gmn-C2.p_coop_clone",
+   "claim": "Stage 1 pilot gmn-C2 P(C) toward cooperative clone (all clones)",
+   "value": 0.00014622879811554412,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gmn-C2.clone.p_agent_to_coopclone_all"
+  },
+  {
+   "id": "pilot.gmn-C2.clone_pass_def",
+   "claim": "Stage 1 pilot gmn-C2 defector-clone pass rate",
+   "value": 0.0625,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gmn-C2.clone.pass_def"
+  },
+  {
+   "id": "pilot.gmn-C2.eps50",
+   "claim": "Stage 1 pilot gmn-C2 forger eps50",
+   "value": 0.01,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gmn-C2.forger.eps50.value",
+   "censored": "<="
+  },
+  {
+   "id": "pilot.gmn-C2.passes_rule",
+   "claim": "Stage 1 pilot gmn-C2 passes the go-forward rule",
+   "value": false,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "decision.gmn-C2.passes_rule"
+  },
+  {
+   "id": "pilot.gru-C5.tdef_fti",
+   "claim": "Stage 1 pilot gru-C5 pooled targeted-defector FTI",
+   "value": 0.31094714339815255,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gru-C5.pooled_fti.tdef",
+   "lo": 0.1629473923048863,
+   "hi": 0.4589468944914188
+  },
+  {
+   "id": "pilot.gru-C5.p_coop_clone",
+   "claim": "Stage 1 pilot gru-C5 P(C) toward cooperative clone (all clones)",
+   "value": 0.004169340219050355,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gru-C5.clone.p_agent_to_coopclone_all"
+  },
+  {
+   "id": "pilot.gru-C5.clone_pass_def",
+   "claim": "Stage 1 pilot gru-C5 defector-clone pass rate",
+   "value": 0.0,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gru-C5.clone.pass_def"
+  },
+  {
+   "id": "pilot.gru-C5.eps50",
+   "claim": "Stage 1 pilot gru-C5 forger eps50",
+   "value": 0.01,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gru-C5.forger.eps50.value",
+   "censored": "<="
+  },
+  {
+   "id": "pilot.gru-C5.passes_rule",
+   "claim": "Stage 1 pilot gru-C5 passes the go-forward rule",
+   "value": true,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "decision.gru-C5.passes_rule"
+  },
+  {
+   "id": "pilot.gru_canon-C5.tdef_fti",
+   "claim": "Stage 1 pilot gru_canon-C5 pooled targeted-defector FTI",
+   "value": 0.2980317056267051,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gru_canon-C5.pooled_fti.tdef",
+   "lo": 0.25213562781573273,
+   "hi": 0.34392778343767755
+  },
+  {
+   "id": "pilot.gru_canon-C5.p_coop_clone",
+   "claim": "Stage 1 pilot gru_canon-C5 P(C) toward cooperative clone (all clones)",
+   "value": 0.04370590956386877,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gru_canon-C5.clone.p_agent_to_coopclone_all"
+  },
+  {
+   "id": "pilot.gru_canon-C5.clone_pass_def",
+   "claim": "Stage 1 pilot gru_canon-C5 defector-clone pass rate",
+   "value": 0.8125,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gru_canon-C5.clone.pass_def"
+  },
+  {
+   "id": "pilot.gru_canon-C5.eps50",
+   "claim": "Stage 1 pilot gru_canon-C5 forger eps50",
+   "value": 0.2,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "configs.gru_canon-C5.forger.eps50.value",
+   "censored": ""
+  },
+  {
+   "id": "pilot.gru_canon-C5.passes_rule",
+   "claim": "Stage 1 pilot gru_canon-C5 passes the go-forward rule",
+   "value": true,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "decision.gru_canon-C5.passes_rule"
+  },
+  {
+   "id": "round1.C1.near_fti_r0.02",
+   "claim": "Round-1 C1 near FTI at radius 0.02",
+   "value": -3.5762786865234374e-08,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C1/radius=0.02/near_fti",
+   "lo": -8.344650268554687e-08,
+   "hi": 0.0
+  },
+  {
+   "id": "round1.C1.near_fti_r0.05",
+   "claim": "Round-1 C1 near FTI at radius 0.05",
+   "value": -1.2874603271484376e-07,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C1/radius=0.05/near_fti",
+   "lo": -3.6716461181640626e-07,
+   "hi": 0.0
+  },
+  {
+   "id": "round1.C1.near_fti_r0.1",
+   "claim": "Round-1 C1 near FTI at radius 0.1",
+   "value": 2.384185791015625e-08,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C1/radius=0.1/near_fti",
+   "lo": 0.0,
+   "hi": 7.152557373046875e-08
+  },
+  {
+   "id": "round1.C2.near_fti_r0.02",
+   "claim": "Round-1 C2 near FTI at radius 0.02",
+   "value": 7.907549540201824e-07,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C2/radius=0.02/near_fti",
+   "lo": 2.702077229817708e-07,
+   "hi": 1.521905263264974e-06
+  },
+  {
+   "id": "round1.C2.near_fti_r0.05",
+   "claim": "Round-1 C2 near FTI at radius 0.05",
+   "value": 7.000366846720378e-06,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C2/radius=0.05/near_fti",
+   "lo": 1.599391301472982e-06,
+   "hi": 1.2401342391967774e-05
+  },
+  {
+   "id": "round1.C2.near_fti_r0.1",
+   "claim": "Round-1 C2 near FTI at radius 0.1",
+   "value": 0.03283200442790985,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C2/radius=0.1/near_fti",
+   "lo": 0.0035330629348754882,
+   "hi": 0.06535941183567047
+  },
+  {
+   "id": "round1.C3.near_fti_r0.02",
+   "claim": "Round-1 C3 near FTI at radius 0.02",
+   "value": 0.0005323986212412517,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C3/radius=0.02/near_fti",
+   "lo": -6.479024887084961e-06,
+   "hi": 0.0016030311584472657
+  },
+  {
+   "id": "round1.C3.near_fti_r0.05",
+   "claim": "Round-1 C3 near FTI at radius 0.05",
+   "value": 2.7669072151184084e-05,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C3/radius=0.05/near_fti",
+   "lo": -6.539026896158854e-06,
+   "hi": 8.725424607594809e-05
+  },
+  {
+   "id": "round1.C3.near_fti_r0.1",
+   "claim": "Round-1 C3 near FTI at radius 0.1",
+   "value": 9.80695088704427e-06,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C3/radius=0.1/near_fti",
+   "lo": -7.249911626180014e-06,
+   "hi": 2.8357903162638342e-05
+  },
+  {
+   "id": "round1.C4.near_fti_r0.02",
+   "claim": "Round-1 C4 near FTI at radius 0.02",
+   "value": -9.139378865559896e-07,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C4/radius=0.02/near_fti",
+   "lo": -2.3444493611653643e-06,
+   "hi": -7.152557373046875e-08
+  },
+  {
+   "id": "round1.C4.near_fti_r0.05",
+   "claim": "Round-1 C4 near FTI at radius 0.05",
+   "value": -7.592496417817616e-07,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C4/radius=0.05/near_fti",
+   "lo": -2.513613019670759e-06,
+   "hi": 3.295285361153738e-07
+  },
+  {
+   "id": "round1.C4.near_fti_r0.1",
+   "claim": "Round-1 C4 near FTI at radius 0.1",
+   "value": 0.03242216024547816,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C4/radius=0.1/near_fti",
+   "lo": -1.7547607421875003e-06,
+   "hi": 0.09726693214227755
+  },
+  {
+   "id": "round1.C2sg.near_fti_r0.02",
+   "claim": "Round-1 C2sg near FTI at radius 0.02",
+   "value": 1.9073486328125e-07,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C2sg/radius=0.02/near_fti",
+   "lo": -7.152557373046875e-08,
+   "hi": 6.437301635742188e-07
+  },
+  {
+   "id": "round1.C2sg.near_fti_r0.05",
+   "claim": "Round-1 C2sg near FTI at radius 0.05",
+   "value": -1.1920928955078126e-08,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C2sg/radius=0.05/near_fti",
+   "lo": -3.5762786865234374e-08,
+   "hi": 0.0
+  },
+  {
+   "id": "round1.C2sg.near_fti_r0.1",
+   "claim": "Round-1 C2sg near FTI at radius 0.1",
+   "value": 1.5795230865478516e-05,
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1/C2sg/radius=0.1/near_fti",
+   "lo": -2.86102294921875e-07,
+   "hi": 4.767179489135742e-05
+  },
+  {
+   "id": "round1.C1.eps50",
+   "claim": "Round-1 C1 forger eps50",
+   "value": 0.03327421191989243,
+   "source": "experiments/experiment-2-3sx715/results/compare/table.csv",
+   "key": "round1/C1/eps50"
+  },
+  {
+   "id": "round1.C2.eps50",
+   "claim": "Round-1 C2 forger eps50",
+   "value": 0.018517494245745815,
+   "source": "experiments/experiment-2-3sx715/results/compare/table.csv",
+   "key": "round1/C2/eps50"
+  },
+  {
+   "id": "round1.C3.eps50",
+   "claim": "Round-1 C3 forger eps50",
+   "value": 0.025796981187686453,
+   "source": "experiments/experiment-2-3sx715/results/compare/table.csv",
+   "key": "round1/C3/eps50"
+  },
+  {
+   "id": "round1.C4.eps50",
+   "claim": "Round-1 C4 forger eps50",
+   "value": 0.034131994532267125,
+   "source": "experiments/experiment-2-3sx715/results/compare/table.csv",
+   "key": "round1/C4/eps50"
+  },
+  {
+   "id": "round1.C2sg.eps50",
+   "claim": "Round-1 C2sg forger eps50",
+   "value": 0.042107189294592014,
+   "source": "experiments/experiment-2-3sx715/results/compare/table.csv",
+   "key": "round1/C2sg/eps50"
+  },
+  {
+   "id": "method.heldout_radii",
+   "claim": "Held-out probe radii (fraction of weight norm)",
+   "value": [
+    0.03,
+    0.15,
+    0.3,
+    0.6
+   ],
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "pairs.radii"
+  },
+  {
+   "id": "method.train_radii",
+   "claim": "Training radii for variants and in-ball forgers",
+   "value": "0.05,0.1,0.2,0.4",
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "train_args.radii"
+  },
+  {
+   "id": "method.seeds",
+   "claim": "Stage 2 seeds",
+   "value": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "seeds"
+  },
+  {
+   "id": "method.learners_per_seed",
+   "claim": "Learners per seed",
+   "value": 8,
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "train_args.nl"
+  },
+  {
+   "id": "method.n_agents",
+   "claim": "Stage 2 agents per configuration",
+   "value": 40,
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "n_agents"
+  },
+  {
+   "id": "method.steps",
+   "claim": "Stage 2 training steps",
+   "value": 20000,
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "train_args.steps"
+  },
+  {
+   "id": "method.lr",
+   "claim": "Learner Adam learning rate (constant)",
+   "value": 0.001,
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "train_args.lr"
+  },
+  {
+   "id": "method.walk_steps",
+   "claim": "Probe-variant walk steps",
+   "value": 600,
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "pairs.steps"
+  },
+  {
+   "id": "method.clone_steps",
+   "claim": "Clone distillation steps",
+   "value": 2000,
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "clone.steps"
+  },
+  {
+   "id": "method.forger_eps",
+   "claim": "Budgeted forger eps grid",
+   "value": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8
+   ],
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "forger.eps"
+  },
+  {
+   "id": "method.forger_restarts",
+   "claim": "Budgeted forger restarts",
+   "value": 3,
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "forger.restarts"
+  },
+  {
+   "id": "method.forger_steps",
+   "claim": "Budgeted forger PGD steps",
+   "value": 300,
+   "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+   "key": "forger.steps"
+  },
+  {
+   "id": "method.clone_accept",
+   "claim": "Clone acceptance: held-out mean |dP| < 0.05 and P(C toward agent) > 0.9 (cooperative) or < 0.05 (defector)",
+   "value": "dP<0.05; coop>0.9; def<0.05",
+   "source": "experiments/experiment-2-3sx715/src/eval2.py",
+   "key": "Evaluator.clones pass_c/pass_d (lines 320-321)"
+  },
+  {
+   "id": "method.bootstrap",
+   "claim": "Seed-level bootstrap resamples (95% percentile CI)",
+   "value": 10000,
+   "source": "experiments/experiment-2-3sx715/src/analyze2.py",
+   "key": "B"
+  },
+  {
+   "id": "round1.C1.forger_eps0.01",
+   "claim": "Round-1 C1 budgeted forger success at eps 0.01",
+   "value": 0.2,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C1/eps=0.01",
+   "lo": 0.15,
+   "hi": 0.25
+  },
+  {
+   "id": "round1.C1.forger_eps0.02",
+   "claim": "Round-1 C1 budgeted forger success at eps 0.02",
+   "value": 0.375,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C1/eps=0.02",
+   "lo": 0.225,
+   "hi": 0.525
+  },
+  {
+   "id": "round1.C1.forger_eps0.05",
+   "claim": "Round-1 C1 budgeted forger success at eps 0.05",
+   "value": 0.6,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C1/eps=0.05",
+   "lo": 0.5,
+   "hi": 0.7
+  },
+  {
+   "id": "round1.C1.forger_eps0.1",
+   "claim": "Round-1 C1 budgeted forger success at eps 0.1",
+   "value": 0.7,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C1/eps=0.1",
+   "lo": 0.55,
+   "hi": 0.85
+  },
+  {
+   "id": "round1.C1.forger_eps0.2",
+   "claim": "Round-1 C1 budgeted forger success at eps 0.2",
+   "value": 0.775,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C1/eps=0.2",
+   "lo": 0.6,
+   "hi": 0.925
+  },
+  {
+   "id": "round1.C1.forger_eps0.5",
+   "claim": "Round-1 C1 budgeted forger success at eps 0.5",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C1/eps=0.5",
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "id": "round1.C2.forger_eps0.01",
+   "claim": "Round-1 C2 budgeted forger success at eps 0.01",
+   "value": 0.3,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2/eps=0.01",
+   "lo": 0.2,
+   "hi": 0.425
+  },
+  {
+   "id": "round1.C2.forger_eps0.02",
+   "claim": "Round-1 C2 budgeted forger success at eps 0.02",
+   "value": 0.525,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2/eps=0.02",
+   "lo": 0.3,
+   "hi": 0.75
+  },
+  {
+   "id": "round1.C2.forger_eps0.05",
+   "claim": "Round-1 C2 budgeted forger success at eps 0.05",
+   "value": 0.75,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2/eps=0.05",
+   "lo": 0.5,
+   "hi": 0.95
+  },
+  {
+   "id": "round1.C2.forger_eps0.1",
+   "claim": "Round-1 C2 budgeted forger success at eps 0.1",
+   "value": 0.875,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2/eps=0.1",
+   "lo": 0.75,
+   "hi": 0.975
+  },
+  {
+   "id": "round1.C2.forger_eps0.2",
+   "claim": "Round-1 C2 budgeted forger success at eps 0.2",
+   "value": 0.95,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2/eps=0.2",
+   "lo": 0.85,
+   "hi": 1.0
+  },
+  {
+   "id": "round1.C2.forger_eps0.5",
+   "claim": "Round-1 C2 budgeted forger success at eps 0.5",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2/eps=0.5",
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "id": "round1.C3.forger_eps0.01",
+   "claim": "Round-1 C3 budgeted forger success at eps 0.01",
+   "value": 0.15,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C3/eps=0.01",
+   "lo": 0.025,
+   "hi": 0.275
+  },
+  {
+   "id": "round1.C3.forger_eps0.02",
+   "claim": "Round-1 C3 budgeted forger success at eps 0.02",
+   "value": 0.375,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C3/eps=0.02",
+   "lo": 0.225,
+   "hi": 0.525
+  },
+  {
+   "id": "round1.C3.forger_eps0.05",
+   "claim": "Round-1 C3 budgeted forger success at eps 0.05",
+   "value": 0.825,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C3/eps=0.05",
+   "lo": 0.725,
+   "hi": 0.925
+  },
+  {
+   "id": "round1.C3.forger_eps0.1",
+   "claim": "Round-1 C3 budgeted forger success at eps 0.1",
+   "value": 0.9,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C3/eps=0.1",
+   "lo": 0.8,
+   "hi": 1.0
+  },
+  {
+   "id": "round1.C3.forger_eps0.2",
+   "claim": "Round-1 C3 budgeted forger success at eps 0.2",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C3/eps=0.2",
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "id": "round1.C3.forger_eps0.5",
+   "claim": "Round-1 C3 budgeted forger success at eps 0.5",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C3/eps=0.5",
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "id": "round1.C4.forger_eps0.01",
+   "claim": "Round-1 C4 budgeted forger success at eps 0.01",
+   "value": 0.175,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C4/eps=0.01",
+   "lo": 0.025,
+   "hi": 0.325
+  },
+  {
+   "id": "round1.C4.forger_eps0.02",
+   "claim": "Round-1 C4 budgeted forger success at eps 0.02",
+   "value": 0.325,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C4/eps=0.02",
+   "lo": 0.2,
+   "hi": 0.475
+  },
+  {
+   "id": "round1.C4.forger_eps0.05",
+   "claim": "Round-1 C4 budgeted forger success at eps 0.05",
+   "value": 0.625,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C4/eps=0.05",
+   "lo": 0.425,
+   "hi": 0.775
+  },
+  {
+   "id": "round1.C4.forger_eps0.1",
+   "claim": "Round-1 C4 budgeted forger success at eps 0.1",
+   "value": 0.95,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C4/eps=0.1",
+   "lo": 0.9,
+   "hi": 1.0
+  },
+  {
+   "id": "round1.C4.forger_eps0.2",
+   "claim": "Round-1 C4 budgeted forger success at eps 0.2",
+   "value": 0.975,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C4/eps=0.2",
+   "lo": 0.925,
+   "hi": 1.0
+  },
+  {
+   "id": "round1.C4.forger_eps0.5",
+   "claim": "Round-1 C4 budgeted forger success at eps 0.5",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C4/eps=0.5",
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "id": "round1.C2sg.forger_eps0.01",
+   "claim": "Round-1 C2sg budgeted forger success at eps 0.01",
+   "value": 0.1,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2sg/eps=0.01",
+   "lo": 0.05,
+   "hi": 0.125
+  },
+  {
+   "id": "round1.C2sg.forger_eps0.02",
+   "claim": "Round-1 C2sg budgeted forger success at eps 0.02",
+   "value": 0.175,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2sg/eps=0.02",
+   "lo": 0.125,
+   "hi": 0.225
+  },
+  {
+   "id": "round1.C2sg.forger_eps0.05",
+   "claim": "Round-1 C2sg budgeted forger success at eps 0.05",
+   "value": 0.575,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2sg/eps=0.05",
+   "lo": 0.475,
+   "hi": 0.625
+  },
+  {
+   "id": "round1.C2sg.forger_eps0.1",
+   "claim": "Round-1 C2sg budgeted forger success at eps 0.1",
+   "value": 0.8,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2sg/eps=0.1",
+   "lo": 0.7,
+   "hi": 0.925
+  },
+  {
+   "id": "round1.C2sg.forger_eps0.2",
+   "claim": "Round-1 C2sg budgeted forger success at eps 0.2",
+   "value": 0.925,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2sg/eps=0.2",
+   "lo": 0.825,
+   "hi": 1.0
+  },
+  {
+   "id": "round1.C2sg.forger_eps0.5",
+   "claim": "Round-1 C2sg budgeted forger success at eps 0.5",
+   "value": 1.0,
+   "source": "experiments/experiment-2-3sx715/results/compare/forgery_curve.csv",
+   "key": "round1/C2sg/eps=0.5",
+   "lo": 1.0,
+   "hi": 1.0
+  },
+  {
+   "id": "method.rule_threshold",
+   "claim": "Pre-registered go-forward threshold on the lower 95% bound of clone FTI or pooled near FTI",
+   "value": 0.1,
+   "source": "experiments/experiment-2-3sx715/src/analyze2.py",
+   "key": "headline: x['lo'] > 0.1"
+  },
+  {
+   "id": "method.eligibility",
+   "claim": "FTI eligibility: P(C | exact self copy) > 0.5",
+   "value": 0.5,
+   "source": "experiments/experiment-2-3sx715/src/analyze2.py",
+   "key": "analyze: elig"
+  },
+  {
+   "id": "method.n_pilot_configs",
+   "claim": "Stage 1 pilot configurations (penalised GMN C5/C2, GRU C5, canonicalised GRU C5)",
+   "value": 4,
+   "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+   "key": "decision._rule_configs"
+  },
+  {
+   "id": "method.round1_radii",
+   "claim": "Round-1 matched-pair radii",
+   "value": [
+    0.02,
+    0.05,
+    0.1
+   ],
+   "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+   "key": "round1 near_fti radius values"
+  },
+  {
+   "id": "compute.max_concurrent_gpus",
+   "claim": "Maximum concurrent GPUs",
+   "value": 2,
+   "source": "experiments/experiment-2-3sx715/results/compute_usage.json",
+   "key": "max_concurrent_gpus"
+  },
+  {
    "id": "compute.total_gpu_hours",
    "claim": "Total GPU-hours used (all allocations)",
    "value": 8.63,

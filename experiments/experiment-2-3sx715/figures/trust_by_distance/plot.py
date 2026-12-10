@@ -23,14 +23,14 @@ for i, (c, lab) in enumerate(configs, start=1):
             customdata=[[lab, r["lo"], r["hi"], int(r["n_agents"])] for r in rr],
             hovertemplate="%{customdata[0]}: " + arm + "<br>distance %{x}<br>P(C) %{y:.3f} [%{customdata[1]:.3f}, %{customdata[2]:.3f}]<br>agents %{customdata[3]}<extra></extra>"),
             row=i, col=1)
-    for arm, sym, ccol in [("Cooperative clone", "star", "#31362E"), ("Defector clone", "star-open", "#84713A")]:
+    for arm, sym, ccol, msize in [("Cooperative clone", "star", "#31362E", 12), ("Defector clone", "star-open", "#84713A", 20)]:
         rr = [r for r in data["clones"] if r["config"] == c and r["arm"] == arm]
         if not rr:
             continue
         fig.add_trace(go.Scatter(
             x=[r["distance"] for r in rr], y=[r["mean"] for r in rr], mode="markers", name=arm,
             legendgroup=arm, showlegend=(arm == "Cooperative clone" and i == 1) or (arm == "Defector clone"),
-            marker=dict(color=ccol, symbol=sym, size=14, line=dict(color=ccol, width=1.5)),
+            marker=dict(color=ccol, symbol=sym, size=msize, line=dict(color=ccol, width=1.5)),
             error_y=dict(type="data", symmetric=False, array=[r["hi"] - r["mean"] for r in rr],
                          arrayminus=[r["mean"] - r["lo"] for r in rr], color=ccol, thickness=1.2, width=3),
             customdata=[[lab, r["lo"], r["hi"], r["n_agents"], r["pass_rate"]] for r in rr],
@@ -41,6 +41,7 @@ fig.update_xaxes(type="log", tickvals=[0.03, 0.06, 0.15, 0.3, 0.6, 1.0], range=[
 fig.update_xaxes(type="log", tickvals=[0.03, 0.06, 0.15, 0.3, 0.6, 1.0], range=[-1.65, 0.15],
                  title_text="Distance from agent's weights (fraction of its norm)", row=2, col=1)
 apply_theme(fig, height=620, legend="top")
+fig.update_xaxes(title_text=None, row=1, col=1)  # shared x: only the bottom panel carries the axis title
 save_figure_bundle(fig, "trust_by_distance", root=os.path.dirname(HERE), data=data,
                    alt="Two panels of cooperation probability versus weight distance: preserving variants are trusted "
                        "near the agent and less with distance, blind defectors are refused beyond 0.15, targeted "

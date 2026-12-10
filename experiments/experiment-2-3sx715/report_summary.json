@@ -72,6 +72,10 @@
    "pilot_gmn-C2_near_fti": "-0.0014 [-0.0029, -0.0]"
   }
  },
+ "post_hoc": {
+  "change_profile": "Blind defectors concentrate most of their weight change in the readout weights at small radii (flat GRU: 0.61 at 3%, 0.87 at 15%) with low-rank recurrent change, while preserving variants put 0.02 there and change like a random direction; targeted defectors sit in between and approach the preserving profile at 15-60%. Within-arm correlations between readout share and trust are weak and inconsistent in sign, so no per-variant cue is established (descriptive, not pre-registered).",
+  "source": "experiments/experiment-2-3sx715/results/change_profile.json"
+ },
  "limitations": [
   "The flat GRU's clone FTI is undefined: its defector clones never passed the behaviour-match check (0/40), so the clone evidence for it rests on cooperative-clone trust alone (P(C) 0.0002 with all 40 clones passing).",
   "GMN results are 2-seed, 5k-step pilots only; the GMN was not scaled because it failed the pre-registered go-forward rule, so its game-trained behaviour is less certain than the GRUs'.",

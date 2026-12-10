@@ -1,0 +1,36 @@
+[
+  {
+    "figure": "fti_by_config",
+    "traces": 3,
+    "nonempty": true,
+    "embedded_unchanged": true,
+    "inspection_width": 640
+  },
+  {
+    "figure": "near_fti_by_radius",
+    "traces": 3,
+    "nonempty": true,
+    "embedded_unchanged": true,
+    "inspection_width": 640
+  },
+  {
+    "figure": "trust_by_distance",
+    "traces": 9,
+    "nonempty": true,
+    "embedded_unchanged": true,
+    "inspection_width": 640
+  },
+  {
+    "figure": "forgery_curve_rounds",
+    "traces": 3,
+    "nonempty": true,
+    "embedded_unchanged": true,
+    "inspection_width": 640
+  },
+  {
+    "static": "sources, fragments, IDs, relative paths, forbidden markup: passed",
+    "numeric_prose_table_entries": 112,
+    "numeric_plot_entries": 106,
+    "manifest_ids_valid": true
+  }
+]

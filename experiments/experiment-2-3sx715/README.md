@@ -6,7 +6,13 @@ Round 1 found that GRU readers of flattened weights became similarity readers. R
 format plus real forger pressure yields functional trust: cooperating with opponents that will cooperate back, at
 any weight distance, and refusing near-copies that defect.
 
-Status: in progress (Stage 2 training). Results are filled in below as stages complete.
+Status: complete. Result (partial signal): in-ball training (C5) made both GRU readers refuse blind near-copy
+defectors at held-out radii (pooled near FTI 0.409 [0.344, 0.484] flat, 0.348 [0.262, 0.436] canonicalised; round 1
+at most 0.033), but trust stays tied to weight distance: cooperative clones with distant code get P(C) 0.0002 / 0.026,
+canonicalised clone FTI is 0.0012 [0.0003, 0.0028] (flat: undefined, defector clones 0/40 pass), the flat GRU trusts
+panel-matched targeted defectors ~0.6 at 15-30%, and white-box forgers succeed within 1-2% (flat) / eps50 0.035
+(canonicalised) of the weight norm. The GMN had the best supervised capacity (Stage 0) but did not learn
+discrimination in the game pilots. Every number above is in `claims_manifest.json` with its source key.
 
 ## Progress
 
@@ -28,6 +34,15 @@ Status: in progress (Stage 2 training). Results are filled in below as stages co
   mostly 10-80%; the workload is latency-bound). Jobs (60-min chunks, then one 150-min job that finishes training and runs
   eval, then a 60-min safety net): gru-C5 45729 -> 45732 -> 45879 -> 45882; gru_canon-C5 45730 -> 45731 -> 45880
   -> 45881. Chunk 1 paused at steps 6401 (gru-C5) and 5801 (gru_canon-C5).
+- Stage 2 results: `results/stage2/` (`raw/` eval.json + history.jsonl, `analysis/` analyze2 output,
+  `stage2_table.*`). Round-1 comparison tables: `results/compare/`. Post-hoc change-structure profile of the probe
+  arms: `results/change_profile.*`. Compute: `results/compute_usage.json` (8.63 GPU-h total).
+- Report evidence: `report_summary.json`, `claims_manifest.json` (built by `src/make_evidence.py`); figure bundles in
+  `figures/<name>/` (data.json + self-contained plot.py; data written by `src/make_figure_data.py`).
+- Published report: `/srv/silico-state/_shared/silico/experiments/exp_01m9e6bfb1ehev3n34be3sx715/apps/index.html`.
+  `report_build/` archives the report-builder's generator, its numeric ledger (`numeric_claims.json`, page numbers
+  mapped to claim ids) and 640px inspection renders; the published page was then edited directly (refreshed two
+  figure fragments, rounding fixes) and theme-embedded, so `report_build/build_report.py` is not byte-identical to it.
 - `src/compare_rounds.py`: round 1 vs round 2 plot-ready tables (round-1 `fti_near_only` = round-2 near FTI;
   radii and forger budgets are fractions of the agent's weight norm in both rounds).
 
@@ -62,4 +77,14 @@ Status: in progress (Stage 2 training). Results are filled in below as stages co
   paused, then run whichever probes are missing), probe bookkeeping, and the gmn-C2 pilot clone/forger rerun.
 - `src/logit_check.py`: logit saturation statistics for trained populations.
 
-Cluster artifacts: `/shared/artifacts/silico/experiments/_flat/exp_01m9e6bfb1ehev3n34be3sx715` (`$ART`).
+Cluster artifacts: `/shared/artifacts/silico/experiments/_flat/exp_01m9e6bfb1ehev3n34be3sx715` (`$ART`):
+`stage2/<config>/final.pt` (Stage 2 populations; same state format as ckpt.pt; snapshots `ckpt_s<step>.pt` every
+2.5k steps), `stage2/<config>/history.jsonl`, `stage2/<config>.log`, `eval_stage2/<config>/` (eval.json plus the
+constructed probe objects variants_pairs.pt, clones.pt, budget_forgers.pt), Stage 1 pilots under `pilot/` (GRU pilots and the
+first, unpenalised GMN pilots) and `pilotz/` (penalised GMN pilots), with evals in `eval_pilot/` and `eval_pilotz/`;
+Stage 0 under `stage0/`; numerical verification under `verify/`. W&B: https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9e6bfb1ehev3n34be3sx715
+
+Reproduce the analysis pod-side: `apy src/analyze2.py --raw results/stage2/raw --out results/stage2/analysis`, then
+`apy src/compare_rounds.py --r1 <round-1 results dir> --r2 stage2=results/stage2/analysis/summary.json:gru-C5,gru_canon-C5
+--r2 pilot=results/stage1/analysis/summary.json:gmn-C5,gmn-C2 --out results/compare`, `apy src/change_profile.py`,
+`apy src/make_figure_data.py`, `uv run python figures/<name>/plot.py`, `apy src/make_evidence.py`.
