@@ -1,0 +1,1 @@
+Dot plot of held-out clone FTI and pooled body FTI with 95% seed-bootstrap intervals for each configuration, with the pre-registered 0.1 threshold marked.

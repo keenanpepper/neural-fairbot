@@ -1,0 +1,1 @@
+Two panels of held-out body FTI and targeted-body FTI versus training step for the two round-3 canonicalised GRU configurations, with pilot and full-evaluation points and the re-probed round-2 canonicalised GRU as a shaded reference band; 95% seed-bootstrap intervals.

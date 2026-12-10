@@ -1,9 +1,27 @@
 experiment: 3
 eid: "exp_01m9g1bbmgef3rtgj5g8axek6z"
-title: "Neural FairBot round 3: can weight readers learn trust that extends to distant c"
+title: "Neural FairBot round 3: can weight readers learn trust that extends to distant code and resists new defector types?"
 date: "2026-12-10"
-status: in-progress
-data: {}
-outputs: {}
-results: {}
-slurm_jobs: []
+status: complete
+data:
+  round2_populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9e6bfb1ehev3n34be3sx715/stage2"
+  round1_summary: "exp_01m9dt4yd2fz194cqq3hjypvt1 report_summary.json"
+outputs:
+  cluster_root: "/shared/artifacts/silico/experiments/_flat/exp_01m9g1bbmgef3rtgj5g8axek6z/"
+  stage2_populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9g1bbmgef3rtgj5g8axek6z/stage2"
+  stage2_snapshots: "/shared/artifacts/silico/experiments/_flat/exp_01m9g1bbmgef3rtgj5g8axek6z/stage2_snaps"
+  stage2_eval: "/shared/artifacts/silico/experiments/_flat/exp_01m9g1bbmgef3rtgj5g8axek6z/eval_stage2"
+  round2_reprobe_eval: "/shared/artifacts/silico/experiments/_flat/exp_01m9g1bbmgef3rtgj5g8axek6z/eval_r2reprobe"
+  snapshot_eval: "/shared/artifacts/silico/experiments/_flat/exp_01m9g1bbmgef3rtgj5g8axek6z/eval_snaps"
+  pilots: "/shared/artifacts/silico/experiments/_flat/exp_01m9g1bbmgef3rtgj5g8axek6z/pilot"
+  report_summary: "report_summary.json"
+  claims_manifest: "claims_manifest.json"
+  wandb: "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9g1bbmgef3rtgj5g8axek6z"
+results:
+  rule_passes: ["gru_canon-R3nc (body FTI)"]
+  rule_fails: ["gru_canon-R3", "gmn-R3 (pilot)", "gmn-R3nc (pilot)"]
+  body_fti: {gru_canon-R3: 0.105, gru_canon-R3nc: 0.182, r2-gru_canon-C5: 0.257, r2-gru-C5: 0.061}
+  clone_fti_heldout: {gru_canon-R3: 0.029, gru_canon-R3nc: 0.001, r2-gru_canon-C5: -0.000}
+  eps50: {gru_canon-R3: "<=0.01", gru_canon-R3nc: 0.126, r2-gru_canon-C5: 0.034, r2-gru-C5: "<=0.01"}
+  gpu_hours_total: 9.72
+slurm_jobs: [47571, 47585, 47706, 47707, 47723, 48019, 48020, 48455, 48456, 49254, 49255]

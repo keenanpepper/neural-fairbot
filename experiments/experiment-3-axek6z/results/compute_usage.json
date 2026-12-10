@@ -1,0 +1,119 @@
+{
+ "source": "sacct -X ElapsedRaw/AllocTRES, queried 2026-12-10",
+ "gpu_hours_total": 9.7164,
+ "cpu_only_core_hours": 140.3,
+ "gpu_type": "H200 (1 per job)",
+ "budget_gpu_hours": 20,
+ "jobs": [
+  {
+   "job_id": "47571",
+   "name": "slco-int-14252e359d2f",
+   "state": "CANCELLED by 3933",
+   "elapsed_h": 0.6333,
+   "gpus": 1,
+   "cpus": 18,
+   "gpu_hours": 0.6333,
+   "purpose": "interactive GPU session (smoke, timing)"
+  },
+  {
+   "job_id": "47585",
+   "name": "slco-r3-smoke-cpu",
+   "state": "CANCELLED by 3933",
+   "elapsed_h": 0.52,
+   "gpus": 0,
+   "cpus": 64,
+   "gpu_hours": 0.0,
+   "purpose": "CPU smoke (cancelled after use)"
+  },
+  {
+   "job_id": "47706",
+   "name": "slco-r3-pilot-R3",
+   "state": "COMPLETED",
+   "elapsed_h": 1.0978,
+   "gpus": 1,
+   "cpus": 18,
+   "gpu_hours": 1.0978,
+   "purpose": "Stage 1 pilot R3 (gru_canon+gmn)"
+  },
+  {
+   "job_id": "47707",
+   "name": "slco-r3-pilot-R3nc",
+   "state": "COMPLETED",
+   "elapsed_h": 0.6622,
+   "gpus": 1,
+   "cpus": 18,
+   "gpu_hours": 0.6622,
+   "purpose": "Stage 1 pilot R3nc (gru_canon+gmn)"
+  },
+  {
+   "job_id": "47723",
+   "name": "slco-r3-reprobe-r2-cpu",
+   "state": "CANCELLED by 3933",
+   "elapsed_h": 1.6722,
+   "gpus": 0,
+   "cpus": 64,
+   "gpu_hours": 0.0,
+   "purpose": "CPU re-probe of round-2 populations (cancelled after outputs written)"
+  },
+  {
+   "job_id": "48019",
+   "name": "slco-r3-stage2-B",
+   "state": "COMPLETED",
+   "elapsed_h": 2.2206,
+   "gpus": 1,
+   "cpus": 18,
+   "gpu_hours": 2.2206,
+   "purpose": "Stage 2 training part B"
+  },
+  {
+   "job_id": "48020",
+   "name": "slco-r3-stage2-A",
+   "state": "COMPLETED",
+   "elapsed_h": 2.6261,
+   "gpus": 1,
+   "cpus": 18,
+   "gpu_hours": 2.6261,
+   "purpose": "Stage 2 training part A"
+  },
+  {
+   "job_id": "48455",
+   "name": "slco-r3-stage2-eval-R3",
+   "state": "COMPLETED",
+   "elapsed_h": 0.9025,
+   "gpus": 1,
+   "cpus": 18,
+   "gpu_hours": 0.9025,
+   "purpose": "Stage 2 full evaluation R3"
+  },
+  {
+   "job_id": "48456",
+   "name": "slco-r3-stage2-eval-R3nc",
+   "state": "COMPLETED",
+   "elapsed_h": 0.8992,
+   "gpus": 1,
+   "cpus": 18,
+   "gpu_hours": 0.8992,
+   "purpose": "Stage 2 full evaluation R3nc"
+  },
+  {
+   "job_id": "49254",
+   "name": "slco-r3-snap-body-R3",
+   "state": "COMPLETED",
+   "elapsed_h": 0.3369,
+   "gpus": 1,
+   "cpus": 18,
+   "gpu_hours": 0.3369,
+   "purpose": "post-hoc snapshot body probe R3"
+  },
+  {
+   "job_id": "49255",
+   "name": "slco-r3-snap-body-R3nc",
+   "state": "COMPLETED",
+   "elapsed_h": 0.3378,
+   "gpus": 1,
+   "cpus": 18,
+   "gpu_hours": 0.3378,
+   "purpose": "post-hoc snapshot body probe R3nc"
+  }
+ ]
+}

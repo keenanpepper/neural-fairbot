@@ -1,0 +1,1 @@
+Stacked panels of in-training FTI versus training step for the two Stage 2 configurations: thin lines are individual seeds, thick lines the seed mean. Measured on the training distribution, not held out.

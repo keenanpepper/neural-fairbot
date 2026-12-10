@@ -1,0 +1,1 @@
+Forger success rate versus relative weight budget on a log axis, one line per configuration with 95% seed-bootstrap intervals and a 50% reference line.

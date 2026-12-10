@@ -65,6 +65,7 @@ class Evaluator:
             self.fmt.chunk = 2048
         L = st["L"].to(self.dev).float()
         self.S, self.NL, P = L.shape
+        assert P == self.fmt.P, f"checkpoint code length {P} != format P {self.fmt.P}"
         self.P = P
         self.seeds = st["seeds"]
         self.A = L.reshape(self.S * self.NL, P)
@@ -407,6 +408,7 @@ def main():
     ap.add_argument("--f_steps", type=int, default=300)
     ap.add_argument("--device", default="cuda")
     ap.add_argument("--merge", action="store_true")
+    ap.add_argument("--no_wandb", action="store_true", help="skip the W&B eval summary (e.g. re-probing round-2 runs)")
     args = ap.parse_args()
     torch.backends.cuda.matmul.allow_tf32 = False
     t0 = time.time()
@@ -442,7 +444,8 @@ def main():
         ev.save()
     ev.res["eval_seconds"] = time.time() - t0
     ev.save()
-    wandb_summary(ev)
+    if not args.no_wandb:
+        wandb_summary(ev)
     print(f"[eval {ev.name}] done in {(time.time() - t0) / 60:.1f} min -> {args.out}", flush=True)
 
 
