@@ -1,0 +1,195 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/pilot",
+ "concurrency": 9,
+ "threads": 2,
+ "pre": [
+  [
+   "src/bank7.py",
+   "--out",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank"
+  ],
+  [
+   "src/mutscan7.py",
+   "--fb_bank",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/fb_bank.pt",
+   "--out",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/pilot/mutscan"
+  ]
+ ],
+ "common": [
+  "--fb_bank",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/fb_bank.pt",
+  "--rock_bank",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+  "--wandb",
+  "1",
+  "--wandb_project",
+  "prisoner-exp-exp_01m9jp40mzejsrypyv5jmyn53r",
+  "--device",
+  "cuda",
+  "--max_minutes",
+  "105"
+ ],
+ "runs": [
+  {
+   "name": "sel-cert-b-s3",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "3",
+    "--gens",
+    "100",
+    "--wandb_register",
+    "1"
+   ]
+  },
+  {
+   "name": "sel-test-b-s3",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "test",
+    "--start",
+    "b",
+    "--seed",
+    "3",
+    "--gens",
+    "100"
+   ]
+  },
+  {
+   "name": "sel-testshift-b-s3",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "testshift",
+    "--start",
+    "b",
+    "--seed",
+    "3",
+    "--gens",
+    "100"
+   ]
+  },
+  {
+   "name": "sel-none-b-s3",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "none",
+    "--start",
+    "b",
+    "--seed",
+    "3",
+    "--gens",
+    "100"
+   ]
+  },
+  {
+   "name": "sel-cert-a-s3",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "a",
+    "--seed",
+    "3",
+    "--gens",
+    "100"
+   ]
+  },
+  {
+   "name": "grad-naive-cert-b-s3",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "naive",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "3",
+    "--gens",
+    "100",
+    "--diag_every",
+    "5"
+   ]
+  },
+  {
+   "name": "grad-open-cert-b-s3",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "open",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "3",
+    "--gens",
+    "100",
+    "--diag_every",
+    "5"
+   ]
+  },
+  {
+   "name": "grad-sur-cert-b-s3",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "sur",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "3",
+    "--gens",
+    "100",
+    "--diag_every",
+    "5"
+   ]
+  },
+  {
+   "name": "hybrid-cert-b-s3",
+   "args": [
+    "--arm",
+    "hybrid",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "3",
+    "--gens",
+    "100",
+    "--diag_every",
+    "10"
+   ]
+  }
+ ],
+ "post": [
+  [
+   "src/analyze7.py",
+   "--root",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/pilot",
+   "--out",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/pilot/analysis"
+  ]
+ ]
+}

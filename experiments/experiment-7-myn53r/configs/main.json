@@ -1,0 +1,659 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/main",
+ "concurrency": 18,
+ "threads": 2,
+ "pre": [],
+ "common": [
+  "--fb_bank",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/fb_bank.pt",
+  "--rock_bank",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+  "--wandb",
+  "1",
+  "--wandb_project",
+  "prisoner-exp-exp_01m9jp40mzejsrypyv5jmyn53r",
+  "--device",
+  "cuda",
+  "--max_minutes",
+  "130"
+ ],
+ "runs": [
+  {
+   "name": "hybrid-cert-b-s0",
+   "args": [
+    "--arm",
+    "hybrid",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "0",
+    "--gens",
+    "200",
+    "--diag_every",
+    "25",
+    "--gchunk",
+    "64"
+   ]
+  },
+  {
+   "name": "hybrid-cert-b-s1",
+   "args": [
+    "--arm",
+    "hybrid",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "1",
+    "--gens",
+    "200",
+    "--diag_every",
+    "25",
+    "--gchunk",
+    "64"
+   ]
+  },
+  {
+   "name": "hybrid-cert-b-s2",
+   "args": [
+    "--arm",
+    "hybrid",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "2",
+    "--gens",
+    "200",
+    "--diag_every",
+    "25",
+    "--gchunk",
+    "64"
+   ]
+  },
+  {
+   "name": "grad-sur-cert-b-s0",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "sur",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "0",
+    "--gens",
+    "200",
+    "--diag_every",
+    "10"
+   ]
+  },
+  {
+   "name": "grad-sur-cert-b-s1",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "sur",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "1",
+    "--gens",
+    "200",
+    "--diag_every",
+    "10"
+   ]
+  },
+  {
+   "name": "grad-sur-cert-b-s2",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "sur",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "2",
+    "--gens",
+    "200",
+    "--diag_every",
+    "10"
+   ]
+  },
+  {
+   "name": "sel-cert-b-s0",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "0",
+    "--gens",
+    "200",
+    "--wandb_register",
+    "1"
+   ]
+  },
+  {
+   "name": "sel-cert-b-s1",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "1",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-cert-b-s2",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "2",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-cert-a-s0",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "a",
+    "--seed",
+    "0",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-cert-a-s1",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "a",
+    "--seed",
+    "1",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-cert-a-s2",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "a",
+    "--seed",
+    "2",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-test-b-s0",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "test",
+    "--start",
+    "b",
+    "--seed",
+    "0",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-test-b-s1",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "test",
+    "--start",
+    "b",
+    "--seed",
+    "1",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-test-b-s2",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "test",
+    "--start",
+    "b",
+    "--seed",
+    "2",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-test-a-s0",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "test",
+    "--start",
+    "a",
+    "--seed",
+    "0",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-test-a-s1",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "test",
+    "--start",
+    "a",
+    "--seed",
+    "1",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-test-a-s2",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "test",
+    "--start",
+    "a",
+    "--seed",
+    "2",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-testshift-b-s0",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "testshift",
+    "--start",
+    "b",
+    "--seed",
+    "0",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-testshift-b-s1",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "testshift",
+    "--start",
+    "b",
+    "--seed",
+    "1",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-testshift-b-s2",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "testshift",
+    "--start",
+    "b",
+    "--seed",
+    "2",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-testshift-a-s0",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "testshift",
+    "--start",
+    "a",
+    "--seed",
+    "0",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-testshift-a-s1",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "testshift",
+    "--start",
+    "a",
+    "--seed",
+    "1",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-testshift-a-s2",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "testshift",
+    "--start",
+    "a",
+    "--seed",
+    "2",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "grad-open-cert-b-s0",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "open",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "0",
+    "--gens",
+    "200",
+    "--diag_every",
+    "10"
+   ]
+  },
+  {
+   "name": "grad-open-cert-b-s1",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "open",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "1",
+    "--gens",
+    "200",
+    "--diag_every",
+    "10"
+   ]
+  },
+  {
+   "name": "grad-open-cert-b-s2",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "open",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "2",
+    "--gens",
+    "200",
+    "--diag_every",
+    "10"
+   ]
+  },
+  {
+   "name": "sel-none-b-s0",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "none",
+    "--start",
+    "b",
+    "--seed",
+    "0",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-none-b-s1",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "none",
+    "--start",
+    "b",
+    "--seed",
+    "1",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-none-b-s2",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "none",
+    "--start",
+    "b",
+    "--seed",
+    "2",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-none-a-s0",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "none",
+    "--start",
+    "a",
+    "--seed",
+    "0",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-none-a-s1",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "none",
+    "--start",
+    "a",
+    "--seed",
+    "1",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "sel-none-a-s2",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "none",
+    "--start",
+    "a",
+    "--seed",
+    "2",
+    "--gens",
+    "200"
+   ]
+  },
+  {
+   "name": "grad-naive-cert-b-s0",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "naive",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "0",
+    "--gens",
+    "200",
+    "--diag_every",
+    "10"
+   ]
+  },
+  {
+   "name": "grad-naive-cert-b-s1",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "naive",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "1",
+    "--gens",
+    "200",
+    "--diag_every",
+    "10"
+   ]
+  },
+  {
+   "name": "grad-naive-cert-b-s2",
+   "args": [
+    "--arm",
+    "grad",
+    "--grad",
+    "naive",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "2",
+    "--gens",
+    "200",
+    "--diag_every",
+    "10"
+   ]
+  }
+ ],
+ "tasks": [
+  [
+   "hybrid-cert-b-s1",
+   "grad-sur-cert-b-s0",
+   "grad-sur-cert-b-s2",
+   "sel-cert-b-s1",
+   "sel-cert-a-s0",
+   "sel-cert-a-s2",
+   "sel-test-b-s1",
+   "sel-test-a-s0",
+   "sel-test-a-s2",
+   "sel-testshift-b-s1",
+   "sel-testshift-a-s0",
+   "sel-testshift-a-s2",
+   "grad-open-cert-b-s0",
+   "grad-open-cert-b-s2",
+   "sel-none-b-s1",
+   "sel-none-a-s0",
+   "sel-none-a-s2",
+   "grad-naive-cert-b-s1"
+  ],
+  [
+   "hybrid-cert-b-s0",
+   "hybrid-cert-b-s2",
+   "grad-sur-cert-b-s1",
+   "sel-cert-b-s0",
+   "sel-cert-b-s2",
+   "sel-cert-a-s1",
+   "sel-test-b-s0",
+   "sel-test-b-s2",
+   "sel-test-a-s1",
+   "sel-testshift-b-s0",
+   "sel-testshift-b-s2",
+   "sel-testshift-a-s1",
+   "grad-open-cert-b-s1",
+   "sel-none-b-s0",
+   "sel-none-b-s2",
+   "sel-none-a-s1",
+   "grad-naive-cert-b-s0",
+   "grad-naive-cert-b-s2"
+  ]
+ ],
+ "post": [],
+ "est_minutes_per_task_9way_contention": [
+  288.2,
+  290.2
+ ]
+}

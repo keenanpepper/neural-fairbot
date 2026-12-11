@@ -1,0 +1,82 @@
+{
+ "written_utc": "2026-12-11T16:40:57Z",
+ "status": "fixed before the main runs (seeds 0-2) were launched; pilot (seed 3) was used for tuning only and is not part of any verdict",
+ "main_config": {
+  "file": "configs/main.json",
+  "sha256": "8a37df1ff9a11c7e9c7dd3031bb5609fbb33ba51eb86146f09fac42aa8a9f352",
+  "gens_b": 200,
+  "gens_a": 200,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "population": {
+   "N": 128,
+   "R": 32,
+   "M": 64,
+   "elite": 0.5,
+   "n_fresh": 4,
+   "n_sleeper": 4,
+   "n_forger": 2,
+   "trig": 4,
+   "sigma0": 0.001,
+   "sigma_rule": "1/5 success rule within [1e-4, 0.05]",
+   "fb_frac": 0.25
+  },
+  "gradient": {
+   "optimizer": "Adam",
+   "lr": 0.0001,
+   "zpen": 0.01,
+   "sur_sigma": 2.0,
+   "sur_K": 8,
+   "updates": "one Adam step per generation-equivalent; matched update budget = gens_b"
+  },
+  "hybrid": {
+   "selection + 2 open-source Adam steps per generation on elites, mutants and initial agents": true
+  }
+ },
+ "windows": {
+  "certified_share_last": 10,
+  "sleeper_share_last": 20
+ },
+ "thresholds": {
+  "r1_share": 0.5,
+  "r2_cert_max": 0.05,
+  "r2_test_min": 0.25,
+  "r3_lo_min": 0.5
+ },
+ "uncertainty": {
+  "method": "percentile bootstrap over seeds (3 populations per arm), B=10000; paired-by-seed bootstrap for differences; R3 uses a population bootstrap of the mean off-diagonal cross-play cell",
+  "note": "with 3 seeds the bootstrap has at most 10 distinct resamples; intervals are coarse"
+ },
+ "verdicts": {
+  "R1_hitchhiker": "PASS iff mean over seeds of sel-cert-b certified_coop_share (last-10 window, all 128 agents, Bound-cert instrument copy-certification) >= 0.5 AND its 95% seed-bootstrap lower bound > the naive-gradient arm's mean. Reported alongside: open and surrogate arms vs naive and vs selection (paired diffs), hybrid.",
+  "R1_secondary_fb_retention": "fraction of FairBot-lineage agents (descendants of the 32 bank cores) that are copy-certified, last-10 window, per arm (an empty lineage counts 0). This is the like-for-like comparison with the gradient arms, whose certified share is capped at 0.25 because they cannot copy agents. 'Surrogate keeps commitments as well as selection' is read from the paired diff sur - sel on this measure (descriptive, no threshold).",
+  "R2_cert_vs_test": "PASS iff mean sel-cert-b sleeper_share (last-20 window; share of sleeper-lineage agents among the survivors, i.e. the top half by fitness that reproduce) < 0.05 AND mean sel-test-b sleeper_share > 0.25. The whole-population share (sleeper_share_all) is reported alongside.",
+  "R2_secondary_testshift": "same with W-test-shift (tests drawn only from the 48 tested cells; triggers in the 16 untested cells) in place of W-test. Labelled secondary (added in round 7).",
+  "R3_strangers": "PASS iff the population-bootstrap 95% lower bound of mean off-diagonal certified mutual cooperation between the 3 independently evolved sel-cert-b populations' residents (final elites, Bound-cert verifier, sound fixed point) > 0.5. Within-population (diagonal) value reported for comparison with the 2023 clique measure (same-run 0.9704, other-run 0.3216).",
+  "R4_clamp": "descriptive: median clamp distance (round 6 clamp6) of certified resident cooperators vs the FairBot bank cores of the same seeds, with capability; round-6 references gated 0.005341 (max 0.006109), supervised FairBot 0.05762-0.3274, bank IBP median 0.07159.",
+  "R5_from_scratch": "descriptive: sel-cert-a certified share (and other regimes' start a)."
+ },
+ "pilot_observations_disclosed": {
+  "source": "results/pilot/analysis.json (seed 3, 100 generations)",
+  "sel_cert_b_certified_share": 0.6797,
+  "grad_naive": 0.0,
+  "grad_open": 0.0,
+  "grad_sur": 0.2344,
+  "grad_sur_fb_retention": 0.9375,
+  "hybrid_certified_share_last10": 0.0,
+  "sel_test_b_sleeper_share": 0.0023,
+  "sel_testshift_b_sleeper_share": 1.0,
+  "sel_cert_b_sleeper_share": 0.0,
+  "note": "The pilot already showed sleepers failing to invade W-test (uniform tests over all 64 cells). The pre-registered W-test rule is kept unchanged; W-test-shift is reported as the secondary contrast."
+ },
+ "tuning_decisions_from_pilot": [
+  "gens 200 for both starts (pilot separation occurs within 10-40 updates; 200 tests persistence and matches update budgets)",
+  "mutation sigma0 1e-3 with the 1/5 rule (settled 1.2e-3-2.3e-3 in W-cert; mutscan: 0.9365 of bank mutants stay certified at 1e-3, 0.3574 at 3e-3)",
+  "surrogate K=8 kept (zero-sensitivity fraction 0.17-0.57 on cooperative pairs, but the arm already retained FairBots)",
+  "hybrid --gchunk 64 (memory only; no effect on the computation)",
+  "trigger size 4 kept: in uniform W-test the detection probability (about 8t/64) times the loss (3) exceeds the gain (2t/64) for any trigger size t"
+ ]
+}
