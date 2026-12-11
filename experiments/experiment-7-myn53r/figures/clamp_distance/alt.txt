@@ -1,0 +1,1 @@
+Horizontal box-and-points plot on a log axis of per-agent clamp distances for certified cooperators of each arm and for the FairBot bank cores, with round-6 gated and supervised-FairBot references.

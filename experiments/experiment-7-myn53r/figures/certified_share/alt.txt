@@ -1,0 +1,1 @@
+Line chart over updates in W-cert from the FairBot-seeded start of the share of all 128 agents that are certified cooperators, for selection, three gradient-only versions and the hybrid; lines are means over 3 seeds with seed-range bands and the pre-registered 0.5 threshold.

@@ -1,0 +1,1 @@
+Heatmap of cooperation probability for each agent group (rows) against CooperateBot, DefectBot, round-6 FairBot and PrudentBot references, the seed's FairBot bank, and its own group (columns).

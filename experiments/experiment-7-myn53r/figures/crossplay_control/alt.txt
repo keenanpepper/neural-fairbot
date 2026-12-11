@@ -1,0 +1,1 @@
+Heatmap of certified mutual cooperation between nine agent sets: the unevolved FairBot bank cores that seeded each population, the final residents of the three selection populations, and the final FairBot-lineage agents of the three surrogate-gradient runs; diagonal cells are within-set.

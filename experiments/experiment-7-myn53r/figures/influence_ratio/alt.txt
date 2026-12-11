@@ -1,0 +1,1 @@
+Scatter on a log scale of the median ratio of influence-path to direct-path gradient norm for FairBot agents over gradient updates, per seed, for the open-source and surrogate arms and the hybrid.

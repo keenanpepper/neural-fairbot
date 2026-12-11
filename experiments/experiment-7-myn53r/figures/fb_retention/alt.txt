@@ -1,0 +1,1 @@
+Line chart over updates of the fraction of FairBot-lineage agents that remain copy-certified, for the same arms; an extinct lineage counts as 0; means over 3 seeds with seed-range bands.

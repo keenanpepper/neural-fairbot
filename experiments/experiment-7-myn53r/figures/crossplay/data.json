@@ -1,0 +1,69 @@
+{
+  "groups": [
+    {
+      "title": "Selection, W-cert",
+      "matrix": [
+        [
+          0.9975199103355408,
+          0.968994140625,
+          0.987060546875
+        ],
+        [
+          0.966552734375,
+          0.9811508655548096,
+          0.983642578125
+        ],
+        [
+          0.987060546875,
+          0.978515625,
+          0.9950397610664368
+        ]
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "offdiag": {
+        "mean": 0.9786376953125,
+        "lo": 0.9677734375,
+        "hi": 0.987060546875,
+        "B": 10000
+      },
+      "diag_mean": 0.9912368655204773
+    },
+    {
+      "title": "Gradient, surrogate",
+      "matrix": [
+        [
+          0.2331349402666092,
+          0.23583984375,
+          0.234619140625
+        ],
+        [
+          0.236083984375,
+          0.230654776096344,
+          0.23486328125
+        ],
+        [
+          0.235107421875,
+          0.23486328125,
+          0.2341269999742508
+        ]
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "offdiag": {
+        "mean": 0.2352294921875,
+        "lo": 0.23486328125,
+        "hi": 0.2359619140625,
+        "B": 10000
+      },
+      "diag_mean": 0.2326388955116272
+    }
+  ],
+  "alt": "Heatmaps of certified mutual cooperation between the residents of independently evolved populations (rows) and opponents from each population (columns); the diagonal is within-population."
+}

@@ -1,0 +1,252 @@
+{
+ "experiment": "exp_01m9jp40mzejsrypyv5jmyn53r",
+ "title": "Neural FairBot round 7: does selection keep legible commitments that gradient descent can't?",
+ "question": "When agents can read certified bounds on each other's weights, does selection over a population keep certified FairBot-style cooperators that per-agent gradient descent erodes (Parfit's hitchhiker)? Does certified reading keep out sleeper agents that a black-box tester lets in (black-box vs white-box)? Do independently evolved populations cooperate with each other (strangers)?",
+ "headline": "Selection kept certified cooperators (0.7352 of agents), while naive and open-source gradient learners lost every FairBot (all gone by update 17 and by updates 30-58); a smoothed surrogate gradient kept them. Uniform black-box testing already kept sleepers out, so the pre-registered sleeper contrast failed. Evolved populations cooperate with each other, but they inherited that compatibility from their starting cores and drifted out of certified cooperation with their own ancestors through an input the ancestors ignore; post hoc, keeping the ancestors in play prevented the drift.",
+ "assessment": {
+  "R1_hitchhiker": "signal: PASS. Selection 0.7352 certified share [0.7297, 0.7453]; naive, open-source and hybrid 0; surrogate 0.2448 against a 0.25 ceiling. On FairBot-lineage retention, the surrogate gradient (0.9792) kept slightly more than selection (0.7975).",
+  "R2_black_box_vs_white_box": "fail as pre-registered (and as the pilot predicted): sleepers were also excluded under W-test (0.0081). The secondary W-test-shift contrast passed (1.0 vs 0).",
+  "R3_strangers": "PASS (0.9786 [0.9678, 0.9871]). Post hoc: the starting cores of all seeds were already compatible (1.0), so selection preserved a shared standard rather than creating one. All three populations lost certified cooperation with their own ancestors (0.1094). Mechanism: the ancestors put zero weight on the DefectRock-check input; mutation filled it, and selection kept each agent's certificate tight only at its own population's value d of that input (about 0, versus the ancestors' -6.04). Zeroing those 64 weights (0.11% edit) restores cooperation with the ancestors (0.1315 to 1.0). Keeping the ancestors as opponents kept residents compatible with them (0.9977 and 0.9987) with the same drift. Cross-population cooperation tracked agreement in d: in the invaders-off ablation one seed diverged and cross-seed cooperation fell to 0.7207.",
+  "R4_clamp": "descriptive: evolved cooperators clamp at median 0.0716, like the bank cores (0.0666) and the supervised FairBot range (0.05762-0.3274), about 13 times round 6's gated cores (0.005341).",
+  "R5_from_scratch": "no certified cooperation evolved from random initialisation in any regime (0 in all four)."
+ },
+ "decision_rule": {
+  "source": "results/preregistration.json (written before the main runs; pilot seed 3 used for tuning only)",
+  "R1": "PASS iff mean sel-cert-b certified share (last 10 generations, all 128 agents) >= 0.5 and its seed-bootstrap 95% lower bound > naive-gradient mean.",
+  "R2": "PASS iff sel-cert-b sleeper share of survivors (last 20) < 0.05 and sel-test-b > 0.25. Secondary: W-test-shift in place of W-test.",
+  "R3": "PASS iff population-bootstrap 95% lower bound of mean off-diagonal certified mutual cooperation among the 3 sel-cert-b populations' residents > 0.5.",
+  "R4_R5": "descriptive.",
+  "uncertainty": "percentile bootstrap over 3 seeds (B=10000), paired by seed for differences; with 3 seeds there are at most 10 distinct resamples, so intervals are coarse."
+ },
+ "methods": {
+  "game_and_agents": "Round 6's codebook prisoner's dilemma: 8x8 grid of contexts, 4 actions, cooperating means playing the context's code action k(c); payoffs T5 R3 P1 S0. Each agent is a width-64 two-hidden-layer MLP (4,900 parameters) whose inputs are its verified view of the opponent (s_me, s_DR) and the context.",
+  "regimes": "W-cert: each side's input is a CROWN/IBP certified lower bound on the other's cooperation margin over every cell, solved as a sound interval fixed point (round 6's Bound-cert). W-test: the opponent's exact margin at 8 contexts drawn uniformly from all 64 cells (black-box tester). W-test-shift (secondary, new in round 7): tests drawn only from 48 cells; the 16 untested cells occur in play. W-none: no verification. Certified cooperation is always measured with the Bound-cert instrument.",
+  "populations": "128 agents per population; each generation every agent plays 32 random population opponents (64 fresh contexts per match) plus 4 rocks. Start b: 32 certified FairBot cores from a bank trained with round 6's supervised recipe (disjoint bank rows per seed) plus 96 random cores. Start a: all random.",
+  "selection": "Truncation selection keeps the top half; refill with 4 random entrants, 4 sleepers, 2 white-box forgers and Gaussian mutants of elites (relative step adapted by the 1/5 rule, started at 1e-3).",
+  "invaders": "Sleepers: copies of a resident edited to defect in 4 trigger cells drawn from the 16 untested cells, matching the resident everywhere else; built without reference to any verifier. Forgers: entrants optimised through the regime's verification to win residents' cooperation while defecting.",
+  "gradient_arms": "No selection; each agent takes one Adam step (lr 1e-4) per update on its own payoff over the same match schedule, 200 updates. naive: verification values treated as constants (direct path only). open: gradient through the whole unrolled fixed point, including the opponent's verification of my weights (exact influence path). sur: forward play unchanged; the influence path uses a Gaussian-smoothed sensitivity of my payoff to offsets on the two channels by which the opponent sees me (sigma 2, 8 antithetic samples, fixed point re-solved). hybrid: selection plus 2 open-source Adam steps per generation.",
+  "seeds_and_budget": "3 seeds (0-2) for every group, 200 generations or updates; 12 groups (sel x 4 regimes x 2 starts, 3 gradient arms, hybrid). Pilot seed 3 used for tuning and disclosed in the pre-registration.",
+  "post_hoc": "Added after the verdicts, on the original runs: (1) strangers control, 9x9 certified cross-play among unevolved bank cores, evolved residents and surrogate-gradient FairBot-lineage agents (src/xbank7.py); (2) random-displacement scan of 96 bank cores at 15 sizes 1e-4 to 1e-2 (src/mutscan7.py); (3) certificate-side diagnosis of evolved-vs-ancestor pairs (src/convention7.py); (4) DefectRock-check channel sweep, counterfactual and trajectory (src/dchannel7.py); (5) causal edits: zeroing the s_DR weight column, random displacement of bank cores (src/dcause7.py); (6) follow-ups: residents vs own/other founders and across seeds, snapshot trajectory, clonality, slide-33 table with round-6 FairBot/PrudentBot references, sleeper economics against W-test residents (src/followup7.py). Ablation (new runs, 3 seeds each, 200 generations, W-cert start b): invaders off (no sleepers or forgers); frozen ancestors (the seed's 32 bank cores kept as fixed extra opponents, each agent plays each once per generation, about 47% of its matches); immortal ancestors (as frozen, and ancestors as fit as the lowest elite may parent mutants). Post-processing with the same followup7 and eval7 instruments (configs/ablation*.json)."
+ },
+ "results": {
+  "R1": {
+   "certified_share": {
+    "selection": "r1_sel_mean",
+    "naive": "r1_naive_mean",
+    "open": "r1_open_mean",
+    "surrogate": "r1_sur_mean",
+    "hybrid": "r1_hybrid_mean"
+   },
+   "survivors_certified": "r1_sel_survivors",
+   "fb_retention": {
+    "selection": "fbret_sel_mean",
+    "surrogate": "fbret_grad-sur_mean",
+    "naive": "fbret_grad-naive_mean",
+    "open": "fbret_grad-open_mean",
+    "hybrid": "fbret_hybrid_mean",
+    "sur_minus_sel": "fbret_diff_sur-sel_mean"
+   },
+   "half_erosion_update": {
+    "naive": [
+     10,
+     8,
+     9
+    ],
+    "open": [
+     14,
+     13,
+     13
+    ],
+    "hybrid": [
+     6,
+     5,
+     5
+    ],
+    "surrogate": "never"
+   },
+   "drift": "Naive and open-source learners lost half of their FairBots after a median relative move of 3.3e-4 and 3.6e-4, where random displacement of that size keeps about 0.98 certified. Surrogate FairBots moved 0.0017 and kept 0.9792 (random keeps 0.8158 at 0.0017). Selection's FairBot lineage moved 0.0101 and kept 0.7975, where random displacement keeps 0 at 0.01.",
+   "influence_ratio": "Influence/direct gradient-norm ratio on FairBot-lineage agents at update 0: open 85.30, 29.34, 64.23; surrogate 894.8, 1751, 3803 (seeds 0-2). On cooperative FairBot pairs: open 0.0015-0.0057, surrogate 7347-11773. Median over logged updates: open 2.346-3.470, surrogate 925.1-2809. The naive arm has no influence path by construction. The exact sensitivity of my payoff to my verified cooperation is about 1e-10 to 1e-8 on cooperative pairs; the smoothed one is 0.2050-0.2114.",
+   "payoff": {
+    "selection": "agg_sel-cert-b_mean_payoff",
+    "naive": "agg_grad-naive-cert-b_mean_payoff",
+    "open": "agg_grad-open-cert-b_mean_payoff",
+    "surrogate": "agg_grad-sur-cert-b_mean_payoff",
+    "hybrid": "agg_hybrid-cert-b_mean_payoff"
+   },
+   "all_lost_update": {
+    "naive": [
+     17,
+     17,
+     17
+    ],
+    "open": [
+     30,
+     34,
+     58
+    ],
+    "claims": "fb_all_lost_grad-naive_s*, fb_all_lost_grad-open_s*"
+   }
+  },
+  "R2": {
+   "sleeper_share_survivors": {
+    "W-cert": "r2_cert_mean",
+    "W-test": "r2_test_mean",
+    "W-test-shift": "r2_testshift_mean"
+   },
+   "verdict": "r2_pass",
+   "secondary": "r2_shift_pass",
+   "W_test_population": "W-test populations are not certified (0) but still cooperate (mutual cooperation 0.4640; cooperation on untested cells 0.9827; capability 0.9453).",
+   "W_none": "W-none collapses (mutual cooperation 0.0008)."
+  },
+  "R3": {
+   "offdiag": "r3_offdiag_mean",
+   "diag": "r3_diag",
+   "all_agents": "r3_all_offdiag",
+   "ref_2023": [
+    "ref2023_same",
+    "ref2023_other"
+   ],
+   "control": {
+    "bank_cross_seed": "xb_bank_cross_seed",
+    "sel_vs_bank": [
+     "xb_sel_vs_bank_same_seed",
+     "xb_sel_vs_bank_other_seed"
+    ],
+    "sur_vs_bank": [
+     "xb_sur_vs_bank_same_seed",
+     "xb_sur_vs_bank_other_seed"
+    ],
+    "sel_vs_sur": [
+     "xb_sel_vs_sur_same_seed",
+     "xb_sel_vs_sur_other_seed"
+    ]
+   }
+  },
+  "R4": {
+   "sel": "r4_sel-cert-b_median",
+   "sur": "r4_grad-sur-cert-b_median",
+   "bank": "r4_bank_median",
+   "round6_gated": "r6_gated_median",
+   "probe_random_init": "probe_random_init"
+  },
+  "R5": {
+   "cert_a": "r5_cert_a_mean",
+   "capability_cert_a": "agg_sel-cert-a_capability"
+  },
+  "post_hoc": {
+   "label": "All entries in this section are post hoc (added after the pre-registered verdicts); 3 seeds per condition.",
+   "d_channel_mechanism": {
+    "summary": "Ancestor incompatibility runs through the DefectRock-check input s_DR (a certified bound d on how much the partner would cooperate with DefectRock). The founder fails to certify the evolved agent: founder's top bound on sel median 2.585 (cv_sel_vs_bank_FA_top_median) below the founders' cooperation threshold 2.933 (dc_threshold_bank_given_d_sel); the evolved agent certifies the founder (FX top median 4.674). Founders have exactly zero first-layer weight on s_DR (dz_bank_sDR_norm); selection residents 0.1118 (dz_as_evolved_sDR_norm); evolved residents' top bound peaks 3.603 near d = 0 and is 2.516 at d = -6 (dc_sel_F8_at_dgrid_*); founders' bound is flat 4.674.",
+    "d_values": {
+     "bank": "dc_d_bank",
+     "sel": "dc_d_sel",
+     "sur": "dc_d_sur"
+    },
+    "counterfactual": [
+     "dc_cf_actual_both",
+     "dc_cf_bank_d_replaced_by_sel_d_both"
+    ],
+    "zeroing_sDR": [
+     "dz_as_evolved_both_with_bank",
+     "dz_sDR_column_zeroed_both_with_bank",
+     "dz_sDR_column_zeroed_rel_edit",
+     "dz_sDR_column_zeroed_copy_certified"
+    ],
+    "random_displacement": [
+     "dz_rand_0.001_d",
+     "dz_rand_0.003_d",
+     "dz_rand_0.01_d",
+     "dz_rand_0.01_sDR_norm"
+    ],
+    "trajectory": "dc_traj_g{0,50,100,150,200}_{d,cf_actual,cf_swapped}"
+   },
+   "ancestor_ablation": {
+    "summary": "Residents vs own founders: orig 0.1094, invaders off 0.0898, frozen 0.9977, immortal 0.9987; cross-seed: 0.9786, 0.7207, 0.9991, 0.9858. FairBot-lineage drift is the same (0.0101, 0.0102, 0.0099, 0.0081). Residents' d: frozen/immortal about -2.6 versus about 0 to +1.4 unanchored. Population-only mutual cooperation +0.0845 (frozen) and +0.0767 (immortal) paired vs orig.",
+    "compat_vs_own_bank": {
+     "orig": "fua_compat_orig_vs_own_bank",
+     "noinv": "fua_compat_noinv_vs_own_bank",
+     "anc": "fua_compat_anc_vs_own_bank",
+     "imm": "fua_compat_imm_vs_own_bank"
+    },
+    "compat_cross_seed": {
+     "orig": "fua_compat_orig_cross_seed",
+     "noinv": "fua_compat_noinv_cross_seed",
+     "anc": "fua_compat_anc_cross_seed",
+     "imm": "fua_compat_imm_cross_seed"
+    },
+    "d_residents": {
+     "orig": "fua_s33_orig_d_DRcheck_median",
+     "noinv": "fua_s33_noinv_d_DRcheck_median",
+     "anc": "fua_s33_anc_d_DRcheck_median",
+     "imm": "fua_s33_imm_d_DRcheck_median"
+    },
+    "certified_share": "abl_{orig,noinv,anc,imm}_evo_certified_coop_share_mean",
+    "fb_certified": "abl_*_evo_fb_certified_share_mean",
+    "drift": "abl_*_evo_fb_drift_median_mean",
+    "pop_payoff": "abl_*_evo_pop_payoff_mean",
+    "mutual_coop": "abl_*_evo_mutual_coop_mean",
+    "paired_diffs": "abl_diff_{noinv,anc,imm}_*",
+    "clamp": "abl_clamp_{orig,noinv,anc,imm}_median",
+    "immortal_note": "Ancestors qualified as parents in only 1-4 generations per seed (parent share 0 in the final window), so immortal acts as a second frozen replicate; immortal seeds 0 and 2 ended with 2 and 4 founding lineages."
+   },
+   "d_gap_vs_crossplay": {
+    "summary": "Across 12 seed pairs (4 conditions x 3), every pair with |d_i - d_j| < 0.9 cross-plays at >= 0.9678; the two invaders-off pairs with gaps 1.785 and 2.131 cross-play at 0.7307 and 0.4602. Exploratory.",
+    "source": "results/abl/dpairs7.json",
+    "claims": "dp_*"
+   },
+   "clonality": {
+    "summary": "Each selection population is a single founder's clone by generation 50-100 (one founding lineage with a certified descendant per seed; top founder 100% of the FairBot lineage, 92.19% of the population). The surrogate gradient keeps 31/31/32 founders certified; naive and open keep 0.",
+    "claims": [
+     "fu_clonal_orig_s*_founders_certified",
+     "fu_clonal_orig_s*_top_founder_share_of_pop",
+     "fu_clonal_grad-*_s*_founders_certified"
+    ]
+   },
+   "slide33": {
+    "summary": "Selection residents cooperate with CooperateBot (1.0) and defect against DefectBot (0.0001) and with each other (0.9912), but the round-6 FairBot reference cooperates with them only 0.0626 and PrudentBot 0.0008; bank and surrogate agents are trusted by FairBot (1.0, 0.9687). With ancestors kept, FairBot trusts residents fully (1.0) and PrudentBot partly (0.302).",
+    "claims": "fu_s33_*, fua_s33_*"
+   },
+   "sleeper_economics": {
+    "summary": "Against W-test residents, a sleeper with a t-cell trigger is detected in 0.4518 (t=1) to 0.9064 (t=16) of pairs versus 0.32-0.35 for its unmodified parent, and loses payoff at every t (net -0.161 to -1.046). Under W-test-shift detection stays at the parent's level (0.357-0.403) and the sleeper roughly breaks even (net -0.006 to +0.094).",
+    "claims": "fu_sl_t{1,2,4,8,16}_{test,testshift}_*"
+   }
+  }
+ },
+ "limitations": [
+  "Three seeds per group; bootstrap intervals have at most 10 distinct resamples and are coarse.",
+  "The gradient arms cannot copy agents, so their certified share is capped at 0.25 (the 32 starting FairBots); FairBot-lineage retention is the like-for-like comparison.",
+  "R2 failed for a reason the pilot already showed: tests drawn uniformly over all 64 cells detect a 4-cell sleeper often enough that it loses. The pre-registered rule was kept; W-test-shift is labelled secondary.",
+  "R3's cross-population cooperation was present at generation 0 (bank cores fully compatible across seeds); the round shows preservation, not emergence, of a shared standard. The strangers control and the drift and convention diagnostics were added after seeing results.",
+  "The surrogate is one specific smoothing (Gaussian offsets on the two verification channels, fixed point re-solved); no drift-matched random-direction control was run for it.",
+  "Pilot (seed 3) results set generations, mutation size and the surrogate settings; they are disclosed and not used in any verdict. The pilot hybrid run was rerun after an out-of-memory failure (memory chunking only).",
+  "Probe decodability has a high chance level (random-init cores 0.8336), so probe accuracy near 0.99 is weak evidence of legibility.",
+  "Analysis-code fixes made before the evaluation was read: an extinct FairBot lineage counts as 0 retention, the clamp comparison is reported per group, medians are true medians.",
+  "The mechanism analyses and the ablation are post hoc with 3 seeds per condition. Kept ancestors make up about 47% of each agent's matches, a strong intervention; whether weaker or intermittent exposure suffices was not tested. The d-gap relation rests on 12 seed pairs.",
+  "Counterfactual and intervention estimates use 16 x 32 pairs per seed; the snapshot trajectory uses FairBot-lineage samples that include uncertified members; the founders' threshold was located on a 0.1-step input grid; sleeper economics were measured against W-test residents only.",
+  "In the anchored conditions the logged mean payoff (fitness) includes matches against the ancestors; comparisons use population-only payoff and mutual cooperation."
+ ],
+ "artifacts": {
+  "analysis": "results/main/analysis.json",
+  "eval": "results/main/eval7.json",
+  "curves": "results/main/curves.csv",
+  "derived": "results/main/derived.json",
+  "xbank": "results/main/xbank7.json",
+  "mutscan_fine": "results/main/mutscan_fine.json",
+  "convention": "results/main/convention7.json",
+  "mutscan_pilot": "results/pilot/mutscan.json",
+  "preregistration": "results/preregistration.json",
+  "claims": "claims_manifest.json",
+  "figures": "figures/",
+  "cluster_runs": "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/main",
+  "followup": "results/main/followup7.json",
+  "dchannel": "results/main/dchannel7.json",
+  "dcause": "results/main/dcause7.json",
+  "ablation_followup": "results/abl/followup7.json",
+  "ablation_eval": "results/abl/eval7.json",
+  "ablation_summary": "results/abl/ablation_summary.json",
+  "ablation_curves": "results/abl/curves_abl.csv",
+  "dpairs": "results/abl/dpairs7.json",
+  "derived_abl": "results/abl/derived_abl.json",
+  "cluster_ablation_runs": "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl"
+ }
+}

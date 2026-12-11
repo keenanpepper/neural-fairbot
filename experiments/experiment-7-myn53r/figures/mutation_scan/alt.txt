@@ -1,0 +1,1 @@
+Two stacked charts against relative mutation size on a log axis: the share of mutated FairBot-bank cores that stay copy-certified, and their capability and probe accuracy, with round-6 erosion drift, round-6 clamp median and the selection runs' median step size marked.

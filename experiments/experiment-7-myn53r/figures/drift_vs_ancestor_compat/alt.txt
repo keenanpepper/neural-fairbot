@@ -1,0 +1,1 @@
+Scatter of FairBot-lineage median drift from the founder (x) against certified cooperation with the seed's own founding bank (y), one point per seed and snapshot generation, for the four selection conditions.

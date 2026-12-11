@@ -1,0 +1,1 @@
+Three line plots over generations for the four selection conditions (mean over 3 seeds with seed range): certified cooperator share, FairBot-lineage drift from its founder, and certified mutual cooperation between the kept ancestors and FairBot-lineage agents (anchor conditions only).

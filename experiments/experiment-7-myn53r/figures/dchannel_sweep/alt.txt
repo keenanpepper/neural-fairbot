@@ -1,0 +1,1 @@
+Line plot of each group's top certified bound F(8) as a function of the DefectRock-check input s_DR (median over agents, mean over 3 seeds), with the founders' cooperation threshold and the three groups' own d values marked.

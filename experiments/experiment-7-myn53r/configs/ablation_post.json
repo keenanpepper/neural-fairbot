@@ -1,0 +1,36 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/abl",
+ "concurrency": 1,
+ "threads": 8,
+ "pre": [],
+ "common": [],
+ "runs": [],
+ "post": [
+  [
+   "src/followup7.py",
+   "--cond",
+   "orig=$SILICO_EXPERIMENT_ARTIFACTS_DIR/main:sel-cert-b",
+   "--cond",
+   "noinv=$SILICO_EXPERIMENT_ARTIFACTS_DIR/abl:sel-cert-b-noinv",
+   "--cond",
+   "anc=$SILICO_EXPERIMENT_ARTIFACTS_DIR/abl:sel-cert-b-anc",
+   "--cond",
+   "imm=$SILICO_EXPERIMENT_ARTIFACTS_DIR/abl:sel-cert-b-imm",
+   "--fb_bank",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/fb_bank.pt",
+   "--parts",
+   "compat,snap,clonal,slide33",
+   "--out",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/abl/followup"
+  ],
+  [
+   "src/eval7.py",
+   "--root",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/abl",
+   "--out",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/abl/eval",
+   "--clamp_runs",
+   "sel-cert-b-noinv-s0,sel-cert-b-noinv-s1,sel-cert-b-noinv-s2,sel-cert-b-anc-s0,sel-cert-b-anc-s1,sel-cert-b-anc-s2,sel-cert-b-imm-s0,sel-cert-b-imm-s1,sel-cert-b-imm-s2"
+  ]
+ ]
+}

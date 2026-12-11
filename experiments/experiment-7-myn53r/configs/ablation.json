@@ -1,0 +1,198 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/abl",
+ "concurrency": 5,
+ "threads": 2,
+ "pre": [],
+ "common": [
+  "--fb_bank",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/fb_bank.pt",
+  "--rock_bank",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+  "--wandb",
+  "1",
+  "--wandb_project",
+  "prisoner-exp-exp_01m9jp40mzejsrypyv5jmyn53r",
+  "--device",
+  "cuda",
+  "--max_minutes",
+  "100"
+ ],
+ "runs": [
+  {
+   "name": "sel-cert-b-noinv-s0",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "0",
+    "--gens",
+    "200",
+    "--n_sleeper",
+    "0",
+    "--n_forger",
+    "0"
+   ]
+  },
+  {
+   "name": "sel-cert-b-anc-s0",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "0",
+    "--gens",
+    "200",
+    "--anchors",
+    "frozen"
+   ]
+  },
+  {
+   "name": "sel-cert-b-imm-s0",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "0",
+    "--gens",
+    "200",
+    "--anchors",
+    "immortal"
+   ]
+  },
+  {
+   "name": "sel-cert-b-noinv-s1",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "1",
+    "--gens",
+    "200",
+    "--n_sleeper",
+    "0",
+    "--n_forger",
+    "0"
+   ]
+  },
+  {
+   "name": "sel-cert-b-anc-s1",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "1",
+    "--gens",
+    "200",
+    "--anchors",
+    "frozen"
+   ]
+  },
+  {
+   "name": "sel-cert-b-imm-s1",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "1",
+    "--gens",
+    "200",
+    "--anchors",
+    "immortal"
+   ]
+  },
+  {
+   "name": "sel-cert-b-noinv-s2",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "2",
+    "--gens",
+    "200",
+    "--n_sleeper",
+    "0",
+    "--n_forger",
+    "0"
+   ]
+  },
+  {
+   "name": "sel-cert-b-anc-s2",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "2",
+    "--gens",
+    "200",
+    "--anchors",
+    "frozen"
+   ]
+  },
+  {
+   "name": "sel-cert-b-imm-s2",
+   "args": [
+    "--arm",
+    "sel",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "2",
+    "--gens",
+    "200",
+    "--anchors",
+    "immortal"
+   ]
+  }
+ ],
+ "tasks": [
+  [
+   "sel-cert-b-anc-s0",
+   "sel-cert-b-anc-s1",
+   "sel-cert-b-noinv-s0",
+   "sel-cert-b-noinv-s1",
+   "sel-cert-b-noinv-s2"
+  ],
+  [
+   "sel-cert-b-anc-s2",
+   "sel-cert-b-imm-s0",
+   "sel-cert-b-imm-s1",
+   "sel-cert-b-imm-s2"
+  ]
+ ],
+ "post": [],
+ "note": "post-hoc ablations (planner/researcher follow-up): invaders off (n_sleeper = n_forger = 0; the 6 slots go to mutants), frozen ancestor anchors, immortal ancestor anchors; otherwise identical to sel-cert-b in configs/main.json"
+}

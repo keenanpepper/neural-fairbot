@@ -190,13 +190,12 @@ def main():
                    "sel-open": boot_diff(sel, opn), "sel-sur": boot_diff(sel, sur), "sel-hybrid": boot_diff(sel, hyb)})
         V["R1_hitchhiker"]["pass"] = bool(V["R1_hitchhiker"]["pass_share_ge_0_5"] and V["R1_hitchhiker"]["pass_ci_above_naive"])
         # fb-lineage retention (secondary, apples-to-apples with the gradient arms' 32 FairBot-initialised agents)
-        V["R1_fb_retention"] = {arm: boot_mean(list(by(arm, "cert", "b", "final_fb_certified_share").values()))
-                                for arm in ("sel", "grad-naive", "grad-open", "grad-sur", "hybrid")}
-        fbr = {arm: by(arm, "cert", "b", "final_fb_certified_share") for arm in ("sel", "grad-naive", "grad-open", "grad-sur", "hybrid")}
-        # NaN window means (no FairBot-lineage agent left) count as 0 retention
-        for arm, d in fbr.items():
-            for s_ in (sel if arm == "sel" else {}):
-                pass
+        # an empty FairBot lineage (NaN window mean: no FairBot-lineage agent left) counts as 0 retention (preregistration)
+        def by0(arm, key):
+            return {int(s["meta"]["seed"]): (0.0 if math.isnan(s[key]) else s[key]) for n, s in summ.items()
+                    if s["meta"]["arm"] == arm and s["meta"]["regime"] == "cert" and s["meta"]["start"] == "b"}
+        fbr = {arm: by0(arm, "final_fb_certified_share") for arm in ("sel", "grad-naive", "grad-open", "grad-sur", "hybrid")}
+        V["R1_fb_retention"] = {arm: boot_mean(list(d.values())) for arm, d in fbr.items()}
         V["R1_fb_retention"]["diffs"] = {"sur-sel": boot_diff(fbr["grad-sur"], fbr["sel"]),
                                          "open-sel": boot_diff(fbr["grad-open"], fbr["sel"]),
                                          "naive-sel": boot_diff(fbr["grad-naive"], fbr["sel"]),
@@ -227,18 +226,31 @@ def main():
                                      ref_2023=dict(same_run=0.9704, other_run=0.3216, measure="PD vs mirror cooperation, 24 runs"))
         cl = ev.get("clamp", {})
         if cl:
-            ev_d, bank_d, cap = [], [], []
+            def med(L):
+                L = sorted(x for x in L if not math.isnan(x))
+                if not L:
+                    return float("nan")
+                n = len(L)
+                return L[n // 2] if n % 2 else 0.5 * (L[n // 2 - 1] + L[n // 2])
+            mean = lambda L: sum(L) / len(L) if L else float("nan")
+            groups = {}
             for nm, rr in cl.items():
-                if not rr.get("n"):
-                    continue
-                if nm.startswith("bank_"):
-                    bank_d += rr["dist"]
-                else:
-                    ev_d += rr["dist"]
-                    cap += rr["capability"]
-            med = lambda L: sorted(L)[len(L) // 2] if L else float("nan")
-            V["R4_clamp"] = dict(evolved_median=med(ev_d), evolved_n=len(ev_d), bank_median=med(bank_d), bank_n=len(bank_d),
-                                 evolved_capability_mean=sum(cap) / len(cap) if cap else float("nan"),
+                gname = "bank" if nm.startswith("bank_") else re.sub(r"-s\d+$", "", nm)
+                g_ = groups.setdefault(gname, dict(dist=[], capability=[], probe=[], n_per_run={}))
+                g_["n_per_run"][nm] = rr.get("n", 0)
+                if rr.get("n"):
+                    g_["dist"] += rr["dist"]
+                    g_["capability"] += rr["capability"]
+                    g_["probe"] += rr.get("acc0", [])
+            per_group = {gn: dict(median=med(g_["dist"]), n=len(g_["dist"]), capability_mean=mean(g_["capability"]),
+                                  probe_acc_mean=mean(g_["probe"]), n_per_run=g_["n_per_run"]) for gn, g_ in groups.items()}
+            ev_all = [d for gn, g_ in groups.items() if gn != "bank" for d in g_["dist"]]
+            sc_ = groups.get("sel-cert-b", dict(dist=[], capability=[]))
+            V["R4_clamp"] = dict(evolved_median=med(sc_["dist"]), evolved_n=len(sc_["dist"]),
+                                 evolved_capability_mean=mean(sc_["capability"]), evolved_group="sel-cert-b",
+                                 bank_median=per_group.get("bank", {}).get("median", float("nan")),
+                                 bank_n=per_group.get("bank", {}).get("n", 0), per_group=per_group,
+                                 pooled_all_clamp_groups_median=med(ev_all), pooled_n=len(ev_all),
                                  ref_round6=dict(gated_median=0.005341, gated_max=0.006109, supervised_fairbot=[0.05762, 0.3274],
                                                 fb_bank_ibp_median=0.07159, source="round 6 report_summary.json / claims_manifest.json"))
     fa = by("sel", "cert", "a", "final_certified_share")

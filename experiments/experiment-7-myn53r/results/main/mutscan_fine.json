@@ -1,0 +1,199 @@
+{
+ "n_cores": 96,
+ "n_mut": 16,
+ "parents_certified": 1.0,
+ "ref_round6": {
+  "erosion_gradient_drift_median": 0.000471,
+  "clamp_distance_median": 0.07159
+ },
+ "probe": {
+  "bank_mean": 0.9953206777572632,
+  "bank_min": 0.98828125,
+  "random_init_mean": 0.8365580439567566,
+  "random_init_min": 0.763671875,
+  "random_init_max": 0.890625,
+  "random_init_capability_mean": 0.25061744451522827
+ },
+ "rows": [
+  {
+   "sigma": 0.0001,
+   "rel_edit_mean": 0.00010002154158428311,
+   "copy_certified": 0.998046875,
+   "certified_with_parent": 0.9986979365348816,
+   "capability_mean": 0.999957263469696,
+   "capability_min": 0.9998255968093872,
+   "u_median": 4.715519905090332,
+   "per_core_keep_min": 0.875,
+   "per_core_keep_max": 1.0,
+   "probe_acc_mean": 0.9946187734603882
+  },
+  {
+   "sigma": 0.0002,
+   "rel_edit_mean": 0.0001999418600462377,
+   "copy_certified": 0.9876302480697632,
+   "certified_with_parent": 0.98828125,
+   "capability_mean": 0.9999572038650513,
+   "capability_min": 0.9998136758804321,
+   "u_median": 4.701179504394531,
+   "per_core_keep_min": 0.5625,
+   "per_core_keep_max": 1.0,
+   "probe_acc_mean": 0.9907735586166382
+  },
+  {
+   "sigma": 0.0003,
+   "rel_edit_mean": 0.00030010187765583396,
+   "copy_certified": 0.984375,
+   "certified_with_parent": 0.984375,
+   "capability_mean": 0.9999570846557617,
+   "capability_min": 0.9998111128807068,
+   "u_median": 4.6796064376831055,
+   "per_core_keep_min": 0.5625,
+   "per_core_keep_max": 1.0,
+   "probe_acc_mean": 0.99334716796875
+  },
+  {
+   "sigma": 0.0005,
+   "rel_edit_mean": 0.0004997770884074271,
+   "copy_certified": 0.96484375,
+   "certified_with_parent": 0.9654948115348816,
+   "capability_mean": 0.9999566078186035,
+   "capability_min": 0.9997825622558594,
+   "u_median": 4.608570575714111,
+   "per_core_keep_min": 0.1875,
+   "per_core_keep_max": 1.0,
+   "probe_acc_mean": 0.9838969111442566
+  },
+  {
+   "sigma": 0.0007,
+   "rel_edit_mean": 0.0007002948550507426,
+   "copy_certified": 0.9498698115348816,
+   "certified_with_parent": 0.9524739980697632,
+   "capability_mean": 0.9999556541442871,
+   "capability_min": 0.9997038841247559,
+   "u_median": 4.503141403198242,
+   "per_core_keep_min": 0.1875,
+   "per_core_keep_max": 1.0,
+   "probe_acc_mean": 0.9902750849723816
+  },
+  {
+   "sigma": 0.001,
+   "rel_edit_mean": 0.0010000276379287243,
+   "copy_certified": 0.9205729365348816,
+   "certified_with_parent": 0.923828125,
+   "capability_mean": 0.9999541640281677,
+   "capability_min": 0.9997062683105469,
+   "u_median": 4.352301120758057,
+   "per_core_keep_min": 0.125,
+   "per_core_keep_max": 1.0,
+   "probe_acc_mean": 0.9846090078353882
+  },
+  {
+   "sigma": 0.0013,
+   "rel_edit_mean": 0.001300542033277452,
+   "copy_certified": 0.8723958730697632,
+   "certified_with_parent": 0.876953125,
+   "capability_mean": 0.9999513626098633,
+   "capability_min": 0.9996854662895203,
+   "u_median": 4.1552252769470215,
+   "per_core_keep_min": 0.0,
+   "per_core_keep_max": 1.0,
+   "probe_acc_mean": 0.9827677607536316
+  },
+  {
+   "sigma": 0.0017,
+   "rel_edit_mean": 0.0017001520609483123,
+   "copy_certified": 0.8157552480697632,
+   "certified_with_parent": 0.8190104365348816,
+   "capability_mean": 0.9999459981918335,
+   "capability_min": 0.9994975328445435,
+   "u_median": 3.8518805503845215,
+   "per_core_keep_min": 0.0,
+   "per_core_keep_max": 1.0,
+   "probe_acc_mean": 0.9777018427848816
+  },
+  {
+   "sigma": 0.002,
+   "rel_edit_mean": 0.001999723957851529,
+   "copy_certified": 0.7057291865348816,
+   "certified_with_parent": 0.71484375,
+   "capability_mean": 0.9999417066574097,
+   "capability_min": 0.9996121525764465,
+   "u_median": 3.618695020675659,
+   "per_core_keep_min": 0.0,
+   "per_core_keep_max": 1.0,
+   "probe_acc_mean": 0.9639892578125
+  },
+  {
+   "sigma": 0.0025,
+   "rel_edit_mean": 0.002500066999346018,
+   "copy_certified": 0.546875,
+   "certified_with_parent": 0.5540364980697632,
+   "capability_mean": 0.99992835521698,
+   "capability_min": 0.9981500506401062,
+   "u_median": 3.137040138244629,
+   "per_core_keep_min": 0.0,
+   "per_core_keep_max": 1.0,
+   "probe_acc_mean": 0.94696044921875
+  },
+  {
+   "sigma": 0.003,
+   "rel_edit_mean": 0.0029996377415955067,
+   "copy_certified": 0.3678385615348816,
+   "certified_with_parent": 0.3756510615348816,
+   "capability_mean": 0.9999097585678101,
+   "capability_min": 0.9983159303665161,
+   "u_median": -8.000100135803223,
+   "per_core_keep_min": 0.0,
+   "per_core_keep_max": 1.0,
+   "probe_acc_mean": 0.9392598867416382
+  },
+  {
+   "sigma": 0.004,
+   "rel_edit_mean": 0.003998109605163336,
+   "copy_certified": 0.1236979216337204,
+   "certified_with_parent": 0.1282552182674408,
+   "capability_mean": 0.9998259544372559,
+   "capability_min": 0.9973652362823486,
+   "u_median": -8.000100135803223,
+   "per_core_keep_min": 0.0,
+   "per_core_keep_max": 0.6875,
+   "probe_acc_mean": 0.9112752676010132
+  },
+  {
+   "sigma": 0.005,
+   "rel_edit_mean": 0.004998470656573772,
+   "copy_certified": 0.0260416679084301,
+   "certified_with_parent": 0.02734375,
+   "capability_mean": 0.9996620416641235,
+   "capability_min": 0.9934375882148743,
+   "u_median": -8.000100135803223,
+   "per_core_keep_min": 0.0,
+   "per_core_keep_max": 0.375,
+   "probe_acc_mean": 0.8993734121322632
+  },
+  {
+   "sigma": 0.0065,
+   "rel_edit_mean": 0.006497649475932121,
+   "copy_certified": 0.004557291977107525,
+   "certified_with_parent": 0.0013020833721384406,
+   "capability_mean": 0.9991452097892761,
+   "capability_min": 0.9850443005561829,
+   "u_median": -8.000100135803223,
+   "per_core_keep_min": 0.0,
+   "per_core_keep_max": 0.125,
+   "probe_acc_mean": 0.8866170644760132
+  },
+  {
+   "sigma": 0.01,
+   "rel_edit_mean": 0.009999837726354599,
+   "copy_certified": 0.0,
+   "certified_with_parent": 0.0,
+   "capability_mean": 0.9956454038619995,
+   "capability_min": 0.9595323204994202,
+   "u_median": -8.000100135803223,
+   "per_core_keep_min": 0.0,
+   "per_core_keep_max": 0.0,
+   "probe_acc_mean": 0.892913818359375
+  }
+ ]
+}

@@ -1,9 +1,30 @@
 experiment: 7
 eid: "exp_01m9jp40mzejsrypyv5jmyn53r"
-title: "Neural FairBot round 7: does selection keep legible commitments that gradient de"
+title: "Neural FairBot round 7: does selection keep legible commitments that gradient descent can't?"
 date: "2026-12-11"
-status: in-progress
-data: {}
-outputs: {}
-results: {}
-slurm_jobs: []
+status: complete
+data:
+  fb_bank: "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt (192 certified FairBot cores, round-6 recipe)"
+  rocks: "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/code_rocks.pt"
+  round6_refs: "results/r6_nets/ (round-6 FairBot/PrudentBot/codebook cores; slide33_refs.json)"
+outputs:
+  main_runs: "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/main/<run>/ (36 runs: final.pt, snap_g*.pt, history.jsonl)"
+  ablation_runs: "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-{noinv,anc,imm}-s{0,1,2}/"
+  evaluations: "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/{main/eval,main/analysis,main/xbank,main/mutscan_fine,main/convention,main/followup,abl/followup,abl/eval}/"
+  report_summary: "report_summary.json"
+  claims: "claims_manifest.json (1296 claims)"
+  figures: "figures/<name>/ (data.json, plot.py, html, alt.txt)"
+  report: "/srv/silico-state/_shared/silico/experiments/exp_01m9jp40mzejsrypyv5jmyn53r/apps/index.html"
+results:
+  R1_hitchhiker: "PASS: selection certified share 0.7352 [0.7297, 0.7453]; naive/open/hybrid 0; surrogate 0.2448 (ceiling 0.25); FB-lineage retention sel 0.7975, surrogate 0.9792"
+  R2_black_box_white_box: "FAIL as pre-registered: W-test sleeper share 0.0081 (W-cert 0); secondary W-test-shift PASS (1.0 vs 0)"
+  R3_strangers: "PASS: off-diagonal 0.9786 [0.9678, 0.9871]; post hoc: inherited from compatible starting cores (1.0); residents vs own founders 0.1094"
+  R4_clamp: "sel median 0.0716, bank 0.0666, round-6 gated 0.005341"
+  R5_from_scratch: "0 in all four regimes"
+  post_hoc_mechanism: "founders ignore the s_DR input (zero weights); mutation fills it; zeroing 64 weights (0.11% edit) restores cooperation with founders 0.1315 -> 1.0"
+  post_hoc_ablation: "residents vs own founders: orig 0.1094, invaders off 0.0898, frozen ancestors 0.9977, immortal 0.9987; cross-seed 0.9786 / 0.7207 / 0.9991 / 0.9858"
+slurm_jobs:
+  - {id: "pilot/main/post", note: "see checkpoints 003-010"}
+  - {id: "53215", note: "followup7 on main runs"}
+  - {id: "53178,53179", note: "ablation runs (9)"}
+  - {id: "53220", note: "ablation followup7 + eval7 clamp"}

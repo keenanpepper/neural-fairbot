@@ -1,0 +1,1 @@
+Two line plots over generations 0-200 of certified mutual cooperation between FairBot-lineage samples and (left) the seed's own founding bank, (right) other seeds' samples, for the original selection runs, invaders off, frozen ancestors and immortal ancestors (mean over 3 seeds).

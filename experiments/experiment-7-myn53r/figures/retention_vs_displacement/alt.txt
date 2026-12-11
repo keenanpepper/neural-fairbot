@@ -1,0 +1,1 @@
+Line chart on a log x axis of the fraction of FairBot-lineage agents still copy-certified against their median relative distance from the starting core, one trajectory per arm (means over seeds, one point per update), with the share of randomly displaced bank cores that stay certified at the same distance.

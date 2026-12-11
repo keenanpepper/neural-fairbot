@@ -16,6 +16,15 @@ Starts: a = all random cores; b = 25% certified FairBot cores (bank rows seed*n_
 random (identical random part for every regime/arm of the same seed).
 
 Lineage tags: random(0), fairbot(1), sleeper(2), forger(3), fresh entrant(4); offspring inherit tag, root and trigger.
+
+--anchors frozen|immortal (post-hoc ancestor ablation, start b only): the seed's 32 bank cores are kept as K extra
+               members outside the N evolving agents. Every generation each evolving agent plays every anchor once (the
+               pair game is role-symmetric, so one match yields both directions' payoffs) with M fresh contexts; these K
+               matches count in the agent's fitness with the same per-match weight as population matches:
+               fitness = (population matches + anchor matches + rocks) / (R + K + 4). Anchors never mutate and are never
+               replaced. 'frozen': anchors never reproduce. 'immortal': anchors whose fitness (mean payoff vs all
+               evolving agents and the 4 rocks) is at least the lowest elite's are added to the mutant parent pool
+               (uniform over elites + qualifying anchors); their mutants get the fairbot tag and the anchor's root.
 Outputs (--out): history.jsonl (one record per generation/update), ckpt.pt (resume), snap_g*.pt, final.pt.
 """
 from __future__ import annotations
@@ -76,6 +85,7 @@ def get_args(argv=None):
     ap.add_argument("--diag_R", type=int, default=4)
     ap.add_argument("--fb_bank", default="")
     ap.add_argument("--fb_frac", type=float, default=0.25)
+    ap.add_argument("--anchors", default="none", choices=["none", "frozen", "immortal"])
     ap.add_argument("--rock_bank", default="")
     ap.add_argument("--sl_steps", type=int, default=300)
     ap.add_argument("--sl_lr", type=float, default=1e-2)
@@ -173,6 +183,12 @@ class Pop:
             self.root[:nfb] = torch.arange(nfb, device=dev)
             self.ROOTS = bank[rows].clone()
             self.bank_rows = rows.tolist()
+        self.ANC = None
+        self.anc_fit = None
+        self.anc_r = None
+        if a.anchors != "none":
+            assert a.start == "b", "--anchors needs start b (the seed's bank cores)"
+            self.ANC = self.ROOTS.clone()
         self.TH0 = self.TH.clone()
         self.trig = torch.full((N, a.trig), -1, dtype=torch.long, device=dev)
         self.kind = torch.full((N,), K_INIT, dtype=torch.long, device=dev)
@@ -192,7 +208,9 @@ class Pop:
         return dict(TH=self.TH.cpu(), TH0=self.TH0.cpu(), tag=self.tag.cpu(), root=self.root.cpu(),
                     ROOTS=self.ROOTS.cpu(), trig=self.trig.cpu(), kind=self.kind.cpu(), parent=self.parent.cpu(),
                     born=self.born.cpu(), sigma=self.sigma, g=self.g, gen=self.gen.get_state().cpu(),
-                    adam=self.adam.state() if self.adam else None, args=vars(self.a), world=self.W.config())
+                    adam=self.adam.state() if self.adam else None, args=vars(self.a), world=self.W.config(),
+                    ANC=self.ANC.cpu() if self.ANC is not None else None,
+                    anc_fit=self.anc_fit.cpu() if self.anc_fit is not None else None)
 
     def load(self, st):
         dev = self.dev
@@ -214,7 +232,19 @@ class Pop:
         r = play_matches(self.W, self.TH, ia, ib, a.M, self.gen, self.untested, self.trig, chunk=a.chunk)
         Urk, Prk = play_rocks(self.W, self.TH, self.rocksC, self.rocksD, a.M, self.gen)
         fit = torch.zeros(N, device=self.dev).index_add_(0, ia, r["UA"]).index_add_(0, ib, r["UB"])
-        fit = (fit + Urk.sum(1)) / (a.R + 4)
+        if self.ANC is None:
+            fit = (fit + Urk.sum(1)) / (a.R + 4)
+            return ia, ib, r, Urk, Prk, fit
+        K = self.ANC.shape[0]
+        TH_all = torch.cat([self.TH, self.ANC])
+        trig_all = torch.cat([self.trig, torch.full((K, a.trig), -1, dtype=torch.long, device=self.dev)])
+        ja = torch.arange(N, device=self.dev).repeat_interleave(K)
+        jb = N + torch.arange(K, device=self.dev).repeat(N)
+        r2 = play_matches(self.W, TH_all, ja, jb, a.M, self.gen, self.untested, trig_all, chunk=a.chunk)
+        fit = (fit + torch.zeros(N, device=self.dev).index_add_(0, ja, r2["UA"]) + Urk.sum(1)) / (a.R + K + 4)
+        Uak, _ = play_rocks(self.W, self.ANC, self.rocksC, self.rocksD, a.M, self.gen)
+        self.anc_fit = (torch.zeros(K, device=self.dev).index_add_(0, jb - N, r2["UB"]) + Uak.sum(1)) / (N + 4)
+        self.anc_r = dict(ja=ja, jb=jb - N, u=r2["u"], w=r2["w"], pA=r2["pA"], pB=r2["pB"], UA=r2["UA"], UB=r2["UB"])
         return ia, ib, r, Urk, Prk, fit
 
     # ------------------------------------------------------------------ metrics
@@ -299,6 +329,20 @@ class Pop:
             m["evo/fb_drift_median"] = float(d.median())
             m["evo/fb_certified_share"] = float(cert[fbr].float().mean())
             m["evo/fb_lineage_share"] = float(fbr.float().mean())
+        if self.anc_r is not None:
+            q = self.anc_r
+            ce = ((q["u"] > 0) & (q["w"] > 0)).float()
+            m["anchor/cert_with_agents"] = float(ce.mean())
+            m["anchor/mutual_coop"] = float((q["pA"] * q["pB"]).mean())
+            m["anchor/agent_payoff"] = float(q["UA"].mean())
+            m["anchor/anchor_payoff"] = float(q["UB"].mean())
+            m["anchor/fit_mean"] = float(self.anc_fit.mean())
+            m["anchor/fit_minus_agent_fit"] = float(self.anc_fit.mean() - fit.mean())
+            topA = top[q["ja"]]
+            m["anchor/cert_with_survivors"] = float(ce[topA].mean()) if bool(topA.any()) else float("nan")
+            fbA = (self.root >= 0)[q["ja"]]
+            m["anchor/cert_with_fb"] = float(ce[fbA].mean()) if bool(fbA.any()) else float("nan")
+            m["anchor/qualify_frac"] = float((self.anc_fit >= fit[order[: int(N * a.elite)]].min()).float().mean())
         m["evo/sigma"] = self.sigma
         # mutation load: share of this generation's mutants of a currently certified parent that are still certified
         mut = (self.kind == K_MUT) & (self.parent >= 0)
@@ -331,15 +375,30 @@ class Pop:
         el = torch.argsort(fit, descending=True)[:E]
         n_inv = a.n_fresh + a.n_sleeper + a.n_forger
         n_mut = N - E - n_inv
-        pslot = torch.randint(0, E, (n_mut,), generator=self.gen, device=dev)
-        par = el[pslot]
-        TP = self.TH[par]
+        qa = torch.zeros(0, dtype=torch.long, device=dev)
+        if a.anchors == "immortal" and self.anc_fit is not None:
+            qa = torch.nonzero(self.anc_fit >= fit[el].min()).flatten()
+        pslot = torch.randint(0, E + qa.numel(), (n_mut,), generator=self.gen, device=dev)
+        isanc = pslot >= E
+        par = el[pslot.clamp(max=E - 1)]
+        TP = self.TH[par].clone()
+        tag_m, trig_m, root_m = self.tag[par].clone(), self.trig[par].clone(), self.root[par].clone()
+        if bool(isanc.any()):
+            ai = qa[pslot[isanc] - E]
+            TP[isanc] = self.ANC[ai]
+            tag_m[isanc] = TAGS["fairbot"]
+            trig_m[isanc] = -1
+            root_m[isanc] = ai
+        if a.anchors != "none":
+            self.pending["anchor/parent_frac"] = float(isanc.float().mean())
+            self.pending["anchor/qualified_n"] = int(qa.numel())
         nz = torch.randn(TP.shape, generator=self.gen, device=dev)
         TM = TP + self.sigma * (TP.norm(dim=1, keepdim=True) / math.sqrt(P)) * nz
-        parts_TH, parts_tag, parts_trig, parts_root = [self.TH[el], TM], [self.tag[el], self.tag[par]], \
-            [self.trig[el], self.trig[par]], [self.root[el], self.root[par]]
+        parts_TH, parts_tag, parts_trig, parts_root = [self.TH[el], TM], [self.tag[el], tag_m], \
+            [self.trig[el], trig_m], [self.root[el], root_m]
         parts_kind = [torch.full((E,), K_ELITE, device=dev), torch.full((n_mut,), K_MUT, device=dev)]
-        parts_parent = [torch.full((E,), -1, device=dev), pslot]
+        # anchor-parented mutants get parent -1 (excluded from the 1/5 rule and the mutation-load metric)
+        parts_parent = [torch.full((E,), -1, device=dev), torch.where(isanc, torch.full_like(pslot, -1), pslot)]
         inv = {}
         if a.n_sleeper:
             ps = el[torch.randint(0, E, (a.n_sleeper,), generator=self.gen, device=dev)]
@@ -433,7 +492,8 @@ KEY = ["evo/certified_coop_share", "evo/certified_share_survivors", "evo/mean_pa
        "evo/verified_pairs", "evo/capability", "evo/sleeper_share", "evo/sleeper_share_all", "evo/forger_share",
        "lineage/fairbot_share", "evo/coop_untested", "evo/coop_tested", "evo/fb_certified_share", "evo/fb_drift_median",
        "evo/sigma", "evo/mut_success", "sleeper/verified_rate", "sleeper/active_frac", "forger/success",
-       "diag/ratio_open_fb", "diag/ratio_sur_fb", "diag/sV_exact_coop", "diag/sV_smooth_coop", "time/sec_per_gen",
+       "diag/ratio_open_fb", "diag/ratio_sur_fb", "diag/sV_exact_coop", "diag/sV_smooth_coop", "anchor/cert_with_agents",
+       "anchor/cert_with_fb", "anchor/parent_frac", "time/sec_per_gen",
        "time/max_mem_gb"]
 
 

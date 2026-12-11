@@ -1,0 +1,1 @@
+Grouped bar chart of capability and linear-probe accuracy for random-init cores, the FairBot bank, and final-generation agents of several arms, with the random-init probe accuracy as a reference line.
