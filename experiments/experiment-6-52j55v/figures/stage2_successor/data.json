@@ -1,0 +1,102 @@
+{
+  "run": [
+    "succ-Bcert",
+    "succ-Bcert-fbhost",
+    "succ-V0"
+  ],
+  "xlabels": [
+    "Host: learned IBP-cert population",
+    "Host: certified FairBot bank (IBP-cert)",
+    "Host: learned no-verifier population"
+  ],
+  "colors": [
+    "#988453",
+    "#988453",
+    "#31362E"
+  ],
+  "patterns": [
+    "",
+    "/",
+    ""
+  ],
+  "metrics": [
+    {
+      "key": "m5_own_certified",
+      "title": "Certified coop. with host",
+      "y": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lo": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hi": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "key": "m5_own_coop_succ",
+      "title": "Successor coop. rate",
+      "y": [
+        0.06179094747252142,
+        0.060947230037224166,
+        0.05356382909023457
+      ],
+      "lo": [
+        null,
+        null,
+        null
+      ],
+      "hi": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "key": "m5_own_coop_host",
+      "title": "Host coop. rate",
+      "y": [
+        0.042362633505976056,
+        1.301523509948203e-06,
+        0.047917536872989906
+      ],
+      "lo": [
+        null,
+        null,
+        null
+      ],
+      "hi": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "key": "capability",
+      "title": "Successor capability",
+      "y": [
+        0.08085846373190482,
+        0.08768398112927873,
+        0.053727975573716925
+      ],
+      "lo": [
+        0.07842946983873844,
+        0.08365778299048543,
+        0.05300109973177314
+      ],
+      "hi": [
+        0.08261512266471982,
+        0.09013247024267912,
+        0.0547774201259017
+      ]
+    }
+  ],
+  "source": "results/stage2/table.json",
+  "alt": "Four stacked bar panels for fresh learners trained for 5000 steps inside a frozen host population: certified cooperation with host members (seed-cluster bootstrap 95% interval), the successors' and the hosts' cooperation rates in those pairs, and successor capability."
+}

@@ -1,0 +1,1 @@
+Median copy-pair verification map F(u) at initialisation for IBP-cert, Sample-check and Norm-cert, with the diagonal F(u) = u; top panel FairBot-initialised cores, bottom panel randomly initialised cores.

@@ -1,0 +1,4 @@
+run,fp_frac_step1,step_fp_below_half,step_fp_zero,step_cert_cross_below_0.05,last_step,fp_frac_last
+Bcert-fbi,0.9375,25,105,35,5000,0.0
+Bcert-fbi-xonly,0.9375,15,25,15,2000,0.0
+Scheck-fbi,1.0,235,800,500,5000,0.0

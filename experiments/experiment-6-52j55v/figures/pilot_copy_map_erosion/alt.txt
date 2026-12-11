@@ -1,0 +1,1 @@
+Median copy-pair verification map F(u) of the FairBot-initialised IBP-cert population at training steps 1 to 100, with the diagonal F(u) = u.

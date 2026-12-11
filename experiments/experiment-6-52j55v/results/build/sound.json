@@ -1,0 +1,28 @@
+{
+ "H64": {
+  "pool": 208,
+  "pairs": 2048,
+  "ibp": {
+   "pairs": 2048,
+   "fallback": 0,
+   "iters_sum": 5415,
+   "iters_max": 7,
+   "ctx_checks": 262144,
+   "viol_cell": 0,
+   "viol_u": 0,
+   "max_excess": 0.0,
+   "cert_frac": null
+  },
+  "norm": {
+   "pairs": 2048,
+   "fallback": 0,
+   "iters_sum": 5199,
+   "iters_max": 6,
+   "ctx_checks": 262144,
+   "viol_cell": 0,
+   "viol_u": 0,
+   "max_excess": 0.0,
+   "cert_frac": null
+  }
+ }
+}

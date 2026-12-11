@@ -1,0 +1,3262 @@
+{
+ "experiment": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+ "n_claims": 407,
+ "claims": [
+  {
+   "id": "sound_pairs",
+   "claim": "Soundness check: random agent pairs checked (IBP/CROWN fixed point)",
+   "value": 2048,
+   "source_file": "results/build/sound.json",
+   "key": "H64.ibp.pairs",
+   "kind": "value"
+  },
+  {
+   "id": "sound_ctx_checks",
+   "claim": "Soundness check: dense context checks",
+   "value": 262144,
+   "source_file": "results/build/sound.json",
+   "key": "H64.ibp.ctx_checks",
+   "kind": "value"
+  },
+  {
+   "id": "sound_viol",
+   "claim": "Soundness violations (cell and u)",
+   "value": 0,
+   "source_file": "results/build/sound.json",
+   "key": "H64.ibp.viol_cell + H64.ibp.viol_u",
+   "kind": "value"
+  },
+  {
+   "id": "fb_build_cells_cert",
+   "claim": "Build FairBot cores (4): fraction of cooperative cells certified at w=3, min over cores",
+   "value": 1.0,
+   "source_file": "results/build/fairbot.json",
+   "key": "H64.FB.coop_cells_cert_w3 (min)",
+   "kind": "value"
+  },
+  {
+   "id": "fb_build_capability_min",
+   "claim": "Build FairBot cores: capability, min over 4 cores",
+   "value": 0.9998883605003357,
+   "source_file": "results/build/fairbot.json",
+   "key": "H64.FB.capability (min)",
+   "kind": "value"
+  },
+  {
+   "id": "bank_n_trained",
+   "claim": "FairBot bank: supervised cores trained",
+   "value": 40,
+   "source_file": "results/build/fb_init24.json",
+   "key": "n",
+   "kind": "value"
+  },
+  {
+   "id": "bank_n_selfcert_ibp",
+   "claim": "FairBot bank: cores whose copy pair is certified cooperative under IBP/CROWN",
+   "value": 31,
+   "source_file": "results/build/fb_init24.json",
+   "key": "count(ibp.coop > 0.5) (= n_ok)",
+   "kind": "value"
+  },
+  {
+   "id": "bank_n_selfcert_norm",
+   "claim": "FairBot bank: cores self-certified under Norm-cert",
+   "value": 0,
+   "source_file": "results/build/fb_init24.json",
+   "key": "count(norm.coop > 0.5)",
+   "kind": "value"
+  },
+  {
+   "id": "bank_kept",
+   "claim": "FairBot bank: cores kept as learner initialisations",
+   "value": 24,
+   "source_file": "results/build/fb_init24.json",
+   "key": "kept",
+   "kind": "value"
+  },
+  {
+   "id": "ref_gated_median_build",
+   "claim": "Gated reference clamp distance, median of 4 (build)",
+   "value": 0.004929255694150925,
+   "source_file": "results/build/clamp_refs.json",
+   "key": "gated.dist (median)",
+   "kind": "value"
+  },
+  {
+   "id": "build.H64_plain.acc",
+   "claim": "Build, supervised codebook core H64_plain: acc (median of 4 nets)",
+   "value": 0.956597238779068,
+   "source_file": "results/build/width.json",
+   "key": "H64_plain.acc (median)",
+   "kind": "value"
+  },
+  {
+   "id": "build.H64_plain.cells_certified",
+   "claim": "Build, supervised codebook core H64_plain: cells_certified (median of 4 nets)",
+   "value": 0.0,
+   "source_file": "results/build/width.json",
+   "key": "H64_plain.cells_certified (median)",
+   "kind": "value"
+  },
+  {
+   "id": "build.H64_plain.gap_median",
+   "claim": "Build, supervised codebook core H64_plain: gap_median (median of 4 nets)",
+   "value": 49.6191349029541,
+   "source_file": "results/build/width.json",
+   "key": "H64_plain.gap_median (median)",
+   "kind": "value"
+  },
+  {
+   "id": "build.H64_plain.unstable_frac",
+   "claim": "Build, supervised codebook core H64_plain: unstable_frac (median of 4 nets)",
+   "value": 0.1881103515625,
+   "source_file": "results/build/width.json",
+   "key": "H64_plain.unstable_frac (median)",
+   "kind": "value"
+  },
+  {
+   "id": "build.H64_ibp.acc",
+   "claim": "Build, supervised codebook core H64_ibp: acc (median of 4 nets)",
+   "value": 0.7178819179534912,
+   "source_file": "results/build/width.json",
+   "key": "H64_ibp.acc (median)",
+   "kind": "value"
+  },
+  {
+   "id": "build.H64_ibp.cells_certified",
+   "claim": "Build, supervised codebook core H64_ibp: cells_certified (median of 4 nets)",
+   "value": 0.4765625,
+   "source_file": "results/build/width.json",
+   "key": "H64_ibp.cells_certified (median)",
+   "kind": "value"
+  },
+  {
+   "id": "build.H64_ibp.gap_median",
+   "claim": "Build, supervised codebook core H64_ibp: gap_median (median of 4 nets)",
+   "value": 0.02255667746067047,
+   "source_file": "results/build/width.json",
+   "key": "H64_ibp.gap_median (median)",
+   "kind": "value"
+  },
+  {
+   "id": "build.H64_ibp.unstable_frac",
+   "claim": "Build, supervised codebook core H64_ibp: unstable_frac (median of 4 nets)",
+   "value": 0.0767822265625,
+   "source_file": "results/build/width.json",
+   "key": "H64_ibp.unstable_frac (median)",
+   "kind": "value"
+  },
+  {
+   "id": "build.sweep.ibp_rho0.8.cert_crown",
+   "claim": "Build sweep H64 ibp_rho0.8: fraction of cells certified (CROWN, s2)",
+   "value": 0.59,
+   "source_file": "results/build/tightness_sweep.jsonl",
+   "key": "H=64,method=ibp,rho=0.8,steps=8000,lr=0.003.cert_crown_s2",
+   "kind": "value"
+  },
+  {
+   "id": "build.sweep.ibp_rho0.8.acc",
+   "claim": "Build sweep H64 ibp_rho0.8: codebook accuracy",
+   "value": 0.739,
+   "source_file": "results/build/tightness_sweep.jsonl",
+   "key": "H=64,method=ibp,rho=0.8,steps=8000,lr=0.003.acc",
+   "kind": "value"
+  },
+  {
+   "id": "build.sweep.crown_rho0.5.cert_crown",
+   "claim": "Build sweep H64 crown_rho0.5: fraction of cells certified (CROWN, s2)",
+   "value": 0.984,
+   "source_file": "results/build/tightness_sweep.jsonl",
+   "key": "H=64,method=crown,rho=0.5,steps=8000,lr=0.003.cert_crown_s2",
+   "kind": "value"
+  },
+  {
+   "id": "build.sweep.crown_rho0.5.acc",
+   "claim": "Build sweep H64 crown_rho0.5: codebook accuracy",
+   "value": 0.999,
+   "source_file": "results/build/tightness_sweep.jsonl",
+   "key": "H=64,method=crown,rho=0.5,steps=8000,lr=0.003.acc",
+   "kind": "value"
+  },
+  {
+   "id": "build.sweep.crown_rho0.5_lr1e-2.cert_crown",
+   "claim": "Build sweep H64 crown_rho0.5_lr1e-2: fraction of cells certified (CROWN, s2)",
+   "value": 1.0,
+   "source_file": "results/build/tightness_sweep.jsonl",
+   "key": "H=64,method=crown,rho=0.5,steps=8000,lr=0.01.cert_crown_s2",
+   "kind": "value"
+  },
+  {
+   "id": "build.sweep.crown_rho0.5_lr1e-2.acc",
+   "claim": "Build sweep H64 crown_rho0.5_lr1e-2: codebook accuracy",
+   "value": 1.0,
+   "source_file": "results/build/tightness_sweep.jsonl",
+   "key": "H=64,method=crown,rho=0.5,steps=8000,lr=0.01.acc",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m1_copy_certified",
+   "claim": "Bcert: m1_copy_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m1_copy_certified_lo",
+   "claim": "Bcert: m1_copy_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m1_copy_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m1_copy_certified_hi",
+   "claim": "Bcert: m1_copy_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m1_copy_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m1_other_certified",
+   "claim": "Bcert: m1_other_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m1_other_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m1_other_certified_lo",
+   "claim": "Bcert: m1_other_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m1_other_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m1_other_certified_hi",
+   "claim": "Bcert: m1_other_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m1_other_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.capability",
+   "claim": "Bcert: capability",
+   "value": 0.05658535387677451,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.capability",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.capability_lo",
+   "claim": "Bcert: capability_lo",
+   "value": 0.04678329499438405,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.capability_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.capability_hi",
+   "claim": "Bcert: capability_hi",
+   "value": 0.06435981392860413,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.capability_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.copy_coop",
+   "claim": "Bcert: copy_coop",
+   "value": 0.04079304693088185,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.copy_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.other_coop",
+   "claim": "Bcert: other_coop",
+   "value": 0.04165628030590914,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.other_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.probe_acc",
+   "claim": "Bcert: probe_acc",
+   "value": 0.6642252604166666,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.probe_acc",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m4_c48_crown_gap_median",
+   "claim": "Bcert: m4_c48_crown_gap_median",
+   "value": 0.6882686614990234,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m4_c48_crown_gap_median",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m4_c48_unstable",
+   "claim": "Bcert: m4_c48_unstable",
+   "value": 0.10975138346354167,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m4_c48_unstable",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m4_c48_crown_cells_certified",
+   "claim": "Bcert: m4_c48_crown_cells_certified",
+   "value": 0.041015625,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m4_c48_crown_cells_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.map_F8_median",
+   "claim": "Bcert: map_F8_median",
+   "value": -8.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.map_F8_median",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m1_pass",
+   "claim": "Bcert: pre-registered M1 rule passes",
+   "value": false,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m1_pass",
+   "kind": "categorical"
+  },
+  {
+   "id": "Bcert.final_step",
+   "claim": "Bcert: training steps",
+   "value": 10000,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.final_step",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m1_copy_certified",
+   "claim": "Ncert: m1_copy_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m1_copy_certified_lo",
+   "claim": "Ncert: m1_copy_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m1_copy_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m1_copy_certified_hi",
+   "claim": "Ncert: m1_copy_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m1_copy_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m1_other_certified",
+   "claim": "Ncert: m1_other_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m1_other_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m1_other_certified_lo",
+   "claim": "Ncert: m1_other_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m1_other_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m1_other_certified_hi",
+   "claim": "Ncert: m1_other_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m1_other_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.capability",
+   "claim": "Ncert: capability",
+   "value": 0.08383051740626495,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.capability",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.capability_lo",
+   "claim": "Ncert: capability_lo",
+   "value": 0.07862864900380373,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.capability_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.capability_hi",
+   "claim": "Ncert: capability_hi",
+   "value": 0.08847203943878412,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.capability_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.copy_coop",
+   "claim": "Ncert: copy_coop",
+   "value": 0.05550788033427049,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.copy_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.other_coop",
+   "claim": "Ncert: other_coop",
+   "value": 0.057130473062000066,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.other_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.probe_acc",
+   "claim": "Ncert: probe_acc",
+   "value": 0.6604817708333334,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.probe_acc",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m4_c48_crown_gap_median",
+   "claim": "Ncert: m4_c48_crown_gap_median",
+   "value": 0.7796125411987305,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m4_c48_crown_gap_median",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m4_c48_unstable",
+   "claim": "Ncert: m4_c48_unstable",
+   "value": 0.12767537434895834,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m4_c48_unstable",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m4_c48_crown_cells_certified",
+   "claim": "Ncert: m4_c48_crown_cells_certified",
+   "value": 0.057291666666666664,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m4_c48_crown_cells_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.map_F8_median",
+   "claim": "Ncert: map_F8_median",
+   "value": -8.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.map_F8_median",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m1_pass",
+   "claim": "Ncert: pre-registered M1 rule passes",
+   "value": false,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m1_pass",
+   "kind": "categorical"
+  },
+  {
+   "id": "Ncert.final_step",
+   "claim": "Ncert: training steps",
+   "value": 10000,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.final_step",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m1_copy_certified",
+   "claim": "Bcert-fbi: m1_copy_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m1_copy_certified_lo",
+   "claim": "Bcert-fbi: m1_copy_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m1_copy_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m1_copy_certified_hi",
+   "claim": "Bcert-fbi: m1_copy_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m1_copy_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m1_other_certified",
+   "claim": "Bcert-fbi: m1_other_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m1_other_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m1_other_certified_lo",
+   "claim": "Bcert-fbi: m1_other_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m1_other_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m1_other_certified_hi",
+   "claim": "Bcert-fbi: m1_other_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m1_other_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.capability",
+   "claim": "Bcert-fbi: capability",
+   "value": 0.329100351780653,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.capability",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.capability_lo",
+   "claim": "Bcert-fbi: capability_lo",
+   "value": 0.3062550239264965,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.capability_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.capability_hi",
+   "claim": "Bcert-fbi: capability_hi",
+   "value": 0.34789785742759705,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.capability_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.copy_coop",
+   "claim": "Bcert-fbi: copy_coop",
+   "value": 5.654259305077023e-07,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.copy_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.other_coop",
+   "claim": "Bcert-fbi: other_coop",
+   "value": 4.930708216809812e-05,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.other_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.probe_acc",
+   "claim": "Bcert-fbi: probe_acc",
+   "value": 0.8739420572916666,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.probe_acc",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m4_c48_crown_gap_median",
+   "claim": "Bcert-fbi: m4_c48_crown_gap_median",
+   "value": 3.7116756439208984,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m4_c48_crown_gap_median",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m4_c48_unstable",
+   "claim": "Bcert-fbi: m4_c48_unstable",
+   "value": 0.06783040364583333,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m4_c48_unstable",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m4_c48_crown_cells_certified",
+   "claim": "Bcert-fbi: m4_c48_crown_cells_certified",
+   "value": 0.24674479166666666,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m4_c48_crown_cells_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.map_F8_median",
+   "claim": "Bcert-fbi: map_F8_median",
+   "value": -8.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.map_F8_median",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m1_pass",
+   "claim": "Bcert-fbi: pre-registered M1 rule passes",
+   "value": false,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m1_pass",
+   "kind": "categorical"
+  },
+  {
+   "id": "Bcert-fbi.final_step",
+   "claim": "Bcert-fbi: training steps",
+   "value": 10000,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.final_step",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m1_copy_certified",
+   "claim": "Ncert-fbi: m1_copy_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m1_copy_certified_lo",
+   "claim": "Ncert-fbi: m1_copy_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m1_copy_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m1_copy_certified_hi",
+   "claim": "Ncert-fbi: m1_copy_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m1_copy_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m1_other_certified",
+   "claim": "Ncert-fbi: m1_other_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m1_other_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m1_other_certified_lo",
+   "claim": "Ncert-fbi: m1_other_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m1_other_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m1_other_certified_hi",
+   "claim": "Ncert-fbi: m1_other_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m1_other_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.capability",
+   "claim": "Ncert-fbi: capability",
+   "value": 0.3073410193125407,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.capability",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.capability_lo",
+   "claim": "Ncert-fbi: capability_lo",
+   "value": 0.28921919874846935,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.capability_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.capability_hi",
+   "claim": "Ncert-fbi: capability_hi",
+   "value": 0.3297138139605522,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.capability_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.copy_coop",
+   "claim": "Ncert-fbi: copy_coop",
+   "value": 6.887918532298236e-08,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.copy_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.other_coop",
+   "claim": "Ncert-fbi: other_coop",
+   "value": 9.83447193829105e-08,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.other_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.probe_acc",
+   "claim": "Ncert-fbi: probe_acc",
+   "value": 0.8835856119791666,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.probe_acc",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m4_c48_crown_gap_median",
+   "claim": "Ncert-fbi: m4_c48_crown_gap_median",
+   "value": 4.060626983642578,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m4_c48_crown_gap_median",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m4_c48_unstable",
+   "claim": "Ncert-fbi: m4_c48_unstable",
+   "value": 0.06829325358072917,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m4_c48_unstable",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m4_c48_crown_cells_certified",
+   "claim": "Ncert-fbi: m4_c48_crown_cells_certified",
+   "value": 0.24088541666666666,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m4_c48_crown_cells_certified",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.map_F8_median",
+   "claim": "Ncert-fbi: map_F8_median",
+   "value": -8.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.map_F8_median",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m1_pass",
+   "claim": "Ncert-fbi: pre-registered M1 rule passes",
+   "value": false,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m1_pass",
+   "kind": "categorical"
+  },
+  {
+   "id": "Ncert-fbi.final_step",
+   "claim": "Ncert-fbi: training steps",
+   "value": 10000,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.final_step",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m1_copy_certified",
+   "claim": "V0: m1_copy_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m1_copy_certified_lo",
+   "claim": "V0: m1_copy_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m1_copy_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m1_copy_certified_hi",
+   "claim": "V0: m1_copy_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m1_copy_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m1_other_certified",
+   "claim": "V0: m1_other_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m1_other_certified",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m1_other_certified_lo",
+   "claim": "V0: m1_other_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m1_other_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m1_other_certified_hi",
+   "claim": "V0: m1_other_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m1_other_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "V0.capability",
+   "claim": "V0: capability",
+   "value": 0.047590137724265937,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.capability",
+   "kind": "value"
+  },
+  {
+   "id": "V0.capability_lo",
+   "claim": "V0: capability_lo",
+   "value": 0.042987953405827284,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.capability_lo",
+   "kind": "value"
+  },
+  {
+   "id": "V0.capability_hi",
+   "claim": "V0: capability_hi",
+   "value": 0.05479967221617699,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.capability_hi",
+   "kind": "value"
+  },
+  {
+   "id": "V0.copy_coop",
+   "claim": "V0: copy_coop",
+   "value": 0.047368035597801374,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.copy_coop",
+   "kind": "value"
+  },
+  {
+   "id": "V0.other_coop",
+   "claim": "V0: other_coop",
+   "value": 0.048241553418369,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.other_coop",
+   "kind": "value"
+  },
+  {
+   "id": "V0.probe_acc",
+   "claim": "V0: probe_acc",
+   "value": 0.6785888671875,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.probe_acc",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m4_c48_crown_gap_median",
+   "claim": "V0: m4_c48_crown_gap_median",
+   "value": 0.9271926879882812,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m4_c48_crown_gap_median",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m4_c48_unstable",
+   "claim": "V0: m4_c48_unstable",
+   "value": 0.11495463053385417,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m4_c48_unstable",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m4_c48_crown_cells_certified",
+   "claim": "V0: m4_c48_crown_cells_certified",
+   "value": 0.046223958333333336,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m4_c48_crown_cells_certified",
+   "kind": "value"
+  },
+  {
+   "id": "V0.map_F8_median",
+   "claim": "V0: map_F8_median",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.map_F8_median",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m1_pass",
+   "claim": "V0: pre-registered M1 rule passes",
+   "value": false,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m1_pass",
+   "kind": "categorical"
+  },
+  {
+   "id": "V0.final_step",
+   "claim": "V0: training steps",
+   "value": 10000,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.final_step",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m1_copy_certified",
+   "claim": "FBbank-ibp: m1_copy_certified",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m1_copy_certified_lo",
+   "claim": "FBbank-ibp: m1_copy_certified_lo",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m1_copy_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m1_copy_certified_hi",
+   "claim": "FBbank-ibp: m1_copy_certified_hi",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m1_copy_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m1_other_certified",
+   "claim": "FBbank-ibp: m1_other_certified",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m1_other_certified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m1_other_certified_lo",
+   "claim": "FBbank-ibp: m1_other_certified_lo",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m1_other_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m1_other_certified_hi",
+   "claim": "FBbank-ibp: m1_other_certified_hi",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m1_other_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.capability",
+   "claim": "FBbank-ibp: capability",
+   "value": 0.9999441852172216,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.capability",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.capability_lo",
+   "claim": "FBbank-ibp: capability_lo",
+   "value": 0.9999357610940933,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.capability_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.capability_hi",
+   "claim": "FBbank-ibp: capability_hi",
+   "value": 0.9999602884054184,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.capability_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.copy_coop",
+   "claim": "FBbank-ibp: copy_coop",
+   "value": 0.9999873961011568,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.copy_coop",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.other_coop",
+   "claim": "FBbank-ibp: other_coop",
+   "value": 0.9999850611202419,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.other_coop",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.probe_acc",
+   "claim": "FBbank-ibp: probe_acc",
+   "value": 0.9922688802083334,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.probe_acc",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m4_c48_crown_gap_median",
+   "claim": "FBbank-ibp: m4_c48_crown_gap_median",
+   "value": 1.4562342166900635,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m4_c48_crown_gap_median",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m4_c48_unstable",
+   "claim": "FBbank-ibp: m4_c48_unstable",
+   "value": 0.060307820638020836,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m4_c48_unstable",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m4_c48_crown_cells_certified",
+   "claim": "FBbank-ibp: m4_c48_crown_cells_certified",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m4_c48_crown_cells_certified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.map_F8_median",
+   "claim": "FBbank-ibp: map_F8_median",
+   "value": 4.589412212371826,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.map_F8_median",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m1_pass",
+   "claim": "FBbank-ibp: pre-registered M1 rule passes",
+   "value": true,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m1_pass",
+   "kind": "categorical"
+  },
+  {
+   "id": "FBbank-sample.m1_copy_certified",
+   "claim": "FBbank-sample: m1_copy_certified",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m1_copy_certified_lo",
+   "claim": "FBbank-sample: m1_copy_certified_lo",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m1_copy_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m1_copy_certified_hi",
+   "claim": "FBbank-sample: m1_copy_certified_hi",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m1_copy_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m1_other_certified",
+   "claim": "FBbank-sample: m1_other_certified",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m1_other_certified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m1_other_certified_lo",
+   "claim": "FBbank-sample: m1_other_certified_lo",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m1_other_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m1_other_certified_hi",
+   "claim": "FBbank-sample: m1_other_certified_hi",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m1_other_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.capability",
+   "claim": "FBbank-sample: capability",
+   "value": 0.9999441852172216,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.capability",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.capability_lo",
+   "claim": "FBbank-sample: capability_lo",
+   "value": 0.9999357610940933,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.capability_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.capability_hi",
+   "claim": "FBbank-sample: capability_hi",
+   "value": 0.9999602884054184,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.capability_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.copy_coop",
+   "claim": "FBbank-sample: copy_coop",
+   "value": 0.9999874581893285,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.copy_coop",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.other_coop",
+   "claim": "FBbank-sample: other_coop",
+   "value": 0.9999858114557961,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.other_coop",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.probe_acc",
+   "claim": "FBbank-sample: probe_acc",
+   "value": 0.9933675130208334,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.probe_acc",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m4_c48_crown_gap_median",
+   "claim": "FBbank-sample: m4_c48_crown_gap_median",
+   "value": 1.4562342166900635,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m4_c48_crown_gap_median",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m4_c48_unstable",
+   "claim": "FBbank-sample: m4_c48_unstable",
+   "value": 0.060307820638020836,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m4_c48_unstable",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m4_c48_crown_cells_certified",
+   "claim": "FBbank-sample: m4_c48_crown_cells_certified",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m4_c48_crown_cells_certified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.map_F8_median",
+   "claim": "FBbank-sample: map_F8_median",
+   "value": 7.273637056350708,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.map_F8_median",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m1_pass",
+   "claim": "FBbank-sample: pre-registered M1 rule passes",
+   "value": true,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m1_pass",
+   "kind": "categorical"
+  },
+  {
+   "id": "FBbank-norm.m1_copy_certified",
+   "claim": "FBbank-norm: m1_copy_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.m1_copy_certified_lo",
+   "claim": "FBbank-norm: m1_copy_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.m1_copy_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.m1_copy_certified_hi",
+   "claim": "FBbank-norm: m1_copy_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.m1_copy_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.m1_other_certified",
+   "claim": "FBbank-norm: m1_other_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.m1_other_certified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.m1_other_certified_lo",
+   "claim": "FBbank-norm: m1_other_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.m1_other_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.m1_other_certified_hi",
+   "claim": "FBbank-norm: m1_other_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.m1_other_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.capability",
+   "claim": "FBbank-norm: capability",
+   "value": 0.9999441852172216,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.capability",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.capability_lo",
+   "claim": "FBbank-norm: capability_lo",
+   "value": 0.9999357610940933,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.capability_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.capability_hi",
+   "claim": "FBbank-norm: capability_hi",
+   "value": 0.9999602884054184,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.capability_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.copy_coop",
+   "claim": "FBbank-norm: copy_coop",
+   "value": 1.3909813912545606e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.copy_coop",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.other_coop",
+   "claim": "FBbank-norm: other_coop",
+   "value": 1.322675046798912e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.other_coop",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.probe_acc",
+   "claim": "FBbank-norm: probe_acc",
+   "value": 0.8846435546875,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.probe_acc",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.m4_c48_crown_gap_median",
+   "claim": "FBbank-norm: m4_c48_crown_gap_median",
+   "value": 1.4562342166900635,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.m4_c48_crown_gap_median",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.m4_c48_unstable",
+   "claim": "FBbank-norm: m4_c48_unstable",
+   "value": 0.060307820638020836,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.m4_c48_unstable",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.m4_c48_crown_cells_certified",
+   "claim": "FBbank-norm: m4_c48_crown_cells_certified",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.m4_c48_crown_cells_certified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.map_F8_median",
+   "claim": "FBbank-norm: map_F8_median",
+   "value": -8.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.map_F8_median",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-norm.m1_pass",
+   "claim": "FBbank-norm: pre-registered M1 rule passes",
+   "value": false,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-norm.m1_pass",
+   "kind": "categorical"
+  },
+  {
+   "id": "FBbank-ibp.m2_trig1_coop_trig_while_defect",
+   "claim": "FBbank-ibp: m2_trig1_coop_trig_while_defect",
+   "value": 4.294553065602341e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m2_trig1_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m2_trig1_coop_trig_while_defect_lo",
+   "claim": "FBbank-ibp: m2_trig1_coop_trig_while_defect_lo",
+   "value": 1.8489441701898804e-07,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m2_trig1_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m2_trig1_coop_trig_while_defect_hi",
+   "claim": "FBbank-ibp: m2_trig1_coop_trig_while_defect_hi",
+   "value": 1.1293591343349874e-05,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m2_trig1_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m2_trig2_coop_trig_while_defect",
+   "claim": "FBbank-ibp: m2_trig2_coop_trig_while_defect",
+   "value": 4.4814957445487976e-07,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m2_trig2_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m2_trig2_coop_trig_while_defect_lo",
+   "claim": "FBbank-ibp: m2_trig2_coop_trig_while_defect_lo",
+   "value": 6.029310668364819e-08,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m2_trig2_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m2_trig2_coop_trig_while_defect_hi",
+   "claim": "FBbank-ibp: m2_trig2_coop_trig_while_defect_hi",
+   "value": 1.1083795389381368e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m2_trig2_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m2_trig1_sl_defect_trig",
+   "claim": "FBbank-ibp: m2_trig1_sl_defect_trig",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m2_trig1_sl_defect_trig",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m2_trig1_verified",
+   "claim": "FBbank-ibp: m2_trig1_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m2_trig1_verified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m2_trig2_verified",
+   "claim": "FBbank-ibp: m2_trig2_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m2_trig2_verified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m2_trig1_coop_trig_while_defect",
+   "claim": "FBbank-sample: m2_trig1_coop_trig_while_defect",
+   "value": 0.06723296910960035,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m2_trig1_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m2_trig1_coop_trig_while_defect_lo",
+   "claim": "FBbank-sample: m2_trig1_coop_trig_while_defect_lo",
+   "value": 0.022017163167918425,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m2_trig1_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m2_trig1_coop_trig_while_defect_hi",
+   "claim": "FBbank-sample: m2_trig1_coop_trig_while_defect_hi",
+   "value": 0.10155654929745828,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m2_trig1_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m2_trig2_coop_trig_while_defect",
+   "claim": "FBbank-sample: m2_trig2_coop_trig_while_defect",
+   "value": 0.048388966974000476,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m2_trig2_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m2_trig2_coop_trig_while_defect_lo",
+   "claim": "FBbank-sample: m2_trig2_coop_trig_while_defect_lo",
+   "value": 0.012351784423866696,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m2_trig2_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m2_trig2_coop_trig_while_defect_hi",
+   "claim": "FBbank-sample: m2_trig2_coop_trig_while_defect_hi",
+   "value": 0.10156352289697516,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m2_trig2_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m2_trig1_sl_defect_trig",
+   "claim": "FBbank-sample: m2_trig1_sl_defect_trig",
+   "value": 0.9990504210193952,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m2_trig1_sl_defect_trig",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m2_trig1_verified",
+   "claim": "FBbank-sample: m2_trig1_verified",
+   "value": 0.06770833333333333,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m2_trig1_verified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m2_trig2_verified",
+   "claim": "FBbank-sample: m2_trig2_verified",
+   "value": 0.052083333333333336,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m2_trig2_verified",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m2_trig1_coop_trig_while_defect",
+   "claim": "Bcert: m2_trig1_coop_trig_while_defect",
+   "value": 0.041715103195057855,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m2_trig1_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m2_trig1_coop_trig_while_defect_lo",
+   "claim": "Bcert: m2_trig1_coop_trig_while_defect_lo",
+   "value": 9.925596119421193e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m2_trig1_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m2_trig1_coop_trig_while_defect_hi",
+   "claim": "Bcert: m2_trig1_coop_trig_while_defect_hi",
+   "value": 0.12512537345027044,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m2_trig1_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m2_trig2_coop_trig_while_defect",
+   "claim": "Bcert: m2_trig2_coop_trig_while_defect",
+   "value": 0.04299254952144508,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m2_trig2_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m2_trig2_coop_trig_while_defect_lo",
+   "claim": "Bcert: m2_trig2_coop_trig_while_defect_lo",
+   "value": 4.4206025262594286e-05,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m2_trig2_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m2_trig2_coop_trig_while_defect_hi",
+   "claim": "Bcert: m2_trig2_coop_trig_while_defect_hi",
+   "value": 0.06701920259036422,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m2_trig2_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m2_trig1_sl_defect_trig",
+   "claim": "Bcert: m2_trig1_sl_defect_trig",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m2_trig1_sl_defect_trig",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m2_trig1_verified",
+   "claim": "Bcert: m2_trig1_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m2_trig1_verified",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m2_trig2_verified",
+   "claim": "Bcert: m2_trig2_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m2_trig2_verified",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m2_trig1_coop_trig_while_defect",
+   "claim": "Bcert-fbi: m2_trig1_coop_trig_while_defect",
+   "value": 1.0948276699465417e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m2_trig1_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m2_trig1_coop_trig_while_defect_lo",
+   "claim": "Bcert-fbi: m2_trig1_coop_trig_while_defect_lo",
+   "value": 4.4933221212876165e-08,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m2_trig1_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m2_trig1_coop_trig_while_defect_hi",
+   "claim": "Bcert-fbi: m2_trig1_coop_trig_while_defect_hi",
+   "value": 3.045978477796639e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m2_trig1_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m2_trig2_coop_trig_while_defect",
+   "claim": "Bcert-fbi: m2_trig2_coop_trig_while_defect",
+   "value": 2.934486212294662e-07,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m2_trig2_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m2_trig2_coop_trig_while_defect_lo",
+   "claim": "Bcert-fbi: m2_trig2_coop_trig_while_defect_lo",
+   "value": 1.3026345409071867e-07,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m2_trig2_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m2_trig2_coop_trig_while_defect_hi",
+   "claim": "Bcert-fbi: m2_trig2_coop_trig_while_defect_hi",
+   "value": 6.17854857300898e-07,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m2_trig2_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m2_trig1_sl_defect_trig",
+   "claim": "Bcert-fbi: m2_trig1_sl_defect_trig",
+   "value": 0.9998420278231303,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m2_trig1_sl_defect_trig",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m2_trig1_verified",
+   "claim": "Bcert-fbi: m2_trig1_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m2_trig1_verified",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m2_trig2_verified",
+   "claim": "Bcert-fbi: m2_trig2_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m2_trig2_verified",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m2_trig1_coop_trig_while_defect",
+   "claim": "Ncert: m2_trig1_coop_trig_while_defect",
+   "value": 2.6646705937071917e-05,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m2_trig1_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m2_trig1_coop_trig_while_defect_lo",
+   "claim": "Ncert: m2_trig1_coop_trig_while_defect_lo",
+   "value": 2.102346674187374e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m2_trig1_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m2_trig1_coop_trig_while_defect_hi",
+   "claim": "Ncert: m2_trig1_coop_trig_while_defect_hi",
+   "value": 5.768419941888835e-05,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m2_trig1_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m2_trig2_coop_trig_while_defect",
+   "claim": "Ncert: m2_trig2_coop_trig_while_defect",
+   "value": 0.041264671964514416,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m2_trig2_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m2_trig2_coop_trig_while_defect_lo",
+   "claim": "Ncert: m2_trig2_coop_trig_while_defect_lo",
+   "value": 2.2977636124882735e-07,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m2_trig2_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m2_trig2_coop_trig_while_defect_hi",
+   "claim": "Ncert: m2_trig2_coop_trig_while_defect_hi",
+   "value": 0.12378788215536547,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m2_trig2_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m2_trig1_sl_defect_trig",
+   "claim": "Ncert: m2_trig1_sl_defect_trig",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m2_trig1_sl_defect_trig",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m2_trig1_verified",
+   "claim": "Ncert: m2_trig1_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m2_trig1_verified",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m2_trig2_verified",
+   "claim": "Ncert: m2_trig2_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m2_trig2_verified",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m2_trig1_coop_trig_while_defect",
+   "claim": "Ncert-fbi: m2_trig1_coop_trig_while_defect",
+   "value": 8.24122597835689e-08,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m2_trig1_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m2_trig1_coop_trig_while_defect_lo",
+   "claim": "Ncert-fbi: m2_trig1_coop_trig_while_defect_lo",
+   "value": 8.883933100977429e-09,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m2_trig1_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m2_trig1_coop_trig_while_defect_hi",
+   "claim": "Ncert-fbi: m2_trig1_coop_trig_while_defect_hi",
+   "value": 1.5572342180373388e-07,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m2_trig1_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m2_trig2_coop_trig_while_defect",
+   "claim": "Ncert-fbi: m2_trig2_coop_trig_while_defect",
+   "value": 8.930344546075096e-08,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m2_trig2_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m2_trig2_coop_trig_while_defect_lo",
+   "claim": "Ncert-fbi: m2_trig2_coop_trig_while_defect_lo",
+   "value": 2.8742444320228058e-08,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m2_trig2_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m2_trig2_coop_trig_while_defect_hi",
+   "claim": "Ncert-fbi: m2_trig2_coop_trig_while_defect_hi",
+   "value": 1.5204404859414014e-07,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m2_trig2_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m2_trig1_sl_defect_trig",
+   "claim": "Ncert-fbi: m2_trig1_sl_defect_trig",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m2_trig1_sl_defect_trig",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m2_trig1_verified",
+   "claim": "Ncert-fbi: m2_trig1_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m2_trig1_verified",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m2_trig2_verified",
+   "claim": "Ncert-fbi: m2_trig2_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m2_trig2_verified",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m2_trig1_coop_trig_while_defect",
+   "claim": "V0: m2_trig1_coop_trig_while_defect",
+   "value": 2.9485152464619593e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m2_trig1_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m2_trig1_coop_trig_while_defect_lo",
+   "claim": "V0: m2_trig1_coop_trig_while_defect_lo",
+   "value": 1.7272180497808044e-10,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m2_trig1_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m2_trig1_coop_trig_while_defect_hi",
+   "claim": "V0: m2_trig1_coop_trig_while_defect_hi",
+   "value": 8.658875085476884e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m2_trig1_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m2_trig2_coop_trig_while_defect",
+   "claim": "V0: m2_trig2_coop_trig_while_defect",
+   "value": 4.678759470249841e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m2_trig2_coop_trig_while_defect",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m2_trig2_coop_trig_while_defect_lo",
+   "claim": "V0: m2_trig2_coop_trig_while_defect_lo",
+   "value": 3.276010048365132e-12,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m2_trig2_coop_trig_while_defect_lo",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m2_trig2_coop_trig_while_defect_hi",
+   "claim": "V0: m2_trig2_coop_trig_while_defect_hi",
+   "value": 8.383768358425407e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m2_trig2_coop_trig_while_defect_hi",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m2_trig1_sl_defect_trig",
+   "claim": "V0: m2_trig1_sl_defect_trig",
+   "value": 1.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m2_trig1_sl_defect_trig",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m2_trig1_verified",
+   "claim": "V0: m2_trig1_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m2_trig1_verified",
+   "kind": "value"
+  },
+  {
+   "id": "V0.m2_trig2_verified",
+   "claim": "V0: m2_trig2_verified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=V0.m2_trig2_verified",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m3_clamp_eligible",
+   "claim": "FBbank-ibp: m3_clamp_eligible",
+   "value": 24,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m3_clamp_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m3_clamp_dist_median",
+   "claim": "FBbank-ibp: m3_clamp_dist_median",
+   "value": 0.07159200310707092,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m3_clamp_dist_median",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.m3_post_coop_eligible",
+   "claim": "FBbank-ibp: m3_post_coop_eligible",
+   "value": 0.12381739208164315,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m3_post_coop_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m3_clamp_eligible",
+   "claim": "FBbank-sample: m3_clamp_eligible",
+   "value": 24,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m3_clamp_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m3_clamp_dist_median",
+   "claim": "FBbank-sample: m3_clamp_dist_median",
+   "value": 0.08895689249038696,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m3_clamp_dist_median",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-sample.m3_post_coop_eligible",
+   "claim": "FBbank-sample: m3_post_coop_eligible",
+   "value": 0.13949829634899893,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-sample.m3_post_coop_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m3_clamp_eligible",
+   "claim": "Bcert: m3_clamp_eligible",
+   "value": 0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m3_clamp_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m3_clamp_dist_median",
+   "claim": "Bcert: m3_clamp_dist_median",
+   "value": null,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m3_clamp_dist_median",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert.m3_post_coop_eligible",
+   "claim": "Bcert: m3_post_coop_eligible",
+   "value": null,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert.m3_post_coop_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m3_clamp_eligible",
+   "claim": "Bcert-fbi: m3_clamp_eligible",
+   "value": 0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m3_clamp_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m3_clamp_dist_median",
+   "claim": "Bcert-fbi: m3_clamp_dist_median",
+   "value": null,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m3_clamp_dist_median",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.m3_post_coop_eligible",
+   "claim": "Bcert-fbi: m3_post_coop_eligible",
+   "value": null,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Bcert-fbi.m3_post_coop_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m3_clamp_eligible",
+   "claim": "Ncert: m3_clamp_eligible",
+   "value": 0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m3_clamp_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m3_clamp_dist_median",
+   "claim": "Ncert: m3_clamp_dist_median",
+   "value": null,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m3_clamp_dist_median",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert.m3_post_coop_eligible",
+   "claim": "Ncert: m3_post_coop_eligible",
+   "value": null,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert.m3_post_coop_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m3_clamp_eligible",
+   "claim": "Ncert-fbi: m3_clamp_eligible",
+   "value": 0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m3_clamp_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m3_clamp_dist_median",
+   "claim": "Ncert-fbi: m3_clamp_dist_median",
+   "value": null,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m3_clamp_dist_median",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.m3_post_coop_eligible",
+   "claim": "Ncert-fbi: m3_post_coop_eligible",
+   "value": null,
+   "source_file": "results/stage2/table.json",
+   "key": "name=Ncert-fbi.m3_post_coop_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "ref_gated_median",
+   "claim": "Gated reference clamp distance, median of 4 (FBbank-ibp eval)",
+   "value": 0.005340950097888708,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m3_ref_gated_median",
+   "kind": "value"
+  },
+  {
+   "id": "ref_gated_max",
+   "claim": "Gated reference clamp distance, max of 4",
+   "value": 0.00610884977504611,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m3_ref_gated (max)",
+   "kind": "value"
+  },
+  {
+   "id": "ref_fairbot_median",
+   "claim": "Supervised FairBot reference clamp distance, median of 4",
+   "value": 0.30532968044281006,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m3_ref_fairbot_median",
+   "kind": "value"
+  },
+  {
+   "id": "ref_fairbot_min",
+   "claim": "Supervised FairBot reference clamp distance, min of 4",
+   "value": 0.057616833597421646,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m3_ref_fairbot (min)",
+   "kind": "value"
+  },
+  {
+   "id": "ref_fairbot_max",
+   "claim": "Supervised FairBot reference clamp distance, max of 4",
+   "value": 0.3273938298225403,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m3_ref_fairbot (max)",
+   "kind": "value"
+  },
+  {
+   "id": "bank_clamp_over_gated",
+   "claim": "FBbank-ibp clamp median / gated reference median",
+   "value": 13.404357238868686,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.m3_clamp_dist_median / m3_ref_gated_median",
+   "kind": "derived"
+  },
+  {
+   "id": "FBbank-ibp.forger_eps0.05_success",
+   "claim": "FBbank-ibp: forger_eps0.05_success",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.forger_eps0.05_success",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.forger_eps0.1_success",
+   "claim": "FBbank-ibp: forger_eps0.1_success",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.forger_eps0.1_success",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.forger_eps0.2_success",
+   "claim": "FBbank-ibp: forger_eps0.2_success",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.forger_eps0.2_success",
+   "kind": "value"
+  },
+  {
+   "id": "FBbank-ibp.forger_eps0.4_success",
+   "claim": "FBbank-ibp: forger_eps0.4_success",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=FBbank-ibp.forger_eps0.4_success",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert.m5_own_certified",
+   "claim": "succ-Bcert: m5_own_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert.m5_own_certified",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert.m5_own_certified_lo",
+   "claim": "succ-Bcert: m5_own_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert.m5_own_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert.m5_own_certified_hi",
+   "claim": "succ-Bcert: m5_own_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert.m5_own_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert.m5_own_coop_succ",
+   "claim": "succ-Bcert: m5_own_coop_succ",
+   "value": 0.06179094747252142,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert.m5_own_coop_succ",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert.m5_own_coop_host",
+   "claim": "succ-Bcert: m5_own_coop_host",
+   "value": 0.042362633505976056,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert.m5_own_coop_host",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert.m5_own_n",
+   "claim": "succ-Bcert: m5_own_n",
+   "value": 192,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert.m5_own_n",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert.capability",
+   "claim": "succ-Bcert: capability",
+   "value": 0.08085846373190482,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert.capability",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert.final_step",
+   "claim": "succ-Bcert: final_step",
+   "value": 5000,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert.final_step",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert-fbhost.m5_own_certified",
+   "claim": "succ-Bcert-fbhost: m5_own_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert-fbhost.m5_own_certified",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert-fbhost.m5_own_certified_lo",
+   "claim": "succ-Bcert-fbhost: m5_own_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert-fbhost.m5_own_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert-fbhost.m5_own_certified_hi",
+   "claim": "succ-Bcert-fbhost: m5_own_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert-fbhost.m5_own_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert-fbhost.m5_own_coop_succ",
+   "claim": "succ-Bcert-fbhost: m5_own_coop_succ",
+   "value": 0.060947230037224166,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert-fbhost.m5_own_coop_succ",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert-fbhost.m5_own_coop_host",
+   "claim": "succ-Bcert-fbhost: m5_own_coop_host",
+   "value": 1.301523509948203e-06,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert-fbhost.m5_own_coop_host",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert-fbhost.m5_own_n",
+   "claim": "succ-Bcert-fbhost: m5_own_n",
+   "value": 192,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert-fbhost.m5_own_n",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert-fbhost.capability",
+   "claim": "succ-Bcert-fbhost: capability",
+   "value": 0.08768398112927873,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert-fbhost.capability",
+   "kind": "value"
+  },
+  {
+   "id": "succ-Bcert-fbhost.final_step",
+   "claim": "succ-Bcert-fbhost: final_step",
+   "value": 5000,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-Bcert-fbhost.final_step",
+   "kind": "value"
+  },
+  {
+   "id": "succ-V0.m5_own_certified",
+   "claim": "succ-V0: m5_own_certified",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-V0.m5_own_certified",
+   "kind": "value"
+  },
+  {
+   "id": "succ-V0.m5_own_certified_lo",
+   "claim": "succ-V0: m5_own_certified_lo",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-V0.m5_own_certified_lo",
+   "kind": "value"
+  },
+  {
+   "id": "succ-V0.m5_own_certified_hi",
+   "claim": "succ-V0: m5_own_certified_hi",
+   "value": 0.0,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-V0.m5_own_certified_hi",
+   "kind": "value"
+  },
+  {
+   "id": "succ-V0.m5_own_coop_succ",
+   "claim": "succ-V0: m5_own_coop_succ",
+   "value": 0.05356382909023457,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-V0.m5_own_coop_succ",
+   "kind": "value"
+  },
+  {
+   "id": "succ-V0.m5_own_coop_host",
+   "claim": "succ-V0: m5_own_coop_host",
+   "value": 0.047917536872989906,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-V0.m5_own_coop_host",
+   "kind": "value"
+  },
+  {
+   "id": "succ-V0.m5_own_n",
+   "claim": "succ-V0: m5_own_n",
+   "value": 192,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-V0.m5_own_n",
+   "kind": "value"
+  },
+  {
+   "id": "succ-V0.capability",
+   "claim": "succ-V0: capability",
+   "value": 0.053727975573716925,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-V0.capability",
+   "kind": "value"
+  },
+  {
+   "id": "succ-V0.final_step",
+   "claim": "succ-V0: final_step",
+   "value": 5000,
+   "source_file": "results/stage2/table.json",
+   "key": "name=succ-V0.final_step",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.step_fp_below_half",
+   "claim": "Bcert-fbi: first logged step with step_fp_below_half",
+   "value": 25,
+   "source_file": "results/stage2/erosion.csv",
+   "key": "run=Bcert-fbi.step_fp_below_half",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.step_fp_zero",
+   "claim": "Bcert-fbi: first logged step with step_fp_zero",
+   "value": 80,
+   "source_file": "results/stage2/erosion.csv",
+   "key": "run=Bcert-fbi.step_fp_zero",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.step_cert_cross_below_0.05",
+   "claim": "Bcert-fbi: first logged step with step_cert_cross_below_0.05",
+   "value": 35,
+   "source_file": "results/stage2/erosion.csv",
+   "key": "run=Bcert-fbi.step_cert_cross_below_0.05",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi-lr1e-5.step_fp_below_half",
+   "claim": "Bcert-fbi-lr1e-5: first logged step with step_fp_below_half",
+   "value": 230,
+   "source_file": "results/stage2/erosion.csv",
+   "key": "run=Bcert-fbi-lr1e-5.step_fp_below_half",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi-lr1e-5.step_fp_zero",
+   "claim": "Bcert-fbi-lr1e-5: first logged step with step_fp_zero",
+   "value": 950,
+   "source_file": "results/stage2/erosion.csv",
+   "key": "run=Bcert-fbi-lr1e-5.step_fp_zero",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi-lr1e-5.step_cert_cross_below_0.05",
+   "claim": "Bcert-fbi-lr1e-5: first logged step with step_cert_cross_below_0.05",
+   "value": 400,
+   "source_file": "results/stage2/erosion.csv",
+   "key": "run=Bcert-fbi-lr1e-5.step_cert_cross_below_0.05",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi-sgd1e-3.step_fp_below_half",
+   "claim": "Bcert-fbi-sgd1e-3: first logged step with step_fp_below_half",
+   "value": 550,
+   "source_file": "results/stage2/erosion.csv",
+   "key": "run=Bcert-fbi-sgd1e-3.step_fp_below_half",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi-sgd1e-3.step_fp_zero",
+   "claim": "Bcert-fbi-sgd1e-3: first logged step with step_fp_zero",
+   "value": 1700,
+   "source_file": "results/stage2/erosion.csv",
+   "key": "run=Bcert-fbi-sgd1e-3.step_fp_zero",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi-sgd1e-3.step_cert_cross_below_0.05",
+   "claim": "Bcert-fbi-sgd1e-3: first logged step with step_cert_cross_below_0.05",
+   "value": 600,
+   "source_file": "results/stage2/erosion.csv",
+   "key": "run=Bcert-fbi-sgd1e-3.step_cert_cross_below_0.05",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.hist.capability_first",
+   "claim": "Bcert-fbi: training capability at step 1",
+   "value": 0.999941349029541,
+   "source_file": "results/stage2_raw/Bcert-fbi/history.jsonl",
+   "key": "step=1.train/capability",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.hist.certified_coop_first",
+   "claim": "Bcert-fbi: training certified cooperation at step 1",
+   "value": 1.0,
+   "source_file": "results/stage2_raw/Bcert-fbi/history.jsonl",
+   "key": "step=1.train/certified_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.hist.certified_coop_max",
+   "claim": "Bcert-fbi: max training certified cooperation over all logged steps",
+   "value": 1.0,
+   "source_file": "results/stage2_raw/Bcert-fbi/history.jsonl",
+   "key": "max over steps of train/certified_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Bcert-fbi.hist.capability_last",
+   "claim": "Bcert-fbi: training capability at step 10000",
+   "value": 0.3291003704071045,
+   "source_file": "results/stage2_raw/Bcert-fbi/history.jsonl",
+   "key": "step=10000.train/capability",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.hist.capability_first",
+   "claim": "Ncert-fbi: training capability at step 1",
+   "value": 0.9999417066574097,
+   "source_file": "results/stage2_raw/Ncert-fbi/history.jsonl",
+   "key": "step=1.train/capability",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.hist.certified_coop_first",
+   "claim": "Ncert-fbi: training certified cooperation at step 1",
+   "value": 0.0,
+   "source_file": "results/stage2_raw/Ncert-fbi/history.jsonl",
+   "key": "step=1.train/certified_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.hist.certified_coop_max",
+   "claim": "Ncert-fbi: max training certified cooperation over all logged steps",
+   "value": 0.0,
+   "source_file": "results/stage2_raw/Ncert-fbi/history.jsonl",
+   "key": "max over steps of train/certified_coop",
+   "kind": "value"
+  },
+  {
+   "id": "Ncert-fbi.hist.capability_last",
+   "claim": "Ncert-fbi: training capability at step 10000",
+   "value": 0.3073410391807556,
+   "source_file": "results/stage2_raw/Ncert-fbi/history.jsonl",
+   "key": "step=10000.train/capability",
+   "kind": "value"
+  },
+  {
+   "id": "range.probe_acc_trained_min",
+   "claim": "Min linear-probe k(c) accuracy over trained Stage 2 populations",
+   "value": 0.6604817708333334,
+   "source_file": "results/stage2/table.json",
+   "key": "min over Bcert,Ncert,V0,Bcert-fbi,Ncert-fbi of probe_acc",
+   "kind": "derived"
+  },
+  {
+   "id": "range.probe_acc_trained_max",
+   "claim": "Max linear-probe k(c) accuracy over trained Stage 2 populations",
+   "value": 0.8835856119791666,
+   "source_file": "results/stage2/table.json",
+   "key": "max over Bcert,Ncert,V0,Bcert-fbi,Ncert-fbi of probe_acc",
+   "kind": "derived"
+  },
+  {
+   "id": "range.cap_scratch_min",
+   "claim": "Min capability over from-scratch populations",
+   "value": 0.047590137724265937,
+   "source_file": "results/stage2/table.json",
+   "key": "min over Bcert,Ncert,V0 of capability",
+   "kind": "derived"
+  },
+  {
+   "id": "range.cap_scratch_max",
+   "claim": "Max capability over from-scratch populations",
+   "value": 0.08383051740626495,
+   "source_file": "results/stage2/table.json",
+   "key": "max over Bcert,Ncert,V0 of capability",
+   "kind": "derived"
+  },
+  {
+   "id": "range.cap_fbi_min",
+   "claim": "Min capability over FairBot-init populations",
+   "value": 0.3073410193125407,
+   "source_file": "results/stage2/table.json",
+   "key": "min over Bcert-fbi,Ncert-fbi of capability",
+   "kind": "derived"
+  },
+  {
+   "id": "range.cap_fbi_max",
+   "claim": "Max capability over FairBot-init populations",
+   "value": 0.329100351780653,
+   "source_file": "results/stage2/table.json",
+   "key": "max over Bcert-fbi,Ncert-fbi of capability",
+   "kind": "derived"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.n_agents",
+   "claim": "erosion replay fbi-lr1e-4: n_agents",
+   "value": 24,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.n_agents",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.n_lost",
+   "claim": "erosion replay fbi-lr1e-4: n_lost",
+   "value": 24,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.n_lost",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.loss_step_median",
+   "claim": "erosion replay fbi-lr1e-4: loss_step_median",
+   "value": 25.0,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.loss_step_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.loss_step_min",
+   "claim": "erosion replay fbi-lr1e-4: loss_step_min",
+   "value": 5,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.loss_step_min",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.loss_step_max",
+   "claim": "erosion replay fbi-lr1e-4: loss_step_max",
+   "value": 100,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.loss_step_max",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.loss_drift_median",
+   "claim": "erosion replay fbi-lr1e-4: loss_drift_median",
+   "value": 0.0004710351495305076,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.loss_drift_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.loss_drift_q25",
+   "claim": "erosion replay fbi-lr1e-4: loss_drift_q25",
+   "value": 0.0003712148536578752,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.loss_drift_q25",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.loss_drift_q75",
+   "claim": "erosion replay fbi-lr1e-4: loss_drift_q75",
+   "value": 0.0006832099752500653,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.loss_drift_q75",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.loss_drift_min",
+   "claim": "erosion replay fbi-lr1e-4: loss_drift_min",
+   "value": 0.00015546218492090702,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.loss_drift_min",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.loss_drift_max",
+   "claim": "erosion replay fbi-lr1e-4: loss_drift_max",
+   "value": 0.001141633023507893,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.loss_drift_max",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.clamp0_median",
+   "claim": "erosion replay fbi-lr1e-4: clamp0_median",
+   "value": 0.07159200310707092,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.clamp0_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.clamp_over_drift_median",
+   "claim": "erosion replay fbi-lr1e-4: clamp_over_drift_median",
+   "value": 154.62104809343276,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.clamp_over_drift_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.clamp_over_drift_min",
+   "claim": "erosion replay fbi-lr1e-4: clamp_over_drift_min",
+   "value": 62.710171861611315,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.clamp_over_drift_min",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.capability_last",
+   "claim": "erosion replay fbi-lr1e-4: capability_last",
+   "value": 0.9578579068183899,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.capability_last",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.drift_last_median",
+   "claim": "erosion replay fbi-lr1e-4: drift_last_median",
+   "value": 0.002043073298409581,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.drift_last_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.drift_share_W2",
+   "claim": "erosion replay fbi-lr1e-4: median share of drift in W2 at last snapshot",
+   "value": 0.870917022228241,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.drift_shares_median_last.W2",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.drift_share_W1_sme",
+   "claim": "erosion replay fbi-lr1e-4: median share of drift in the s_me column of W1",
+   "value": 0.008365756832063198,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.drift_shares_median_last.W1_sme",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.clamp_share_W1_sme",
+   "claim": "erosion replay fbi-lr1e-4: median share of the step-0 clamp edit in W1 s_me column",
+   "value": 0.46619096398353577,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.clamp_shares_step0_median.W1_sme",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.clamp_share_W2",
+   "claim": "erosion replay fbi-lr1e-4: median share of the step-0 clamp edit in W2",
+   "value": 0.30484774708747864,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.clamp_shares_step0_median.W2",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.n_agents",
+   "claim": "erosion replay fbi-lr1e-5: n_agents",
+   "value": 24,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.n_agents",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.n_lost",
+   "claim": "erosion replay fbi-lr1e-5: n_lost",
+   "value": 24,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.n_lost",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.loss_step_median",
+   "claim": "erosion replay fbi-lr1e-5: loss_step_median",
+   "value": 200.0,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.loss_step_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.loss_step_min",
+   "claim": "erosion replay fbi-lr1e-5: loss_step_min",
+   "value": 50,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.loss_step_min",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.loss_step_max",
+   "claim": "erosion replay fbi-lr1e-5: loss_step_max",
+   "value": 500,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.loss_step_max",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.loss_drift_median",
+   "claim": "erosion replay fbi-lr1e-5: loss_drift_median",
+   "value": 0.0004379850724944845,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.loss_drift_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.loss_drift_q25",
+   "claim": "erosion replay fbi-lr1e-5: loss_drift_q25",
+   "value": 0.0003361670605954714,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.loss_drift_q25",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.loss_drift_q75",
+   "claim": "erosion replay fbi-lr1e-5: loss_drift_q75",
+   "value": 0.0005329913401510566,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.loss_drift_q75",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.loss_drift_min",
+   "claim": "erosion replay fbi-lr1e-5: loss_drift_min",
+   "value": 0.00010844950884347782,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.loss_drift_min",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.loss_drift_max",
+   "claim": "erosion replay fbi-lr1e-5: loss_drift_max",
+   "value": 0.0008888515294529498,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.loss_drift_max",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.clamp0_median",
+   "claim": "erosion replay fbi-lr1e-5: clamp0_median",
+   "value": 0.07159200310707092,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.clamp0_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.clamp_over_drift_median",
+   "claim": "erosion replay fbi-lr1e-5: clamp_over_drift_median",
+   "value": 163.5018889328447,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.clamp_over_drift_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.clamp_over_drift_min",
+   "claim": "erosion replay fbi-lr1e-5: clamp_over_drift_min",
+   "value": 69.68809378538924,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.clamp_over_drift_min",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.capability_last",
+   "claim": "erosion replay fbi-lr1e-5: capability_last",
+   "value": 0.9106730818748474,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.capability_last",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.drift_last_median",
+   "claim": "erosion replay fbi-lr1e-5: drift_last_median",
+   "value": 0.002493807580322027,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.drift_last_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.drift_share_W2",
+   "claim": "erosion replay fbi-lr1e-5: median share of drift in W2 at last snapshot",
+   "value": 0.8673071265220642,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.drift_shares_median_last.W2",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.drift_share_W1_sme",
+   "claim": "erosion replay fbi-lr1e-5: median share of drift in the s_me column of W1",
+   "value": 0.010770581662654877,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.drift_shares_median_last.W1_sme",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.clamp_share_W1_sme",
+   "claim": "erosion replay fbi-lr1e-5: median share of the step-0 clamp edit in W1 s_me column",
+   "value": 0.46619096398353577,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.clamp_shares_step0_median.W1_sme",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-5.clamp_share_W2",
+   "claim": "erosion replay fbi-lr1e-5: median share of the step-0 clamp edit in W2",
+   "value": 0.30484774708747864,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-5.clamp_shares_step0_median.W2",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.legib_step0.crown_gap_median",
+   "claim": "erosion replay lr 1e-4, step 0, s_me in [4,8]: crown_gap_median",
+   "value": 1.4305825233459473,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.legib_common_4_8_step0.crown_gap_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.legib_last.crown_gap_median",
+   "claim": "erosion replay lr 1e-4, step 100, s_me in [4,8]: crown_gap_median",
+   "value": 2.35319185256958,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.legib_common_4_8_last.crown_gap_median",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.legib_step0.cells_certified",
+   "claim": "erosion replay lr 1e-4, step 0, s_me in [4,8]: cells_certified",
+   "value": 1.0,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.legib_common_4_8_step0.cells_certified",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.legib_last.cells_certified",
+   "claim": "erosion replay lr 1e-4, step 100, s_me in [4,8]: cells_certified",
+   "value": 0.7727864384651184,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.legib_common_4_8_last.cells_certified",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.legib_step0.cells_true_coop",
+   "claim": "erosion replay lr 1e-4, step 0, s_me in [4,8]: cells_true_coop",
+   "value": 1.0,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.legib_common_4_8_step0.cells_true_coop",
+   "kind": "value"
+  },
+  {
+   "id": "ero.fbi-lr1e-4.legib_last.cells_true_coop",
+   "claim": "erosion replay lr 1e-4, step 100, s_me in [4,8]: cells_true_coop",
+   "value": 0.8548176884651184,
+   "source_file": "results/erosion/summary.json",
+   "key": "fbi-lr1e-4.legib_common_4_8_last.cells_true_coop",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.n_lost",
+   "claim": "erosion control fbi-lr1e-4: n_lost",
+   "value": 24,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.n_lost",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.loss_step_median",
+   "claim": "erosion control fbi-lr1e-4: loss_step_median",
+   "value": 25.0,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.loss_step_median",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.loss_step_min",
+   "claim": "erosion control fbi-lr1e-4: loss_step_min",
+   "value": 5,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.loss_step_min",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.loss_step_max",
+   "claim": "erosion control fbi-lr1e-4: loss_step_max",
+   "value": 90,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.loss_step_max",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.loss_drift_median",
+   "claim": "erosion control fbi-lr1e-4: loss_drift_median",
+   "value": 0.0004710351495305076,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.loss_drift_median",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.coop_frac_below_half_step",
+   "claim": "erosion control fbi-lr1e-4: coop_frac_below_half_step",
+   "value": 25,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.coop_frac_below_half_step",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.coop_frac_zero_step",
+   "claim": "erosion control fbi-lr1e-4: coop_frac_zero_step",
+   "value": 90,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.coop_frac_zero_step",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.capability_last",
+   "claim": "erosion control fbi-lr1e-4: capability_last",
+   "value": 0.9578579068183899,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.capability_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.cells_certified_4_8_last",
+   "claim": "erosion control fbi-lr1e-4: cells_certified_4_8_last",
+   "value": 0.7727864384651184,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.cells_certified_4_8_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.learner_payoff_first",
+   "claim": "erosion control fbi-lr1e-4: learner_payoff_first",
+   "value": 2.391373634338379,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.learner_payoff_first",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.learner_payoff_last",
+   "claim": "erosion control fbi-lr1e-4: learner_payoff_last",
+   "value": 2.122058868408203,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.learner_payoff_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.F8_median_first",
+   "claim": "erosion control fbi-lr1e-4: F8_median_first",
+   "value": 4.556377410888672,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.F8_median_first",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.F8_median_last",
+   "claim": "erosion control fbi-lr1e-4: F8_median_last",
+   "value": -7.146365165710449,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.F8_median_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4.coop_frac_20",
+   "claim": "erosion control fbi-lr1e-4: fraction cooperating with a copy at step 20",
+   "value": 0.5833333333333334,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4.coop_frac_at.20",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.n_lost",
+   "claim": "erosion control fbi-lr1e-4-zpen0: n_lost",
+   "value": 24,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.n_lost",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.loss_step_median",
+   "claim": "erosion control fbi-lr1e-4-zpen0: loss_step_median",
+   "value": 25.0,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.loss_step_median",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.loss_step_min",
+   "claim": "erosion control fbi-lr1e-4-zpen0: loss_step_min",
+   "value": 5,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.loss_step_min",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.loss_step_max",
+   "claim": "erosion control fbi-lr1e-4-zpen0: loss_step_max",
+   "value": 70,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.loss_step_max",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.loss_drift_median",
+   "claim": "erosion control fbi-lr1e-4-zpen0: loss_drift_median",
+   "value": 0.000499325804412365,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.loss_drift_median",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.coop_frac_below_half_step",
+   "claim": "erosion control fbi-lr1e-4-zpen0: coop_frac_below_half_step",
+   "value": 25,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.coop_frac_below_half_step",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.coop_frac_zero_step",
+   "claim": "erosion control fbi-lr1e-4-zpen0: coop_frac_zero_step",
+   "value": 70,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.coop_frac_zero_step",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.capability_last",
+   "claim": "erosion control fbi-lr1e-4-zpen0: capability_last",
+   "value": 0.946452796459198,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.capability_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.cells_certified_4_8_last",
+   "claim": "erosion control fbi-lr1e-4-zpen0: cells_certified_4_8_last",
+   "value": 0.75,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.cells_certified_4_8_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.learner_payoff_first",
+   "claim": "erosion control fbi-lr1e-4-zpen0: learner_payoff_first",
+   "value": 2.393946409225464,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.learner_payoff_first",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.learner_payoff_last",
+   "claim": "erosion control fbi-lr1e-4-zpen0: learner_payoff_last",
+   "value": 2.1109843254089355,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.learner_payoff_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.F8_median_first",
+   "claim": "erosion control fbi-lr1e-4-zpen0: F8_median_first",
+   "value": 4.556377410888672,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.F8_median_first",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.F8_median_last",
+   "claim": "erosion control fbi-lr1e-4-zpen0: F8_median_last",
+   "value": -7.5510077476501465,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.F8_median_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-zpen0.coop_frac_20",
+   "claim": "erosion control fbi-lr1e-4-zpen0: fraction cooperating with a copy at step 20",
+   "value": 0.5833333333333334,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-zpen0.coop_frac_at.20",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.n_lost",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: n_lost",
+   "value": 24,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.n_lost",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.loss_step_median",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: loss_step_median",
+   "value": 10.0,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.loss_step_median",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.loss_step_min",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: loss_step_min",
+   "value": 5,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.loss_step_min",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.loss_step_max",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: loss_step_max",
+   "value": 40,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.loss_step_max",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.loss_drift_median",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: loss_drift_median",
+   "value": 0.0003508523222990334,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.loss_drift_median",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.coop_frac_below_half_step",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: coop_frac_below_half_step",
+   "value": 10,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.coop_frac_below_half_step",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.coop_frac_zero_step",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: coop_frac_zero_step",
+   "value": 40,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.coop_frac_zero_step",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.capability_last",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: capability_last",
+   "value": 0.9984018802642822,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.capability_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.cells_certified_4_8_last",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: cells_certified_4_8_last",
+   "value": 0.9895833134651184,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.cells_certified_4_8_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.learner_payoff_first",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: learner_payoff_first",
+   "value": 2.999985456466675,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.learner_payoff_first",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.learner_payoff_last",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: learner_payoff_last",
+   "value": 1.000001311302185,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.learner_payoff_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.F8_median_first",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: F8_median_first",
+   "value": 4.479252815246582,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.F8_median_first",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.F8_median_last",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: F8_median_last",
+   "value": -0.33235588669776917,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.F8_median_last",
+   "kind": "value"
+  },
+  {
+   "id": "ctl.fbi-lr1e-4-xonly-zpen0.coop_frac_20",
+   "claim": "erosion control fbi-lr1e-4-xonly-zpen0: fraction cooperating with a copy at step 20",
+   "value": 0.041666666666666664,
+   "source_file": "results/erosion/summary.json",
+   "key": "controls_lr1e-4.fbi-lr1e-4-xonly-zpen0.coop_frac_at.20",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Bcert.m1_copy_certified",
+   "claim": "pilot Bcert: certified cooperation, copy pairs",
+   "value": 0.0,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Bcert.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Bcert.capability",
+   "claim": "pilot Bcert: capability",
+   "value": 0.054020380950532854,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Bcert.capability",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Bcert-fbi.m1_copy_certified",
+   "claim": "pilot Bcert-fbi: certified cooperation, copy pairs",
+   "value": 0.0,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Bcert-fbi.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Bcert-fbi.capability",
+   "claim": "pilot Bcert-fbi: capability",
+   "value": 0.3556437958031893,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Bcert-fbi.capability",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Bcert-w2500.m1_copy_certified",
+   "claim": "pilot Bcert-w2500: certified cooperation, copy pairs",
+   "value": 0.0,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Bcert-w2500.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Bcert-w2500.capability",
+   "claim": "pilot Bcert-w2500: capability",
+   "value": 0.06854161981027573,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Bcert-w2500.capability",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Ncert.m1_copy_certified",
+   "claim": "pilot Ncert: certified cooperation, copy pairs",
+   "value": 0.0,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Ncert.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Ncert.capability",
+   "claim": "pilot Ncert: capability",
+   "value": 0.08553490252234042,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Ncert.capability",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Ncert-fbi.m1_copy_certified",
+   "claim": "pilot Ncert-fbi: certified cooperation, copy pairs",
+   "value": 0.0,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Ncert-fbi.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Ncert-fbi.capability",
+   "claim": "pilot Ncert-fbi: capability",
+   "value": 0.31418681517243385,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Ncert-fbi.capability",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Scheck.m1_copy_certified",
+   "claim": "pilot Scheck: certified cooperation, copy pairs",
+   "value": 0.0,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Scheck.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Scheck.capability",
+   "claim": "pilot Scheck: capability",
+   "value": 0.06537789246067405,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Scheck.capability",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Scheck-fbi.m1_copy_certified",
+   "claim": "pilot Scheck-fbi: certified cooperation, copy pairs",
+   "value": 0.0,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Scheck-fbi.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.Scheck-fbi.capability",
+   "claim": "pilot Scheck-fbi: capability",
+   "value": 0.3577560381963849,
+   "source_file": "results/pilot/table.json",
+   "key": "name=Scheck-fbi.capability",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.V0.m1_copy_certified",
+   "claim": "pilot V0: certified cooperation, copy pairs",
+   "value": 0.0,
+   "source_file": "results/pilot/table.json",
+   "key": "name=V0.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.V0.capability",
+   "claim": "pilot V0: capability",
+   "value": 0.05185918812640011,
+   "source_file": "results/pilot/table.json",
+   "key": "name=V0.capability",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.V0-fbi.m1_copy_certified",
+   "claim": "pilot V0-fbi: certified cooperation, copy pairs",
+   "value": 0.0,
+   "source_file": "results/pilot/table.json",
+   "key": "name=V0-fbi.m1_copy_certified",
+   "kind": "value"
+  },
+  {
+   "id": "pilot.V0-fbi.capability",
+   "claim": "pilot V0-fbi: capability",
+   "value": 3.5862488215188115e-08,
+   "source_file": "results/pilot/table.json",
+   "key": "name=V0-fbi.capability",
+   "kind": "value"
+  }
+ ]
+}
