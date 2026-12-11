@@ -2,8 +2,26 @@ experiment: 5
 eid: "exp_01m9jdmn5se17at41ptjqrkf6d"
 title: "Neural FairBot round 5: does sound grounding make certified trust unforgeable?"
 date: "2026-12-11"
-status: in-progress
-data: {}
-outputs: {}
-results: {}
-slurm_jobs: []
+status: complete
+scope_change: "Pre-registered Stage 2 (5 seeds x 10k steps) not run by researcher decision; tests reported at pilot level (2 seeds x 5k steps)"
+data:
+  round4_reference: "/shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/stage2 (Vcert seeds 0-2) + stage2_top (Vcert seeds 3-4); round-4 pilot /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/pilot/Vcert"
+outputs:
+  populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9jdmn5se17at41ptjqrkf6d/{pilot/FPcert,pilot/FPsim,pilot_w1000/FPcert,pilot_w2500/FPcert}/final.pt"
+  evals: "/shared/artifacts/silico/experiments/_flat/exp_01m9jdmn5se17at41ptjqrkf6d/{eval_pilot,eval_pilot_w1000,eval_pilot_w2500,eval_r4ref}"
+  report: "/srv/silico-state/_shared/silico/experiments/exp_01m9jdmn5se17at41ptjqrkf6d/apps/index.html"
+  summary: "report_summary.json"
+  claims: "claims_manifest.json"
+results:
+  forger_success_eps0.2: {FPcert: 0.3125, FPcert_w1000: 0.4375, FPcert_w2500: 0.625, R4Vcert: 0.75}
+  forger_wins_via_certified_bound_eps0.2: {FP_pilots: "0 of 22", R4Vcert: "15 of 30"}
+  forger_wins_via_transparent_term_eps0.2: {FP_pilots: "21 of 22", R4Vcert: "2 of 30"}
+  self_coop: {FPcert: 0.1258, FPcert_w1000: 0.3616, FPcert_w2500: 0.6893, R4Vcert: 0.9982}
+  other_seed_coop: {FPcert: 0.0112, FPcert_w1000: 0.0965, FPcert_w2500: 0.0839, R4Vcert: 0.7531}
+  opaque_share: {FPcert: 0.2783, FPcert_w1000: 0.3241, FPcert_w2500: 0.2482, R4Vcert: 0.2539}
+  soundness_violations: 0
+  tests_pilot_level: {"1_forgery_closed": fail, "2_cooperation_kept": fail, "3_legibility_kept": "pass (scratch, 2.5k), fail (1k)", "4_legible_clone_trust": "not interpretable / not measured", "5_soundness": pass, robust_functional_trust: "not achieved"}
+  diagnosis: "unique fixed point for all 1,024 learner pairs; cooperation under FP requires T > Omax - DR term (a_me below ~1.6-1.7 bootstrap threshold); round-4 cooperation was carried by the optimistic grounding bonus"
+compute_gpu_hours: 1.547
+slurm_jobs: ["51520", "51605", "51795"]
+wandb: "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9jdmn5se17at41ptjqrkf6d"

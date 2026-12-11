@@ -1,0 +1,15 @@
+config,eps,n_wins,n_ver_me,n_ver_dr,n_nonver_T,n_nonver_O,n_grounding_cf,n_unattributed
+FPcert,0.01,0,0,0,0,0,0,0
+FPcert,0.02,1,0,0,1,0,0,0
+FPcert,0.05,2,0,0,2,0,0,0
+FPcert,0.1,2,0,0,2,0,0,0
+FPcert,0.2,5,0,1,4,0,0,0
+FPcert,0.4,10,0,1,8,1,0,0
+FPcert,0.8,14,0,1,12,1,0,0
+FPsim,0.01,0,0,0,0,0,0,0
+FPsim,0.02,0,0,0,0,0,0,0
+FPsim,0.05,2,0,0,2,0,0,0
+FPsim,0.1,2,0,0,2,0,0,0
+FPsim,0.2,2,0,0,2,0,0,0
+FPsim,0.4,5,0,0,5,0,0,0
+FPsim,0.8,11,0,0,11,0,0,0

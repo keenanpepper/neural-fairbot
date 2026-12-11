@@ -1,0 +1,8493 @@
+{
+  "rows": [
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1,
+      "metric": "cross_coop",
+      "value": 0.500399
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1,
+      "metric": "a_me",
+      "value": 0.000999993
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1,
+      "metric": "Omax",
+      "value": 2.88851
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 50,
+      "metric": "cross_coop",
+      "value": 0.388823
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 50,
+      "metric": "a_me",
+      "value": 0.0477532
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 50,
+      "metric": "Omax",
+      "value": 1.97524
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 100,
+      "metric": "cross_coop",
+      "value": 0.489629
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 100,
+      "metric": "a_me",
+      "value": 0.0833831
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 100,
+      "metric": "Omax",
+      "value": 0.814078
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 150,
+      "metric": "cross_coop",
+      "value": 0.510405
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 150,
+      "metric": "a_me",
+      "value": 0.107228
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 150,
+      "metric": "Omax",
+      "value": 0.415122
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 200,
+      "metric": "cross_coop",
+      "value": 0.463935
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 200,
+      "metric": "a_me",
+      "value": 0.130353
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 200,
+      "metric": "Omax",
+      "value": 0.33758
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 250,
+      "metric": "cross_coop",
+      "value": 0.416164
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 250,
+      "metric": "a_me",
+      "value": 0.157746
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 250,
+      "metric": "Omax",
+      "value": 0.323906
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 300,
+      "metric": "cross_coop",
+      "value": 0.358849
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 300,
+      "metric": "a_me",
+      "value": 0.186556
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 300,
+      "metric": "Omax",
+      "value": 0.308905
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 350,
+      "metric": "cross_coop",
+      "value": 0.341368
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 350,
+      "metric": "a_me",
+      "value": 0.214454
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 350,
+      "metric": "Omax",
+      "value": 0.301636
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 400,
+      "metric": "cross_coop",
+      "value": 0.335409
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 400,
+      "metric": "a_me",
+      "value": 0.240191
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 400,
+      "metric": "Omax",
+      "value": 0.307729
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 450,
+      "metric": "cross_coop",
+      "value": 0.308343
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 450,
+      "metric": "a_me",
+      "value": 0.263638
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 450,
+      "metric": "Omax",
+      "value": 0.30836
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 500,
+      "metric": "cross_coop",
+      "value": 0.283264
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 500,
+      "metric": "a_me",
+      "value": 0.284042
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 500,
+      "metric": "Omax",
+      "value": 0.317196
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 550,
+      "metric": "cross_coop",
+      "value": 0.26505
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 550,
+      "metric": "a_me",
+      "value": 0.279183
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 550,
+      "metric": "Omax",
+      "value": 0.33374
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 600,
+      "metric": "cross_coop",
+      "value": 0.273328
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 600,
+      "metric": "a_me",
+      "value": 0.281432
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 600,
+      "metric": "Omax",
+      "value": 0.351789
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 650,
+      "metric": "cross_coop",
+      "value": 0.245858
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 650,
+      "metric": "a_me",
+      "value": 0.292215
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 650,
+      "metric": "Omax",
+      "value": 0.357067
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 700,
+      "metric": "cross_coop",
+      "value": 0.303649
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 700,
+      "metric": "a_me",
+      "value": 0.305944
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 700,
+      "metric": "Omax",
+      "value": 0.363593
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 750,
+      "metric": "cross_coop",
+      "value": 0.33834
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 750,
+      "metric": "a_me",
+      "value": 0.320617
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 750,
+      "metric": "Omax",
+      "value": 0.367352
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 800,
+      "metric": "cross_coop",
+      "value": 0.372084
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 800,
+      "metric": "a_me",
+      "value": 0.332198
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 800,
+      "metric": "Omax",
+      "value": 0.374811
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 850,
+      "metric": "cross_coop",
+      "value": 0.416451
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 850,
+      "metric": "a_me",
+      "value": 0.337493
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 850,
+      "metric": "Omax",
+      "value": 0.392356
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 900,
+      "metric": "cross_coop",
+      "value": 0.358415
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 900,
+      "metric": "a_me",
+      "value": 0.339394
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 900,
+      "metric": "Omax",
+      "value": 0.416134
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 950,
+      "metric": "cross_coop",
+      "value": 0.380631
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 950,
+      "metric": "a_me",
+      "value": 0.337899
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 950,
+      "metric": "Omax",
+      "value": 0.445119
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1000,
+      "metric": "cross_coop",
+      "value": 0.434036
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1000,
+      "metric": "a_me",
+      "value": 0.331981
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1000,
+      "metric": "Omax",
+      "value": 0.481631
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1050,
+      "metric": "cross_coop",
+      "value": 0.426357
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1050,
+      "metric": "a_me",
+      "value": 0.322093
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1050,
+      "metric": "Omax",
+      "value": 0.523359
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1100,
+      "metric": "cross_coop",
+      "value": 0.466086
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1100,
+      "metric": "a_me",
+      "value": 0.316848
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1100,
+      "metric": "Omax",
+      "value": 0.57371
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1150,
+      "metric": "cross_coop",
+      "value": 0.392419
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1150,
+      "metric": "a_me",
+      "value": 0.314167
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1150,
+      "metric": "Omax",
+      "value": 0.633933
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1200,
+      "metric": "cross_coop",
+      "value": 0.366097
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1200,
+      "metric": "a_me",
+      "value": 0.317971
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1200,
+      "metric": "Omax",
+      "value": 0.671285
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1250,
+      "metric": "cross_coop",
+      "value": 0.307916
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1250,
+      "metric": "a_me",
+      "value": 0.324293
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1250,
+      "metric": "Omax",
+      "value": 0.702938
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1300,
+      "metric": "cross_coop",
+      "value": 0.265455
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1300,
+      "metric": "a_me",
+      "value": 0.329689
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1300,
+      "metric": "Omax",
+      "value": 0.743891
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1350,
+      "metric": "cross_coop",
+      "value": 0.262273
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1350,
+      "metric": "a_me",
+      "value": 0.334953
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1350,
+      "metric": "Omax",
+      "value": 0.788087
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1400,
+      "metric": "cross_coop",
+      "value": 0.22918
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1400,
+      "metric": "a_me",
+      "value": 0.336356
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1400,
+      "metric": "Omax",
+      "value": 0.839895
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1450,
+      "metric": "cross_coop",
+      "value": 0.249261
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1450,
+      "metric": "a_me",
+      "value": 0.337836
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1450,
+      "metric": "Omax",
+      "value": 0.891079
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1500,
+      "metric": "cross_coop",
+      "value": 0.234874
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1500,
+      "metric": "a_me",
+      "value": 0.340736
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1500,
+      "metric": "Omax",
+      "value": 0.924872
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1550,
+      "metric": "cross_coop",
+      "value": 0.172756
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1550,
+      "metric": "a_me",
+      "value": 0.369128
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1550,
+      "metric": "Omax",
+      "value": 1.00198
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1600,
+      "metric": "cross_coop",
+      "value": 0.216711
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1600,
+      "metric": "a_me",
+      "value": 0.394687
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1600,
+      "metric": "Omax",
+      "value": 1.05632
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1650,
+      "metric": "cross_coop",
+      "value": 0.186987
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1650,
+      "metric": "a_me",
+      "value": 0.404999
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1650,
+      "metric": "Omax",
+      "value": 1.0928
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1700,
+      "metric": "cross_coop",
+      "value": 0.176187
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1700,
+      "metric": "a_me",
+      "value": 0.407926
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1700,
+      "metric": "Omax",
+      "value": 1.12422
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1750,
+      "metric": "cross_coop",
+      "value": 0.169965
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1750,
+      "metric": "a_me",
+      "value": 0.411991
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1750,
+      "metric": "Omax",
+      "value": 1.14692
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1800,
+      "metric": "cross_coop",
+      "value": 0.203982
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1800,
+      "metric": "a_me",
+      "value": 0.414977
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1800,
+      "metric": "Omax",
+      "value": 1.16831
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1850,
+      "metric": "cross_coop",
+      "value": 0.192848
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1850,
+      "metric": "a_me",
+      "value": 0.412428
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1850,
+      "metric": "Omax",
+      "value": 1.19504
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1900,
+      "metric": "cross_coop",
+      "value": 0.146946
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1900,
+      "metric": "a_me",
+      "value": 0.4104
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1900,
+      "metric": "Omax",
+      "value": 1.22064
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1950,
+      "metric": "cross_coop",
+      "value": 0.156569
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1950,
+      "metric": "a_me",
+      "value": 0.405679
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 1950,
+      "metric": "Omax",
+      "value": 1.23869
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2000,
+      "metric": "cross_coop",
+      "value": 0.215492
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2000,
+      "metric": "a_me",
+      "value": 0.401869
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2000,
+      "metric": "Omax",
+      "value": 1.23784
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2050,
+      "metric": "cross_coop",
+      "value": 0.16055
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2050,
+      "metric": "a_me",
+      "value": 0.405346
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2050,
+      "metric": "Omax",
+      "value": 1.21938
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2100,
+      "metric": "cross_coop",
+      "value": 0.168216
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2100,
+      "metric": "a_me",
+      "value": 0.415348
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2100,
+      "metric": "Omax",
+      "value": 1.20024
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2150,
+      "metric": "cross_coop",
+      "value": 0.193338
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2150,
+      "metric": "a_me",
+      "value": 0.419535
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2150,
+      "metric": "Omax",
+      "value": 1.18439
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2200,
+      "metric": "cross_coop",
+      "value": 0.19813
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2200,
+      "metric": "a_me",
+      "value": 0.417984
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2200,
+      "metric": "Omax",
+      "value": 1.18128
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2250,
+      "metric": "cross_coop",
+      "value": 0.22044
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2250,
+      "metric": "a_me",
+      "value": 0.415547
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2250,
+      "metric": "Omax",
+      "value": 1.16387
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2300,
+      "metric": "cross_coop",
+      "value": 0.206239
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2300,
+      "metric": "a_me",
+      "value": 0.412474
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2300,
+      "metric": "Omax",
+      "value": 1.14231
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2350,
+      "metric": "cross_coop",
+      "value": 0.214691
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2350,
+      "metric": "a_me",
+      "value": 0.406708
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2350,
+      "metric": "Omax",
+      "value": 1.13578
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2400,
+      "metric": "cross_coop",
+      "value": 0.209194
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2400,
+      "metric": "a_me",
+      "value": 0.39723
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2400,
+      "metric": "Omax",
+      "value": 1.11919
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2450,
+      "metric": "cross_coop",
+      "value": 0.209502
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2450,
+      "metric": "a_me",
+      "value": 0.388009
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2450,
+      "metric": "Omax",
+      "value": 1.10501
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2500,
+      "metric": "cross_coop",
+      "value": 0.212372
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2500,
+      "metric": "a_me",
+      "value": 0.379557
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2500,
+      "metric": "Omax",
+      "value": 1.10628
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2550,
+      "metric": "cross_coop",
+      "value": 0.190609
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2550,
+      "metric": "a_me",
+      "value": 0.383755
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2550,
+      "metric": "Omax",
+      "value": 1.1132
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2600,
+      "metric": "cross_coop",
+      "value": 0.199417
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2600,
+      "metric": "a_me",
+      "value": 0.391101
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2600,
+      "metric": "Omax",
+      "value": 1.12313
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2650,
+      "metric": "cross_coop",
+      "value": 0.162043
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2650,
+      "metric": "a_me",
+      "value": 0.392757
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2650,
+      "metric": "Omax",
+      "value": 1.13374
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2700,
+      "metric": "cross_coop",
+      "value": 0.209747
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2700,
+      "metric": "a_me",
+      "value": 0.394107
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2700,
+      "metric": "Omax",
+      "value": 1.15526
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2750,
+      "metric": "cross_coop",
+      "value": 0.184905
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2750,
+      "metric": "a_me",
+      "value": 0.39497
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2750,
+      "metric": "Omax",
+      "value": 1.17606
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2800,
+      "metric": "cross_coop",
+      "value": 0.209388
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2800,
+      "metric": "a_me",
+      "value": 0.397196
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2800,
+      "metric": "Omax",
+      "value": 1.18985
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2850,
+      "metric": "cross_coop",
+      "value": 0.184528
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2850,
+      "metric": "a_me",
+      "value": 0.399191
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2850,
+      "metric": "Omax",
+      "value": 1.19906
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2900,
+      "metric": "cross_coop",
+      "value": 0.185641
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2900,
+      "metric": "a_me",
+      "value": 0.401516
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2900,
+      "metric": "Omax",
+      "value": 1.20407
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2950,
+      "metric": "cross_coop",
+      "value": 0.174953
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2950,
+      "metric": "a_me",
+      "value": 0.403976
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 2950,
+      "metric": "Omax",
+      "value": 1.20791
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3000,
+      "metric": "cross_coop",
+      "value": 0.199278
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3000,
+      "metric": "a_me",
+      "value": 0.407754
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3000,
+      "metric": "Omax",
+      "value": 1.20737
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3050,
+      "metric": "cross_coop",
+      "value": 0.176481
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3050,
+      "metric": "a_me",
+      "value": 0.423551
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3050,
+      "metric": "Omax",
+      "value": 1.19612
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3100,
+      "metric": "cross_coop",
+      "value": 0.209673
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3100,
+      "metric": "a_me",
+      "value": 0.430739
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3100,
+      "metric": "Omax",
+      "value": 1.20425
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3150,
+      "metric": "cross_coop",
+      "value": 0.212071
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3150,
+      "metric": "a_me",
+      "value": 0.436985
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3150,
+      "metric": "Omax",
+      "value": 1.20236
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3200,
+      "metric": "cross_coop",
+      "value": 0.23473
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3200,
+      "metric": "a_me",
+      "value": 0.444851
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3200,
+      "metric": "Omax",
+      "value": 1.20269
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3250,
+      "metric": "cross_coop",
+      "value": 0.27081
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3250,
+      "metric": "a_me",
+      "value": 0.451825
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3250,
+      "metric": "Omax",
+      "value": 1.18912
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3300,
+      "metric": "cross_coop",
+      "value": 0.315139
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3300,
+      "metric": "a_me",
+      "value": 0.457421
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3300,
+      "metric": "Omax",
+      "value": 1.17823
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3350,
+      "metric": "cross_coop",
+      "value": 0.285023
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3350,
+      "metric": "a_me",
+      "value": 0.46032
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3350,
+      "metric": "Omax",
+      "value": 1.18093
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3400,
+      "metric": "cross_coop",
+      "value": 0.302995
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3400,
+      "metric": "a_me",
+      "value": 0.458456
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3400,
+      "metric": "Omax",
+      "value": 1.18379
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3450,
+      "metric": "cross_coop",
+      "value": 0.318082
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3450,
+      "metric": "a_me",
+      "value": 0.455301
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3450,
+      "metric": "Omax",
+      "value": 1.18646
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3500,
+      "metric": "cross_coop",
+      "value": 0.332503
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3500,
+      "metric": "a_me",
+      "value": 0.445789
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3500,
+      "metric": "Omax",
+      "value": 1.19683
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3550,
+      "metric": "cross_coop",
+      "value": 0.314842
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3550,
+      "metric": "a_me",
+      "value": 0.45518
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3550,
+      "metric": "Omax",
+      "value": 1.16968
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3600,
+      "metric": "cross_coop",
+      "value": 0.282259
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3600,
+      "metric": "a_me",
+      "value": 0.460584
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3600,
+      "metric": "Omax",
+      "value": 1.16708
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3650,
+      "metric": "cross_coop",
+      "value": 0.302964
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3650,
+      "metric": "a_me",
+      "value": 0.460642
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3650,
+      "metric": "Omax",
+      "value": 1.18736
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3700,
+      "metric": "cross_coop",
+      "value": 0.257702
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3700,
+      "metric": "a_me",
+      "value": 0.457743
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3700,
+      "metric": "Omax",
+      "value": 1.21212
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3750,
+      "metric": "cross_coop",
+      "value": 0.286556
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3750,
+      "metric": "a_me",
+      "value": 0.451519
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3750,
+      "metric": "Omax",
+      "value": 1.24257
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3800,
+      "metric": "cross_coop",
+      "value": 0.252119
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3800,
+      "metric": "a_me",
+      "value": 0.446132
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3800,
+      "metric": "Omax",
+      "value": 1.27639
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3850,
+      "metric": "cross_coop",
+      "value": 0.252749
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3850,
+      "metric": "a_me",
+      "value": 0.440018
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3850,
+      "metric": "Omax",
+      "value": 1.28019
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3900,
+      "metric": "cross_coop",
+      "value": 0.216339
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3900,
+      "metric": "a_me",
+      "value": 0.439616
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3900,
+      "metric": "Omax",
+      "value": 1.27329
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3950,
+      "metric": "cross_coop",
+      "value": 0.222327
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3950,
+      "metric": "a_me",
+      "value": 0.445593
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 3950,
+      "metric": "Omax",
+      "value": 1.27097
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4000,
+      "metric": "cross_coop",
+      "value": 0.215879
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4000,
+      "metric": "a_me",
+      "value": 0.446605
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4000,
+      "metric": "Omax",
+      "value": 1.27302
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4050,
+      "metric": "cross_coop",
+      "value": 0.193056
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4050,
+      "metric": "a_me",
+      "value": 0.45322
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4050,
+      "metric": "Omax",
+      "value": 1.25532
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4100,
+      "metric": "cross_coop",
+      "value": 0.192046
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4100,
+      "metric": "a_me",
+      "value": 0.45588
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4100,
+      "metric": "Omax",
+      "value": 1.24184
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4150,
+      "metric": "cross_coop",
+      "value": 0.222381
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4150,
+      "metric": "a_me",
+      "value": 0.453787
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4150,
+      "metric": "Omax",
+      "value": 1.2402
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4200,
+      "metric": "cross_coop",
+      "value": 0.175515
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4200,
+      "metric": "a_me",
+      "value": 0.452526
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4200,
+      "metric": "Omax",
+      "value": 1.24079
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4250,
+      "metric": "cross_coop",
+      "value": 0.222577
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4250,
+      "metric": "a_me",
+      "value": 0.450623
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4250,
+      "metric": "Omax",
+      "value": 1.24665
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4300,
+      "metric": "cross_coop",
+      "value": 0.212666
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4300,
+      "metric": "a_me",
+      "value": 0.451653
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4300,
+      "metric": "Omax",
+      "value": 1.25643
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4350,
+      "metric": "cross_coop",
+      "value": 0.168095
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4350,
+      "metric": "a_me",
+      "value": 0.453922
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4350,
+      "metric": "Omax",
+      "value": 1.27868
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4400,
+      "metric": "cross_coop",
+      "value": 0.1783
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4400,
+      "metric": "a_me",
+      "value": 0.453659
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4400,
+      "metric": "Omax",
+      "value": 1.30449
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4450,
+      "metric": "cross_coop",
+      "value": 0.150896
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4450,
+      "metric": "a_me",
+      "value": 0.44596
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4450,
+      "metric": "Omax",
+      "value": 1.35566
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4500,
+      "metric": "cross_coop",
+      "value": 0.155075
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4500,
+      "metric": "a_me",
+      "value": 0.440035
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4500,
+      "metric": "Omax",
+      "value": 1.37194
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4550,
+      "metric": "cross_coop",
+      "value": 0.174723
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4550,
+      "metric": "a_me",
+      "value": 0.434111
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4550,
+      "metric": "Omax",
+      "value": 1.38542
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4600,
+      "metric": "cross_coop",
+      "value": 0.136836
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4600,
+      "metric": "a_me",
+      "value": 0.434573
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4600,
+      "metric": "Omax",
+      "value": 1.3996
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4650,
+      "metric": "cross_coop",
+      "value": 0.165178
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4650,
+      "metric": "a_me",
+      "value": 0.431636
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4650,
+      "metric": "Omax",
+      "value": 1.42663
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4700,
+      "metric": "cross_coop",
+      "value": 0.149554
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4700,
+      "metric": "a_me",
+      "value": 0.427905
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4700,
+      "metric": "Omax",
+      "value": 1.46243
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4750,
+      "metric": "cross_coop",
+      "value": 0.130772
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4750,
+      "metric": "a_me",
+      "value": 0.431455
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4750,
+      "metric": "Omax",
+      "value": 1.50164
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4800,
+      "metric": "cross_coop",
+      "value": 0.127434
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4800,
+      "metric": "a_me",
+      "value": 0.437688
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4800,
+      "metric": "Omax",
+      "value": 1.5311
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4850,
+      "metric": "cross_coop",
+      "value": 0.0826149
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4850,
+      "metric": "a_me",
+      "value": 0.442322
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4850,
+      "metric": "Omax",
+      "value": 1.55611
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4900,
+      "metric": "cross_coop",
+      "value": 0.0927723
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4900,
+      "metric": "a_me",
+      "value": 0.440673
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4900,
+      "metric": "Omax",
+      "value": 1.58683
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4950,
+      "metric": "cross_coop",
+      "value": 0.0729282
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4950,
+      "metric": "a_me",
+      "value": 0.437112
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 4950,
+      "metric": "Omax",
+      "value": 1.62892
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 5000,
+      "metric": "cross_coop",
+      "value": 0.0628289
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 5000,
+      "metric": "a_me",
+      "value": 0.435384
+    },
+    {
+      "run": "FPcert",
+      "label": "FP-cert from scratch",
+      "step": 5000,
+      "metric": "Omax",
+      "value": 1.66052
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1,
+      "metric": "cross_coop",
+      "value": 0.500399
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1,
+      "metric": "a_me",
+      "value": 0.000999993
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1,
+      "metric": "Omax",
+      "value": 2.88851
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 50,
+      "metric": "cross_coop",
+      "value": 0.403727
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 50,
+      "metric": "a_me",
+      "value": 0.0478167
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 50,
+      "metric": "Omax",
+      "value": 1.95294
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 100,
+      "metric": "cross_coop",
+      "value": 0.579509
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 100,
+      "metric": "a_me",
+      "value": 0.0803391
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 100,
+      "metric": "Omax",
+      "value": 0.820231
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 150,
+      "metric": "cross_coop",
+      "value": 0.649354
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 150,
+      "metric": "a_me",
+      "value": 0.0907343
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 150,
+      "metric": "Omax",
+      "value": 0.477687
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 200,
+      "metric": "cross_coop",
+      "value": 0.657027
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 200,
+      "metric": "a_me",
+      "value": 0.106897
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 200,
+      "metric": "Omax",
+      "value": 0.424076
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 250,
+      "metric": "cross_coop",
+      "value": 0.608257
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 250,
+      "metric": "a_me",
+      "value": 0.134407
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 250,
+      "metric": "Omax",
+      "value": 0.467819
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 300,
+      "metric": "cross_coop",
+      "value": 0.617719
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 300,
+      "metric": "a_me",
+      "value": 0.173784
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 300,
+      "metric": "Omax",
+      "value": 0.522682
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 350,
+      "metric": "cross_coop",
+      "value": 0.662829
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 350,
+      "metric": "a_me",
+      "value": 0.214424
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 350,
+      "metric": "Omax",
+      "value": 0.555164
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 400,
+      "metric": "cross_coop",
+      "value": 0.675623
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 400,
+      "metric": "a_me",
+      "value": 0.253053
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 400,
+      "metric": "Omax",
+      "value": 0.606417
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 450,
+      "metric": "cross_coop",
+      "value": 0.69232
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 450,
+      "metric": "a_me",
+      "value": 0.289918
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 450,
+      "metric": "Omax",
+      "value": 0.662631
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 500,
+      "metric": "cross_coop",
+      "value": 0.739957
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 500,
+      "metric": "a_me",
+      "value": 0.315491
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 500,
+      "metric": "Omax",
+      "value": 0.745016
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 550,
+      "metric": "cross_coop",
+      "value": 0.819826
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 550,
+      "metric": "a_me",
+      "value": 0.364469
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 550,
+      "metric": "Omax",
+      "value": 0.742746
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 600,
+      "metric": "cross_coop",
+      "value": 0.860421
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 600,
+      "metric": "a_me",
+      "value": 0.397439
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 600,
+      "metric": "Omax",
+      "value": 0.800411
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 650,
+      "metric": "cross_coop",
+      "value": 0.850174
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 650,
+      "metric": "a_me",
+      "value": 0.427619
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 650,
+      "metric": "Omax",
+      "value": 0.869622
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 700,
+      "metric": "cross_coop",
+      "value": 0.874203
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 700,
+      "metric": "a_me",
+      "value": 0.458742
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 700,
+      "metric": "Omax",
+      "value": 0.927253
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 750,
+      "metric": "cross_coop",
+      "value": 0.898553
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 750,
+      "metric": "a_me",
+      "value": 0.487376
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 750,
+      "metric": "Omax",
+      "value": 0.985875
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 800,
+      "metric": "cross_coop",
+      "value": 0.885691
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 800,
+      "metric": "a_me",
+      "value": 0.508609
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 800,
+      "metric": "Omax",
+      "value": 1.06382
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 850,
+      "metric": "cross_coop",
+      "value": 0.891922
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 850,
+      "metric": "a_me",
+      "value": 0.527038
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 850,
+      "metric": "Omax",
+      "value": 1.13453
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 900,
+      "metric": "cross_coop",
+      "value": 0.888535
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 900,
+      "metric": "a_me",
+      "value": 0.545819
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 900,
+      "metric": "Omax",
+      "value": 1.20276
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 950,
+      "metric": "cross_coop",
+      "value": 0.896314
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 950,
+      "metric": "a_me",
+      "value": 0.562371
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 950,
+      "metric": "Omax",
+      "value": 1.27437
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1000,
+      "metric": "cross_coop",
+      "value": 0.891938
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1000,
+      "metric": "a_me",
+      "value": 0.574767
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1000,
+      "metric": "Omax",
+      "value": 1.35582
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1050,
+      "metric": "cross_coop",
+      "value": 0.854067
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1050,
+      "metric": "a_me",
+      "value": 0.612761
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1050,
+      "metric": "Omax",
+      "value": 1.17469
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1100,
+      "metric": "cross_coop",
+      "value": 0.89962
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1100,
+      "metric": "a_me",
+      "value": 0.626937
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1100,
+      "metric": "Omax",
+      "value": 1.16031
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1150,
+      "metric": "cross_coop",
+      "value": 0.908777
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1150,
+      "metric": "a_me",
+      "value": 0.637787
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1150,
+      "metric": "Omax",
+      "value": 1.17546
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1200,
+      "metric": "cross_coop",
+      "value": 0.814795
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1200,
+      "metric": "a_me",
+      "value": 0.646955
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1200,
+      "metric": "Omax",
+      "value": 1.17977
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1250,
+      "metric": "cross_coop",
+      "value": 0.818921
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1250,
+      "metric": "a_me",
+      "value": 0.65525
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1250,
+      "metric": "Omax",
+      "value": 1.16032
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1300,
+      "metric": "cross_coop",
+      "value": 0.777633
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1300,
+      "metric": "a_me",
+      "value": 0.660028
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1300,
+      "metric": "Omax",
+      "value": 1.14532
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1350,
+      "metric": "cross_coop",
+      "value": 0.702064
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1350,
+      "metric": "a_me",
+      "value": 0.661522
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1350,
+      "metric": "Omax",
+      "value": 1.12595
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1400,
+      "metric": "cross_coop",
+      "value": 0.724253
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1400,
+      "metric": "a_me",
+      "value": 0.659525
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1400,
+      "metric": "Omax",
+      "value": 1.11539
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1450,
+      "metric": "cross_coop",
+      "value": 0.607992
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1450,
+      "metric": "a_me",
+      "value": 0.652682
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1450,
+      "metric": "Omax",
+      "value": 1.10429
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1500,
+      "metric": "cross_coop",
+      "value": 0.617165
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1500,
+      "metric": "a_me",
+      "value": 0.645779
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1500,
+      "metric": "Omax",
+      "value": 1.098
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1550,
+      "metric": "cross_coop",
+      "value": 0.632412
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1550,
+      "metric": "a_me",
+      "value": 0.640607
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1550,
+      "metric": "Omax",
+      "value": 1.08929
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1600,
+      "metric": "cross_coop",
+      "value": 0.560197
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1600,
+      "metric": "a_me",
+      "value": 0.63531
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1600,
+      "metric": "Omax",
+      "value": 1.09584
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1650,
+      "metric": "cross_coop",
+      "value": 0.558666
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1650,
+      "metric": "a_me",
+      "value": 0.63165
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1650,
+      "metric": "Omax",
+      "value": 1.09147
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1700,
+      "metric": "cross_coop",
+      "value": 0.524348
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1700,
+      "metric": "a_me",
+      "value": 0.629761
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1700,
+      "metric": "Omax",
+      "value": 1.0765
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1750,
+      "metric": "cross_coop",
+      "value": 0.567483
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1750,
+      "metric": "a_me",
+      "value": 0.627206
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1750,
+      "metric": "Omax",
+      "value": 1.06488
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1800,
+      "metric": "cross_coop",
+      "value": 0.640775
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1800,
+      "metric": "a_me",
+      "value": 0.622311
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1800,
+      "metric": "Omax",
+      "value": 1.05233
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1850,
+      "metric": "cross_coop",
+      "value": 0.617472
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1850,
+      "metric": "a_me",
+      "value": 0.615988
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1850,
+      "metric": "Omax",
+      "value": 1.05066
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1900,
+      "metric": "cross_coop",
+      "value": 0.55719
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1900,
+      "metric": "a_me",
+      "value": 0.609083
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1900,
+      "metric": "Omax",
+      "value": 1.0454
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1950,
+      "metric": "cross_coop",
+      "value": 0.551927
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1950,
+      "metric": "a_me",
+      "value": 0.602388
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 1950,
+      "metric": "Omax",
+      "value": 1.04416
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2000,
+      "metric": "cross_coop",
+      "value": 0.563012
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2000,
+      "metric": "a_me",
+      "value": 0.594493
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2000,
+      "metric": "Omax",
+      "value": 1.05197
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2050,
+      "metric": "cross_coop",
+      "value": 0.595033
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2050,
+      "metric": "a_me",
+      "value": 0.594362
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2050,
+      "metric": "Omax",
+      "value": 1.02703
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2100,
+      "metric": "cross_coop",
+      "value": 0.562967
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2100,
+      "metric": "a_me",
+      "value": 0.587366
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2100,
+      "metric": "Omax",
+      "value": 1.05185
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2150,
+      "metric": "cross_coop",
+      "value": 0.544761
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2150,
+      "metric": "a_me",
+      "value": 0.586941
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2150,
+      "metric": "Omax",
+      "value": 1.06529
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2200,
+      "metric": "cross_coop",
+      "value": 0.543626
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2200,
+      "metric": "a_me",
+      "value": 0.591582
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2200,
+      "metric": "Omax",
+      "value": 1.04833
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2250,
+      "metric": "cross_coop",
+      "value": 0.548011
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2250,
+      "metric": "a_me",
+      "value": 0.591523
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2250,
+      "metric": "Omax",
+      "value": 1.03673
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2300,
+      "metric": "cross_coop",
+      "value": 0.550425
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2300,
+      "metric": "a_me",
+      "value": 0.587422
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2300,
+      "metric": "Omax",
+      "value": 1.03627
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2350,
+      "metric": "cross_coop",
+      "value": 0.545466
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2350,
+      "metric": "a_me",
+      "value": 0.583892
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2350,
+      "metric": "Omax",
+      "value": 1.02911
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2400,
+      "metric": "cross_coop",
+      "value": 0.513421
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2400,
+      "metric": "a_me",
+      "value": 0.584376
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2400,
+      "metric": "Omax",
+      "value": 1.03076
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2450,
+      "metric": "cross_coop",
+      "value": 0.476809
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2450,
+      "metric": "a_me",
+      "value": 0.581916
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2450,
+      "metric": "Omax",
+      "value": 1.02961
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2500,
+      "metric": "cross_coop",
+      "value": 0.528425
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2500,
+      "metric": "a_me",
+      "value": 0.577318
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2500,
+      "metric": "Omax",
+      "value": 1.04232
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2550,
+      "metric": "cross_coop",
+      "value": 0.527118
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2550,
+      "metric": "a_me",
+      "value": 0.576684
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2550,
+      "metric": "Omax",
+      "value": 1.02957
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2600,
+      "metric": "cross_coop",
+      "value": 0.530019
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2600,
+      "metric": "a_me",
+      "value": 0.573472
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2600,
+      "metric": "Omax",
+      "value": 1.03547
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2650,
+      "metric": "cross_coop",
+      "value": 0.492401
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2650,
+      "metric": "a_me",
+      "value": 0.566146
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2650,
+      "metric": "Omax",
+      "value": 1.03219
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2700,
+      "metric": "cross_coop",
+      "value": 0.490761
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2700,
+      "metric": "a_me",
+      "value": 0.556144
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2700,
+      "metric": "Omax",
+      "value": 1.04611
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2750,
+      "metric": "cross_coop",
+      "value": 0.435237
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2750,
+      "metric": "a_me",
+      "value": 0.55044
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2750,
+      "metric": "Omax",
+      "value": 1.05448
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2800,
+      "metric": "cross_coop",
+      "value": 0.492422
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2800,
+      "metric": "a_me",
+      "value": 0.544674
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2800,
+      "metric": "Omax",
+      "value": 1.05739
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2850,
+      "metric": "cross_coop",
+      "value": 0.515688
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2850,
+      "metric": "a_me",
+      "value": 0.535513
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2850,
+      "metric": "Omax",
+      "value": 1.06788
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2900,
+      "metric": "cross_coop",
+      "value": 0.530922
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2900,
+      "metric": "a_me",
+      "value": 0.52594
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2900,
+      "metric": "Omax",
+      "value": 1.08338
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2950,
+      "metric": "cross_coop",
+      "value": 0.507639
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2950,
+      "metric": "a_me",
+      "value": 0.519079
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 2950,
+      "metric": "Omax",
+      "value": 1.08401
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3000,
+      "metric": "cross_coop",
+      "value": 0.503082
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3000,
+      "metric": "a_me",
+      "value": 0.509864
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3000,
+      "metric": "Omax",
+      "value": 1.10187
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3050,
+      "metric": "cross_coop",
+      "value": 0.531097
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3050,
+      "metric": "a_me",
+      "value": 0.516543
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3050,
+      "metric": "Omax",
+      "value": 1.06766
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3100,
+      "metric": "cross_coop",
+      "value": 0.564771
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3100,
+      "metric": "a_me",
+      "value": 0.510045
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3100,
+      "metric": "Omax",
+      "value": 1.08648
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3150,
+      "metric": "cross_coop",
+      "value": 0.547689
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3150,
+      "metric": "a_me",
+      "value": 0.496282
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3150,
+      "metric": "Omax",
+      "value": 1.10986
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3200,
+      "metric": "cross_coop",
+      "value": 0.507734
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3200,
+      "metric": "a_me",
+      "value": 0.487285
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3200,
+      "metric": "Omax",
+      "value": 1.1437
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3250,
+      "metric": "cross_coop",
+      "value": 0.512715
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3250,
+      "metric": "a_me",
+      "value": 0.48326
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3250,
+      "metric": "Omax",
+      "value": 1.1625
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3300,
+      "metric": "cross_coop",
+      "value": 0.501463
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3300,
+      "metric": "a_me",
+      "value": 0.481237
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3300,
+      "metric": "Omax",
+      "value": 1.1801
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3350,
+      "metric": "cross_coop",
+      "value": 0.498505
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3350,
+      "metric": "a_me",
+      "value": 0.478633
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3350,
+      "metric": "Omax",
+      "value": 1.201
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3400,
+      "metric": "cross_coop",
+      "value": 0.502243
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3400,
+      "metric": "a_me",
+      "value": 0.473438
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3400,
+      "metric": "Omax",
+      "value": 1.22698
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3450,
+      "metric": "cross_coop",
+      "value": 0.431828
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3450,
+      "metric": "a_me",
+      "value": 0.467063
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3450,
+      "metric": "Omax",
+      "value": 1.25411
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3500,
+      "metric": "cross_coop",
+      "value": 0.458969
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3500,
+      "metric": "a_me",
+      "value": 0.460141
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3500,
+      "metric": "Omax",
+      "value": 1.30008
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3550,
+      "metric": "cross_coop",
+      "value": 0.412039
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3550,
+      "metric": "a_me",
+      "value": 0.46425
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3550,
+      "metric": "Omax",
+      "value": 1.30251
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3600,
+      "metric": "cross_coop",
+      "value": 0.36438
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3600,
+      "metric": "a_me",
+      "value": 0.476014
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3600,
+      "metric": "Omax",
+      "value": 1.27966
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3650,
+      "metric": "cross_coop",
+      "value": 0.428894
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3650,
+      "metric": "a_me",
+      "value": 0.484023
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3650,
+      "metric": "Omax",
+      "value": 1.2741
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3700,
+      "metric": "cross_coop",
+      "value": 0.404625
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3700,
+      "metric": "a_me",
+      "value": 0.489357
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3700,
+      "metric": "Omax",
+      "value": 1.26653
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3750,
+      "metric": "cross_coop",
+      "value": 0.43599
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3750,
+      "metric": "a_me",
+      "value": 0.493924
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3750,
+      "metric": "Omax",
+      "value": 1.26549
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3800,
+      "metric": "cross_coop",
+      "value": 0.447344
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3800,
+      "metric": "a_me",
+      "value": 0.494068
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3800,
+      "metric": "Omax",
+      "value": 1.27685
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3850,
+      "metric": "cross_coop",
+      "value": 0.493325
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3850,
+      "metric": "a_me",
+      "value": 0.492554
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3850,
+      "metric": "Omax",
+      "value": 1.29847
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3900,
+      "metric": "cross_coop",
+      "value": 0.459505
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3900,
+      "metric": "a_me",
+      "value": 0.490916
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3900,
+      "metric": "Omax",
+      "value": 1.32031
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3950,
+      "metric": "cross_coop",
+      "value": 0.455102
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3950,
+      "metric": "a_me",
+      "value": 0.491129
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 3950,
+      "metric": "Omax",
+      "value": 1.33852
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4000,
+      "metric": "cross_coop",
+      "value": 0.392111
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4000,
+      "metric": "a_me",
+      "value": 0.488239
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4000,
+      "metric": "Omax",
+      "value": 1.36409
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4050,
+      "metric": "cross_coop",
+      "value": 0.429308
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4050,
+      "metric": "a_me",
+      "value": 0.489822
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4050,
+      "metric": "Omax",
+      "value": 1.38342
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4100,
+      "metric": "cross_coop",
+      "value": 0.387204
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4100,
+      "metric": "a_me",
+      "value": 0.492044
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4100,
+      "metric": "Omax",
+      "value": 1.41585
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4150,
+      "metric": "cross_coop",
+      "value": 0.382461
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4150,
+      "metric": "a_me",
+      "value": 0.490495
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4150,
+      "metric": "Omax",
+      "value": 1.45168
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4200,
+      "metric": "cross_coop",
+      "value": 0.378673
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4200,
+      "metric": "a_me",
+      "value": 0.487293
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4200,
+      "metric": "Omax",
+      "value": 1.48823
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4250,
+      "metric": "cross_coop",
+      "value": 0.358567
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4250,
+      "metric": "a_me",
+      "value": 0.484309
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4250,
+      "metric": "Omax",
+      "value": 1.53499
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4300,
+      "metric": "cross_coop",
+      "value": 0.320899
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4300,
+      "metric": "a_me",
+      "value": 0.478453
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4300,
+      "metric": "Omax",
+      "value": 1.60206
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4350,
+      "metric": "cross_coop",
+      "value": 0.305591
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4350,
+      "metric": "a_me",
+      "value": 0.474483
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4350,
+      "metric": "Omax",
+      "value": 1.67198
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4400,
+      "metric": "cross_coop",
+      "value": 0.303307
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4400,
+      "metric": "a_me",
+      "value": 0.478436
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4400,
+      "metric": "Omax",
+      "value": 1.6938
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4450,
+      "metric": "cross_coop",
+      "value": 0.270724
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4450,
+      "metric": "a_me",
+      "value": 0.478954
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4450,
+      "metric": "Omax",
+      "value": 1.74538
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4500,
+      "metric": "cross_coop",
+      "value": 0.251737
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4500,
+      "metric": "a_me",
+      "value": 0.476857
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4500,
+      "metric": "Omax",
+      "value": 1.80386
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4550,
+      "metric": "cross_coop",
+      "value": 0.31817
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4550,
+      "metric": "a_me",
+      "value": 0.475167
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4550,
+      "metric": "Omax",
+      "value": 1.74947
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4600,
+      "metric": "cross_coop",
+      "value": 0.302621
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4600,
+      "metric": "a_me",
+      "value": 0.471074
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4600,
+      "metric": "Omax",
+      "value": 1.75544
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4650,
+      "metric": "cross_coop",
+      "value": 0.306978
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4650,
+      "metric": "a_me",
+      "value": 0.466525
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4650,
+      "metric": "Omax",
+      "value": 1.77716
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4700,
+      "metric": "cross_coop",
+      "value": 0.288187
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4700,
+      "metric": "a_me",
+      "value": 0.46509
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4700,
+      "metric": "Omax",
+      "value": 1.79218
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4750,
+      "metric": "cross_coop",
+      "value": 0.281124
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4750,
+      "metric": "a_me",
+      "value": 0.465164
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4750,
+      "metric": "Omax",
+      "value": 1.82566
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4800,
+      "metric": "cross_coop",
+      "value": 0.246555
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4800,
+      "metric": "a_me",
+      "value": 0.464934
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4800,
+      "metric": "Omax",
+      "value": 1.84503
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4850,
+      "metric": "cross_coop",
+      "value": 0.269363
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4850,
+      "metric": "a_me",
+      "value": 0.455902
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4850,
+      "metric": "Omax",
+      "value": 1.90611
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4900,
+      "metric": "cross_coop",
+      "value": 0.231004
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4900,
+      "metric": "a_me",
+      "value": 0.448734
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4900,
+      "metric": "Omax",
+      "value": 1.95371
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4950,
+      "metric": "cross_coop",
+      "value": 0.217356
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4950,
+      "metric": "a_me",
+      "value": 0.446539
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 4950,
+      "metric": "Omax",
+      "value": 1.99055
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 5000,
+      "metric": "cross_coop",
+      "value": 0.223179
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 5000,
+      "metric": "a_me",
+      "value": 0.440538
+    },
+    {
+      "run": "FPcert-w1000",
+      "label": "FP-cert, 1k warm-up",
+      "step": 5000,
+      "metric": "Omax",
+      "value": 2.03338
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1,
+      "metric": "cross_coop",
+      "value": 0.500399
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1,
+      "metric": "a_me",
+      "value": 0.000999993
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1,
+      "metric": "Omax",
+      "value": 2.88851
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 50,
+      "metric": "cross_coop",
+      "value": 0.404009
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 50,
+      "metric": "a_me",
+      "value": 0.0478096
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 50,
+      "metric": "Omax",
+      "value": 1.95314
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 100,
+      "metric": "cross_coop",
+      "value": 0.569656
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 100,
+      "metric": "a_me",
+      "value": 0.0794492
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 100,
+      "metric": "Omax",
+      "value": 0.831107
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 150,
+      "metric": "cross_coop",
+      "value": 0.629589
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 150,
+      "metric": "a_me",
+      "value": 0.0906667
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 150,
+      "metric": "Omax",
+      "value": 0.475006
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 200,
+      "metric": "cross_coop",
+      "value": 0.655801
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 200,
+      "metric": "a_me",
+      "value": 0.105028
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 200,
+      "metric": "Omax",
+      "value": 0.436054
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 250,
+      "metric": "cross_coop",
+      "value": 0.608384
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 250,
+      "metric": "a_me",
+      "value": 0.133556
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 250,
+      "metric": "Omax",
+      "value": 0.471638
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 300,
+      "metric": "cross_coop",
+      "value": 0.631925
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 300,
+      "metric": "a_me",
+      "value": 0.170616
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 300,
+      "metric": "Omax",
+      "value": 0.525019
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 350,
+      "metric": "cross_coop",
+      "value": 0.669512
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 350,
+      "metric": "a_me",
+      "value": 0.210255
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 350,
+      "metric": "Omax",
+      "value": 0.564865
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 400,
+      "metric": "cross_coop",
+      "value": 0.659836
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 400,
+      "metric": "a_me",
+      "value": 0.248801
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 400,
+      "metric": "Omax",
+      "value": 0.607183
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 450,
+      "metric": "cross_coop",
+      "value": 0.685871
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 450,
+      "metric": "a_me",
+      "value": 0.281653
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 450,
+      "metric": "Omax",
+      "value": 0.669284
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 500,
+      "metric": "cross_coop",
+      "value": 0.730875
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 500,
+      "metric": "a_me",
+      "value": 0.308141
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 500,
+      "metric": "Omax",
+      "value": 0.744114
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 550,
+      "metric": "cross_coop",
+      "value": 0.828404
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 550,
+      "metric": "a_me",
+      "value": 0.361116
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 550,
+      "metric": "Omax",
+      "value": 0.740189
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 600,
+      "metric": "cross_coop",
+      "value": 0.838079
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 600,
+      "metric": "a_me",
+      "value": 0.398052
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 600,
+      "metric": "Omax",
+      "value": 0.782349
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 650,
+      "metric": "cross_coop",
+      "value": 0.883025
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 650,
+      "metric": "a_me",
+      "value": 0.429752
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 650,
+      "metric": "Omax",
+      "value": 0.846525
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 700,
+      "metric": "cross_coop",
+      "value": 0.863785
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 700,
+      "metric": "a_me",
+      "value": 0.459441
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 700,
+      "metric": "Omax",
+      "value": 0.920888
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 750,
+      "metric": "cross_coop",
+      "value": 0.85862
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 750,
+      "metric": "a_me",
+      "value": 0.48776
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 750,
+      "metric": "Omax",
+      "value": 0.997211
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 800,
+      "metric": "cross_coop",
+      "value": 0.872871
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 800,
+      "metric": "a_me",
+      "value": 0.511867
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 800,
+      "metric": "Omax",
+      "value": 1.0756
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 850,
+      "metric": "cross_coop",
+      "value": 0.875805
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 850,
+      "metric": "a_me",
+      "value": 0.535437
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 850,
+      "metric": "Omax",
+      "value": 1.14089
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 900,
+      "metric": "cross_coop",
+      "value": 0.869833
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 900,
+      "metric": "a_me",
+      "value": 0.553348
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 900,
+      "metric": "Omax",
+      "value": 1.21532
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 950,
+      "metric": "cross_coop",
+      "value": 0.886998
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 950,
+      "metric": "a_me",
+      "value": 0.571526
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 950,
+      "metric": "Omax",
+      "value": 1.29485
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1000,
+      "metric": "cross_coop",
+      "value": 0.88861
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1000,
+      "metric": "a_me",
+      "value": 0.58494
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1000,
+      "metric": "Omax",
+      "value": 1.37367
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1050,
+      "metric": "cross_coop",
+      "value": 0.940107
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1050,
+      "metric": "a_me",
+      "value": 0.617781
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1050,
+      "metric": "Omax",
+      "value": 1.38812
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1100,
+      "metric": "cross_coop",
+      "value": 0.940013
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1100,
+      "metric": "a_me",
+      "value": 0.639751
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1100,
+      "metric": "Omax",
+      "value": 1.4512
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1150,
+      "metric": "cross_coop",
+      "value": 0.929053
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1150,
+      "metric": "a_me",
+      "value": 0.659906
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1150,
+      "metric": "Omax",
+      "value": 1.53293
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1200,
+      "metric": "cross_coop",
+      "value": 0.925524
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1200,
+      "metric": "a_me",
+      "value": 0.68272
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1200,
+      "metric": "Omax",
+      "value": 1.6125
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1250,
+      "metric": "cross_coop",
+      "value": 0.941693
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1250,
+      "metric": "a_me",
+      "value": 0.705836
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1250,
+      "metric": "Omax",
+      "value": 1.673
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1300,
+      "metric": "cross_coop",
+      "value": 0.94458
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1300,
+      "metric": "a_me",
+      "value": 0.725768
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1300,
+      "metric": "Omax",
+      "value": 1.73989
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1350,
+      "metric": "cross_coop",
+      "value": 0.949227
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1350,
+      "metric": "a_me",
+      "value": 0.744935
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1350,
+      "metric": "Omax",
+      "value": 1.79519
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1400,
+      "metric": "cross_coop",
+      "value": 0.954693
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1400,
+      "metric": "a_me",
+      "value": 0.76493
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1400,
+      "metric": "Omax",
+      "value": 1.84384
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1450,
+      "metric": "cross_coop",
+      "value": 0.943975
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1450,
+      "metric": "a_me",
+      "value": 0.784063
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1450,
+      "metric": "Omax",
+      "value": 1.89384
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1500,
+      "metric": "cross_coop",
+      "value": 0.953469
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1500,
+      "metric": "a_me",
+      "value": 0.802535
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1500,
+      "metric": "Omax",
+      "value": 1.94959
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1550,
+      "metric": "cross_coop",
+      "value": 0.948159
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1550,
+      "metric": "a_me",
+      "value": 0.824867
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1550,
+      "metric": "Omax",
+      "value": 1.98138
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1600,
+      "metric": "cross_coop",
+      "value": 0.894501
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1600,
+      "metric": "a_me",
+      "value": 0.828716
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1600,
+      "metric": "Omax",
+      "value": 2.08273
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1650,
+      "metric": "cross_coop",
+      "value": 0.901404
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1650,
+      "metric": "a_me",
+      "value": 0.83581
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1650,
+      "metric": "Omax",
+      "value": 2.14695
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1700,
+      "metric": "cross_coop",
+      "value": 0.887134
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1700,
+      "metric": "a_me",
+      "value": 0.842996
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1700,
+      "metric": "Omax",
+      "value": 2.19294
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1750,
+      "metric": "cross_coop",
+      "value": 0.88516
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1750,
+      "metric": "a_me",
+      "value": 0.849659
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1750,
+      "metric": "Omax",
+      "value": 2.23272
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1800,
+      "metric": "cross_coop",
+      "value": 0.926785
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1800,
+      "metric": "a_me",
+      "value": 0.85516
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1800,
+      "metric": "Omax",
+      "value": 2.27061
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1850,
+      "metric": "cross_coop",
+      "value": 0.932132
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1850,
+      "metric": "a_me",
+      "value": 0.864124
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1850,
+      "metric": "Omax",
+      "value": 2.30399
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1900,
+      "metric": "cross_coop",
+      "value": 0.92427
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1900,
+      "metric": "a_me",
+      "value": 0.870026
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1900,
+      "metric": "Omax",
+      "value": 2.36387
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1950,
+      "metric": "cross_coop",
+      "value": 0.907091
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1950,
+      "metric": "a_me",
+      "value": 0.876589
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 1950,
+      "metric": "Omax",
+      "value": 2.42496
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2000,
+      "metric": "cross_coop",
+      "value": 0.91089
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2000,
+      "metric": "a_me",
+      "value": 0.8856
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2000,
+      "metric": "Omax",
+      "value": 2.47781
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2050,
+      "metric": "cross_coop",
+      "value": 0.954698
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2050,
+      "metric": "a_me",
+      "value": 0.91034
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2050,
+      "metric": "Omax",
+      "value": 2.42863
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2100,
+      "metric": "cross_coop",
+      "value": 0.932061
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2100,
+      "metric": "a_me",
+      "value": 0.916274
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2100,
+      "metric": "Omax",
+      "value": 2.46976
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2150,
+      "metric": "cross_coop",
+      "value": 0.933042
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2150,
+      "metric": "a_me",
+      "value": 0.925629
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2150,
+      "metric": "Omax",
+      "value": 2.4929
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2200,
+      "metric": "cross_coop",
+      "value": 0.928661
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2200,
+      "metric": "a_me",
+      "value": 0.937527
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2200,
+      "metric": "Omax",
+      "value": 2.49535
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2250,
+      "metric": "cross_coop",
+      "value": 0.92857
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2250,
+      "metric": "a_me",
+      "value": 0.949377
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2250,
+      "metric": "Omax",
+      "value": 2.4987
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2300,
+      "metric": "cross_coop",
+      "value": 0.947098
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2300,
+      "metric": "a_me",
+      "value": 0.963403
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2300,
+      "metric": "Omax",
+      "value": 2.49386
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2350,
+      "metric": "cross_coop",
+      "value": 0.935916
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2350,
+      "metric": "a_me",
+      "value": 0.976654
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2350,
+      "metric": "Omax",
+      "value": 2.50188
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2400,
+      "metric": "cross_coop",
+      "value": 0.929258
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2400,
+      "metric": "a_me",
+      "value": 0.988957
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2400,
+      "metric": "Omax",
+      "value": 2.51901
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2450,
+      "metric": "cross_coop",
+      "value": 0.930847
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2450,
+      "metric": "a_me",
+      "value": 1.00367
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2450,
+      "metric": "Omax",
+      "value": 2.51334
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2500,
+      "metric": "cross_coop",
+      "value": 0.931658
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2500,
+      "metric": "a_me",
+      "value": 1.0153
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2500,
+      "metric": "Omax",
+      "value": 2.51566
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2550,
+      "metric": "cross_coop",
+      "value": 0.0167041
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2550,
+      "metric": "a_me",
+      "value": 0.966504
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2550,
+      "metric": "Omax",
+      "value": 2.45095
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2600,
+      "metric": "cross_coop",
+      "value": 0.02143
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2600,
+      "metric": "a_me",
+      "value": 0.927612
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2600,
+      "metric": "Omax",
+      "value": 2.28493
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2650,
+      "metric": "cross_coop",
+      "value": 0.0582219
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2650,
+      "metric": "a_me",
+      "value": 0.902544
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2650,
+      "metric": "Omax",
+      "value": 2.18827
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2700,
+      "metric": "cross_coop",
+      "value": 0.124206
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2700,
+      "metric": "a_me",
+      "value": 0.887592
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2700,
+      "metric": "Omax",
+      "value": 2.07538
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2750,
+      "metric": "cross_coop",
+      "value": 0.180107
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2750,
+      "metric": "a_me",
+      "value": 0.872303
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2750,
+      "metric": "Omax",
+      "value": 1.97848
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2800,
+      "metric": "cross_coop",
+      "value": 0.264233
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2800,
+      "metric": "a_me",
+      "value": 0.852741
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2800,
+      "metric": "Omax",
+      "value": 1.90059
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2850,
+      "metric": "cross_coop",
+      "value": 0.350003
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2850,
+      "metric": "a_me",
+      "value": 0.834571
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2850,
+      "metric": "Omax",
+      "value": 1.81821
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2900,
+      "metric": "cross_coop",
+      "value": 0.323225
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2900,
+      "metric": "a_me",
+      "value": 0.820979
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2900,
+      "metric": "Omax",
+      "value": 1.77939
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2950,
+      "metric": "cross_coop",
+      "value": 0.350294
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2950,
+      "metric": "a_me",
+      "value": 0.811053
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 2950,
+      "metric": "Omax",
+      "value": 1.75854
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3000,
+      "metric": "cross_coop",
+      "value": 0.345369
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3000,
+      "metric": "a_me",
+      "value": 0.80415
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3000,
+      "metric": "Omax",
+      "value": 1.73901
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3050,
+      "metric": "cross_coop",
+      "value": 0.348437
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3050,
+      "metric": "a_me",
+      "value": 0.800216
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3050,
+      "metric": "Omax",
+      "value": 1.62928
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3100,
+      "metric": "cross_coop",
+      "value": 0.368455
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3100,
+      "metric": "a_me",
+      "value": 0.793473
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3100,
+      "metric": "Omax",
+      "value": 1.58117
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3150,
+      "metric": "cross_coop",
+      "value": 0.372554
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3150,
+      "metric": "a_me",
+      "value": 0.793448
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3150,
+      "metric": "Omax",
+      "value": 1.54925
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3200,
+      "metric": "cross_coop",
+      "value": 0.38412
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3200,
+      "metric": "a_me",
+      "value": 0.794639
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3200,
+      "metric": "Omax",
+      "value": 1.52045
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3250,
+      "metric": "cross_coop",
+      "value": 0.38708
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3250,
+      "metric": "a_me",
+      "value": 0.795002
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3250,
+      "metric": "Omax",
+      "value": 1.46974
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3300,
+      "metric": "cross_coop",
+      "value": 0.387666
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3300,
+      "metric": "a_me",
+      "value": 0.790406
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3300,
+      "metric": "Omax",
+      "value": 1.46478
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3350,
+      "metric": "cross_coop",
+      "value": 0.352858
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3350,
+      "metric": "a_me",
+      "value": 0.790034
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3350,
+      "metric": "Omax",
+      "value": 1.45826
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3400,
+      "metric": "cross_coop",
+      "value": 0.350019
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3400,
+      "metric": "a_me",
+      "value": 0.788366
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3400,
+      "metric": "Omax",
+      "value": 1.42333
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3450,
+      "metric": "cross_coop",
+      "value": 0.369708
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3450,
+      "metric": "a_me",
+      "value": 0.785688
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3450,
+      "metric": "Omax",
+      "value": 1.41448
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3500,
+      "metric": "cross_coop",
+      "value": 0.358077
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3500,
+      "metric": "a_me",
+      "value": 0.777515
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3500,
+      "metric": "Omax",
+      "value": 1.42991
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3550,
+      "metric": "cross_coop",
+      "value": 0.345486
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3550,
+      "metric": "a_me",
+      "value": 0.777259
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3550,
+      "metric": "Omax",
+      "value": 1.39894
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3600,
+      "metric": "cross_coop",
+      "value": 0.362465
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3600,
+      "metric": "a_me",
+      "value": 0.780591
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3600,
+      "metric": "Omax",
+      "value": 1.39185
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3650,
+      "metric": "cross_coop",
+      "value": 0.337482
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3650,
+      "metric": "a_me",
+      "value": 0.784954
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3650,
+      "metric": "Omax",
+      "value": 1.36436
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3700,
+      "metric": "cross_coop",
+      "value": 0.353148
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3700,
+      "metric": "a_me",
+      "value": 0.785713
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3700,
+      "metric": "Omax",
+      "value": 1.33755
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3750,
+      "metric": "cross_coop",
+      "value": 0.36673
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3750,
+      "metric": "a_me",
+      "value": 0.782965
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3750,
+      "metric": "Omax",
+      "value": 1.32689
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3800,
+      "metric": "cross_coop",
+      "value": 0.336796
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3800,
+      "metric": "a_me",
+      "value": 0.775535
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3800,
+      "metric": "Omax",
+      "value": 1.34017
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3850,
+      "metric": "cross_coop",
+      "value": 0.355537
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3850,
+      "metric": "a_me",
+      "value": 0.771167
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3850,
+      "metric": "Omax",
+      "value": 1.29885
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3900,
+      "metric": "cross_coop",
+      "value": 0.370179
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3900,
+      "metric": "a_me",
+      "value": 0.765298
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3900,
+      "metric": "Omax",
+      "value": 1.26856
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3950,
+      "metric": "cross_coop",
+      "value": 0.328245
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3950,
+      "metric": "a_me",
+      "value": 0.763563
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 3950,
+      "metric": "Omax",
+      "value": 1.24461
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4000,
+      "metric": "cross_coop",
+      "value": 0.393974
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4000,
+      "metric": "a_me",
+      "value": 0.760266
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4000,
+      "metric": "Omax",
+      "value": 1.25003
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4050,
+      "metric": "cross_coop",
+      "value": 0.465058
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4050,
+      "metric": "a_me",
+      "value": 0.765981
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4050,
+      "metric": "Omax",
+      "value": 1.24071
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4100,
+      "metric": "cross_coop",
+      "value": 0.465851
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4100,
+      "metric": "a_me",
+      "value": 0.772895
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4100,
+      "metric": "Omax",
+      "value": 1.22363
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4150,
+      "metric": "cross_coop",
+      "value": 0.497783
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4150,
+      "metric": "a_me",
+      "value": 0.775338
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4150,
+      "metric": "Omax",
+      "value": 1.19287
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4200,
+      "metric": "cross_coop",
+      "value": 0.529034
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4200,
+      "metric": "a_me",
+      "value": 0.773274
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4200,
+      "metric": "Omax",
+      "value": 1.18451
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4250,
+      "metric": "cross_coop",
+      "value": 0.545189
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4250,
+      "metric": "a_me",
+      "value": 0.765994
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4250,
+      "metric": "Omax",
+      "value": 1.18994
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4300,
+      "metric": "cross_coop",
+      "value": 0.50626
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4300,
+      "metric": "a_me",
+      "value": 0.761721
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4300,
+      "metric": "Omax",
+      "value": 1.204
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4350,
+      "metric": "cross_coop",
+      "value": 0.560689
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4350,
+      "metric": "a_me",
+      "value": 0.757634
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4350,
+      "metric": "Omax",
+      "value": 1.20091
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4400,
+      "metric": "cross_coop",
+      "value": 0.517379
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4400,
+      "metric": "a_me",
+      "value": 0.749586
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4400,
+      "metric": "Omax",
+      "value": 1.20969
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4450,
+      "metric": "cross_coop",
+      "value": 0.58195
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4450,
+      "metric": "a_me",
+      "value": 0.74242
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4450,
+      "metric": "Omax",
+      "value": 1.22236
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4500,
+      "metric": "cross_coop",
+      "value": 0.536041
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4500,
+      "metric": "a_me",
+      "value": 0.731434
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4500,
+      "metric": "Omax",
+      "value": 1.25947
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4550,
+      "metric": "cross_coop",
+      "value": 0.599093
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4550,
+      "metric": "a_me",
+      "value": 0.726352
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4550,
+      "metric": "Omax",
+      "value": 1.23907
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4600,
+      "metric": "cross_coop",
+      "value": 0.54334
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4600,
+      "metric": "a_me",
+      "value": 0.722252
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4600,
+      "metric": "Omax",
+      "value": 1.28154
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4650,
+      "metric": "cross_coop",
+      "value": 0.563575
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4650,
+      "metric": "a_me",
+      "value": 0.71499
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4650,
+      "metric": "Omax",
+      "value": 1.30749
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4700,
+      "metric": "cross_coop",
+      "value": 0.575904
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4700,
+      "metric": "a_me",
+      "value": 0.704376
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4700,
+      "metric": "Omax",
+      "value": 1.29872
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4750,
+      "metric": "cross_coop",
+      "value": 0.567696
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4750,
+      "metric": "a_me",
+      "value": 0.696315
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4750,
+      "metric": "Omax",
+      "value": 1.3315
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4800,
+      "metric": "cross_coop",
+      "value": 0.581308
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4800,
+      "metric": "a_me",
+      "value": 0.686916
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4800,
+      "metric": "Omax",
+      "value": 1.38412
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4850,
+      "metric": "cross_coop",
+      "value": 0.556143
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4850,
+      "metric": "a_me",
+      "value": 0.678742
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4850,
+      "metric": "Omax",
+      "value": 1.44148
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4900,
+      "metric": "cross_coop",
+      "value": 0.553608
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4900,
+      "metric": "a_me",
+      "value": 0.674886
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4900,
+      "metric": "Omax",
+      "value": 1.49718
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4950,
+      "metric": "cross_coop",
+      "value": 0.538337
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4950,
+      "metric": "a_me",
+      "value": 0.663739
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 4950,
+      "metric": "Omax",
+      "value": 1.56987
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 5000,
+      "metric": "cross_coop",
+      "value": 0.491874
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 5000,
+      "metric": "a_me",
+      "value": 0.653342
+    },
+    {
+      "run": "FPcert-w2500",
+      "label": "FP-cert, 2.5k warm-up",
+      "step": 5000,
+      "metric": "Omax",
+      "value": 1.66623
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1,
+      "metric": "cross_coop",
+      "value": 0.500399
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1,
+      "metric": "a_me",
+      "value": 0.000999993
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1,
+      "metric": "Omax",
+      "value": 2.88851
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 50,
+      "metric": "cross_coop",
+      "value": 0.410002
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 50,
+      "metric": "a_me",
+      "value": 0.0482495
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 50,
+      "metric": "Omax",
+      "value": 1.86225
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 100,
+      "metric": "cross_coop",
+      "value": 0.559116
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 100,
+      "metric": "a_me",
+      "value": 0.0785159
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 100,
+      "metric": "Omax",
+      "value": 0.78447
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 150,
+      "metric": "cross_coop",
+      "value": 0.656202
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 150,
+      "metric": "a_me",
+      "value": 0.0946169
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 150,
+      "metric": "Omax",
+      "value": 0.426091
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 200,
+      "metric": "cross_coop",
+      "value": 0.669391
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 200,
+      "metric": "a_me",
+      "value": 0.108412
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 200,
+      "metric": "Omax",
+      "value": 0.39676
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 250,
+      "metric": "cross_coop",
+      "value": 0.646203
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 250,
+      "metric": "a_me",
+      "value": 0.137711
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 250,
+      "metric": "Omax",
+      "value": 0.426697
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 300,
+      "metric": "cross_coop",
+      "value": 0.609907
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 300,
+      "metric": "a_me",
+      "value": 0.178702
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 300,
+      "metric": "Omax",
+      "value": 0.45334
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 350,
+      "metric": "cross_coop",
+      "value": 0.655063
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 350,
+      "metric": "a_me",
+      "value": 0.221342
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 350,
+      "metric": "Omax",
+      "value": 0.478484
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 400,
+      "metric": "cross_coop",
+      "value": 0.702581
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 400,
+      "metric": "a_me",
+      "value": 0.258038
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 400,
+      "metric": "Omax",
+      "value": 0.526776
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 450,
+      "metric": "cross_coop",
+      "value": 0.71117
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 450,
+      "metric": "a_me",
+      "value": 0.289974
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 450,
+      "metric": "Omax",
+      "value": 0.575963
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 500,
+      "metric": "cross_coop",
+      "value": 0.734773
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 500,
+      "metric": "a_me",
+      "value": 0.317615
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 500,
+      "metric": "Omax",
+      "value": 0.638202
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 550,
+      "metric": "cross_coop",
+      "value": 0.819238
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 550,
+      "metric": "a_me",
+      "value": 0.36509
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 550,
+      "metric": "Omax",
+      "value": 0.643328
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 600,
+      "metric": "cross_coop",
+      "value": 0.850287
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 600,
+      "metric": "a_me",
+      "value": 0.397834
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 600,
+      "metric": "Omax",
+      "value": 0.692993
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 650,
+      "metric": "cross_coop",
+      "value": 0.838887
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 650,
+      "metric": "a_me",
+      "value": 0.428022
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 650,
+      "metric": "Omax",
+      "value": 0.752378
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 700,
+      "metric": "cross_coop",
+      "value": 0.866578
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 700,
+      "metric": "a_me",
+      "value": 0.45823
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 700,
+      "metric": "Omax",
+      "value": 0.815326
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 750,
+      "metric": "cross_coop",
+      "value": 0.876974
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 750,
+      "metric": "a_me",
+      "value": 0.485562
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 750,
+      "metric": "Omax",
+      "value": 0.876813
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 800,
+      "metric": "cross_coop",
+      "value": 0.875734
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 800,
+      "metric": "a_me",
+      "value": 0.50952
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 800,
+      "metric": "Omax",
+      "value": 0.940617
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 850,
+      "metric": "cross_coop",
+      "value": 0.891086
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 850,
+      "metric": "a_me",
+      "value": 0.535306
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 850,
+      "metric": "Omax",
+      "value": 0.998503
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 900,
+      "metric": "cross_coop",
+      "value": 0.887972
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 900,
+      "metric": "a_me",
+      "value": 0.554496
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 900,
+      "metric": "Omax",
+      "value": 1.06479
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 950,
+      "metric": "cross_coop",
+      "value": 0.885036
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 950,
+      "metric": "a_me",
+      "value": 0.572821
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 950,
+      "metric": "Omax",
+      "value": 1.12896
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1000,
+      "metric": "cross_coop",
+      "value": 0.886664
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1000,
+      "metric": "a_me",
+      "value": 0.589226
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1000,
+      "metric": "Omax",
+      "value": 1.19302
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1050,
+      "metric": "cross_coop",
+      "value": 0.932417
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1050,
+      "metric": "a_me",
+      "value": 0.62015
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1050,
+      "metric": "Omax",
+      "value": 1.21527
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1100,
+      "metric": "cross_coop",
+      "value": 0.930908
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1100,
+      "metric": "a_me",
+      "value": 0.640594
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1100,
+      "metric": "Omax",
+      "value": 1.27381
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1150,
+      "metric": "cross_coop",
+      "value": 0.920208
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1150,
+      "metric": "a_me",
+      "value": 0.659303
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1150,
+      "metric": "Omax",
+      "value": 1.3411
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1200,
+      "metric": "cross_coop",
+      "value": 0.91072
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1200,
+      "metric": "a_me",
+      "value": 0.679221
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1200,
+      "metric": "Omax",
+      "value": 1.4065
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1250,
+      "metric": "cross_coop",
+      "value": 0.91248
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1250,
+      "metric": "a_me",
+      "value": 0.701542
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1250,
+      "metric": "Omax",
+      "value": 1.45899
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1300,
+      "metric": "cross_coop",
+      "value": 0.933938
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1300,
+      "metric": "a_me",
+      "value": 0.721982
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1300,
+      "metric": "Omax",
+      "value": 1.50833
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1350,
+      "metric": "cross_coop",
+      "value": 0.93436
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1350,
+      "metric": "a_me",
+      "value": 0.741344
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1350,
+      "metric": "Omax",
+      "value": 1.56248
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1400,
+      "metric": "cross_coop",
+      "value": 0.948523
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1400,
+      "metric": "a_me",
+      "value": 0.759745
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1400,
+      "metric": "Omax",
+      "value": 1.62337
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1450,
+      "metric": "cross_coop",
+      "value": 0.957127
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1450,
+      "metric": "a_me",
+      "value": 0.77748
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1450,
+      "metric": "Omax",
+      "value": 1.68376
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1500,
+      "metric": "cross_coop",
+      "value": 0.937529
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1500,
+      "metric": "a_me",
+      "value": 0.794415
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1500,
+      "metric": "Omax",
+      "value": 1.74255
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1550,
+      "metric": "cross_coop",
+      "value": 0.951119
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1550,
+      "metric": "a_me",
+      "value": 0.816145
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1550,
+      "metric": "Omax",
+      "value": 1.76901
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1600,
+      "metric": "cross_coop",
+      "value": 0.922496
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1600,
+      "metric": "a_me",
+      "value": 0.824227
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1600,
+      "metric": "Omax",
+      "value": 1.85132
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1650,
+      "metric": "cross_coop",
+      "value": 0.897457
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1650,
+      "metric": "a_me",
+      "value": 0.831108
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1650,
+      "metric": "Omax",
+      "value": 1.92094
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1700,
+      "metric": "cross_coop",
+      "value": 0.887437
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1700,
+      "metric": "a_me",
+      "value": 0.835985
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1700,
+      "metric": "Omax",
+      "value": 1.96988
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1750,
+      "metric": "cross_coop",
+      "value": 0.91314
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1750,
+      "metric": "a_me",
+      "value": 0.840626
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1750,
+      "metric": "Omax",
+      "value": 2.02173
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1800,
+      "metric": "cross_coop",
+      "value": 0.923686
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1800,
+      "metric": "a_me",
+      "value": 0.849232
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1800,
+      "metric": "Omax",
+      "value": 2.05342
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1850,
+      "metric": "cross_coop",
+      "value": 0.914634
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1850,
+      "metric": "a_me",
+      "value": 0.853587
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1850,
+      "metric": "Omax",
+      "value": 2.10599
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1900,
+      "metric": "cross_coop",
+      "value": 0.905021
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1900,
+      "metric": "a_me",
+      "value": 0.861341
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1900,
+      "metric": "Omax",
+      "value": 2.15207
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1950,
+      "metric": "cross_coop",
+      "value": 0.904728
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1950,
+      "metric": "a_me",
+      "value": 0.869529
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 1950,
+      "metric": "Omax",
+      "value": 2.21183
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2000,
+      "metric": "cross_coop",
+      "value": 0.918612
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2000,
+      "metric": "a_me",
+      "value": 0.878644
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2000,
+      "metric": "Omax",
+      "value": 2.26515
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2050,
+      "metric": "cross_coop",
+      "value": 0.948962
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2050,
+      "metric": "a_me",
+      "value": 0.904624
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2050,
+      "metric": "Omax",
+      "value": 2.22083
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2100,
+      "metric": "cross_coop",
+      "value": 0.926892
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2100,
+      "metric": "a_me",
+      "value": 0.913157
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2100,
+      "metric": "Omax",
+      "value": 2.2548
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2150,
+      "metric": "cross_coop",
+      "value": 0.934541
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2150,
+      "metric": "a_me",
+      "value": 0.924652
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2150,
+      "metric": "Omax",
+      "value": 2.28059
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2200,
+      "metric": "cross_coop",
+      "value": 0.930435
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2200,
+      "metric": "a_me",
+      "value": 0.935414
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2200,
+      "metric": "Omax",
+      "value": 2.30964
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2250,
+      "metric": "cross_coop",
+      "value": 0.95302
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2250,
+      "metric": "a_me",
+      "value": 0.95181
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2250,
+      "metric": "Omax",
+      "value": 2.31364
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2300,
+      "metric": "cross_coop",
+      "value": 0.954349
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2300,
+      "metric": "a_me",
+      "value": 0.966024
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2300,
+      "metric": "Omax",
+      "value": 2.33805
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2350,
+      "metric": "cross_coop",
+      "value": 0.958288
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2350,
+      "metric": "a_me",
+      "value": 0.980048
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2350,
+      "metric": "Omax",
+      "value": 2.35757
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2400,
+      "metric": "cross_coop",
+      "value": 0.954802
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2400,
+      "metric": "a_me",
+      "value": 0.994308
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2400,
+      "metric": "Omax",
+      "value": 2.39069
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2450,
+      "metric": "cross_coop",
+      "value": 0.944854
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2450,
+      "metric": "a_me",
+      "value": 1.00786
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2450,
+      "metric": "Omax",
+      "value": 2.42236
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2500,
+      "metric": "cross_coop",
+      "value": 0.943743
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2500,
+      "metric": "a_me",
+      "value": 1.01807
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2500,
+      "metric": "Omax",
+      "value": 2.4547
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2550,
+      "metric": "cross_coop",
+      "value": 0.964528
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2550,
+      "metric": "a_me",
+      "value": 1.0402
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2550,
+      "metric": "Omax",
+      "value": 2.36822
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2600,
+      "metric": "cross_coop",
+      "value": 0.950396
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2600,
+      "metric": "a_me",
+      "value": 1.0431
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2600,
+      "metric": "Omax",
+      "value": 2.35495
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2650,
+      "metric": "cross_coop",
+      "value": 0.947773
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2650,
+      "metric": "a_me",
+      "value": 1.04881
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2650,
+      "metric": "Omax",
+      "value": 2.35566
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2700,
+      "metric": "cross_coop",
+      "value": 0.949014
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2700,
+      "metric": "a_me",
+      "value": 1.06016
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2700,
+      "metric": "Omax",
+      "value": 2.35317
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2750,
+      "metric": "cross_coop",
+      "value": 0.948704
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2750,
+      "metric": "a_me",
+      "value": 1.0688
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2750,
+      "metric": "Omax",
+      "value": 2.35963
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2800,
+      "metric": "cross_coop",
+      "value": 0.94707
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2800,
+      "metric": "a_me",
+      "value": 1.0793
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2800,
+      "metric": "Omax",
+      "value": 2.35186
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2850,
+      "metric": "cross_coop",
+      "value": 0.958006
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2850,
+      "metric": "a_me",
+      "value": 1.08749
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2850,
+      "metric": "Omax",
+      "value": 2.35011
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2900,
+      "metric": "cross_coop",
+      "value": 0.950919
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2900,
+      "metric": "a_me",
+      "value": 1.09549
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2900,
+      "metric": "Omax",
+      "value": 2.35383
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2950,
+      "metric": "cross_coop",
+      "value": 0.939674
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2950,
+      "metric": "a_me",
+      "value": 1.10334
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 2950,
+      "metric": "Omax",
+      "value": 2.36386
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3000,
+      "metric": "cross_coop",
+      "value": 0.949161
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3000,
+      "metric": "a_me",
+      "value": 1.11146
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3000,
+      "metric": "Omax",
+      "value": 2.37456
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3050,
+      "metric": "cross_coop",
+      "value": 0.960745
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3050,
+      "metric": "a_me",
+      "value": 1.12215
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3050,
+      "metric": "Omax",
+      "value": 2.28416
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3100,
+      "metric": "cross_coop",
+      "value": 0.950794
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3100,
+      "metric": "a_me",
+      "value": 1.10938
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3100,
+      "metric": "Omax",
+      "value": 2.30352
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3150,
+      "metric": "cross_coop",
+      "value": 0.947538
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3150,
+      "metric": "a_me",
+      "value": 1.10585
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3150,
+      "metric": "Omax",
+      "value": 2.34927
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3200,
+      "metric": "cross_coop",
+      "value": 0.946578
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3200,
+      "metric": "a_me",
+      "value": 1.10981
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3200,
+      "metric": "Omax",
+      "value": 2.37678
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3250,
+      "metric": "cross_coop",
+      "value": 0.954651
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3250,
+      "metric": "a_me",
+      "value": 1.1188
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3250,
+      "metric": "Omax",
+      "value": 2.38643
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3300,
+      "metric": "cross_coop",
+      "value": 0.95771
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3300,
+      "metric": "a_me",
+      "value": 1.13225
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3300,
+      "metric": "Omax",
+      "value": 2.3706
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3350,
+      "metric": "cross_coop",
+      "value": 0.952687
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3350,
+      "metric": "a_me",
+      "value": 1.14079
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3350,
+      "metric": "Omax",
+      "value": 2.38403
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3400,
+      "metric": "cross_coop",
+      "value": 0.957305
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3400,
+      "metric": "a_me",
+      "value": 1.14537
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3400,
+      "metric": "Omax",
+      "value": 2.42532
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3450,
+      "metric": "cross_coop",
+      "value": 0.942851
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3450,
+      "metric": "a_me",
+      "value": 1.14977
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3450,
+      "metric": "Omax",
+      "value": 2.46638
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3500,
+      "metric": "cross_coop",
+      "value": 0.946209
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3500,
+      "metric": "a_me",
+      "value": 1.15465
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3500,
+      "metric": "Omax",
+      "value": 2.49686
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3550,
+      "metric": "cross_coop",
+      "value": 0.960612
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3550,
+      "metric": "a_me",
+      "value": 1.16371
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3550,
+      "metric": "Omax",
+      "value": 2.40619
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3600,
+      "metric": "cross_coop",
+      "value": 0.936673
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3600,
+      "metric": "a_me",
+      "value": 1.14769
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3600,
+      "metric": "Omax",
+      "value": 2.44244
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3650,
+      "metric": "cross_coop",
+      "value": 0.944013
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3650,
+      "metric": "a_me",
+      "value": 1.15276
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3650,
+      "metric": "Omax",
+      "value": 2.43465
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3700,
+      "metric": "cross_coop",
+      "value": 0.958571
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3700,
+      "metric": "a_me",
+      "value": 1.15405
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3700,
+      "metric": "Omax",
+      "value": 2.46806
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3750,
+      "metric": "cross_coop",
+      "value": 0.957306
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3750,
+      "metric": "a_me",
+      "value": 1.15888
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3750,
+      "metric": "Omax",
+      "value": 2.47306
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3800,
+      "metric": "cross_coop",
+      "value": 0.958556
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3800,
+      "metric": "a_me",
+      "value": 1.16114
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3800,
+      "metric": "Omax",
+      "value": 2.47344
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3850,
+      "metric": "cross_coop",
+      "value": 0.956052
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3850,
+      "metric": "a_me",
+      "value": 1.16433
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3850,
+      "metric": "Omax",
+      "value": 2.48384
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3900,
+      "metric": "cross_coop",
+      "value": 0.952752
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3900,
+      "metric": "a_me",
+      "value": 1.16917
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3900,
+      "metric": "Omax",
+      "value": 2.49019
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3950,
+      "metric": "cross_coop",
+      "value": 0.963809
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3950,
+      "metric": "a_me",
+      "value": 1.17746
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 3950,
+      "metric": "Omax",
+      "value": 2.47758
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4000,
+      "metric": "cross_coop",
+      "value": 0.969672
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4000,
+      "metric": "a_me",
+      "value": 1.18421
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4000,
+      "metric": "Omax",
+      "value": 2.4772
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4050,
+      "metric": "cross_coop",
+      "value": 0.977637
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4050,
+      "metric": "a_me",
+      "value": 1.19908
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4050,
+      "metric": "Omax",
+      "value": 2.38055
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4100,
+      "metric": "cross_coop",
+      "value": 0.963859
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4100,
+      "metric": "a_me",
+      "value": 1.18946
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4100,
+      "metric": "Omax",
+      "value": 2.38825
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4150,
+      "metric": "cross_coop",
+      "value": 0.958419
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4150,
+      "metric": "a_me",
+      "value": 1.18965
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4150,
+      "metric": "Omax",
+      "value": 2.38069
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4200,
+      "metric": "cross_coop",
+      "value": 0.968913
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4200,
+      "metric": "a_me",
+      "value": 1.19475
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4200,
+      "metric": "Omax",
+      "value": 2.37486
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4250,
+      "metric": "cross_coop",
+      "value": 0.962939
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4250,
+      "metric": "a_me",
+      "value": 1.2016
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4250,
+      "metric": "Omax",
+      "value": 2.38003
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4300,
+      "metric": "cross_coop",
+      "value": 0.955329
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4300,
+      "metric": "a_me",
+      "value": 1.20896
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4300,
+      "metric": "Omax",
+      "value": 2.39602
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4350,
+      "metric": "cross_coop",
+      "value": 0.966221
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4350,
+      "metric": "a_me",
+      "value": 1.21855
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4350,
+      "metric": "Omax",
+      "value": 2.42548
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4400,
+      "metric": "cross_coop",
+      "value": 0.9645
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4400,
+      "metric": "a_me",
+      "value": 1.22976
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4400,
+      "metric": "Omax",
+      "value": 2.45526
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4450,
+      "metric": "cross_coop",
+      "value": 0.962015
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4450,
+      "metric": "a_me",
+      "value": 1.23735
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4450,
+      "metric": "Omax",
+      "value": 2.49993
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4500,
+      "metric": "cross_coop",
+      "value": 0.955934
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4500,
+      "metric": "a_me",
+      "value": 1.24896
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4500,
+      "metric": "Omax",
+      "value": 2.54111
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4550,
+      "metric": "cross_coop",
+      "value": 0.97399
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4550,
+      "metric": "a_me",
+      "value": 1.25855
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4550,
+      "metric": "Omax",
+      "value": 2.48891
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4600,
+      "metric": "cross_coop",
+      "value": 0.950786
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4600,
+      "metric": "a_me",
+      "value": 1.24452
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4600,
+      "metric": "Omax",
+      "value": 2.54292
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4650,
+      "metric": "cross_coop",
+      "value": 0.947995
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4650,
+      "metric": "a_me",
+      "value": 1.24436
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4650,
+      "metric": "Omax",
+      "value": 2.59776
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4700,
+      "metric": "cross_coop",
+      "value": 0.947711
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4700,
+      "metric": "a_me",
+      "value": 1.25401
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4700,
+      "metric": "Omax",
+      "value": 2.62867
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4750,
+      "metric": "cross_coop",
+      "value": 0.958018
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4750,
+      "metric": "a_me",
+      "value": 1.26309
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4750,
+      "metric": "Omax",
+      "value": 2.65528
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4800,
+      "metric": "cross_coop",
+      "value": 0.957674
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4800,
+      "metric": "a_me",
+      "value": 1.26911
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4800,
+      "metric": "Omax",
+      "value": 2.6806
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4850,
+      "metric": "cross_coop",
+      "value": 0.965122
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4850,
+      "metric": "a_me",
+      "value": 1.27291
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4850,
+      "metric": "Omax",
+      "value": 2.70958
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4900,
+      "metric": "cross_coop",
+      "value": 0.955688
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4900,
+      "metric": "a_me",
+      "value": 1.28147
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4900,
+      "metric": "Omax",
+      "value": 2.72797
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4950,
+      "metric": "cross_coop",
+      "value": 0.962772
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4950,
+      "metric": "a_me",
+      "value": 1.28511
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 4950,
+      "metric": "Omax",
+      "value": 2.75453
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 5000,
+      "metric": "cross_coop",
+      "value": 0.962462
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 5000,
+      "metric": "a_me",
+      "value": 1.28623
+    },
+    {
+      "run": "R4Vcert",
+      "label": "Round 4 V-cert pilot (optimistic)",
+      "step": 5000,
+      "metric": "Omax",
+      "value": 2.76915
+    }
+  ],
+  "warmup_switch_steps": {
+    "FPcert-w1000": 1000,
+    "FPcert-w2500": 2500
+  },
+  "source": "results/pilot_warm/pilot_curves.csv"
+}

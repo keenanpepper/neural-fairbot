@@ -1,0 +1,66 @@
+{
+ "eps": 0.2,
+ "rows": [
+  {
+   "config": "R4Vcert",
+   "label": "Round 4 V-cert",
+   "n_agents": 40,
+   "n_seeds": 5,
+   "n_wins": 30,
+   "ver_me": 15,
+   "ver_dr": 10,
+   "nonver_T": 2,
+   "nonver_O": 3,
+   "share_ver_me": 0.375,
+   "share_ver_dr": 0.25,
+   "share_nonver_T": 0.05,
+   "share_nonver_O": 0.075
+  },
+  {
+   "config": "FPcert",
+   "label": "FP-cert from scratch",
+   "n_agents": 16,
+   "n_seeds": 2,
+   "n_wins": 5,
+   "ver_me": 0,
+   "ver_dr": 1,
+   "nonver_T": 4,
+   "nonver_O": 0,
+   "share_ver_me": 0.0,
+   "share_ver_dr": 0.0625,
+   "share_nonver_T": 0.25,
+   "share_nonver_O": 0.0
+  },
+  {
+   "config": "FPcert-w1000",
+   "label": "FP-cert, 1k warm-up",
+   "n_agents": 16,
+   "n_seeds": 2,
+   "n_wins": 7,
+   "ver_me": 0,
+   "ver_dr": 0,
+   "nonver_T": 7,
+   "nonver_O": 0,
+   "share_ver_me": 0.0,
+   "share_ver_dr": 0.0,
+   "share_nonver_T": 0.4375,
+   "share_nonver_O": 0.0
+  },
+  {
+   "config": "FPcert-w2500",
+   "label": "FP-cert, 2.5k warm-up",
+   "n_agents": 16,
+   "n_seeds": 2,
+   "n_wins": 10,
+   "ver_me": 0,
+   "ver_dr": 0,
+   "nonver_T": 10,
+   "nonver_O": 0,
+   "share_ver_me": 0.0,
+   "share_ver_dr": 0.0,
+   "share_nonver_T": 0.625,
+   "share_nonver_O": 0.0
+  }
+ ],
+ "source": "results/final/forger_channels.csv"
+}

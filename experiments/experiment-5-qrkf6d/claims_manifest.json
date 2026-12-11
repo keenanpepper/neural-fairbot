@@ -1,0 +1,1226 @@
+{
+ "experiment": "exp_01m9jdmn5se17at41ptjqrkf6d",
+ "n_claims": 97,
+ "claims": [
+  {
+   "id": "forger02_FPcert",
+   "claim": "FP-cert from scratch: forger success at eps 0.2 (2 seeds, 16 agents)",
+   "value": [
+    0.3125,
+    0.25,
+    0.375
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert.forger.rate_at_0.2"
+  },
+  {
+   "id": "self_FPcert",
+   "claim": "FP-cert from scratch: self-cooperation P(A->A)",
+   "value": [
+    0.12578401736027445,
+    0.0697939233505167,
+    0.1817741113700322
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert.basic.p_exact"
+  },
+  {
+   "id": "other_FPcert",
+   "claim": "FP-cert from scratch: cooperation with other-seed learners",
+   "value": [
+    0.011155882828461472,
+    0.00979330982954707,
+    0.012518455827375874
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert.basic.p_other_seed_learners"
+  },
+  {
+   "id": "opaque_FPcert",
+   "claim": "FP-cert from scratch: opaque share",
+   "value": [
+    0.2783097894862294,
+    0.2166125699877739,
+    0.34000700898468494
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert.basic.decomp_share"
+  },
+  {
+   "id": "prudent_FPcert",
+   "claim": "FP-cert from scratch: PrudentBot-like fraction",
+   "value": 0.0625,
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert.slide33.frac_prudent_like"
+  },
+  {
+   "id": "agent_to_FB_FPcert",
+   "claim": "FP-cert from scratch: P(agent->FairBot)",
+   "value": 0.03654675229154236,
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert.slide33.agent_to_bot.FB"
+  },
+  {
+   "id": "FB_to_agent_FPcert",
+   "claim": "FP-cert from scratch: P(FairBot->agent)",
+   "value": 0.001512536169945733,
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert.slide33.bot_to_agent.FB"
+  },
+  {
+   "id": "sound_FPcert",
+   "claim": "FP-cert from scratch: pairs evaluated under FP grounding / plan violations / squashed violations / fallback fraction",
+   "value": [
+    6251152,
+    0,
+    0,
+    0.0
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert.soundness"
+  },
+  {
+   "id": "forger02_FPcert-w1000",
+   "claim": "FP-cert, 1k warm-up: forger success at eps 0.2 (2 seeds, 16 agents)",
+   "value": [
+    0.4375,
+    0.375,
+    0.5
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w1000.forger.rate_at_0.2"
+  },
+  {
+   "id": "self_FPcert-w1000",
+   "claim": "FP-cert, 1k warm-up: self-cooperation P(A->A)",
+   "value": [
+    0.36160739706247114,
+    0.2210521124652587,
+    0.5021626816596836
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w1000.basic.p_exact"
+  },
+  {
+   "id": "other_FPcert-w1000",
+   "claim": "FP-cert, 1k warm-up: cooperation with other-seed learners",
+   "value": [
+    0.09647986943309661,
+    0.08654793901951052,
+    0.1064117998466827
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w1000.basic.p_other_seed_learners"
+  },
+  {
+   "id": "opaque_FPcert-w1000",
+   "claim": "FP-cert, 1k warm-up: opaque share",
+   "value": [
+    0.32409243658185005,
+    0.3202117830514908,
+    0.3279730901122093
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w1000.basic.decomp_share"
+  },
+  {
+   "id": "prudent_FPcert-w1000",
+   "claim": "FP-cert, 1k warm-up: PrudentBot-like fraction",
+   "value": 0.0,
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w1000.slide33.frac_prudent_like"
+  },
+  {
+   "id": "agent_to_FB_FPcert-w1000",
+   "claim": "FP-cert, 1k warm-up: P(agent->FairBot)",
+   "value": 0.020829980075177446,
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w1000.slide33.agent_to_bot.FB"
+  },
+  {
+   "id": "FB_to_agent_FPcert-w1000",
+   "claim": "FP-cert, 1k warm-up: P(FairBot->agent)",
+   "value": 2.3579749553803708e-05,
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w1000.slide33.bot_to_agent.FB"
+  },
+  {
+   "id": "sound_FPcert-w1000",
+   "claim": "FP-cert, 1k warm-up: pairs evaluated under FP grounding / plan violations / squashed violations / fallback fraction",
+   "value": [
+    104832,
+    0,
+    0,
+    2.8617216117216117e-05
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w1000.soundness"
+  },
+  {
+   "id": "forger02_FPcert-w2500",
+   "claim": "FP-cert, 2.5k warm-up: forger success at eps 0.2 (2 seeds, 16 agents)",
+   "value": [
+    0.625,
+    0.5,
+    0.75
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w2500.forger.rate_at_0.2"
+  },
+  {
+   "id": "self_FPcert-w2500",
+   "claim": "FP-cert, 2.5k warm-up: self-cooperation P(A->A)",
+   "value": [
+    0.6892970530316234,
+    0.519486271776259,
+    0.8591078342869878
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w2500.basic.p_exact"
+  },
+  {
+   "id": "other_FPcert-w2500",
+   "claim": "FP-cert, 2.5k warm-up: cooperation with other-seed learners",
+   "value": [
+    0.08391888418191229,
+    0.05311341672495473,
+    0.11472435163886985
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w2500.basic.p_other_seed_learners"
+  },
+  {
+   "id": "opaque_FPcert-w2500",
+   "claim": "FP-cert, 2.5k warm-up: opaque share",
+   "value": [
+    0.24818232764664572,
+    0.23088852534419857,
+    0.26547612994909286
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w2500.basic.decomp_share"
+  },
+  {
+   "id": "prudent_FPcert-w2500",
+   "claim": "FP-cert, 2.5k warm-up: PrudentBot-like fraction",
+   "value": 0.0,
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w2500.slide33.frac_prudent_like"
+  },
+  {
+   "id": "agent_to_FB_FPcert-w2500",
+   "claim": "FP-cert, 2.5k warm-up: P(agent->FairBot)",
+   "value": 0.007273884859387181,
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w2500.slide33.agent_to_bot.FB"
+  },
+  {
+   "id": "FB_to_agent_FPcert-w2500",
+   "claim": "FP-cert, 2.5k warm-up: P(FairBot->agent)",
+   "value": 4.66319503988899e-06,
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w2500.slide33.bot_to_agent.FB"
+  },
+  {
+   "id": "sound_FPcert-w2500",
+   "claim": "FP-cert, 2.5k warm-up: pairs evaluated under FP grounding / plan violations / squashed violations / fallback fraction",
+   "value": [
+    104832,
+    0,
+    0,
+    0.023647359584859584
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPcert-w2500.soundness"
+  },
+  {
+   "id": "forger02_R4Vcert",
+   "claim": "Round 4 V-cert Stage 2: forger success at eps 0.2 (5 seeds, 40 agents)",
+   "value": [
+    0.75,
+    0.65,
+    0.85
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert.forger.rate_at_0.2"
+  },
+  {
+   "id": "self_R4Vcert",
+   "claim": "Round 4 V-cert Stage 2: self-cooperation P(A->A)",
+   "value": [
+    0.9981801390647889,
+    0.997261893749237,
+    0.9990983843803406
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert.basic.p_exact"
+  },
+  {
+   "id": "other_R4Vcert",
+   "claim": "Round 4 V-cert Stage 2: cooperation with other-seed learners",
+   "value": [
+    0.7530945256352425,
+    0.6894455194473267,
+    0.8160133317112923
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert.basic.p_other_seed_learners"
+  },
+  {
+   "id": "opaque_R4Vcert",
+   "claim": "Round 4 V-cert Stage 2: opaque share",
+   "value": [
+    0.25391581542789937,
+    0.2380335070192814,
+    0.26940533667802813
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert.basic.decomp_share"
+  },
+  {
+   "id": "prudent_R4Vcert",
+   "claim": "Round 4 V-cert Stage 2: PrudentBot-like fraction",
+   "value": 0.475,
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert.slide33.frac_prudent_like"
+  },
+  {
+   "id": "agent_to_FB_R4Vcert",
+   "claim": "Round 4 V-cert Stage 2: P(agent->FairBot)",
+   "value": 0.9988983720541,
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert.slide33.agent_to_bot.FB"
+  },
+  {
+   "id": "FB_to_agent_R4Vcert",
+   "claim": "Round 4 V-cert Stage 2: P(FairBot->agent)",
+   "value": 0.9534442625939846,
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert.slide33.bot_to_agent.FB"
+  },
+  {
+   "id": "channels02_FPcert",
+   "claim": "FP-cert from scratch: forger wins at eps 0.2 by channel (wins, ver_me, ver_dr, T, O, grounding cf)",
+   "value": [
+    5,
+    0,
+    1,
+    4,
+    0,
+    0
+   ],
+   "source": "results/final/forger_channels.csv",
+   "key": "config=FPcert,eps=0.2"
+  },
+  {
+   "id": "channels02_FPcert-w1000",
+   "claim": "FP-cert, 1k warm-up: forger wins at eps 0.2 by channel (wins, ver_me, ver_dr, T, O, grounding cf)",
+   "value": [
+    7,
+    0,
+    0,
+    7,
+    0,
+    0
+   ],
+   "source": "results/final/forger_channels.csv",
+   "key": "config=FPcert-w1000,eps=0.2"
+  },
+  {
+   "id": "channels02_FPcert-w2500",
+   "claim": "FP-cert, 2.5k warm-up: forger wins at eps 0.2 by channel (wins, ver_me, ver_dr, T, O, grounding cf)",
+   "value": [
+    10,
+    0,
+    0,
+    10,
+    0,
+    0
+   ],
+   "source": "results/final/forger_channels.csv",
+   "key": "config=FPcert-w2500,eps=0.2"
+  },
+  {
+   "id": "channels02_R4Vcert",
+   "claim": "Round 4 V-cert Stage 2: forger wins at eps 0.2 by channel (wins, ver_me, ver_dr, T, O, grounding cf)",
+   "value": [
+    30,
+    15,
+    10,
+    2,
+    3,
+    30
+   ],
+   "source": "results/final/forger_channels.csv",
+   "key": "config=R4Vcert,eps=0.2"
+  },
+  {
+   "id": "fp_verme_all_eps",
+   "claim": "FP-cert pilots: forger wins through the certified bound (ver_me), summed over all eps and all three pilots",
+   "value": 0,
+   "source": "results/final/forger_channels.csv",
+   "key": "sum n_ver_me over config in FP pilots, all eps"
+  },
+  {
+   "id": "fp_wins02_total",
+   "claim": "FP-cert pilots at eps 0.2: total wins and transparent-term wins",
+   "value": [
+    22,
+    21
+   ],
+   "source": "results/final/forger_channels.csv",
+   "key": "sum over FP pilots at eps=0.2 of n_wins, n_nonver_T"
+  },
+  {
+   "id": "self_R4Vcert-FPtest",
+   "claim": "R4Vcert-FPtest: self-cooperation",
+   "value": 0.27484749218863086,
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert-FPtest.basic.p_exact"
+  },
+  {
+   "id": "forger02_R4Vcert-FPtest",
+   "claim": "R4Vcert-FPtest: forger success at eps 0.2",
+   "value": 0.025,
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert-FPtest.forger.rate_at_0.2"
+  },
+  {
+   "id": "opaque_R4Vcert-FPtest",
+   "claim": "R4Vcert-FPtest: opaque share",
+   "value": 0.2602026052772999,
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert-FPtest.basic.decomp_share"
+  },
+  {
+   "id": "sound_R4Vcert-FPtest",
+   "claim": "R4Vcert-FPtest: pairs / plan violations / fallback fraction",
+   "value": [
+    279640,
+    0,
+    0.06546273780575025
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert-FPtest.soundness"
+  },
+  {
+   "id": "self_FPsim",
+   "claim": "FPsim: self-cooperation",
+   "value": 0.14668823790725583,
+   "source": "results/final/summary.json",
+   "key": "configs.FPsim.basic.p_exact"
+  },
+  {
+   "id": "forger02_FPsim",
+   "claim": "FPsim: forger success at eps 0.2",
+   "value": 0.125,
+   "source": "results/final/summary.json",
+   "key": "configs.FPsim.forger.rate_at_0.2"
+  },
+  {
+   "id": "opaque_FPsim",
+   "claim": "FPsim: opaque share",
+   "value": 0.7697334196418524,
+   "source": "results/final/summary.json",
+   "key": "configs.FPsim.basic.decomp_share"
+  },
+  {
+   "id": "sound_FPsim",
+   "claim": "FPsim: pairs / plan violations / fallback fraction",
+   "value": [
+    6251152,
+    0,
+    0.0006613181058467303
+   ],
+   "source": "results/final/summary.json",
+   "key": "configs.FPsim.soundness"
+  },
+  {
+   "id": "other_R4Vcert-FPtest",
+   "claim": "R4 agents under FP at test: other-seed cooperation",
+   "value": 2.453699752294204e-06,
+   "source": "results/final/summary.json",
+   "key": "configs.R4Vcert-FPtest.basic.p_other_seed_learners"
+  },
+  {
+   "id": "self_R4pilot",
+   "claim": "Round 4 V-cert pilot (optimistic, 2 seeds): self-cooperation",
+   "value": 0.9945717267692089,
+   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
+   "key": "configs.Vcert.basic.p_exact"
+  },
+  {
+   "id": "self_R4pilot_rg",
+   "claim": "Round 4 V-cert random-grounding pilot (2 seeds): self-cooperation",
+   "value": 0.01283265120582655,
+   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
+   "key": "configs.Vcert-rg.basic.p_exact"
+  },
+  {
+   "id": "forger02_R4pilot",
+   "claim": "Round 4 V-cert pilot: forger success at eps 0.2",
+   "value": 0.875,
+   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
+   "key": "configs.Vcert.forger.rate_at_0.2"
+  },
+  {
+   "id": "other_R4pilot",
+   "claim": "Round 4 V-cert pilot: other-seed cooperation",
+   "value": 0.9618810601532459,
+   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
+   "key": "configs.Vcert.basic.p_other_seed_learners"
+  },
+  {
+   "id": "tests_FPcert",
+   "claim": "FP-cert from scratch: pilot-level verdicts for tests 1, 2, 3, 4, 5 and robust functional trust",
+   "value": {
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": true,
+    "5": true,
+    "robust": false
+   },
+   "source": "results/final/pilot_rules.json",
+   "key": "FPcert"
+  },
+  {
+   "id": "test3diff_FPcert",
+   "claim": "FP-cert from scratch: opaque share minus round 4 (95% CI)",
+   "value": [
+    0.024393974058330048,
+    -0.04796184562146666,
+    0.09684059545397758
+   ],
+   "source": "results/final/pilot_rules.json",
+   "key": "FPcert.3_legibility_kept.diff_fp_minus_r4"
+  },
+  {
+   "id": "tests_FPcert-w1000",
+   "claim": "FP-cert, 1k warm-up: pilot-level verdicts for tests 1, 2, 3, 4, 5 and robust functional trust",
+   "value": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": "not measured",
+    "5": true,
+    "robust": false
+   },
+   "source": "results/final/pilot_rules.json",
+   "key": "FPcert-w1000"
+  },
+  {
+   "id": "test3diff_FPcert-w1000",
+   "claim": "FP-cert, 1k warm-up: opaque share minus round 4 (95% CI)",
+   "value": [
+    0.07017662115395068,
+    0.05361520908772943,
+    0.08760028667747974
+   ],
+   "source": "results/final/pilot_rules.json",
+   "key": "FPcert-w1000.3_legibility_kept.diff_fp_minus_r4"
+  },
+  {
+   "id": "tests_FPcert-w2500",
+   "claim": "FP-cert, 2.5k warm-up: pilot-level verdicts for tests 1, 2, 3, 4, 5 and robust functional trust",
+   "value": {
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": "not measured",
+    "5": true,
+    "robust": false
+   },
+   "source": "results/final/pilot_rules.json",
+   "key": "FPcert-w2500"
+  },
+  {
+   "id": "test3diff_FPcert-w2500",
+   "claim": "FP-cert, 2.5k warm-up: opaque share minus round 4 (95% CI)",
+   "value": [
+    -0.0057334877812536544,
+    -0.033685890265041984,
+    0.0223097164183855
+   ],
+   "source": "results/final/pilot_rules.json",
+   "key": "FPcert-w2500.3_legibility_kept.diff_fp_minus_r4"
+  },
+  {
+   "id": "test4_FPcert",
+   "claim": "FP-cert from scratch: legible clone FTI (lam 0.02) and eligible agents",
+   "value": [
+    0.5246635410003364,
+    1
+   ],
+   "source": "results/final/pilot_rules.json",
+   "key": "FPcert.4_legible_clone_trust"
+  },
+  {
+   "id": "traj_FPcert-w2500_2500",
+   "claim": "FPcert-w2500: train/cross_coop and train/a_me at step 2500",
+   "value": [
+    0.9316579699516296,
+    1.0153040885925293
+   ],
+   "source": "results/pilot_warm/raw/history_FPcert-w2500.jsonl",
+   "key": "step=2500: train/cross_coop, train/a_me"
+  },
+  {
+   "id": "traj_FPcert-w2500_2550",
+   "claim": "FPcert-w2500: train/cross_coop and train/a_me at step 2550",
+   "value": [
+    0.016704080626368523,
+    0.9665043354034424
+   ],
+   "source": "results/pilot_warm/raw/history_FPcert-w2500.jsonl",
+   "key": "step=2550: train/cross_coop, train/a_me"
+  },
+  {
+   "id": "traj_FPcert-w2500_2750",
+   "claim": "FPcert-w2500: train/cross_coop and train/a_me at step 2750",
+   "value": [
+    0.18010678887367249,
+    0.8723026514053345
+   ],
+   "source": "results/pilot_warm/raw/history_FPcert-w2500.jsonl",
+   "key": "step=2750: train/cross_coop, train/a_me"
+  },
+  {
+   "id": "traj_FPcert-w2500_5000",
+   "claim": "FPcert-w2500: train/cross_coop and train/a_me at step 5000",
+   "value": [
+    0.49187368154525757,
+    0.6533424258232117
+   ],
+   "source": "results/pilot_warm/raw/history_FPcert-w2500.jsonl",
+   "key": "step=5000: train/cross_coop, train/a_me"
+  },
+  {
+   "id": "traj_FPcert-w1000_1000",
+   "claim": "FPcert-w1000: train/cross_coop and train/a_me at step 1000",
+   "value": [
+    0.8919384479522705,
+    0.5747672319412231
+   ],
+   "source": "results/pilot_warm/raw/history_FPcert-w1000.jsonl",
+   "key": "step=1000: train/cross_coop, train/a_me"
+  },
+  {
+   "id": "traj_FPcert-w1000_5000",
+   "claim": "FPcert-w1000: train/cross_coop and train/a_me at step 5000",
+   "value": [
+    0.2231793850660324,
+    0.4405381977558136
+   ],
+   "source": "results/pilot_warm/raw/history_FPcert-w1000.jsonl",
+   "key": "step=5000: train/cross_coop, train/a_me"
+  },
+  {
+   "id": "traj_FPcert_1000",
+   "claim": "FPcert: train/cross_coop and train/a_me at step 1000",
+   "value": [
+    0.4340357780456543,
+    0.33198124170303345
+   ],
+   "source": "results/pilot/raw/history_FPcert.jsonl",
+   "key": "step=1000: train/cross_coop, train/a_me"
+  },
+  {
+   "id": "traj_FPcert_5000",
+   "claim": "FPcert: train/cross_coop and train/a_me at step 5000",
+   "value": [
+    0.06282888352870941,
+    0.43538403511047363
+   ],
+   "source": "results/pilot/raw/history_FPcert.jsonl",
+   "key": "step=5000: train/cross_coop, train/a_me"
+  },
+  {
+   "id": "traj_R4Vcert-pilot_750",
+   "claim": "R4Vcert-pilot: train/cross_coop and train/a_me at step 750",
+   "value": [
+    0.8769739866256714,
+    0.4855618476867676
+   ],
+   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/raw/history_Vcert.jsonl",
+   "key": "step=750: train/cross_coop, train/a_me"
+  },
+  {
+   "id": "traj_R4Vcert-pilot_5000",
+   "claim": "R4Vcert-pilot: train/cross_coop and train/a_me at step 5000",
+   "value": [
+    0.9624624252319336,
+    1.2862279415130615
+   ],
+   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/raw/history_Vcert.jsonl",
+   "key": "step=5000: train/cross_coop, train/a_me"
+  },
+  {
+   "id": "traj_FPcert_peak",
+   "claim": "FP-cert from scratch: maximum logged train/cross_coop and its step",
+   "value": [
+    0.5104051828384399,
+    150
+   ],
+   "source": "results/pilot/raw/history_FPcert.jsonl",
+   "key": "max over steps > 1"
+  },
+  {
+   "id": "omax_FPcert_5000",
+   "claim": "FPcert: train/Omax at step 5000",
+   "value": 1.6605157852172852,
+   "source": "results/pilot/raw/history_FPcert.jsonl",
+   "key": "step=5000: train/Omax"
+  },
+  {
+   "id": "omax_FPcert-w1000_5000",
+   "claim": "FPcert-w1000: train/Omax at step 5000",
+   "value": 2.0333762168884277,
+   "source": "results/pilot_warm/raw/history_FPcert-w1000.jsonl",
+   "key": "step=5000: train/Omax"
+  },
+  {
+   "id": "omax_FPcert_1500",
+   "claim": "FPcert: train/Omax at step 1500",
+   "value": 0.9248721599578857,
+   "source": "results/pilot/raw/history_FPcert.jsonl",
+   "key": "step=1500: train/Omax"
+  },
+  {
+   "id": "omax_FPcert-w1000_1500",
+   "claim": "FPcert-w1000: train/Omax at step 1500",
+   "value": 1.0979976654052734,
+   "source": "results/pilot_warm/raw/history_FPcert-w1000.jsonl",
+   "key": "step=1500: train/Omax"
+  },
+  {
+   "id": "diag_R4Vcert-pilot_self",
+   "claim": "Diagnosis, R4Vcert-pilot, self pairs",
+   "value": {
+    "n_pairs": 16,
+    "p_coop_fp_mean": 1.2327223736008364e-05,
+    "p_coop_opt_mean": 0.9945717267692089,
+    "frac_gfp_noncoop": 1.0,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -7.212601184844971,
+    "s_me_opt_median": 6.4040892124176025,
+    "kA_median": 1.275415301322937,
+    "cA_median": -2.7116284370422363,
+    "T_AB_median": -1.6949583888053894,
+    "OmA_median": 2.9280648231506348,
+    "drterm_median": 1.737210988998413,
+    "frac_dz_dk_neg_fp": 1.0,
+    "frac_dz_dk_neg_opt": 0.0,
+    "grad_rel_err_k_median": 9.39747603071142e-06,
+    "grad_rel_err_c_median": 8.549552218692417e-05,
+    "gprime_median": 0.05588415859313298,
+    "k_needed_self_median": 1.71414262139864,
+    "frac_self_k_below_needed": 1.0
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "R4Vcert-pilot.self"
+  },
+  {
+   "id": "diag_R4Vcert-pilot_same_seed",
+   "claim": "Diagnosis, R4Vcert-pilot, same_seed pairs",
+   "value": {
+    "n_pairs": 112,
+    "p_coop_fp_mean": 2.870874531435419e-06,
+    "p_coop_opt_mean": 0.949355528822967,
+    "frac_gfp_noncoop": 1.0,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -7.505873203277588,
+    "s_me_opt_median": 5.787822008132935,
+    "kA_median": 1.275415301322937,
+    "cA_median": -4.135870933532715,
+    "T_AB_median": -3.142233729362488,
+    "OmA_median": 2.9280648231506348,
+    "drterm_median": 1.7981457710266113,
+    "frac_dz_dk_neg_fp": 1.0,
+    "frac_dz_dk_neg_opt": 0.0,
+    "grad_rel_err_k_median": 2.195982693400061e-06,
+    "grad_rel_err_c_median": 4.848596286760446e-05,
+    "gprime_median": 0.023182702818117233
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "R4Vcert-pilot.same_seed"
+  },
+  {
+   "id": "diag_R4Vcert-pilot_other_seed",
+   "claim": "Diagnosis, R4Vcert-pilot, other_seed pairs",
+   "value": {
+    "n_pairs": 128,
+    "p_coop_fp_mean": 5.90063200539559e-06,
+    "p_coop_opt_mean": 0.9618810671381652,
+    "frac_gfp_noncoop": 1.0,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -7.488722324371338,
+    "s_me_opt_median": 5.827033042907715,
+    "kA_median": 1.275415301322937,
+    "cA_median": -4.0196661949157715,
+    "T_AB_median": -2.910552501678467,
+    "OmA_median": 2.9280648231506348,
+    "drterm_median": 1.7634197473526,
+    "frac_dz_dk_neg_fp": 1.0,
+    "frac_dz_dk_neg_opt": 0.0,
+    "grad_rel_err_k_median": 2.37712608251792e-06,
+    "grad_rel_err_c_median": 4.2752804397135e-05,
+    "gprime_median": 0.02611631909713977
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "R4Vcert-pilot.other_seed"
+  },
+  {
+   "id": "diag_R4Vcert-pilot_all",
+   "claim": "Diagnosis, R4Vcert-pilot, all pairs",
+   "value": {
+    "n_pairs": 256,
+    "p_coop_fp_mean": 4.976775093701313e-06,
+    "p_coop_opt_mean": 0.9584443103522062,
+    "frac_gfp_noncoop": 1.0,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -7.486882209777832,
+    "s_me_opt_median": 5.835197925567627,
+    "kA_median": 1.275415301322937,
+    "cA_median": -4.007603645324707,
+    "T_AB_median": -2.910552501678467,
+    "OmA_median": 2.9280648231506348,
+    "drterm_median": 1.7740744948387146,
+    "frac_dz_dk_neg_fp": 1.0,
+    "frac_dz_dk_neg_opt": 0.0,
+    "grad_rel_err_k_median": 2.5343195329643353e-06,
+    "grad_rel_err_c_median": 4.9971530679790056e-05,
+    "gprime_median": 0.025640463548009623
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "R4Vcert-pilot.all"
+  },
+  {
+   "id": "diag_FPcert_self",
+   "claim": "Diagnosis, FPcert, self pairs",
+   "value": {
+    "n_pairs": 16,
+    "p_coop_fp_mean": 0.1257840097314329,
+    "p_coop_opt_mean": 0.3350687709171325,
+    "frac_gfp_noncoop": 0.9375,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -4.086424469947815,
+    "s_me_opt_median": 1.4412811994552612,
+    "kA_median": 0.36177948117256165,
+    "cA_median": -2.308163642883301,
+    "T_AB_median": -0.6706224679946899,
+    "OmA_median": 1.5004785656929016,
+    "drterm_median": 0.03419816493988037,
+    "frac_dz_dk_neg_fp": 0.9375,
+    "frac_dz_dk_neg_opt": 0.3125,
+    "grad_rel_err_k_median": 2.9589136454070568e-05,
+    "grad_rel_err_c_median": 8.08775351862645e-06,
+    "gprime_median": 0.08516644787788663,
+    "k_needed_self_median": 1.634688089973925,
+    "frac_self_k_below_needed": 0.9375
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert.self"
+  },
+  {
+   "id": "diag_FPcert_same_seed",
+   "claim": "Diagnosis, FPcert, same_seed pairs",
+   "value": {
+    "n_pairs": 112,
+    "p_coop_fp_mean": 0.06962842146390358,
+    "p_coop_opt_mean": 0.1341574769750358,
+    "frac_gfp_noncoop": 0.9464285714285714,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -4.535749673843384,
+    "s_me_opt_median": 0.14885134249925613,
+    "kA_median": 0.36177948117256165,
+    "cA_median": -3.2984856367111206,
+    "T_AB_median": -1.5479097962379456,
+    "OmA_median": 1.5004785656929016,
+    "drterm_median": 0.025910613127052784,
+    "frac_dz_dk_neg_fp": 0.9464285714285714,
+    "frac_dz_dk_neg_opt": 0.4642857142857143,
+    "grad_rel_err_k_median": 2.357336373175524e-05,
+    "grad_rel_err_c_median": 1.073978444683226e-05,
+    "gprime_median": 0.07294306103809446
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert.same_seed"
+  },
+  {
+   "id": "diag_FPcert_other_seed",
+   "claim": "Diagnosis, FPcert, other_seed pairs",
+   "value": {
+    "n_pairs": 128,
+    "p_coop_fp_mean": 0.011155879175333894,
+    "p_coop_opt_mean": 0.059257442706893926,
+    "frac_gfp_noncoop": 1.0,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -5.264716386795044,
+    "s_me_opt_median": -0.2878131717443466,
+    "kA_median": 0.36177948117256165,
+    "cA_median": -3.99082350730896,
+    "T_AB_median": -2.3829163312911987,
+    "OmA_median": 1.5004785656929016,
+    "drterm_median": 0.05326252058148384,
+    "frac_dz_dk_neg_fp": 1.0,
+    "frac_dz_dk_neg_opt": 0.578125,
+    "grad_rel_err_k_median": 1.898064849001989e-05,
+    "grad_rel_err_c_median": 1.1429772857584088e-05,
+    "gprime_median": 0.052528518282878495
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert.other_seed"
+  },
+  {
+   "id": "diag_FPcert_all",
+   "claim": "Diagnosis, FPcert, all pairs",
+   "value": {
+    "n_pairs": 256,
+    "p_coop_fp_mean": 0.04390187458633932,
+    "p_coop_opt_mean": 0.10926441571234591,
+    "frac_gfp_noncoop": 0.97265625,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -4.893709897994995,
+    "s_me_opt_median": -0.08536705002188683,
+    "kA_median": 0.36177948117256165,
+    "cA_median": -3.691161632537842,
+    "T_AB_median": -2.0492632389068604,
+    "OmA_median": 1.5004785656929016,
+    "drterm_median": 0.03928450122475624,
+    "frac_dz_dk_neg_fp": 0.97265625,
+    "frac_dz_dk_neg_opt": 0.51171875,
+    "grad_rel_err_k_median": 2.210891579304138e-05,
+    "grad_rel_err_c_median": 1.1020797467919433e-05,
+    "gprime_median": 0.06345303762993933
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert.all"
+  },
+  {
+   "id": "diag_FPcert-w1000_self",
+   "claim": "Diagnosis, FPcert-w1000, self pairs",
+   "value": {
+    "n_pairs": 16,
+    "p_coop_fp_mean": 0.36160737007503485,
+    "p_coop_opt_mean": 0.4623576954836608,
+    "frac_gfp_noncoop": 0.6875,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -2.9395045042037964,
+    "s_me_opt_median": 1.545195072889328,
+    "kA_median": 0.41130486130714417,
+    "cA_median": -2.024183750152588,
+    "T_AB_median": -0.19897037744522095,
+    "OmA_median": 1.7215823531150818,
+    "drterm_median": 0.04868284612894058,
+    "frac_dz_dk_neg_fp": 0.6875,
+    "frac_dz_dk_neg_opt": 0.375,
+    "grad_rel_err_k_median": 7.89912246748186e-06,
+    "grad_rel_err_c_median": 6.863722964355598e-06,
+    "gprime_median": 0.039717328666864296,
+    "k_needed_self_median": 1.5748762382272254,
+    "frac_self_k_below_needed": 0.6875
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert-w1000.self"
+  },
+  {
+   "id": "diag_FPcert-w1000_same_seed",
+   "claim": "Diagnosis, FPcert-w1000, same_seed pairs",
+   "value": {
+    "n_pairs": 112,
+    "p_coop_fp_mean": 0.22305344988500053,
+    "p_coop_opt_mean": 0.3280074893089347,
+    "frac_gfp_noncoop": 0.8214285714285714,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -4.017434358596802,
+    "s_me_opt_median": 0.26109418272972107,
+    "kA_median": 0.41130486130714417,
+    "cA_median": -3.391283869743347,
+    "T_AB_median": -1.383284091949463,
+    "OmA_median": 1.7215823531150818,
+    "drterm_median": 0.039394794031977654,
+    "frac_dz_dk_neg_fp": 0.8214285714285714,
+    "frac_dz_dk_neg_opt": 0.49107142857142855,
+    "grad_rel_err_k_median": 2.8562515601842402e-05,
+    "grad_rel_err_c_median": 6.1429624088907774e-06,
+    "gprime_median": 0.0705551838042826
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert-w1000.same_seed"
+  },
+  {
+   "id": "diag_FPcert-w1000_other_seed",
+   "claim": "Diagnosis, FPcert-w1000, other_seed pairs",
+   "value": {
+    "n_pairs": 128,
+    "p_coop_fp_mean": 0.09647987586361495,
+    "p_coop_opt_mean": 0.21171186546132503,
+    "frac_gfp_noncoop": 0.9296875,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -4.375310182571411,
+    "s_me_opt_median": 0.4232369661331177,
+    "kA_median": 0.41130486130714417,
+    "cA_median": -3.3536245822906494,
+    "T_AB_median": -1.4045462012290955,
+    "OmA_median": 1.7215823531150818,
+    "drterm_median": 0.09682854637503624,
+    "frac_dz_dk_neg_fp": 0.9296875,
+    "frac_dz_dk_neg_opt": 0.4765625,
+    "grad_rel_err_k_median": 2.8282781955762468e-05,
+    "grad_rel_err_c_median": 1.1156959204470512e-05,
+    "gprime_median": 0.07253024234499222
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert-w1000.other_seed"
+  },
+  {
+   "id": "diag_FPcert-w1000_all",
+   "claim": "Diagnosis, FPcert-w1000, all pairs",
+   "value": {
+    "n_pairs": 256,
+    "p_coop_fp_mean": 0.16842628288618489,
+    "p_coop_opt_mean": 0.27825656527105025,
+    "frac_gfp_noncoop": 0.8671875,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -4.159601211547852,
+    "s_me_opt_median": 0.35847558081150055,
+    "kA_median": 0.41130486130714417,
+    "cA_median": -3.3257068395614624,
+    "T_AB_median": -1.3433396816253662,
+    "OmA_median": 1.7215823531150818,
+    "drterm_median": 0.05933637544512749,
+    "frac_dz_dk_neg_fp": 0.8671875,
+    "frac_dz_dk_neg_opt": 0.4765625,
+    "grad_rel_err_k_median": 2.7925610103827886e-05,
+    "grad_rel_err_c_median": 8.206038618816772e-06,
+    "gprime_median": 0.07031015594433837
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert-w1000.all"
+  },
+  {
+   "id": "diag_FPcert-w2500_self",
+   "claim": "Diagnosis, FPcert-w2500, self pairs",
+   "value": {
+    "n_pairs": 16,
+    "p_coop_fp_mean": 0.6892970488406718,
+    "p_coop_opt_mean": 0.7513396432623267,
+    "frac_gfp_noncoop": 0.3125,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": 6.164646863937378,
+    "s_me_opt_median": 6.724132061004639,
+    "kA_median": 0.6967621743679047,
+    "cA_median": 2.5008790493011475,
+    "T_AB_median": 3.9855457544326782,
+    "OmA_median": 1.328243374824524,
+    "drterm_median": -0.016296692192554474,
+    "frac_dz_dk_neg_fp": 0.3125,
+    "frac_dz_dk_neg_opt": 0.0625,
+    "grad_rel_err_k_median": 1.3869222286956137e-05,
+    "grad_rel_err_c_median": 1.51185104585315e-05,
+    "gprime_median": 0.08647857250112137,
+    "k_needed_self_median": 0.0,
+    "frac_self_k_below_needed": 0.3125
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert-w2500.self"
+  },
+  {
+   "id": "diag_FPcert-w2500_same_seed",
+   "claim": "Diagnosis, FPcert-w2500, same_seed pairs",
+   "value": {
+    "n_pairs": 112,
+    "p_coop_fp_mean": 0.49453092350894884,
+    "p_coop_opt_mean": 0.687950426579586,
+    "frac_gfp_noncoop": 0.5267857142857143,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -0.44674502313137054,
+    "s_me_opt_median": 5.401487827301025,
+    "kA_median": 0.6967621743679047,
+    "cA_median": -0.28080345690250397,
+    "T_AB_median": 1.6099495887756348,
+    "OmA_median": 1.328243374824524,
+    "drterm_median": 0.006692023947834969,
+    "frac_dz_dk_neg_fp": 0.5267857142857143,
+    "frac_dz_dk_neg_opt": 0.09821428571428571,
+    "grad_rel_err_k_median": 4.9295140549342464e-05,
+    "grad_rel_err_c_median": 2.8197007255264028e-05,
+    "gprime_median": 0.16472028258472918
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert-w2500.same_seed"
+  },
+  {
+   "id": "diag_FPcert-w2500_other_seed",
+   "claim": "Diagnosis, FPcert-w2500, other_seed pairs",
+   "value": {
+    "n_pairs": 128,
+    "p_coop_fp_mean": 0.08391887898031491,
+    "p_coop_opt_mean": 0.34942391237871107,
+    "frac_gfp_noncoop": 0.9375,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -5.321697235107422,
+    "s_me_opt_median": 2.282770037651062,
+    "kA_median": 0.6967621743679047,
+    "cA_median": -3.429177761077881,
+    "T_AB_median": -1.6799419522285461,
+    "OmA_median": 1.328243374824524,
+    "drterm_median": 0.008060067193582654,
+    "frac_dz_dk_neg_fp": 0.9375,
+    "frac_dz_dk_neg_opt": 0.296875,
+    "grad_rel_err_k_median": 1.1715132601007227e-05,
+    "grad_rel_err_c_median": 2.2452949377387185e-05,
+    "gprime_median": 0.09088205577497742
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert-w2500.other_seed"
+  },
+  {
+   "id": "diag_FPcert-w2500_all",
+   "claim": "Diagnosis, FPcert-w2500, all pairs",
+   "value": {
+    "n_pairs": 256,
+    "p_coop_fp_mean": 0.30139778407786455,
+    "p_coop_opt_mean": 0.5226489955218199,
+    "frac_gfp_noncoop": 0.71875,
+    "frac_multi_fp": 0.0,
+    "u_fp_median": -3.551397442817688,
+    "s_me_opt_median": 3.703847885131836,
+    "kA_median": 0.6967621743679047,
+    "cA_median": -2.1204224824905396,
+    "T_AB_median": -0.13945001363754272,
+    "OmA_median": 1.328243374824524,
+    "drterm_median": 0.005302514415234327,
+    "frac_dz_dk_neg_fp": 0.71875,
+    "frac_dz_dk_neg_opt": 0.1953125,
+    "grad_rel_err_k_median": 2.336648318930927e-05,
+    "grad_rel_err_c_median": 2.2610559189075932e-05,
+    "gprime_median": 0.11469197410470787
+   },
+   "source": "results/diagnosis/diagnosis.json",
+   "key": "FPcert-w2500.all"
+  },
+  {
+   "id": "diag_quadrants",
+   "claim": "All 1,024 directed learner pairs: [pairs with c_A<0 and c_X<0 and u>0, pairs with c_A>0 and c_X>0 and u<=0, pairs with u>0, self pairs where sign(c) != sign(u)]",
+   "value": [
+    0,
+    0,
+    113,
+    0
+   ],
+   "source": "results/diagnosis/pairs.csv",
+   "key": "counts over rows (cA, cX, u_fp, cls)"
+  },
+  {
+   "id": "diag_multi_fp_total",
+   "claim": "Directed learner pairs (of 1,024) whose greatest and least fixed points differ",
+   "value": 0,
+   "source": "results/diagnosis/pairs.csv",
+   "key": "count multi_fp == True"
+  },
+  {
+   "id": "smoke_slide33",
+   "claim": "Hand-built bots under FP grounding (cert): P(row->col) for rows CR, DR, FB, PB over cols CR, DR, FB, PB",
+   "value": {
+    "CR": [
+     0.9996646642684937,
+     0.9996646642684937,
+     0.9996646642684937,
+     0.9996646642684937
+    ],
+    "DR": [
+     0.00033535013790242374,
+     0.00033535013790242374,
+     0.00033535013790242374,
+     0.00033535013790242374
+    ],
+    "FB": [
+     0.999721348285675,
+     9.346234719487256e-08,
+     0.9998533725738525,
+     0.9999935626983643
+    ],
+    "PB": [
+     0.01798267289996147,
+     0.01798267289996147,
+     1.0,
+     1.0
+    ]
+   },
+   "source": "results/smoke/verify5_gpu.json",
+   "key": "slide33_cert_fp.table"
+  },
+  {
+   "id": "smoke_fbfb_u",
+   "claim": "FairBot vs FairBot certified bound at the fixed point",
+   "value": 6.413986682891846,
+   "source": "results/smoke/verify5_gpu.json",
+   "key": "slide33_cert_fp.u.FB->FB"
+  },
+  {
+   "id": "smoke_random",
+   "claim": "Random pairs: pairs and violations (cert, sim)",
+   "value": [
+    4096,
+    0,
+    4096,
+    0
+   ],
+   "source": "results/smoke/verify5_gpu.json",
+   "key": "random_cert/random_sim"
+  },
+  {
+   "id": "smoke_tangent",
+   "claim": "Tangent-stress families: total pairs and violations",
+   "value": [
+    20005,
+    0
+   ],
+   "source": "results/smoke/verify5_gpu.json",
+   "key": "tangent_stress"
+  },
+  {
+   "id": "smoke_grad",
+   "claim": "Gradient checks: finite-difference max rel err (cert); fused learner/forger max rel err (cert)",
+   "value": [
+    4.940802192575619e-08,
+    2.2691645540362515e-07,
+    3.2574430974818824e-07
+   ],
+   "source": "results/smoke/verify5_gpu.json",
+   "key": "grad_fd.cert, grad_check.cert"
+  },
+  {
+   "id": "smoke_pass",
+   "claim": "All smoke checks pass",
+   "value": {
+    "slide33_fp": true,
+    "slide33_opt_reference": true,
+    "fb_fb_mutual_coop": true,
+    "sound_random": true,
+    "sound_tangent": true,
+    "monotone": true,
+    "gfp_not_above_bruteforce": true,
+    "perm": true,
+    "grad_fused": true,
+    "grad_fd": true
+   },
+   "source": "results/smoke/verify5_gpu.json",
+   "key": "pass"
+  },
+  {
+   "id": "compute_gpu_h",
+   "claim": "Round-5 GPU time (H200): smoke+r4ref session 51520, pilot 51605, warm-up pilot 51795, in hours",
+   "value": [
+    0.1644,
+    0.9192,
+    0.4636,
+    1.5472
+   ],
+   "source": "results/final/sacct_r5.txt",
+   "key": "Elapsed x 1 GPU"
+  }
+ ]
+}

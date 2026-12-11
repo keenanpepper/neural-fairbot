@@ -1,0 +1,1 @@
+Four scatter panels of 256 learner pairs each, plotted by the two agents' constant terms. Pairs with both constants negative never have a positive certified bound; pairs with both positive always do. All round-4 pilot pairs sit in the negative quadrant; positive bounds appear mainly among 2.5k-warm-up self and same-seed pairs.

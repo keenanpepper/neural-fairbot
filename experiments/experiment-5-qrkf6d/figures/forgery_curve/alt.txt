@@ -1,0 +1,1 @@
+Forger success rate against budget on a log axis. Round 4 V-cert rises from 0.125 at 0.1 to 0.75 at 0.2; the FP-cert pilots reach 0.31, 0.44 and 0.63 at 0.2, all far above the 0.10 threshold.
