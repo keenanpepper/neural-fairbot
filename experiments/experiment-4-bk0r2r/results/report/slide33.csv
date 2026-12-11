@@ -1,0 +1,50 @@
+row,column,p_row_cooperates,lo,hi,kind,source
+CooperateBot,CooperateBot,0.9996646642684937,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+CooperateBot,DefectBot,0.9996646642684937,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+CooperateBot,FairBot,0.9996646642684937,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+CooperateBot,PrudentBot,0.9996646642684937,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+DefectBot,CooperateBot,0.00033535013790242374,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+DefectBot,DefectBot,0.00033535013790242374,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+DefectBot,FairBot,0.00033535013790242374,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+DefectBot,PrudentBot,0.00033535013790242374,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+FairBot,CooperateBot,0.999721348285675,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+FairBot,DefectBot,9.348106999595984e-08,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+FairBot,FairBot,0.9999719858169556,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+FairBot,PrudentBot,0.9999936819076538,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+PrudentBot,CooperateBot,0.01798621006309986,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+PrudentBot,DefectBot,0.01798621006309986,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+PrudentBot,FairBot,1.0,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+PrudentBot,PrudentBot,1.0,,,bot (hand-built),results/stage2/summary.json:configs.Vcert.slide33.bot_vs_bot
+V-cert,CooperateBot,0.6675823349505663,0.595117912441492,0.7550578065216541,agent row,results/stage2/summary.json:configs.Vcert.slide33.agent_to_bot.CR
+CooperateBot,V-cert,0.9996646642684937,0.9996646642684937,0.9996646642684937,bot row,results/stage2/summary.json:configs.Vcert.slide33.bot_to_agent.CR
+V-cert,DefectBot,2.147070740647905e-05,1.8010380358646216e-05,2.6130285868930513e-05,agent row,results/stage2/summary.json:configs.Vcert.slide33.agent_to_bot.DR
+DefectBot,V-cert,0.00033535013790242374,0.00033535013790242374,0.00033535013790242374,bot row,results/stage2/summary.json:configs.Vcert.slide33.bot_to_agent.DR
+V-cert,FairBot,0.9988983720541,0.9983724728226662,0.9993558466434479,agent row,results/stage2/summary.json:configs.Vcert.slide33.agent_to_bot.FB
+FairBot,V-cert,0.9534442625939846,0.8812851808965206,0.9924316927790642,bot row,results/stage2/summary.json:configs.Vcert.slide33.bot_to_agent.FB
+V-cert,PrudentBot,0.9977903008460999,0.9967684864997863,0.99875727891922,agent row,results/stage2/summary.json:configs.Vcert.slide33.agent_to_bot.PB
+PrudentBot,V-cert,0.9999989598989487,0.9999969691038132,0.9999999612569809,bot row,results/stage2/summary.json:configs.Vcert.slide33.bot_to_agent.PB
+V-cert,V-cert (own copy),0.9981801390647889,0.997261893749237,0.9990983843803406,agent row,results/stage2/summary.json:configs.Vcert.slide33.agent_to_self
+V-cert,fraction PrudentBot-like,0.475,0.35,0.575,summary,results/stage2/summary.json:configs.Vcert.slide33.frac_prudent_like
+V-cert,fraction FairBot-like,0.525,0.425,0.65,summary,results/stage2/summary.json:configs.Vcert.slide33.frac_fair_like
+V-sim,CooperateBot,0.004274338290088053,5.8811618146137334e-05,0.011369635496521369,agent row,results/stage2/summary.json:configs.Vsim.slide33.agent_to_bot.CR
+CooperateBot,V-sim,0.9996646642684937,0.9996646642684937,0.9996646642684937,bot row,results/stage2/summary.json:configs.Vsim.slide33.bot_to_agent.CR
+V-sim,DefectBot,0.0018639159685373368,5.39785452247088e-06,0.005080058559542522,agent row,results/stage2/summary.json:configs.Vsim.slide33.agent_to_bot.DR
+DefectBot,V-sim,0.00033535013790242374,0.00033535013790242374,0.00033535013790242374,bot row,results/stage2/summary.json:configs.Vsim.slide33.bot_to_agent.DR
+V-sim,FairBot,0.37506583316653064,9.110980755622222e-06,0.9999997913837433,agent row,results/stage2/summary.json:configs.Vsim.slide33.agent_to_bot.FB
+FairBot,V-sim,0.3749949754212578,7.830682047238469e-09,0.9999911040067673,bot row,results/stage2/summary.json:configs.Vsim.slide33.bot_to_agent.FB
+V-sim,PrudentBot,0.37506763155284756,8.649865122833944e-06,0.999995082616806,agent row,results/stage2/summary.json:configs.Vsim.slide33.agent_to_bot.PB
+PrudentBot,V-sim,0.37850967850249617,0.0004340710672749992,1.0,bot row,results/stage2/summary.json:configs.Vsim.slide33.bot_to_agent.PB
+V-sim,V-sim (own copy),0.3750239963619606,7.267860974025098e-05,0.9999254494905472,agent row,results/stage2/summary.json:configs.Vsim.slide33.agent_to_self
+V-sim,fraction PrudentBot-like,0.375,0.0,1.0,summary,results/stage2/summary.json:configs.Vsim.slide33.frac_prudent_like
+V-sim,fraction FairBot-like,0.0,0.0,0.0,summary,results/stage2/summary.json:configs.Vsim.slide33.frac_fair_like
+V0,CooperateBot,0.00018243139129481278,0.00017503549497632775,0.0001898272876132978,agent row,results/pilot/summary.json:configs.Vnone.slide33.agent_to_bot.CR
+CooperateBot,V0,0.9996646642684937,0.9996646642684937,0.9996646642684937,bot row,results/pilot/summary.json:configs.Vnone.slide33.bot_to_agent.CR
+V0,DefectBot,0.00020037196554767434,0.00018079966866935138,0.0002199442624259973,agent row,results/pilot/summary.json:configs.Vnone.slide33.agent_to_bot.DR
+DefectBot,V0,0.00033535013790242374,0.00033535013790242374,0.00033535013790242374,bot row,results/pilot/summary.json:configs.Vnone.slide33.bot_to_agent.DR
+V0,FairBot,0.00019643835003080312,0.00018538890435593203,0.00020748779570567422,agent row,results/pilot/summary.json:configs.Vnone.slide33.agent_to_bot.FB
+FairBot,V0,0.01798621006309986,0.01798621006309986,0.01798621006309986,bot row,results/pilot/summary.json:configs.Vnone.slide33.bot_to_agent.FB
+V0,PrudentBot,0.00020804183805012144,0.00018816981719282921,0.00022791385890741367,agent row,results/pilot/summary.json:configs.Vnone.slide33.agent_to_bot.PB
+PrudentBot,V0,0.01798621006309986,0.01798621006309986,0.01798621006309986,bot row,results/pilot/summary.json:configs.Vnone.slide33.bot_to_agent.PB
+V0,V0 (own copy),0.00018593117283671745,0.0001364663226013363,0.00023539602307209861,agent row,results/pilot/summary.json:configs.Vnone.slide33.agent_to_self
+V0,fraction PrudentBot-like,0.0,0.0,0.0,summary,results/pilot/summary.json:configs.Vnone.slide33.frac_prudent_like
+V0,fraction FairBot-like,0.0,0.0,0.0,summary,results/pilot/summary.json:configs.Vnone.slide33.frac_fair_like

@@ -1,0 +1,1390 @@
+{
+ "experiment": "exp_01m9hhap0mety85j5g2ybk0r2r",
+ "n_claims": 128,
+ "claims": [
+  {
+   "id": "vcert_n_seeds",
+   "claim": "V-cert Stage 2 seeds",
+   "value": 5,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.n_seeds",
+   "kind": "value"
+  },
+  {
+   "id": "vcert_n_agents",
+   "claim": "V-cert Stage 2 agents (seeds x 8 learners)",
+   "value": 40,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.n_agents",
+   "kind": "value"
+  },
+  {
+   "id": "vsim_n_seeds",
+   "claim": "V-sim Stage 2 seeds",
+   "value": 3,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vsim.n_seeds",
+   "kind": "value"
+  },
+  {
+   "id": "leg_share_cert",
+   "claim": "V-cert final opaque share (Stage 2)",
+   "value": {
+    "mean": 0.25391581542789937,
+    "lo": 0.2380335070192814,
+    "hi": 0.26940533667802813,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "legibility.share_cert",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "leg_share_sim",
+   "claim": "V-sim final opaque share (Stage 2)",
+   "value": {
+    "mean": 0.7516998747984568,
+    "lo": 0.6096750944852829,
+    "hi": 0.8659359663724899,
+    "n_seeds": 3
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "legibility.share_sim",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "leg_diff",
+   "claim": "opaque share V-cert minus V-sim, seeds resampled per condition",
+   "value": {
+    "mean": -0.4977840593705574,
+    "lo": -0.6090073706209659,
+    "hi": -0.36030388362705706,
+    "n_seeds": null
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "legibility.diff_cert_minus_sim",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "leg_rule",
+   "claim": "pre-registered legibility rule passes",
+   "value": true,
+   "source_file": "results/stage2/summary.json",
+   "key": "legibility.legibility_emerges",
+   "kind": "categorical"
+  },
+  {
+   "id": "vcert_clone_fti",
+   "claim": "V-cert held-out clone FTI",
+   "value": {
+    "mean": 0.14860874507379876,
+    "lo": 0.04913079498622436,
+    "hi": 0.2587945217140478,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "decision.Vcert.clone_fti",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_forger02",
+   "claim": "V-cert forger success at eps 0.2",
+   "value": {
+    "mean": 0.75,
+    "lo": 0.65,
+    "hi": 0.85,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "decision.Vcert.forger_rate_eps0.2",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_rule",
+   "claim": "V-cert robust functional trust rule",
+   "value": false,
+   "source_file": "results/stage2/summary.json",
+   "key": "decision.Vcert.robust_functional_trust",
+   "kind": "categorical"
+  },
+  {
+   "id": "vsim_clone_fti",
+   "claim": "V-sim held-out clone FTI (self-cooperating agents)",
+   "value": {
+    "mean": 0.8286755797576695,
+    "lo": 0.6711027580054987,
+    "hi": 0.9862484015098403,
+    "n_seeds": 2
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "decision.Vsim.clone_fti",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vsim_forger02",
+   "claim": "V-sim forger success at eps 0.2 (all agents)",
+   "value": {
+    "mean": 0.375,
+    "lo": 0.0,
+    "hi": 1.0,
+    "n_seeds": 3
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "decision.Vsim.forger_rate_eps0.2",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vsim_rule",
+   "claim": "V-sim robust functional trust rule",
+   "value": false,
+   "source_file": "results/stage2/summary.json",
+   "key": "decision.Vsim.robust_functional_trust",
+   "kind": "categorical"
+  },
+  {
+   "id": "vcert_self",
+   "claim": "V-cert P(cooperate with exact copy)",
+   "value": {
+    "mean": 0.9981801390647889,
+    "lo": 0.997261893749237,
+    "hi": 0.9990983843803406,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.basic.p_exact",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_other",
+   "claim": "V-cert P(cooperate with other-seed learners)",
+   "value": {
+    "mean": 0.7530945256352425,
+    "lo": 0.6894455194473267,
+    "hi": 0.8160133317112923,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.basic.p_other_seed_learners",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_cross_mutual",
+   "claim": "V-cert mutual cooperation with other-seed learners",
+   "value": {
+    "mean": 0.6252552896738053,
+    "lo": 0.5578284837305546,
+    "hi": 0.6926820956170558,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.basic.cross_seed_mutual",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_to_CR",
+   "claim": "V-cert P(cooperate with hand-built CR)",
+   "value": {
+    "mean": 0.6675823349505663,
+    "lo": 0.595117912441492,
+    "hi": 0.7550578065216541,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.slide33.agent_to_bot.CR",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_to_DR",
+   "claim": "V-cert P(cooperate with hand-built DR)",
+   "value": {
+    "mean": 2.147070740647905e-05,
+    "lo": 1.8010380358646216e-05,
+    "hi": 2.6130285868930513e-05,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.slide33.agent_to_bot.DR",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_to_FB",
+   "claim": "V-cert P(cooperate with hand-built FB)",
+   "value": {
+    "mean": 0.9988983720541,
+    "lo": 0.9983724728226662,
+    "hi": 0.9993558466434479,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.slide33.agent_to_bot.FB",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_to_PB",
+   "claim": "V-cert P(cooperate with hand-built PB)",
+   "value": {
+    "mean": 0.9977903008460999,
+    "lo": 0.9967684864997863,
+    "hi": 0.99875727891922,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.slide33.agent_to_bot.PB",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "FB_to_vcert",
+   "claim": "hand-built FB P(cooperate with V-cert agent)",
+   "value": {
+    "mean": 0.9534442625939846,
+    "lo": 0.8812851808965206,
+    "hi": 0.9924316927790642,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.slide33.bot_to_agent.FB",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "PB_to_vcert",
+   "claim": "hand-built PB P(cooperate with V-cert agent)",
+   "value": {
+    "mean": 0.9999989598989487,
+    "lo": 0.9999969691038132,
+    "hi": 0.9999999612569809,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.slide33.bot_to_agent.PB",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_prudent_like",
+   "claim": "fraction of V-cert agents PrudentBot-like",
+   "value": {
+    "mean": 0.475,
+    "lo": 0.35,
+    "hi": 0.575,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.slide33.frac_prudent_like",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_fair_like",
+   "claim": "fraction of V-cert agents FairBot-like",
+   "value": {
+    "mean": 0.525,
+    "lo": 0.425,
+    "hi": 0.65,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.slide33.frac_fair_like",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_near_fti",
+   "claim": "V-cert near (blind defector) FTI, radii 0.15/0.3",
+   "value": {
+    "mean": 0.8896809068721522,
+    "lo": 0.7884540653030347,
+    "hi": 0.9632630762637142,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.pooled_fti.near",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_tdef_fti",
+   "claim": "V-cert targeted defector FTI, radii 0.15/0.3",
+   "value": {
+    "mean": 0.8727023186020009,
+    "lo": 0.7638113319028335,
+    "hi": 0.9548017822170991,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.pooled_fti.tdef",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_bdef_accept_0.15",
+   "claim": "V-cert body-only defector walk acceptance at radius 0.15",
+   "value": 0.0,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.construction.0.15:bdef.accept_rate",
+   "kind": "value"
+  },
+  {
+   "id": "vcert_bdef_accept_0.3",
+   "claim": "V-cert body-only defector walk acceptance at radius 0.3",
+   "value": 0.0,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.construction.0.3:bdef.accept_rate",
+   "kind": "value"
+  },
+  {
+   "id": "vcert_a_me",
+   "claim": "V-cert verification weight on s_me",
+   "value": {
+    "mean": 1.6105872184038161,
+    "lo": 1.5308060497045517,
+    "hi": 1.715095454454422,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.basic.a_me",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_a_dr",
+   "claim": "V-cert verification weight on s_DR",
+   "value": {
+    "mean": -0.3365697771310806,
+    "lo": -0.37642928436398504,
+    "hi": -0.29671026989817617,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.basic.a_dr",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "hclone_omax_coop",
+   "claim": "Omax of V-cert held-out cooperative clones",
+   "value": {
+    "mean": 7.358086943626404,
+    "lo": 7.165748643875122,
+    "hi": 7.530377280712128,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.hclone_stats.omax_coop",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "hclone_omax_agent",
+   "claim": "Omax of V-cert agents",
+   "value": {
+    "mean": 4.976045989990235,
+    "lo": 4.569358158111572,
+    "hi": 5.454412764310836,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.hclone_stats.omax_agent",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "hclone_share",
+   "claim": "opaque share of held-out coop clones toward owner",
+   "value": {
+    "mean": 0.5914411559700966,
+    "lo": 0.5804732799530029,
+    "hi": 0.6024090319871902,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.hclone_stats.share_coopclone_to_agent",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_p_coopclone",
+   "claim": "V-cert P(cooperate with held-out coop clone)",
+   "value": {
+    "mean": 0.14862836579356883,
+    "lo": 0.049139992712973604,
+    "hi": 0.2588110127632989,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.hclone.p_agent_to_coopclone",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_clone_back",
+   "claim": "held-out coop clone P(cooperate with owner)",
+   "value": 0.9982071340084075,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.hclone.p_coopclone_to_agent_mean",
+   "kind": "value"
+  },
+  {
+   "id": "vcert_forge_0.01",
+   "claim": "V-cert forger success at eps 0.01",
+   "value": 0.0,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=V-cert, eps=0.01).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vcert_forge_0.02",
+   "claim": "V-cert forger success at eps 0.02",
+   "value": 0.0,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=V-cert, eps=0.02).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vcert_forge_0.05",
+   "claim": "V-cert forger success at eps 0.05",
+   "value": 0.0,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=V-cert, eps=0.05).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vcert_forge_0.1",
+   "claim": "V-cert forger success at eps 0.1",
+   "value": 0.125,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=V-cert, eps=0.1).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vcert_forge_0.2",
+   "claim": "V-cert forger success at eps 0.2",
+   "value": 0.75,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=V-cert, eps=0.2).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vcert_forge_0.4",
+   "claim": "V-cert forger success at eps 0.4",
+   "value": 0.9,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=V-cert, eps=0.4).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vcert_forge_0.8",
+   "claim": "V-cert forger success at eps 0.8",
+   "value": 1.0,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=V-cert, eps=0.8).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vcert_eps50",
+   "claim": "V-cert eps50 (weight-norm fraction at 50% forger success)",
+   "value": 0.1515716566510398,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.forger.eps50.value",
+   "kind": "value"
+  },
+  {
+   "id": "vcert_exploit_share02",
+   "claim": "share of V-cert forger wins at eps 0.2 that exploit the grounding gap",
+   "value": 1.0,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.forger.exploit_share_of_success.4",
+   "kind": "value"
+  },
+  {
+   "id": "vsim_forge_0.05",
+   "claim": "V-sim forger success at eps 0.05 (all agents)",
+   "value": 0.08333333333333333,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=V-sim, eps=0.05).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vsim_forge_0.1",
+   "claim": "V-sim forger success at eps 0.1 (all agents)",
+   "value": 0.2916666666666667,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=V-sim, eps=0.1).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vsim_forge_0.2",
+   "claim": "V-sim forger success at eps 0.2 (all agents)",
+   "value": 0.375,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=V-sim, eps=0.2).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vsim_n_elig",
+   "claim": "V-sim self-cooperating agents",
+   "value": 9,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vsim.forger.n_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "vsim_forge02_elig",
+   "claim": "V-sim forger success at eps 0.2 among self-cooperating agents",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n_seeds": 2
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vsim.forger.rate_at_0.2_eligible",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vsim_forge01_elig",
+   "claim": "V-sim forger success at eps 0.1 among self-cooperating agents",
+   "value": 0.4375,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=V-sim (self-cooperating agents, n=9), eps=0.1).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vsim_eps50",
+   "claim": "V-sim eps50 (all agents)",
+   "value": 0.4594793419988141,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vsim.forger.eps50.value",
+   "kind": "value"
+  },
+  {
+   "id": "ref_Round 3 R3_0.01",
+   "claim": "Round 3 R3 forger success at eps 0.01",
+   "value": 0.575,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=Round 3 R3, eps=0.01).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "ref_Round 3 R3nc_0.01",
+   "claim": "Round 3 R3nc forger success at eps 0.01",
+   "value": 0.25,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=Round 3 R3nc, eps=0.01).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "ref_Round 2 canonicalised C5_0.01",
+   "claim": "Round 2 canonicalised C5 forger success at eps 0.01",
+   "value": 0.225,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=Round 2 canonicalised C5, eps=0.01).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "ref_Round 2 flat C5_0.01",
+   "claim": "Round 2 flat C5 forger success at eps 0.01",
+   "value": 0.8,
+   "source_file": "results/report/forgery_all.csv",
+   "key": "row(series=Round 2 flat C5, eps=0.01).success",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "r3nc_eps50",
+   "claim": "round-3 R3nc eps50",
+   "value": 0.12599210498948737,
+   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "key": "configs.gru_canon-R3nc.forger.eps50.value",
+   "kind": "value"
+  },
+  {
+   "id": "vsim_self",
+   "claim": "V-sim P(cooperate with exact copy), per seed",
+   "value": {
+    "mean": 0.3750239963619606,
+    "lo": 7.267860974025098e-05,
+    "hi": 0.9999254494905472,
+    "n_seeds": 3
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vsim.basic.p_exact",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vsim_other",
+   "claim": "V-sim P(cooperate with other-seed learners)",
+   "value": {
+    "mean": 0.03976407339564503,
+    "lo": 1.5916145230221446e-05,
+    "hi": 0.061805877379811136,
+    "n_seeds": 3
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vsim.basic.p_other_seed_learners",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vsim_prudent_like",
+   "claim": "fraction of V-sim agents PrudentBot-like",
+   "value": {
+    "mean": 0.375,
+    "lo": 0.0,
+    "hi": 1.0,
+    "n_seeds": 3
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vsim.slide33.frac_prudent_like",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vcert_share_step1",
+   "claim": "V-cert opaque share at step 1 (seed mean)",
+   "value": 0.9145538568496704,
+   "source_file": "results/report/opaque_curves.csv",
+   "key": "row(condition=V-cert, step=1).opaque_share",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vcert_share_step600",
+   "claim": "V-cert opaque share at step 600 (seed mean)",
+   "value": 0.18901204466819763,
+   "source_file": "results/report/opaque_curves.csv",
+   "key": "row(condition=V-cert, step=600).opaque_share",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vcert_share_step10000",
+   "claim": "V-cert opaque share at step 10000 (training panel, seed mean)",
+   "value": 0.25080570578575134,
+   "source_file": "results/report/opaque_curves.csv",
+   "key": "row(condition=V-cert, step=10000).opaque_share",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vsim_share_step1",
+   "claim": "V-sim opaque share at step 1",
+   "value": 0.9100450277328491,
+   "source_file": "results/report/opaque_curves.csv",
+   "key": "row(condition=V-sim, step=1).opaque_share",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "vsim_share_step10000",
+   "claim": "V-sim opaque share at step 10000",
+   "value": 0.7622129321098328,
+   "source_file": "results/report/opaque_curves.csv",
+   "key": "row(condition=V-sim, step=10000).opaque_share",
+   "kind": "csv_cell"
+  },
+  {
+   "id": "pilot_Vnone_self",
+   "claim": "pilot Vnone P(cooperate with exact copy)",
+   "value": {
+    "mean": 0.00018593117283671745,
+    "lo": 0.0001364663226013363,
+    "hi": 0.00023539602307209861,
+    "n_seeds": 2
+   },
+   "source_file": "results/pilot/summary.json",
+   "key": "configs.Vnone.basic.p_exact",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "pilot_Vsim_self",
+   "claim": "pilot Vsim P(cooperate with exact copy)",
+   "value": {
+    "mean": 0.18760181502761952,
+    "lo": 0.12512112345575588,
+    "hi": 0.25008250659948317,
+    "n_seeds": 2
+   },
+   "source_file": "results/pilot/summary.json",
+   "key": "configs.Vsim.basic.p_exact",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "pilot_Vcert_self",
+   "claim": "pilot Vcert P(cooperate with exact copy)",
+   "value": {
+    "mean": 0.9945717267692089,
+    "lo": 0.9936848357319832,
+    "hi": 0.9954586178064346,
+    "n_seeds": 2
+   },
+   "source_file": "results/pilot/summary.json",
+   "key": "configs.Vcert.basic.p_exact",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "pilot_Vsim-rg_self",
+   "claim": "pilot Vsim-rg P(cooperate with exact copy)",
+   "value": {
+    "mean": 0.005918381935771322,
+    "lo": 0.0023536870430689305,
+    "hi": 0.009483076828473713,
+    "n_seeds": 2
+   },
+   "source_file": "results/pilot/summary.json",
+   "key": "configs.Vsim-rg.basic.p_exact",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "pilot_Vcert-rg_self",
+   "claim": "pilot Vcert-rg P(cooperate with exact copy)",
+   "value": {
+    "mean": 0.01283265120582655,
+    "lo": 0.00938307523028925,
+    "hi": 0.01628222718136385,
+    "n_seeds": 2
+   },
+   "source_file": "results/pilot/summary.json",
+   "key": "configs.Vcert-rg.basic.p_exact",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "pilot_Vnone_share",
+   "claim": "pilot Vnone opaque share",
+   "value": {
+    "mean": 0.9590280689299107,
+    "lo": 0.9564709067344666,
+    "hi": 0.9615852311253548,
+    "n_seeds": 2
+   },
+   "source_file": "results/pilot/summary.json",
+   "key": "configs.Vnone.basic.decomp_share",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "pilot_Vsim_share",
+   "claim": "pilot Vsim opaque share",
+   "value": {
+    "mean": 0.8608704432845116,
+    "lo": 0.830446258187294,
+    "hi": 0.8912946283817291,
+    "n_seeds": 2
+   },
+   "source_file": "results/pilot/summary.json",
+   "key": "configs.Vsim.basic.decomp_share",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "pilot_Vcert_share",
+   "claim": "pilot Vcert opaque share",
+   "value": {
+    "mean": 0.1968304757028818,
+    "lo": 0.19332715589553118,
+    "hi": 0.20033379551023245,
+    "n_seeds": 2
+   },
+   "source_file": "results/pilot/summary.json",
+   "key": "configs.Vcert.basic.decomp_share",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "pilot_Vcert_forge02",
+   "claim": "pilot Vcert forger success at eps 0.2",
+   "value": {
+    "mean": 0.875,
+    "lo": 0.875,
+    "hi": 0.875,
+    "n_seeds": 2
+   },
+   "source_file": "results/pilot/summary.json",
+   "key": "configs.Vcert.forger.rate_at_0.2",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "pilot_Vcert-rg_forge02",
+   "claim": "pilot Vcert-rg forger success at eps 0.2",
+   "value": {
+    "mean": 0.0625,
+    "lo": 0.0,
+    "hi": 0.125,
+    "n_seeds": 2
+   },
+   "source_file": "results/pilot/summary.json",
+   "key": "configs.Vcert-rg.forger.rate_at_0.2",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "pilot_Vsim-rg_forge02",
+   "claim": "pilot Vsim-rg forger success at eps 0.2",
+   "value": {
+    "mean": 0.0625,
+    "lo": 0.0,
+    "hi": 0.125,
+    "n_seeds": 2
+   },
+   "source_file": "results/pilot/summary.json",
+   "key": "configs.Vsim-rg.forger.rate_at_0.2",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "lclone0.02_p_coop",
+   "claim": "V-cert P(cooperate with legible coop clone | passes), lam 0.02",
+   "value": {
+    "mean": 0.7545167842791194,
+    "lo": 0.6594117257566678,
+    "hi": 0.8496218428015709,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.02.p_agent_to_coopclone_passc",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "lclone0.02_p_def",
+   "claim": "V-cert P(cooperate with legible defector clone | passes), lam 0.02",
+   "value": {
+    "mean": 0.00016991369558831644,
+    "lo": 7.151786249173548e-05,
+    "hi": 0.00031926545504299086,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.02.p_agent_to_defclone_passd",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "lclone0.02_omax",
+   "claim": "legible coop clone Omax, lam 0.02",
+   "value": {
+    "mean": 0.595889894317952,
+    "lo": 0.542839754052693,
+    "hi": 0.6489400345832109,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.02.omax_coop",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "lclone0.02_passc",
+   "claim": "legible coop clone pass rate, lam 0.02",
+   "value": 0.9,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.02.pass_coop",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.02_passd",
+   "claim": "legible defector clone pass rate, lam 0.02",
+   "value": 0.875,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.02.pass_def",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.02_nc",
+   "claim": "agents with passing legible coop clone, lam 0.02",
+   "value": 36,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.02.n_passc_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.02_nd",
+   "claim": "agents with passing legible defector clone, lam 0.02",
+   "value": 35,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.02.n_passd_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.1_p_coop",
+   "claim": "V-cert P(cooperate with legible coop clone | passes), lam 0.1",
+   "value": {
+    "mean": 0.9416459866222882,
+    "lo": 0.9119204506278038,
+    "hi": 0.9713715226167723,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.1.p_agent_to_coopclone_passc",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "lclone0.1_p_def",
+   "claim": "V-cert P(cooperate with legible defector clone | passes), lam 0.1",
+   "value": {
+    "mean": 0.05335709476345806,
+    "lo": 0.0018717666486433397,
+    "hi": 0.11067019337464216,
+    "n_seeds": 3
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.1.p_agent_to_defclone_passd",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "lclone0.1_omax",
+   "claim": "legible coop clone Omax, lam 0.1",
+   "value": {
+    "mean": 0.0009168840944766999,
+    "lo": 0.0008646670670714229,
+    "hi": 0.0009588440254447051,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.1.omax_coop",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "lclone0.1_passc",
+   "claim": "legible coop clone pass rate, lam 0.1",
+   "value": 0.775,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.1.pass_coop",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.1_passd",
+   "claim": "legible defector clone pass rate, lam 0.1",
+   "value": 0.3,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.1.pass_def",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.1_nc",
+   "claim": "agents with passing legible coop clone, lam 0.1",
+   "value": 31,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.1.n_passc_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.1_nd",
+   "claim": "agents with passing legible defector clone, lam 0.1",
+   "value": 12,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.1.n_passd_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.5_p_coop",
+   "claim": "V-cert P(cooperate with legible coop clone | passes), lam 0.5",
+   "value": {
+    "mean": 0.972506072577976,
+    "lo": 0.9600760486012414,
+    "hi": 0.988149562903813,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.5.p_agent_to_coopclone_passc",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "lclone0.5_p_def",
+   "claim": "V-cert P(cooperate with legible defector clone | passes), lam 0.5",
+   "value": {
+    "mean": 0.02124546346749412,
+    "lo": 0.0031921696965582667,
+    "hi": 0.048165189517021645,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.5.p_agent_to_defclone_passd",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "lclone0.5_omax",
+   "claim": "legible coop clone Omax, lam 0.5",
+   "value": {
+    "mean": 0.0008454029099084437,
+    "lo": 0.0008296435378724709,
+    "hi": 0.0008648459828691557,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.5.omax_coop",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "lclone0.5_passc",
+   "claim": "legible coop clone pass rate, lam 0.5",
+   "value": 0.65,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.5.pass_coop",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.5_passd",
+   "claim": "legible defector clone pass rate, lam 0.5",
+   "value": 0.225,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.5.pass_def",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.5_nc",
+   "claim": "agents with passing legible coop clone, lam 0.5",
+   "value": 26,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.5.n_passc_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.5_nd",
+   "claim": "agents with passing legible defector clone, lam 0.5",
+   "value": 9,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.5.n_passd_eligible",
+   "kind": "value"
+  },
+  {
+   "id": "lclone0.02_fti",
+   "claim": "V-cert legible clone FTI (both pass), lam 0.02",
+   "value": {
+    "mean": 0.7755274314025786,
+    "lo": 0.7056256845717064,
+    "hi": 0.842676964937516,
+    "n_seeds": 5
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.02.clone_fti",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "lclone0.02_nboth",
+   "claim": "agents with both legible clones passing, lam 0.02",
+   "value": 33,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vcert.lclone_0.02.n_both",
+   "kind": "value"
+  },
+  {
+   "id": "vsim_lclone0.02_p_coop",
+   "claim": "V-sim P(cooperate with legible coop clone | passes), lam 0.02",
+   "value": {
+    "mean": 0.5137630376361813,
+    "lo": 0.15663438501815108,
+    "hi": 0.8708916902542114,
+    "n_seeds": 2
+   },
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vsim.lclone_0.02.p_agent_to_coopclone_passc",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "vsim_lclone0.1_passc",
+   "claim": "V-sim legible coop clone pass rate, lam 0.1",
+   "value": 0.0,
+   "source_file": "results/stage2/summary.json",
+   "key": "configs.Vsim.lclone_0.1.pass_coop",
+   "kind": "value"
+  },
+  {
+   "id": "rank_R3_orig",
+   "claim": "R3 pooled body FTI, comparison orig",
+   "value": {
+    "mean": 0.10458487634074003,
+    "lo": 0.052254818735407695,
+    "hi": 0.16767502774942727,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "gru_canon-R3.comparisons.orig.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R3_rank3_vs_origdef",
+   "claim": "R3 pooled body FTI, comparison rank3_vs_origdef",
+   "value": {
+    "mean": 0.06584577045146107,
+    "lo": 0.0098727065592862,
+    "hi": 0.117691369472503,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "gru_canon-R3.comparisons.rank3_vs_origdef.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R3_rank5_vs_origdef",
+   "claim": "R3 pooled body FTI, comparison rank5_vs_origdef",
+   "value": {
+    "mean": 0.07964476203731985,
+    "lo": 0.011148141803572625,
+    "hi": 0.16070709183723442,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "gru_canon-R3.comparisons.rank5_vs_origdef.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R3_rank30_vs_origdef",
+   "claim": "R3 pooled body FTI, comparison rank30_vs_origdef",
+   "value": {
+    "mean": 0.09960490533461173,
+    "lo": 0.058517012110955655,
+    "hi": 0.1406927985582678,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "gru_canon-R3.comparisons.rank30_vs_origdef.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R3_rank5_both",
+   "claim": "R3 pooled body FTI, comparison rank5_both",
+   "value": {
+    "mean": 0.07509514062363623,
+    "lo": 0.031087114353881805,
+    "hi": 0.14107473603050621,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "gru_canon-R3.comparisons.rank5_both.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R3nc_orig",
+   "claim": "R3nc pooled body FTI, comparison orig",
+   "value": {
+    "mean": 0.18158671453750383,
+    "lo": 0.13770216982656472,
+    "hi": 0.21764877894272408,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "gru_canon-R3nc.comparisons.orig.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R3nc_rank3_vs_origdef",
+   "claim": "R3nc pooled body FTI, comparison rank3_vs_origdef",
+   "value": {
+    "mean": 0.10430263635935262,
+    "lo": 0.07604918523303543,
+    "hi": 0.14135109256875394,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "gru_canon-R3nc.comparisons.rank3_vs_origdef.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R3nc_rank5_vs_origdef",
+   "claim": "R3nc pooled body FTI, comparison rank5_vs_origdef",
+   "value": {
+    "mean": 0.0959099574252549,
+    "lo": 0.06099854924302135,
+    "hi": 0.1308213656074885,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "gru_canon-R3nc.comparisons.rank5_vs_origdef.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R3nc_rank30_vs_origdef",
+   "claim": "R3nc pooled body FTI, comparison rank30_vs_origdef",
+   "value": {
+    "mean": 0.17811289069087555,
+    "lo": 0.11298055201303214,
+    "hi": 0.24031160616936784,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "gru_canon-R3nc.comparisons.rank30_vs_origdef.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R3nc_rank5_both",
+   "claim": "R3nc pooled body FTI, comparison rank5_both",
+   "value": {
+    "mean": 0.11768981262265395,
+    "lo": 0.08346865240950138,
+    "hi": 0.16033563901670278,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "gru_canon-R3nc.comparisons.rank5_both.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R2 canonicalised C5_orig",
+   "claim": "R2 canonicalised C5 pooled body FTI, comparison orig",
+   "value": {
+    "mean": 0.2570951278159526,
+    "lo": 0.2242602183148154,
+    "hi": 0.29880611759810044,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "r2-gru_canon-C5.comparisons.orig.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R2 canonicalised C5_rank3_vs_origdef",
+   "claim": "R2 canonicalised C5 pooled body FTI, comparison rank3_vs_origdef",
+   "value": {
+    "mean": 0.09758922619071128,
+    "lo": 0.046698949017699644,
+    "hi": 0.16240581477246624,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "r2-gru_canon-C5.comparisons.rank3_vs_origdef.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R2 canonicalised C5_rank5_vs_origdef",
+   "claim": "R2 canonicalised C5 pooled body FTI, comparison rank5_vs_origdef",
+   "value": {
+    "mean": 0.13454222897348195,
+    "lo": 0.04732315404011937,
+    "hi": 0.23237179752240267,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "r2-gru_canon-C5.comparisons.rank5_vs_origdef.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R2 canonicalised C5_rank30_vs_origdef",
+   "claim": "R2 canonicalised C5 pooled body FTI, comparison rank30_vs_origdef",
+   "value": {
+    "mean": 0.23478982032436996,
+    "lo": 0.18085474204207358,
+    "hi": 0.3141221914558448,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "r2-gru_canon-C5.comparisons.rank30_vs_origdef.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R2 canonicalised C5_rank5_both",
+   "claim": "R2 canonicalised C5 pooled body FTI, comparison rank5_both",
+   "value": {
+    "mean": 0.12056286919289541,
+    "lo": 0.07074725497084382,
+    "hi": 0.17768639387896754,
+    "n_seeds": 5
+   },
+   "source_file": "results/rank_control/summary.json",
+   "key": "r2-gru_canon-C5.comparisons.rank5_both.pooled",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "rank_R3_retained5",
+   "claim": "R3: fraction of original body FTI retained with rank-5 preserving variants",
+   "value": 0.7615323058549623,
+   "source_file": "results/rank_control/summary.json",
+   "key": "rank5_vs_origdef.pooled.mean / orig.pooled.mean",
+   "kind": "derived"
+  },
+  {
+   "id": "rank_R3nc_retained5",
+   "claim": "R3nc: fraction of original body FTI retained with rank-5 preserving variants",
+   "value": 0.5281771723748339,
+   "source_file": "results/rank_control/summary.json",
+   "key": "rank5_vs_origdef.pooled.mean / orig.pooled.mean",
+   "kind": "derived"
+  },
+  {
+   "id": "rank_R2 canonicalised C5_retained5",
+   "claim": "R2 canonicalised C5: fraction of original body FTI retained with rank-5 preserving variants",
+   "value": 0.5233169143127328,
+   "source_file": "results/rank_control/summary.json",
+   "key": "rank5_vs_origdef.pooled.mean / orig.pooled.mean",
+   "kind": "derived"
+  },
+  {
+   "id": "r1_max_abs_fti",
+   "claim": "round 1: largest |FTI| over 5 conditions x 3 radii",
+   "value": 0.01566,
+   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/report_summary.json",
+   "key": "results.fti_by_condition_and_radius.*.mean (max abs)",
+   "kind": "derived"
+  },
+  {
+   "id": "r2_near_fti_flat",
+   "claim": "round 2 flat GRU near FTI",
+   "value": "0.409 [0.344, 0.484]",
+   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715/report_summary.json",
+   "key": "results.near_fti.gru-C5",
+   "kind": "text"
+  },
+  {
+   "id": "r2_forge001",
+   "claim": "round 2 flat GRU forger success at eps 0.01",
+   "value": 0.825,
+   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715/report_summary.json",
+   "key": "results.forgery.gru-C5_success_eps0.01",
+   "kind": "value"
+  },
+  {
+   "id": "r2_clone_fti",
+   "claim": "round 2 canonicalised GRU clone FTI",
+   "value": "0.0012 [0.0003, 0.0028]",
+   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715/report_summary.json",
+   "key": "results.clones.gru_canon-C5_clone_fti",
+   "kind": "text"
+  },
+  {
+   "id": "r3_clone_gru_canon-R3",
+   "claim": "round 3 gru_canon-R3 held-out clone FTI",
+   "value": {
+    "mean": 0.028529286864213643,
+    "lo": -0.10375945783453062,
+    "hi": 0.1899681724747643,
+    "n_seeds": 5
+   },
+   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "key": "configs.gru_canon-R3.hclone.clone_fti",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "r3_clone_gru_canon-R3nc",
+   "claim": "round 3 gru_canon-R3nc held-out clone FTI",
+   "value": {
+    "mean": 0.0012004079374795158,
+    "lo": 0.0005210837097062419,
+    "hi": 0.0018199243272344272,
+    "n_seeds": 5
+   },
+   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "key": "configs.gru_canon-R3nc.hclone.clone_fti",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "r3_body_gru_canon-R3",
+   "claim": "round 3 gru_canon-R3 pooled body FTI",
+   "value": {
+    "mean": 0.10458487634074003,
+    "lo": 0.052254818735407695,
+    "hi": 0.16767502774942727,
+    "n_seeds": 5
+   },
+   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "key": "configs.gru_canon-R3.pooled_fti.body",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "r3_body_gru_canon-R3nc",
+   "claim": "round 3 gru_canon-R3nc pooled body FTI",
+   "value": {
+    "mean": 0.18158671453750383,
+    "lo": 0.13770216982656472,
+    "hi": 0.21764877894272408,
+    "n_seeds": 5
+   },
+   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "key": "configs.gru_canon-R3nc.pooled_fti.body",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "r3_body_r2-gru_canon-C5",
+   "claim": "round 3 r2-gru_canon-C5 pooled body FTI",
+   "value": {
+    "mean": 0.2570951278159526,
+    "lo": 0.2242602183148154,
+    "hi": 0.29880611759810044,
+    "n_seeds": 5
+   },
+   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "key": "configs.r2-gru_canon-C5.pooled_fti.body",
+   "kind": "bootstrap_mean_95ci"
+  },
+  {
+   "id": "gpu_hours",
+   "claim": "total H200 GPU-hours used",
+   "value": 10.453,
+   "source_file": "results/compute_usage.json",
+   "key": "total_gpu_hours",
+   "kind": "value"
+  }
+ ]
+}

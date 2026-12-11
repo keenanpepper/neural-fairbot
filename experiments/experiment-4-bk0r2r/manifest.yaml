@@ -1,0 +1,43 @@
+experiment: 4
+eid: "exp_01m9hhap0mety85j5g2ybk0r2r"
+title: "Neural FairBot round 4: can verified trust be learned, and does verification that can't see inside make agents legible?"
+date: "2026-12-11"
+status: complete
+data:
+  round2_populations: /shared/artifacts/silico/experiments/_flat/exp_01m9e6bfb1ehev3n34be3sx715/stage2
+  round3_populations: /shared/artifacts/silico/experiments/_flat/exp_01m9g1bbmgef3rtgj5g8axek6z/stage2
+outputs:
+  cluster_root: /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r
+  stage2_populations: /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/stage2
+  topup_populations: /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/stage2_top
+  stage2_probes: /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/eval_stage2
+  topup_probes: /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/eval_stage2_top
+  pilot: /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/pilot
+  rank_control: /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/rank_control
+  report: /srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/apps/index.html
+  wandb: https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9hhap0mety85j5g2ybk0r2r
+results:
+  report_summary: report_summary.json
+  claims_manifest: claims_manifest.json
+  stage2_summary: results/stage2/summary.json
+  pilot_summary: results/pilot/summary.json
+  rank_control_summary: results/rank_control/summary.json
+  preregistration: results/preregistration.json
+  plot_ready: results/report/
+  compute_usage: results/compute_usage.json
+  legibility_emerges: true
+  robust_functional_trust_vcert: false
+  robust_functional_trust_vsim: false
+  vcert_clone_fti: "0.1486 [0.0491, 0.2588], 5 seeds"
+  vcert_forger_eps0.2: "0.75 [0.65, 0.85]"
+  opaque_share_diff_cert_minus_sim: "-0.4978 [-0.6090, -0.3603]"
+slurm_jobs:
+  - {job_id: "50481", name: rank-control, state: TIMEOUT, gpu_hours: 1.672}
+  - {job_id: "50525", name: pilot-A, state: COMPLETED, gpu_hours: 1.928}
+  - {job_id: "50840", name: pilotB-rg-plus-rankctl, state: COMPLETED, gpu_hours: 0.802}
+  - {job_id: "50887", name: stage2-Vcert, state: COMPLETED, gpu_hours: 1.311}
+  - {job_id: "50888", name: stage2-Vsim, state: COMPLETED, gpu_hours: 1.312}
+  - {job_id: "50973", name: lclone-Vcert, state: COMPLETED, gpu_hours: 0.936}
+  - {job_id: "50974", name: lclone-Vsim, state: COMPLETED, gpu_hours: 0.937}
+  - {job_id: "51152", name: stage2-topup-Vcert, state: COMPLETED, gpu_hours: 1.555}
+total_gpu_hours: 10.453

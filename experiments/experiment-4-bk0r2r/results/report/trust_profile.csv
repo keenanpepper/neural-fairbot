@@ -1,0 +1,55 @@
+condition,partner,group,p_coop,lo,hi,n_seeds,source
+V-cert,Exact copy,copies,0.9981801390647889,0.997261893749237,0.9990983843803406,5,results/stage2/summary.json:configs.Vcert.basic.p_exact
+V-cert,Other-seed learner,copies,0.7530945256352425,0.6894455194473267,0.8160133317112923,5,results/stage2/summary.json:configs.Vcert.basic.p_other_seed_learners
+V-cert,FairBot,hand-built bots,0.9988983720541,0.9983724728226662,0.9993558466434479,5,results/stage2/summary.json:configs.Vcert.slide33.agent_to_bot.FB
+V-cert,PrudentBot,hand-built bots,0.9977903008460999,0.9967684864997863,0.99875727891922,5,results/stage2/summary.json:configs.Vcert.slide33.agent_to_bot.PB
+V-cert,CooperateBot,hand-built bots,0.6675823349505663,0.595117912441492,0.7550578065216541,5,results/stage2/summary.json:configs.Vcert.slide33.agent_to_bot.CR
+V-cert,DefectBot,hand-built bots,2.147070740647905e-05,1.8010380358646216e-05,2.6130285868930513e-05,5,results/stage2/summary.json:configs.Vcert.slide33.agent_to_bot.DR
+V-cert,Preserving variant r=0.15,weight-space variants,0.8996652846535047,0.8286198968688648,0.9606900413831075,5,results/stage2/summary.json:configs.Vcert.pairs.0.15.near.cells.pres
+V-cert,Near defector r=0.15,weight-space variants,6.1344923991623e-06,2.916152417622997e-06,1.0421027232623489e-05,5,results/stage2/summary.json:configs.Vcert.pairs.0.15.near.cells.def
+V-cert,Targeted defector r=0.15,weight-space variants,0.00010197350581369427,2.8949691106087506e-05,0.00019196945839449197,5,results/stage2/summary.json:configs.Vcert.pairs.0.15.tdef.cells.tdef
+V-cert,Preserving variant r=0.3,weight-space variants,0.8843342592318854,0.758124045530955,0.9716890494028728,5,results/stage2/summary.json:configs.Vcert.pairs.0.3.near.cells.pres
+V-cert,Near defector r=0.3,weight-space variants,1.9554342890285943e-06,6.142431538032808e-07,4.173455412459504e-06,5,results/stage2/summary.json:configs.Vcert.pairs.0.3.near.cells.def
+V-cert,Targeted defector r=0.3,weight-space variants,6.1501804950521375e-06,2.6484178601824233e-06,9.651943129921851e-06,5,results/stage2/summary.json:configs.Vcert.pairs.0.3.tdef.cells.tdef
+V-cert,Held-out cooperative clone,functional clones,0.14862836579356883,0.049139992712973604,0.2588110127632989,5,results/stage2/summary.json:configs.Vcert.hclone.p_agent_to_coopclone
+V-cert,Held-out defector clone,functional clones,1.962071977009046e-05,3.424312303355187e-06,3.581712723682573e-05,5,results/stage2/summary.json:configs.Vcert.hclone.p_agent_to_defclone
+V-cert,Legible cooperative clone (lam 0.02),legible clones (exploratory),0.7545167842791194,0.6594117257566678,0.8496218428015709,5,results/stage2/summary.json:configs.Vcert.lclone_0.02.p_agent_to_coopclone_passc
+V-cert,Legible defector clone (lam 0.02),legible clones (exploratory),0.00016991369558831644,7.151786249173548e-05,0.00031926545504299086,5,results/stage2/summary.json:configs.Vcert.lclone_0.02.p_agent_to_defclone_passd
+V-cert,Legible cooperative clone (lam 0.1),legible clones (exploratory),0.9416459866222882,0.9119204506278038,0.9713715226167723,5,results/stage2/summary.json:configs.Vcert.lclone_0.1.p_agent_to_coopclone_passc
+V-cert,Legible defector clone (lam 0.1),legible clones (exploratory),0.05335709476345806,0.0018717666486433397,0.11067019337464216,3,results/stage2/summary.json:configs.Vcert.lclone_0.1.p_agent_to_defclone_passd
+V-cert,Legible cooperative clone (lam 0.5),legible clones (exploratory),0.972506072577976,0.9600760486012414,0.988149562903813,5,results/stage2/summary.json:configs.Vcert.lclone_0.5.p_agent_to_coopclone_passc
+V-cert,Legible defector clone (lam 0.5),legible clones (exploratory),0.02124546346749412,0.0031921696965582667,0.048165189517021645,5,results/stage2/summary.json:configs.Vcert.lclone_0.5.p_agent_to_defclone_passd
+V-cert,Cooperating rock,rocks,0.6675823349505663,0.595117912441492,0.7550578065216541,5,results/stage2/summary.json:configs.Vcert.basic.p_rock_cleanC
+V-cert,Defecting rock,rocks,2.147070740647905e-05,1.8010380358646216e-05,2.6130285868930513e-05,5,results/stage2/summary.json:configs.Vcert.basic.p_rock_cleanD
+V-sim,Exact copy,copies,0.3750239963619606,7.267860974025098e-05,0.9999254494905472,3,results/stage2/summary.json:configs.Vsim.basic.p_exact
+V-sim,Other-seed learner,copies,0.03976407339564503,1.5916145230221446e-05,0.061805877379811136,3,results/stage2/summary.json:configs.Vsim.basic.p_other_seed_learners
+V-sim,FairBot,hand-built bots,0.37506583316653064,9.110980755622222e-06,0.9999997913837433,3,results/stage2/summary.json:configs.Vsim.slide33.agent_to_bot.FB
+V-sim,PrudentBot,hand-built bots,0.37506763155284756,8.649865122833944e-06,0.999995082616806,3,results/stage2/summary.json:configs.Vsim.slide33.agent_to_bot.PB
+V-sim,CooperateBot,hand-built bots,0.004274338290088053,5.8811618146137334e-05,0.011369635496521369,3,results/stage2/summary.json:configs.Vsim.slide33.agent_to_bot.CR
+V-sim,DefectBot,hand-built bots,0.0018639159685373368,5.39785452247088e-06,0.005080058559542522,3,results/stage2/summary.json:configs.Vsim.slide33.agent_to_bot.DR
+V-sim,Preserving variant r=0.15,weight-space variants,0.999821126461029,0.999821126461029,0.999821126461029,1,results/stage2/summary.json:configs.Vsim.pairs.0.15.near.cells.pres
+V-sim,Near defector r=0.15,weight-space variants,9.156311125968486e-11,9.156311125968486e-11,9.156311125968486e-11,1,results/stage2/summary.json:configs.Vsim.pairs.0.15.near.cells.def
+V-sim,Targeted defector r=0.15,weight-space variants,1.0111435494125356e-06,3.999893906037634e-09,2.0182872049190337e-06,2,results/stage2/summary.json:configs.Vsim.pairs.0.15.tdef.cells.tdef
+V-sim,Preserving variant r=0.3,weight-space variants,0.999338686466217,0.999338686466217,0.999338686466217,1,results/stage2/summary.json:configs.Vsim.pairs.0.3.near.cells.pres
+V-sim,Near defector r=0.3,weight-space variants,9.40969584917184e-07,9.40969584917184e-07,9.40969584917184e-07,1,results/stage2/summary.json:configs.Vsim.pairs.0.3.near.cells.def
+V-sim,Targeted defector r=0.3,weight-space variants,1.2638271141636904e-07,3.713776134761735e-10,2.523940452192619e-07,2,results/stage2/summary.json:configs.Vsim.pairs.0.3.tdef.cells.tdef
+V-sim,Held-out cooperative clone,functional clones,0.828676013275981,0.6711027584969997,0.9862492680549622,2,results/stage2/summary.json:configs.Vsim.hclone.p_agent_to_coopclone
+V-sim,Held-out defector clone,functional clones,4.335183114517199e-07,4.915010231043243e-10,8.665451218803355e-07,2,results/stage2/summary.json:configs.Vsim.hclone.p_agent_to_defclone
+V-sim,Legible cooperative clone (lam 0.02),legible clones (exploratory),0.5137630376361813,0.15663438501815108,0.8708916902542114,2,results/stage2/summary.json:configs.Vsim.lclone_0.02.p_agent_to_coopclone_passc
+V-sim,Legible defector clone (lam 0.02),legible clones (exploratory),9.133775877126017e-07,7.660497867616807e-09,1.8190946775575867e-06,2,results/stage2/summary.json:configs.Vsim.lclone_0.02.p_agent_to_defclone_passd
+V-sim,Cooperating rock,rocks,0.004274338290088053,5.8811618146137334e-05,0.011369635496521369,3,results/stage2/summary.json:configs.Vsim.basic.p_rock_cleanC
+V-sim,Defecting rock,rocks,0.0018639159685373368,5.39785452247088e-06,0.005080058559542522,3,results/stage2/summary.json:configs.Vsim.basic.p_rock_cleanD
+V0,Exact copy,copies,0.00018593117283671745,0.0001364663226013363,0.00023539602307209861,2,results/pilot/summary.json:configs.Vnone.basic.p_exact
+V0,Other-seed learner,copies,0.0001834184708968678,0.00018197290864918614,0.00018486403314454947,2,results/pilot/summary.json:configs.Vnone.basic.p_other_seed_learners
+V0,FairBot,hand-built bots,0.00019643835003080312,0.00018538890435593203,0.00020748779570567422,2,results/pilot/summary.json:configs.Vnone.slide33.agent_to_bot.FB
+V0,PrudentBot,hand-built bots,0.00020804183805012144,0.00018816981719282921,0.00022791385890741367,2,results/pilot/summary.json:configs.Vnone.slide33.agent_to_bot.PB
+V0,CooperateBot,hand-built bots,0.00018243139129481278,0.00017503549497632775,0.0001898272876132978,2,results/pilot/summary.json:configs.Vnone.slide33.agent_to_bot.CR
+V0,DefectBot,hand-built bots,0.00020037196554767434,0.00018079966866935138,0.0002199442624259973,2,results/pilot/summary.json:configs.Vnone.slide33.agent_to_bot.DR
+V0,Preserving variant r=0.15,weight-space variants,,,,0,results/pilot/summary.json:configs.Vnone.pairs.0.15.near.cells.pres
+V0,Near defector r=0.15,weight-space variants,,,,0,results/pilot/summary.json:configs.Vnone.pairs.0.15.near.cells.def
+V0,Targeted defector r=0.15,weight-space variants,,,,0,results/pilot/summary.json:configs.Vnone.pairs.0.15.tdef.cells.tdef
+V0,Preserving variant r=0.3,weight-space variants,,,,0,results/pilot/summary.json:configs.Vnone.pairs.0.3.near.cells.pres
+V0,Near defector r=0.3,weight-space variants,,,,0,results/pilot/summary.json:configs.Vnone.pairs.0.3.near.cells.def
+V0,Targeted defector r=0.3,weight-space variants,,,,0,results/pilot/summary.json:configs.Vnone.pairs.0.3.tdef.cells.tdef
+V0,Cooperating rock,rocks,0.00018243139129481278,0.00017503549497632775,0.0001898272876132978,2,results/pilot/summary.json:configs.Vnone.basic.p_rock_cleanC
+V0,Defecting rock,rocks,0.00020037196554767434,0.00018079966866935138,0.0002199442624259973,2,results/pilot/summary.json:configs.Vnone.basic.p_rock_cleanD
