@@ -1,0 +1,1 @@
+Two panels over 200 generations, one line per verifier regime: the share of residents holding a whole-domain certificate, and residents' capability on the new region.

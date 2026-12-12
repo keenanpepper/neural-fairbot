@@ -1,0 +1,94 @@
+{
+ "sigmas": [
+  0.001,
+  0.003,
+  0.01
+ ],
+ "groups": [
+  {
+   "key": "scratch",
+   "label": "Certified from scratch (Stage 1)",
+   "color": "#2E6E4E",
+   "pattern": "",
+   "n": 64,
+   "keep": [
+    0.96484375,
+    0.326171875,
+    0.0
+   ],
+   "per_seed": null
+  },
+  {
+   "key": "warm",
+   "label": "Certified warm-start (Stage 1)",
+   "color": "#4E728A",
+   "pattern": "",
+   "n": 64,
+   "keep": [
+    0.9423828125,
+    0.2529296875,
+    0.0
+   ],
+   "per_seed": null
+  },
+  {
+   "key": "grow_fb_w64",
+   "label": "grow_fb bank (round 8, width 64)",
+   "color": "#988453",
+   "pattern": "",
+   "n": 15,
+   "keep": [
+    0.737500011920929,
+    0.09583333879709244,
+    0.0
+   ],
+   "per_seed": null
+  },
+  {
+   "key": "predecessor_old_region",
+   "label": "Predecessors (round 7, old region)",
+   "color": "#7495AB",
+   "pattern": "",
+   "n": 32,
+   "keep": [
+    0.966796875,
+    0.39453125,
+    0.0
+   ],
+   "per_seed": null
+  },
+  {
+   "key": "market_winners",
+   "label": "W-cert market winners, all warm lineage (generation 200)",
+   "color": "#4E728A",
+   "pattern": "/",
+   "n": 96,
+   "keep": [
+    0.6263020833333334,
+    0.029296875,
+    0.0
+   ],
+   "per_seed": [
+    [
+     0.60546875,
+     0.599609375,
+     0.673828125
+    ],
+    [
+     0.013671875,
+     0.044921875,
+     0.029296875
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  }
+ ],
+ "n_mut": 16,
+ "y_title": "Mutants still certified",
+ "x_title": "Relative mutation size \u03c3",
+ "alt": "Share of mutants that keep their certificate at three mutation sizes, for each group of certified cores."
+}

@@ -1,0 +1,1 @@
+Grouped bars of the fraction of trained cores that are kept, old-region certified and new-region certified, for three builders, with per-seed dots.

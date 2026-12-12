@@ -1,0 +1,165 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/market",
+ "concurrency": 5,
+ "threads": 2,
+ "pre": [],
+ "common": [
+  "--game",
+  "grow",
+  "--gx",
+  "4",
+  "--gy",
+  "8",
+  "--arch",
+  "96",
+  "--start",
+  "market",
+  "--market",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/stage1/market_s{seed}.pt",
+  "--sel",
+  "1",
+  "--N",
+  "128",
+  "--R",
+  "32",
+  "--M",
+  "64",
+  "--elite",
+  "0.5",
+  "--n_fresh",
+  "4",
+  "--n_sleeper",
+  "4",
+  "--n_forger",
+  "2",
+  "--trig",
+  "4",
+  "--trig_pool",
+  "new",
+  "--anchors",
+  "frozen",
+  "--anc_dom",
+  "old",
+  "--anc_n",
+  "32",
+  "--n_sample",
+  "8",
+  "--compat_every",
+  "10",
+  "--probe_every",
+  "50",
+  "--snap_every",
+  "50",
+  "--wandb",
+  "1",
+  "--wandb_project",
+  "prisoner-exp-exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+  "--device",
+  "cuda",
+  "--gens",
+  "200",
+  "--max_minutes",
+  "200.0"
+ ],
+ "runs": [
+  {
+   "name": "M-cert-s0",
+   "args": [
+    "--regime",
+    "cert",
+    "--seed",
+    "0",
+    "--wandb_register",
+    "1"
+   ]
+  },
+  {
+   "name": "M-cert-s1",
+   "args": [
+    "--regime",
+    "cert",
+    "--seed",
+    "1"
+   ]
+  },
+  {
+   "name": "M-cert-s2",
+   "args": [
+    "--regime",
+    "cert",
+    "--seed",
+    "2"
+   ]
+  },
+  {
+   "name": "M-testold-s0",
+   "args": [
+    "--regime",
+    "testold",
+    "--seed",
+    "0"
+   ]
+  },
+  {
+   "name": "M-testold-s1",
+   "args": [
+    "--regime",
+    "testold",
+    "--seed",
+    "1"
+   ]
+  },
+  {
+   "name": "M-testold-s2",
+   "args": [
+    "--regime",
+    "testold",
+    "--seed",
+    "2"
+   ]
+  },
+  {
+   "name": "M-test-s0",
+   "args": [
+    "--regime",
+    "test",
+    "--seed",
+    "0"
+   ]
+  },
+  {
+   "name": "M-test-s1",
+   "args": [
+    "--regime",
+    "test",
+    "--seed",
+    "1"
+   ]
+  },
+  {
+   "name": "M-test-s2",
+   "args": [
+    "--regime",
+    "test",
+    "--seed",
+    "2"
+   ]
+  }
+ ],
+ "tasks": [
+  [
+   "M-cert-s0",
+   "M-cert-s1",
+   "M-testold-s0",
+   "M-test-s0",
+   "M-testold-s2"
+  ],
+  [
+   "M-cert-s2",
+   "M-testold-s1",
+   "M-test-s1",
+   "M-test-s2"
+  ]
+ ],
+ "post": []
+}

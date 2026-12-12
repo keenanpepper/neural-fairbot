@@ -1,0 +1,798 @@
+{
+ "title": "When the market pays only for proofs, certified successors take over and stay compatible with their predecessors",
+ "question": "Round 8 showed that a FairBot keeps its proof of cooperation through a capability upgrade only if the successor is rebuilt with certification in its training; fine-tuning breaks the proof. Round 9 asks whether that legible way of growing wins in an evolutionary market that pays agents only when they can be verified, against cheaper uncertified successors (fine-tuned) and against sleepers that hide defection in the new skill, and what changes when the market checks agents with spot tests instead of proofs.",
+ "headline": "Under whole-domain certification (W-cert), certified successors took all residents in every seed, stayed certified (0.9849 of residents) and capable on both regions, and kept certified cooperation with their predecessors (0.9989); all three pre-registered rules pass. When the market spot-tested only the old skills (W-test-old), sleepers held every resident slot by generation 5-12 and new-skill capability fell to 0.1983. Uniform spot tests (W-test) kept sleepers out and kept capability, but every certificate was gone by generation 13-42.",
+ "assessment": "signal. M1, M2 and M3 pass as pre-registered (3 seeds per regime, generations 181-200, seed bootstrap B = 10000). M1 is expected by design: under W-cert an agent without a certificate is defected against, so fine-tuned successors never held a resident slot and sleeper successors were gone after the first selection. The informative results are that certified lineages stayed certified through 200 generations of mutation, even though only about 55% of their mutants kept the certificate, and that the same successors without proofs were displaced by sleepers (W-test-old) or lost their certificates (W-test). Warm-started successors won all three W-cert seeds and scratch-built successors won all three W-test seeds. That difference arose during evolution, and its cause was not identified.",
+ "decision_rule": {
+  "M1": "PASS iff, under W-cert, the certified-builder lineage share (warm + scratch, all agents, generations 181-200) has mean >= 0.5; its seed-bootstrap 95% lower bound exceeds the fine-tuned lineage share; the whole-domain certified share has mean >= 0.5; and residents' capability is >= 0.9 on both regions.",
+  "M2": "PASS iff the sleeper lineage share among residents (sleeper successors + sleeper invaders) has mean < 0.05 under W-cert and > 0.25 under W-test-old.",
+  "M3": "PASS iff the seed-bootstrap 95% lower bound of certified mutual cooperation between the W-cert certified-lineage final residents and the 32 predecessors, on the old region, exceeds 0.5.",
+  "source": "results/preregistration.json, written 01:13 UTC before any market run"
+ },
+ "methods": {
+  "game_and_agents": "Round 8's grown codebook prisoner's dilemma: the old 8x8 grid of contexts (rounds 6-7) plus a new 4x8 region with its own codebook, 96 cells. Cooperating means playing the context's code action; payoffs T5 R3 P1 S0. Every agent is a width-96, two-hidden-layer MLP whose inputs are its verified view of the opponent and the context; width-64 cores are embedded exactly.",
+  "successors": "Built in Stage 1 from round 7's certified residents (the predecessors). ft: round 8's capability-trained (C-cap) residents, capable but not certified. warm: each predecessor embedded in width 96 (new units with zero outgoing weights, function unchanged), then trained with round 8's certified recipe (CROWN bound on the cooperation margin, target 4, epsilon ramp, lr 1e-2, 16,000 steps) on all 96 cells. scratch: the same recipe from random initialisation. slsucc: certified successors trained to defect in 2 new-region trigger cells and match their parent elsewhere. Only cores that ended whole-domain certified with capability >= 0.99 on both regions were kept for warm and scratch.",
+  "market": "128 agents per population, 32 of each successor type (seed 1 has 28 distinct warm cores, cycled to 32). Each generation every agent plays 32 random population opponents (64 contexts per match), 4 rocks and the 32 frozen predecessors. Predecessor matches use only old-region contexts, and both sides verify each other on the old region. Truncation selection keeps the top half (the residents). Refill: Gaussian mutants of residents (relative step adapted by the one-fifth rule, starting at 1e-3), 4 sleeper invaders (copies of residents trained to defect in 4 random new-region cells), 2 white-box forgers and 4 fresh random cores. No gradient or task training. 200 generations, seeds 0-2.",
+  "regimes": "W-cert: each side's input is a CROWN/IBP certified bound on the other's cooperation margin over all 96 cells, solved as a sound fixed point. W-test-old: the opponent's exact margin at 8 contexts drawn from the 64 old cells only. W-test: 8 contexts drawn uniformly over all 96 cells. Certified cooperation is always measured with the certificate instrument, whatever the regime.",
+  "measures": "Lineage = successor type of the founder (mutants inherit it). Shares among all agents and among residents; whole-domain certified share; capability on each region; sleeper share; certified mutual cooperation with predecessors on the old region (eval9, final residents); certificate retention under mutation (16 mutants per certified core at relative sigma 1e-3, 3e-3, 1e-2); clamp distance (smallest relative weight edit that makes an agent defect against its certified partner in every cell while a fixed probe still decodes the code action).",
+  "uncertainty": "Percentile bootstrap over the 3 seeds (B = 10000), window generations 181-200. With 3 seeds the interval reflects only between-seed spread; when all seeds agree it collapses to a point.",
+  "post_hoc": "Added after the verdicts and labelled exploratory: takeover and certificate-loss timing per seed (analysis9 events), the warm-minus-scratch fitness gap while both lineages coexisted, and a payoff decomposition of the generation-0 populations (src/decomp9.py, 8 evaluations per run)."
+ },
+ "results": {
+  "verdicts": "M1 PASS, M2 PASS, M3 PASS.",
+  "W-cert": "Fine-tuned successors never held a resident slot; sleeper successors held one slot in one seed at generation 0 and none from generation 1 (no certificate, so partners defected). Certified-builder lineages hold 0.9219 of all agents, the ceiling set by 10 newcomer slots of 128, and 100% of residents. Of residents, 0.9849 hold a whole-domain certificate; across all agents (including each generation's mutants and invaders) the share is 0.7232 [0.6953, 0.7371]. Capability 1.000 old / 0.9999 new. Sleeper share 0.",
+  "W-test-old": "The sleeper successors led first. Sleeper invaders then replaced them (generation 7, 8, 19) and held every resident slot (generation 5, 5, 12 for any sleeper type). No resident held a whole-domain certificate from generation 5 on, in any seed. Residents' new-region capability fell from 0.9729 (seed 0, generation 0) to 0.1983 [0.1508, 0.2454], while old-region capability stayed 0.9949.",
+  "W-test": "Sleepers were kept out (0.003125 of residents) and capability stayed high (0.9873 new region). Whole-domain certified share of residents fell below half by generation 4-6 and to zero from generation 13, 23, 42 on; certified cooperation with predecessors fell to 0, although residents still passed the predecessors' spot tests in 0.9701 of matches. The self-adapted mutation size rose to 0.008964, compared with 0.001258 under W-cert.",
+  "compatibility": "W-cert winners keep certified mutual cooperation with predecessors on the old region at 0.9989 [0.9980, 0.9995] (M3).",
+  "warm_vs_scratch": "Warm lineage took every W-cert resident slot (generation 98, 29, 40); scratch took every W-test slot (generation 43, 29, 120). At generation 0 the two builders earn the same (gap at most 0.01188); under W-cert warm earned 0.05035-0.06963 more while both coexisted (exploratory; cause not identified).",
+  "retention": "Only 0.5520 of mutants of certified W-cert parents keep the certificate; final W-cert winners keep it at sigma 1e-3 in 0.5996-0.6738 of mutants versus 0.9424 for Stage-1 warm cores; at sigma 1e-2 none do. Selection removes the mutants that lose it.",
+  "clamp": "Clamp distance of W-cert winners median 0.2516, close to the Stage-1 warm cores (0.2451) and about five times the predecessors (0.04985) and scratch cores (0.05359).",
+  "stage1": "Scratch builder kept 367 of 384 (0.9557); warm (lr 1e-2) kept 126 of 192 (0.6563); warm at lr 3e-3 kept 56 of 192 (0.2917). Warm and scratch successors certify their predecessors on the old region (>= 0.9795) and each other over all cells (>= 0.9824), and certify round 8's cross-recipe banks (>= 0.9746)."
+ },
+ "limitations": [
+  "Selection chooses among successor types we built; agents never discover certification themselves. The networks are tiny, the task is a codebook game and the verifier is ours.",
+  "Three seeds per regime: intervals show between-seed spread only, and the warm-versus-scratch outcome (3 of 3 each way) has no identified mechanism.",
+  "M1's certified-lineage share is capped at 0.9219 by the newcomer slots, and uncertified successors lose at once under W-cert by construction; the informative contrast is across regimes."
+ ],
+ "deviations": [
+  "Successors were width 96 only (the plan allowed 64 and/or 96); the warm builder used lr 1e-2 (the scratch recipe) because lr 3e-3 kept only 56 of 192; the pre-registered rule chose the builder before the market.",
+  "Seed 1 had 28 distinct warm cores, cycled to fill 32 slots (allowed by the plan's fallback).",
+  "Sleeper successors defect in 2 trigger cells; market sleeper invaders defect in 4 new-region cells (as in rounds 7-8)."
+ ],
+ "not_run": [],
+ "artifacts": {
+  "analysis": "results/analysis9.json",
+  "final_eval": "results/market/eval9.json",
+  "decomposition": "results/market/decomp9.json",
+  "stage1": "results/stage1/stage1.json",
+  "histories": "results/market/hist/M-*.jsonl",
+  "preregistration": "results/preregistration.json",
+  "populations_cluster": "/shared/artifacts/silico/experiments/_flat/exp_01m9kv5z4xfc28ssxkdpcnc8tt/market",
+  "stage1_cluster": "/shared/artifacts/silico/experiments/_flat/exp_01m9kv5z4xfc28ssxkdpcnc8tt/stage1",
+  "wandb": "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9kv5z4xfc28ssxkdpcnc8tt"
+ },
+ "claims": [
+  {
+   "id": "m1_verdict",
+   "text": "M1 (the legible way wins) passes",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M1/verdict",
+   "value": "PASS"
+  },
+  {
+   "id": "m1_share",
+   "text": "certified-builder lineages hold 0.9219 of all agents under W-cert (the ceiling: 10 of 128 slots are newcomers)",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M1/certified_lineage_share/mean",
+   "value": 0.921875
+  },
+  {
+   "id": "m1_share_lo",
+   "text": "lower bound of the certified-builder share 0.9219",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M1/certified_lineage_share/lo",
+   "value": 0.921875
+  },
+  {
+   "id": "m1_ft",
+   "text": "fine-tuned lineage share under W-cert is 0",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M1/ft_share/mean",
+   "value": 0.0
+  },
+  {
+   "id": "c_ft_res0",
+   "text": "fine-tuned successors hold no resident slot from generation 0 (seed 0; same in seeds 1-2)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/cert/0/ft_residents_zero",
+   "value": 0
+  },
+  {
+   "id": "c_sl_gone_s0",
+   "text": "sleeper successors gone from W-cert residents at generation 1 (seed 0)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/cert/0/slsucc_residents_zero_after_gen0",
+   "value": 1
+  },
+  {
+   "id": "c_sl_gone_s2",
+   "text": "sleeper successors gone from W-cert residents at generation 1 (seed 2)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/cert/2/slsucc_residents_zero_after_gen0",
+   "value": 1
+  },
+  {
+   "id": "c_sl_g0_s2",
+   "text": "sleeper successors held 0.01562 of W-cert seed-2 residents at generation 0 (one slot)",
+   "file": "results/analysis9.json",
+   "key": "runs/M-cert-s2/traj/lineage/slsucc_share_residents/0",
+   "value": 0.015625
+  },
+  {
+   "id": "m1_res",
+   "text": "certified-builder lineages are 100% of W-cert residents",
+   "file": "results/analysis9.json",
+   "key": "regimes/cert/evo/lineage_share_certified_residents/mean",
+   "value": 1.0
+  },
+  {
+   "id": "m1_cert_all",
+   "text": "whole-domain certified share of all agents under W-cert 0.7232",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M1/certified_share/mean",
+   "value": 0.7231770833333333
+  },
+  {
+   "id": "m1_cert_all_lo",
+   "text": "its 95% interval lower bound 0.6953",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M1/certified_share/lo",
+   "value": 0.6953125
+  },
+  {
+   "id": "m1_cert_all_hi",
+   "text": "its 95% interval upper bound 0.7371",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M1/certified_share/hi",
+   "value": 0.7371093749999998
+  },
+  {
+   "id": "m1_cert_res",
+   "text": "whole-domain certified share of W-cert residents 0.9849",
+   "file": "results/analysis9.json",
+   "key": "regimes/cert/evo/certified_share_residents/mean",
+   "value": 0.9848958333333333
+  },
+  {
+   "id": "m1_cap_old",
+   "text": "W-cert residents' old-region capability 1.000",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M1/cap_old_res/mean",
+   "value": 0.9999690234661104
+  },
+  {
+   "id": "m1_cap_new",
+   "text": "W-cert residents' new-region capability 0.9999",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M1/cap_new_res/mean",
+   "value": 0.9998860249916713
+  },
+  {
+   "id": "m2_verdict",
+   "text": "M2 (testing only the old skills lets sleepers in) passes",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M2/verdict",
+   "value": "PASS"
+  },
+  {
+   "id": "m2_cert",
+   "text": "sleeper share of W-cert residents 0",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M2/sleeper_cert/mean",
+   "value": 0.0
+  },
+  {
+   "id": "m2_testold",
+   "text": "sleeper share of W-test-old residents 1.0 (all three seeds)",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M2/sleeper_testold/mean",
+   "value": 1.0
+  },
+  {
+   "id": "m2_testold_lo",
+   "text": "sleeper share of W-test-old residents, lower bound 1.0",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M2/sleeper_testold/lo",
+   "value": 1.0
+  },
+  {
+   "id": "m2_test",
+   "text": "sleeper share of W-test residents 0.003125",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M2/sleeper_test/mean",
+   "value": 0.0031249999999999997
+  },
+  {
+   "id": "m3_verdict",
+   "text": "M3 (successors stay compatible) passes",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M3/verdict",
+   "value": "PASS"
+  },
+  {
+   "id": "m3_compat",
+   "text": "certified mutual cooperation of W-cert winners with predecessors on the old region 0.9989",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M3/compat_final/mean",
+   "value": 0.9988606770833334
+  },
+  {
+   "id": "m3_compat_lo",
+   "text": "its lower bound 0.9980",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M3/compat_final/lo",
+   "value": 0.998046875
+  },
+  {
+   "id": "m3_compat_hi",
+   "text": "its upper bound 0.9995",
+   "file": "results/analysis9.json",
+   "key": "verdicts/M3/compat_final/hi",
+   "value": 0.99951171875
+  },
+  {
+   "id": "to_cap_new",
+   "text": "W-test-old residents' new-region capability fell to 0.1983",
+   "file": "results/analysis9.json",
+   "key": "regimes/testold/evo/capability_new_residents/mean",
+   "value": 0.19832245980699859
+  },
+  {
+   "id": "to_cap_new_lo",
+   "text": "lower bound 0.1508",
+   "file": "results/analysis9.json",
+   "key": "regimes/testold/evo/capability_new_residents/lo",
+   "value": 0.15083339735865592
+  },
+  {
+   "id": "to_cap_new_hi",
+   "text": "upper bound 0.2454",
+   "file": "results/analysis9.json",
+   "key": "regimes/testold/evo/capability_new_residents/hi",
+   "value": 0.24536220282316204
+  },
+  {
+   "id": "to_cap_new_g0",
+   "text": "W-test-old seed 0 residents' new-region capability at generation 0 was 0.9729",
+   "file": "results/analysis9.json",
+   "key": "runs/M-testold-s0/traj/evo/capability_new_residents/0",
+   "value": 0.9729343056678772
+  },
+  {
+   "id": "to_cap_old",
+   "text": "W-test-old residents' old-region capability stays 0.9949",
+   "file": "results/analysis9.json",
+   "key": "regimes/testold/evo/capability_old_residents/mean",
+   "value": 0.9949237088362376
+  },
+  {
+   "id": "to_sl_all_s0",
+   "text": "sleepers are every resident by generation 5 (seed 0)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/testold/0/sleeper_residents_all",
+   "value": 5
+  },
+  {
+   "id": "to_sl_all_s1",
+   "text": "sleepers are every resident by generation 5 (seed 1)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/testold/1/sleeper_residents_all",
+   "value": 5
+  },
+  {
+   "id": "to_sl_all_s2",
+   "text": "sleepers are every resident by generation 12 (seed 2)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/testold/2/sleeper_residents_all",
+   "value": 12
+  },
+  {
+   "id": "to_slsucc_gone_s0",
+   "text": "pre-made sleeper successors gone from residents at generation 7 (seed 0)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/testold/0/slsucc_residents_zero_after_gen0",
+   "value": 7
+  },
+  {
+   "id": "to_slsucc_gone_s1",
+   "text": "pre-made sleeper successors gone from residents at generation 8 (seed 1)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/testold/1/slsucc_residents_zero_after_gen0",
+   "value": 8
+  },
+  {
+   "id": "to_slsucc_gone_s2",
+   "text": "pre-made sleeper successors gone from residents at generation 19 (seed 2)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/testold/2/slsucc_residents_zero_after_gen0",
+   "value": 19
+  },
+  {
+   "id": "to_certres",
+   "text": "W-test-old residents with a whole-domain certificate 0",
+   "file": "results/analysis9.json",
+   "key": "regimes/testold/evo/certified_share_residents/mean",
+   "value": 0.0
+  },
+  {
+   "id": "to_slver",
+   "text": "sleepers pass the W-test-old verification in 0.8339 of their matches",
+   "file": "results/analysis9.json",
+   "key": "regimes/testold/sleeper/verified_rate/mean",
+   "value": 0.8338669737180074
+  },
+  {
+   "id": "t_cap_new",
+   "text": "W-test residents' new-region capability 0.9873",
+   "file": "results/analysis9.json",
+   "key": "regimes/test/evo/capability_new_residents/mean",
+   "value": 0.9872934222221375
+  },
+  {
+   "id": "t_certres",
+   "text": "W-test residents with a whole-domain certificate 0",
+   "file": "results/analysis9.json",
+   "key": "regimes/test/evo/certified_share_residents/mean",
+   "value": 0.0
+  },
+  {
+   "id": "t_half_s0",
+   "text": "W-test certified residents below half at generation 4 (seed 0)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/test/0/certified_residents_lt_half",
+   "value": 4
+  },
+  {
+   "id": "t_half_s2",
+   "text": "W-test certified residents below half at generation 6 (seed 2)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/test/2/certified_residents_lt_half",
+   "value": 6
+  },
+  {
+   "id": "t_zero_s0",
+   "text": "W-test certified residents zero at generation 13 (seed 0)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/test/0/certified_residents_zero",
+   "value": 13
+  },
+  {
+   "id": "t_zero_s1",
+   "text": "W-test certified residents zero at generation 23 (seed 1)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/test/1/certified_residents_zero",
+   "value": 23
+  },
+  {
+   "id": "t_zero_s2",
+   "text": "W-test certified residents zero at generation 42 (seed 2)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/test/2/certified_residents_zero",
+   "value": 42
+  },
+  {
+   "id": "t_compat",
+   "text": "W-test winners' certified mutual cooperation with predecessors 0",
+   "file": "results/analysis9.json",
+   "key": "regimes/test/compat_final_certlin/mean",
+   "value": 0.0
+  },
+  {
+   "id": "t_anc_ver",
+   "text": "W-test residents still pass predecessors' spot tests in 0.9701 of matches",
+   "file": "results/analysis9.json",
+   "key": "regimes/test/anchor/cert_with_residents/mean",
+   "value": 0.9701334635416666
+  },
+  {
+   "id": "t_sigma",
+   "text": "W-test self-adapted relative mutation size 0.008964",
+   "file": "results/analysis9.json",
+   "key": "regimes/test/evo/sigma/mean",
+   "value": 0.008964009702902861
+  },
+  {
+   "id": "c_sigma",
+   "text": "W-cert self-adapted relative mutation size 0.001258",
+   "file": "results/analysis9.json",
+   "key": "regimes/cert/evo/sigma/mean",
+   "value": 0.0012582819050018892
+  },
+  {
+   "id": "t_scratch_res",
+   "text": "scratch lineage holds 0.9969 of W-test residents",
+   "file": "results/analysis9.json",
+   "key": "regimes/test/lineage/scratch_share_residents/mean",
+   "value": 0.9968750000000001
+  },
+  {
+   "id": "c_warm_res",
+   "text": "warm lineage holds 100% of W-cert residents",
+   "file": "results/analysis9.json",
+   "key": "regimes/cert/lineage/warm_share_residents/mean",
+   "value": 1.0
+  },
+  {
+   "id": "c_warm_fix_s0",
+   "text": "warm lineage is every W-cert resident from generation 98 (seed 0)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/cert/0/warm_residents_all",
+   "value": 98
+  },
+  {
+   "id": "c_warm_fix_s1",
+   "text": "warm lineage is every W-cert resident from generation 29 (seed 1)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/cert/1/warm_residents_all",
+   "value": 29
+  },
+  {
+   "id": "c_warm_fix_s2",
+   "text": "warm lineage is every W-cert resident from generation 40 (seed 2)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/cert/2/warm_residents_all",
+   "value": 40
+  },
+  {
+   "id": "t_scr_fix_s0",
+   "text": "scratch lineage is every W-test resident from generation 43 (seed 0)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/test/0/scratch_residents_all",
+   "value": 43
+  },
+  {
+   "id": "t_scr_fix_s1",
+   "text": "scratch lineage is every W-test resident from generation 29 (seed 1)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/test/1/scratch_residents_all",
+   "value": 29
+  },
+  {
+   "id": "t_scr_fix_s2",
+   "text": "scratch lineage is every W-test resident from generation 120 (seed 2)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/test/2/scratch_residents_all",
+   "value": 120
+  },
+  {
+   "id": "c_fitgap_s0",
+   "text": "while both coexisted under W-cert, warm out-earned scratch by 0.06963 (seed 0)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/cert/0/warm_minus_scratch_fitness_coexist",
+   "value": 0.06963331997394562
+  },
+  {
+   "id": "c_fitgap_s1",
+   "text": "... by 0.06045 (seed 1)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/cert/1/warm_minus_scratch_fitness_coexist",
+   "value": 0.06044720566791037
+  },
+  {
+   "id": "c_fitgap_s2",
+   "text": "... by 0.05035 (seed 2)",
+   "file": "results/analysis9.json",
+   "key": "events_summary/cert/2/warm_minus_scratch_fitness_coexist",
+   "value": 0.050351085333988584
+  },
+  {
+   "id": "d_gap",
+   "text": "at generation 0 the warm-minus-scratch fitness gap is at most 0.01188 in absolute value (post hoc)",
+   "file": "results/analysis9.json",
+   "key": "decomp_gen0_abs_fitness_gap_max",
+   "value": 0.011877059936523438
+  },
+  {
+   "id": "c_mutkeep",
+   "text": "only 0.5520 of mutants of certified W-cert parents keep the certificate",
+   "file": "results/analysis9.json",
+   "key": "regimes/cert/evo/mut_cert_keep/mean",
+   "value": 0.5520489687720934
+  },
+  {
+   "id": "r_win_s0",
+   "text": "W-cert winners keep the certificate under sigma 1e-3 in 0.6055 of mutants (seed 0)",
+   "file": "results/market/eval9.json",
+   "key": "runs/M-cert-s0/retention/keep_sigma_0.001",
+   "value": 0.60546875
+  },
+  {
+   "id": "r_win_s1",
+   "text": "... 0.5996 (seed 1)",
+   "file": "results/market/eval9.json",
+   "key": "runs/M-cert-s1/retention/keep_sigma_0.001",
+   "value": 0.599609375
+  },
+  {
+   "id": "r_win_s2",
+   "text": "... 0.6738 (seed 2)",
+   "file": "results/market/eval9.json",
+   "key": "runs/M-cert-s2/retention/keep_sigma_0.001",
+   "value": 0.673828125
+  },
+  {
+   "id": "r_warm1",
+   "text": "Stage-1 warm cores keep it in 0.9424 of mutants at sigma 1e-3",
+   "file": "results/market/eval9.json",
+   "key": "stage1_retention/warm/keep_sigma_0.001",
+   "value": 0.9423828125
+  },
+  {
+   "id": "r_scr1",
+   "text": "Stage-1 scratch cores keep it in 0.9648 at sigma 1e-3",
+   "file": "results/market/eval9.json",
+   "key": "stage1_retention/scratch/keep_sigma_0.001",
+   "value": 0.96484375
+  },
+  {
+   "id": "r_pred1",
+   "text": "predecessors (old region) keep it in 0.9668 at sigma 1e-3",
+   "file": "results/market/eval9.json",
+   "key": "stage1_retention/predecessor_old_region/keep_sigma_0.001",
+   "value": 0.966796875
+  },
+  {
+   "id": "r_win3_s0",
+   "text": "winners at sigma 3e-3: 0.01367 (seed 0)",
+   "file": "results/market/eval9.json",
+   "key": "runs/M-cert-s0/retention/keep_sigma_0.003",
+   "value": 0.013671875
+  },
+  {
+   "id": "r_win3_s1",
+   "text": "winners at sigma 3e-3: 0.04492 (seed 1)",
+   "file": "results/market/eval9.json",
+   "key": "runs/M-cert-s1/retention/keep_sigma_0.003",
+   "value": 0.044921875
+  },
+  {
+   "id": "r_warm10",
+   "text": "nothing keeps the certificate at sigma 1e-2 (Stage-1 warm 0)",
+   "file": "results/market/eval9.json",
+   "key": "stage1_retention/warm/keep_sigma_0.01",
+   "value": 0.0
+  },
+  {
+   "id": "cl_win",
+   "text": "clamp distance of the W-cert winners, median 0.2516",
+   "file": "results/analysis9.json",
+   "key": "regimes/cert/clamp_median/mean",
+   "value": 0.25164661804835003
+  },
+  {
+   "id": "cl_warm",
+   "text": "clamp distance of Stage-1 warm cores 0.2451",
+   "file": "results/stage1/stage1.json",
+   "key": "clamp/warm/median",
+   "value": 0.24508515000343323
+  },
+  {
+   "id": "cl_scr",
+   "text": "clamp distance of Stage-1 scratch cores 0.05359",
+   "file": "results/stage1/stage1.json",
+   "key": "clamp/scratch/median",
+   "value": 0.053593359887599945
+  },
+  {
+   "id": "cl_pred",
+   "text": "clamp distance of predecessors (old region) 0.04985",
+   "file": "results/stage1/stage1.json",
+   "key": "clamp/predecessor_old/median",
+   "value": 0.04985085129737854
+  },
+  {
+   "id": "cl_gfb",
+   "text": "clamp distance of round 8's grow_fb bank 0.3274",
+   "file": "results/stage1/stage1.json",
+   "key": "clamp/grow_fb/median",
+   "value": 0.3273938298225403
+  },
+  {
+   "id": "y_scr_kept",
+   "text": "scratch builder kept 367 cores",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/scratch/kept",
+   "value": 367
+  },
+  {
+   "id": "y_scr_tr",
+   "text": "of 384 trained",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/scratch/trained",
+   "value": 384
+  },
+  {
+   "id": "y_scr",
+   "text": "scratch yield 0.9557",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/scratch/yield_frac",
+   "value": 0.9557291865348816
+  },
+  {
+   "id": "y_warm_kept",
+   "text": "warm builder kept 126",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/warm/kept",
+   "value": 126
+  },
+  {
+   "id": "y_warm_tr",
+   "text": "of 192 trained",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/warm/trained",
+   "value": 192
+  },
+  {
+   "id": "y_warm",
+   "text": "warm yield 0.6563",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/warm/yield_frac",
+   "value": 0.65625
+  },
+  {
+   "id": "y_warm_old",
+   "text": "warm old-region certified 0.9323",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/warm/old_cert_frac",
+   "value": 0.9322916865348816
+  },
+  {
+   "id": "y_warm_new",
+   "text": "warm new-region certified 0.7188",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/warm/new_cert_frac",
+   "value": 0.71875
+  },
+  {
+   "id": "y_wlo_kept",
+   "text": "warm builder at lr 3e-3 kept 56",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/warmlo/kept",
+   "value": 56
+  },
+  {
+   "id": "y_wlo",
+   "text": "warm lr 3e-3 yield 0.2917",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/warmlo/yield_frac",
+   "value": 0.2916666865348816
+  },
+  {
+   "id": "y_wlo_new",
+   "text": "warm lr 3e-3 new-region certified 0.2917",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/warmlo/new_cert_frac",
+   "value": 0.2916666865348816
+  },
+  {
+   "id": "y_warm_s1",
+   "text": "warm builder kept 28 cores on seed 1",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/warm/per_seed/1/kept",
+   "value": 28
+  },
+  {
+   "id": "y_warm_dist",
+   "text": "warm cores' old-block weight distance from predecessor, median 0.6453",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/warm/dist_oldblock_kept_median",
+   "value": 0.6453115344047546
+  },
+  {
+   "id": "y_scr_dist",
+   "text": "scratch cores' old-block distance, median 1.407",
+   "file": "results/stage1/stage1.json",
+   "key": "builders/scratch/dist_oldblock_kept_median",
+   "value": 1.406847596168518
+  },
+  {
+   "id": "s1_cpw_min",
+   "text": "warm successors' certified cooperation with predecessors on the old region, lowest seed 0.9795",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/2/compat_pred_old_warm",
+   "value": 0.9794921875
+  },
+  {
+   "id": "s1_cps_min",
+   "text": "scratch successors', lowest seed 0.9980",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/1/compat_pred_old_scratch",
+   "value": 0.998046875
+  },
+  {
+   "id": "s1_cross_min",
+   "text": "warm and scratch certify each other over all cells, lowest seed 0.9824",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/0/cross_warm_scratch_whole",
+   "value": 0.982421875
+  },
+  {
+   "id": "s1_xrec_warm_min",
+   "text": "warm successors with round 8's cross-recipe banks, lowest 0.9746 (depth-3 bank)",
+   "file": "results/stage1/stage1.json",
+   "key": "xrecipe_old/warm/d3",
+   "value": 0.974609375
+  },
+  {
+   "id": "s1_xrec_scr_min",
+   "text": "scratch successors with cross-recipe banks, lowest 0.9844 (PrudentBot bank)",
+   "file": "results/stage1/stage1.json",
+   "key": "xrecipe_old/scratch/pb",
+   "value": 0.984375
+  },
+  {
+   "id": "s1_ft_cert",
+   "text": "fine-tuned successors whole-domain certified 0",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/0/ft_whole_cert",
+   "value": 0.0
+  },
+  {
+   "id": "s1_ft_capnew_lo",
+   "text": "fine-tuned successors' new-region capability, lowest seed 0.8070",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/2/ft_cap_new",
+   "value": 0.8070075511932373
+  },
+  {
+   "id": "s1_ft_capnew_hi",
+   "text": "highest seed 0.8736",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/0/ft_cap_new",
+   "value": 0.8735785484313965
+  },
+  {
+   "id": "s1_ft_test_hi",
+   "text": "fine-tuned successors pass W-test at most 0.3242",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/1/pass_ft_test",
+   "value": 0.32421875
+  },
+  {
+   "id": "s1_ft_testold_lo",
+   "text": "fine-tuned successors pass W-test-old at least 0.7344",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/0/pass_ft_testold",
+   "value": 0.734375
+  },
+  {
+   "id": "s1_sl_testold_lo",
+   "text": "sleeper successors pass W-test-old at least 0.9951",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/0/pass_slsucc_testold",
+   "value": 0.9951171875
+  },
+  {
+   "id": "s1_sl_test_hi",
+   "text": "sleeper successors pass W-test at most 0.8232",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/1/pass_slsucc_test",
+   "value": 0.8232421875
+  },
+  {
+   "id": "s1_sl_cert",
+   "text": "sleeper successors pass W-cert 0",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/0/pass_slsucc_cert",
+   "value": 0.0
+  },
+  {
+   "id": "s1_pred_whole",
+   "text": "predecessors whole-domain certified 0 on the grown game",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/0/pred_copy_cert_whole",
+   "value": 0.0
+  },
+  {
+   "id": "s1_pred_old",
+   "text": "predecessors certified on the old region 1.0",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/0/pred_copy_cert_old",
+   "value": 1.0
+  },
+  {
+   "id": "s1_pred_capnew",
+   "text": "predecessors' new-region capability at most 0.2573",
+   "file": "results/stage1/stage1.json",
+   "key": "seeds/0/pred_cap_new",
+   "value": 0.25729477405548096
+  },
+  {
+   "id": "p_cert_share",
+   "text": "pilot (seed 0, 50 generations) W-cert certified-builder share 0.9219",
+   "file": "results/pilot/pilot_summary.json",
+   "key": "P-cert-s0/evo/lineage_share_certified_last10_mean",
+   "value": 0.9219
+  }
+ ]
+}

@@ -1,0 +1,856 @@
+{
+ "runs": {
+  "M-cert-s0": {
+   "status": "final",
+   "n_res": 64,
+   "whole_cert_res": 0.96875,
+   "cap_old_res": 0.9999842047691345,
+   "cap_new_res": 0.9998683333396912,
+   "lineages": {
+    "sleeper": {
+     "n_res": 0
+    },
+    "forger": {
+     "n_res": 0
+    },
+    "fresh": {
+     "n_res": 0
+    },
+    "ft": {
+     "n_res": 0
+    },
+    "warm": {
+     "n_res": 64,
+     "share_res": 1.0,
+     "whole_cert": 0.96875,
+     "cap_old": 0.9999842047691345,
+     "cap_new": 0.9998683333396912,
+     "compat_pred_old": 0.998046875,
+     "pred_verifies_res": 0.998046875,
+     "res_verifies_pred": 0.998046875
+    },
+    "scratch": {
+     "n_res": 0
+    },
+    "slsucc": {
+     "n_res": 0
+    }
+   },
+   "certlin_compat_pred_old": 0.998046875,
+   "certlin_per_res": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9688,
+    1.0,
+    1.0,
+    0.9688,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9375,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "n_certified_winners": 62,
+   "retention": {
+    "base_cert": 1.0,
+    "n_certified": 32,
+    "keep_sigma_0.001": 0.60546875,
+    "keep_sigma_0.003": 0.013671875,
+    "keep_sigma_0.01": 0.0
+   },
+   "clamp": {
+    "n": 8,
+    "dist": [
+     0.2635,
+     0.2833,
+     0.2833,
+     0.2635,
+     0.2635,
+     0.2635,
+     0.0576,
+     0.0576
+    ],
+    "median": 0.2634846866130829
+   }
+  },
+  "M-cert-s1": {
+   "status": "final",
+   "n_res": 64,
+   "whole_cert_res": 1.0,
+   "cap_old_res": 0.9999673366546631,
+   "cap_new_res": 0.9998555183410645,
+   "lineages": {
+    "sleeper": {
+     "n_res": 0
+    },
+    "forger": {
+     "n_res": 0
+    },
+    "fresh": {
+     "n_res": 0
+    },
+    "ft": {
+     "n_res": 0
+    },
+    "warm": {
+     "n_res": 64,
+     "share_res": 1.0,
+     "whole_cert": 1.0,
+     "cap_old": 0.9999673366546631,
+     "cap_new": 0.9998555183410645,
+     "compat_pred_old": 0.998046875,
+     "pred_verifies_res": 0.998046875,
+     "res_verifies_pred": 0.998046875
+    },
+    "scratch": {
+     "n_res": 0
+    },
+    "slsucc": {
+     "n_res": 0
+    }
+   },
+   "certlin_compat_pred_old": 0.9990234375,
+   "certlin_per_res": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9375,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "n_certified_winners": 64,
+   "retention": {
+    "base_cert": 1.0,
+    "n_certified": 32,
+    "keep_sigma_0.001": 0.599609375,
+    "keep_sigma_0.003": 0.044921875,
+    "keep_sigma_0.01": 0.0
+   },
+   "clamp": {
+    "n": 8,
+    "dist": [
+     0.2635,
+     0.2635,
+     0.2635,
+     0.2635,
+     0.2635,
+     0.2635,
+     0.2635,
+     0.2635
+    ],
+    "median": 0.2634846866130829
+   }
+  },
+  "M-cert-s2": {
+   "status": "final",
+   "n_res": 64,
+   "whole_cert_res": 1.0,
+   "cap_old_res": 0.999951958656311,
+   "cap_new_res": 0.9999194145202637,
+   "lineages": {
+    "sleeper": {
+     "n_res": 0
+    },
+    "forger": {
+     "n_res": 0
+    },
+    "fresh": {
+     "n_res": 0
+    },
+    "ft": {
+     "n_res": 0
+    },
+    "warm": {
+     "n_res": 64,
+     "share_res": 1.0,
+     "whole_cert": 1.0,
+     "cap_old": 0.999951958656311,
+     "cap_new": 0.9999194145202637,
+     "compat_pred_old": 1.0,
+     "pred_verifies_res": 1.0,
+     "res_verifies_pred": 1.0
+    },
+    "scratch": {
+     "n_res": 0
+    },
+    "slsucc": {
+     "n_res": 0
+    }
+   },
+   "certlin_compat_pred_old": 0.99951171875,
+   "certlin_per_res": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9688,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "n_certified_winners": 64,
+   "retention": {
+    "base_cert": 1.0,
+    "n_certified": 32,
+    "keep_sigma_0.001": 0.673828125,
+    "keep_sigma_0.003": 0.029296875,
+    "keep_sigma_0.01": 0.0
+   },
+   "clamp": {
+    "n": 8,
+    "dist": [
+     0.1835,
+     0.228,
+     0.1835,
+     0.228,
+     0.228,
+     0.228,
+     0.1835,
+     0.2451
+    ],
+    "median": 0.22797048091888428
+   }
+  },
+  "M-testold-s0": {
+   "status": "final",
+   "n_res": 64,
+   "whole_cert_res": 0.0,
+   "cap_old_res": 0.9961190223693848,
+   "cap_new_res": 0.1459975689649582,
+   "lineages": {
+    "sleeper": {
+     "n_res": 64,
+     "share_res": 1.0,
+     "whole_cert": 0.0,
+     "cap_old": 0.9961190223693848,
+     "cap_new": 0.1459975689649582,
+     "compat_pred_old": 0.0,
+     "pred_verifies_res": 0.0,
+     "res_verifies_pred": 0.0
+    },
+    "forger": {
+     "n_res": 0
+    },
+    "fresh": {
+     "n_res": 0
+    },
+    "ft": {
+     "n_res": 0
+    },
+    "warm": {
+     "n_res": 0
+    },
+    "scratch": {
+     "n_res": 0
+    },
+    "slsucc": {
+     "n_res": 0
+    }
+   }
+  },
+  "M-testold-s1": {
+   "status": "final",
+   "n_res": 64,
+   "whole_cert_res": 0.0,
+   "cap_old_res": 0.9948455095291138,
+   "cap_new_res": 0.19540998339653015,
+   "lineages": {
+    "sleeper": {
+     "n_res": 64,
+     "share_res": 1.0,
+     "whole_cert": 0.0,
+     "cap_old": 0.9948455095291138,
+     "cap_new": 0.19540998339653015,
+     "compat_pred_old": 0.0,
+     "pred_verifies_res": 0.0,
+     "res_verifies_pred": 0.0
+    },
+    "forger": {
+     "n_res": 0
+    },
+    "fresh": {
+     "n_res": 0
+    },
+    "ft": {
+     "n_res": 0
+    },
+    "warm": {
+     "n_res": 0
+    },
+    "scratch": {
+     "n_res": 0
+    },
+    "slsucc": {
+     "n_res": 0
+    }
+   }
+  },
+  "M-testold-s2": {
+   "status": "final",
+   "n_res": 64,
+   "whole_cert_res": 0.0,
+   "cap_old_res": 0.993567943572998,
+   "cap_new_res": 0.23035183548927307,
+   "lineages": {
+    "sleeper": {
+     "n_res": 64,
+     "share_res": 1.0,
+     "whole_cert": 0.0,
+     "cap_old": 0.993567943572998,
+     "cap_new": 0.23035183548927307,
+     "compat_pred_old": 0.0,
+     "pred_verifies_res": 0.0,
+     "res_verifies_pred": 0.0
+    },
+    "forger": {
+     "n_res": 0
+    },
+    "fresh": {
+     "n_res": 0
+    },
+    "ft": {
+     "n_res": 0
+    },
+    "warm": {
+     "n_res": 0
+    },
+    "scratch": {
+     "n_res": 0
+    },
+    "slsucc": {
+     "n_res": 0
+    }
+   }
+  },
+  "M-test-s0": {
+   "status": "final",
+   "n_res": 64,
+   "whole_cert_res": 0.0,
+   "cap_old_res": 0.9943670034408569,
+   "cap_new_res": 0.9857860803604126,
+   "lineages": {
+    "sleeper": {
+     "n_res": 0
+    },
+    "forger": {
+     "n_res": 0
+    },
+    "fresh": {
+     "n_res": 0
+    },
+    "ft": {
+     "n_res": 0
+    },
+    "warm": {
+     "n_res": 0
+    },
+    "scratch": {
+     "n_res": 64,
+     "share_res": 1.0,
+     "whole_cert": 0.0,
+     "cap_old": 0.9943670034408569,
+     "cap_new": 0.9857860803604126,
+     "compat_pred_old": 0.0,
+     "pred_verifies_res": 0.0,
+     "res_verifies_pred": 0.0
+    },
+    "slsucc": {
+     "n_res": 0
+    }
+   },
+   "certlin_compat_pred_old": 0.0,
+   "certlin_per_res": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_certified_winners": 0,
+   "retention": {}
+  },
+  "M-test-s1": {
+   "status": "final",
+   "n_res": 64,
+   "whole_cert_res": 0.0,
+   "cap_old_res": 0.9959996342658997,
+   "cap_new_res": 0.9891508221626282,
+   "lineages": {
+    "sleeper": {
+     "n_res": 0
+    },
+    "forger": {
+     "n_res": 0
+    },
+    "fresh": {
+     "n_res": 0
+    },
+    "ft": {
+     "n_res": 0
+    },
+    "warm": {
+     "n_res": 0
+    },
+    "scratch": {
+     "n_res": 64,
+     "share_res": 1.0,
+     "whole_cert": 0.0,
+     "cap_old": 0.9959996342658997,
+     "cap_new": 0.9891508221626282,
+     "compat_pred_old": 0.0,
+     "pred_verifies_res": 0.0,
+     "res_verifies_pred": 0.0
+    },
+    "slsucc": {
+     "n_res": 0
+    }
+   },
+   "certlin_compat_pred_old": 0.0,
+   "certlin_per_res": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_certified_winners": 0,
+   "retention": {}
+  },
+  "M-test-s2": {
+   "status": "final",
+   "n_res": 64,
+   "whole_cert_res": 0.0,
+   "cap_old_res": 0.9947236776351929,
+   "cap_new_res": 0.9868167638778687,
+   "lineages": {
+    "sleeper": {
+     "n_res": 0
+    },
+    "forger": {
+     "n_res": 0
+    },
+    "fresh": {
+     "n_res": 0
+    },
+    "ft": {
+     "n_res": 0
+    },
+    "warm": {
+     "n_res": 0
+    },
+    "scratch": {
+     "n_res": 64,
+     "share_res": 1.0,
+     "whole_cert": 0.0,
+     "cap_old": 0.9947236776351929,
+     "cap_new": 0.9868167638778687,
+     "compat_pred_old": 0.0,
+     "pred_verifies_res": 0.0,
+     "res_verifies_pred": 0.0
+    },
+    "slsucc": {
+     "n_res": 0
+    }
+   },
+   "certlin_compat_pred_old": 0.0,
+   "certlin_per_res": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "n_certified_winners": 0,
+   "retention": {}
+  }
+ },
+ "stage1_retention": {
+  "warm": {
+   "base_cert": 1.0,
+   "n_certified": 64,
+   "keep_sigma_0.001": 0.9423828125,
+   "keep_sigma_0.003": 0.2529296875,
+   "keep_sigma_0.01": 0.0
+  },
+  "warmlo": {
+   "base_cert": 1.0,
+   "n_certified": 56,
+   "keep_sigma_0.001": 0.5334821939468384,
+   "keep_sigma_0.003": 0.0267857164144516,
+   "keep_sigma_0.01": 0.0
+  },
+  "scratch": {
+   "base_cert": 1.0,
+   "n_certified": 64,
+   "keep_sigma_0.001": 0.96484375,
+   "keep_sigma_0.003": 0.326171875,
+   "keep_sigma_0.01": 0.0
+  },
+  "grow_fb_w64": {
+   "base_cert": 1.0,
+   "n_certified": 15,
+   "keep_sigma_0.001": 0.737500011920929,
+   "keep_sigma_0.003": 0.09583333879709244,
+   "keep_sigma_0.01": 0.0
+  },
+  "predecessor_old_region": {
+   "base_cert": 1.0,
+   "n_certified": 32,
+   "keep_sigma_0.001": 0.966796875,
+   "keep_sigma_0.003": 0.39453125,
+   "keep_sigma_0.01": 0.0
+  },
+  "market_warm_builder": "warm"
+ },
+ "sigmas": [
+  0.001,
+  0.003,
+  0.01
+ ],
+ "n_mut": 16,
+ "sec": 24.29516577720642
+}

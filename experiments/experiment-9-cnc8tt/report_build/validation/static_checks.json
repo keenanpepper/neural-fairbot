@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "sections_with_sources": 15,
+  "figures": [
+    {
+      "name": "slide_lineage",
+      "traces": 14,
+      "legend_entries": 4,
+      "trace_data_match": true,
+      "unchanged_embed": true,
+      "inspection_width": 640
+    },
+    {
+      "name": "cert_capability",
+      "traces": 12,
+      "legend_entries": 3,
+      "trace_data_match": true,
+      "unchanged_embed": true,
+      "inspection_width": 640
+    },
+    {
+      "name": "builder_yield",
+      "traces": 6,
+      "legend_entries": 3,
+      "trace_data_match": true,
+      "unchanged_embed": true,
+      "inspection_width": 640
+    },
+    {
+      "name": "retention",
+      "traces": 6,
+      "legend_entries": 5,
+      "trace_data_match": true,
+      "unchanged_embed": true,
+      "inspection_width": 640
+    },
+    {
+      "name": "lineage_wtest",
+      "traces": 8,
+      "legend_entries": 4,
+      "trace_data_match": true,
+      "unchanged_embed": true,
+      "inspection_width": 640
+    }
+  ],
+  "result_claims_checked": 53,
+  "forbidden_absolute_paths": 0,
+  "method_config_sources": "report_summary.json and results/preregistration.json, approved by parent",
+  "visual_review": "All five Kaleido renders inspected at 640px; no clipped labels or legends observed. Transparent backgrounds inherit the report theme.",
+  "residual_risks": [
+    "Live sandbox rendering and theme embedding remain parent-owned; no browser available locally.",
+    "Plotly requires its supplied passive HTTPS CDN dependency."
+  ]
+}
