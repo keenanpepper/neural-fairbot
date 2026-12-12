@@ -1,0 +1,514 @@
+{
+  "rows": [
+    {
+      "cond": "C1",
+      "arm": "R",
+      "seed": 0,
+      "measure": "payoff",
+      "final_nr": 0.004050357030750615,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "K",
+      "seed": 0,
+      "measure": "payoff",
+      "final_nr": 0.03192990036781243,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "R",
+      "seed": 0,
+      "measure": "mutual",
+      "final_nr": 1.819596675260217e-06,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "K",
+      "seed": 0,
+      "measure": "mutual",
+      "final_nr": 3.2223427077350125e-06,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "R",
+      "seed": 0,
+      "measure": "certifies",
+      "final_nr": 0.0,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "K",
+      "seed": 0,
+      "measure": "certifies",
+      "final_nr": -2.485583615032845e-05,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "R",
+      "seed": 1,
+      "measure": "payoff",
+      "final_nr": 1.029159020025396,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "K",
+      "seed": 1,
+      "measure": "payoff",
+      "final_nr": 0.015155908947792045,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "R",
+      "seed": 1,
+      "measure": "mutual",
+      "final_nr": 1.0002613508852811,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "K",
+      "seed": 1,
+      "measure": "mutual",
+      "final_nr": 7.045280346076681e-08,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "R",
+      "seed": 1,
+      "measure": "certifies",
+      "final_nr": 1.0002485583615033,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "K",
+      "seed": 1,
+      "measure": "certifies",
+      "final_nr": 0.0,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "R",
+      "seed": 2,
+      "measure": "payoff",
+      "final_nr": 1.056576091580945,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "K",
+      "seed": 2,
+      "measure": "payoff",
+      "final_nr": 0.022083390152096507,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "R",
+      "seed": 2,
+      "measure": "mutual",
+      "final_nr": 1.0010943140108657,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "K",
+      "seed": 2,
+      "measure": "mutual",
+      "final_nr": 7.084836487381126e-07,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "R",
+      "seed": 2,
+      "measure": "certifies",
+      "final_nr": 1.0010782501540358,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "K",
+      "seed": 2,
+      "measure": "certifies",
+      "final_nr": 0.0,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "R",
+      "seed": 0,
+      "measure": "payoff",
+      "final_nr": -0.04811872231838911,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "K",
+      "seed": 0,
+      "measure": "payoff",
+      "final_nr": -0.04254786076172856,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "R",
+      "seed": 0,
+      "measure": "mutual",
+      "final_nr": -5.442830193189829e-05,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "K",
+      "seed": 0,
+      "measure": "mutual",
+      "final_nr": -4.6209491900010495e-05,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "R",
+      "seed": 0,
+      "measure": "certifies",
+      "final_nr": 0.0,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "K",
+      "seed": 0,
+      "measure": "certifies",
+      "final_nr": 0.0,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "R",
+      "seed": 1,
+      "measure": "payoff",
+      "final_nr": -0.025989515612221792,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "K",
+      "seed": 1,
+      "measure": "payoff",
+      "final_nr": 0.008635929465158048,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "R",
+      "seed": 1,
+      "measure": "mutual",
+      "final_nr": -3.5370387678909105e-07,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "K",
+      "seed": 1,
+      "measure": "mutual",
+      "final_nr": 4.045242658928182e-07,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "R",
+      "seed": 1,
+      "measure": "certifies",
+      "final_nr": 0.0,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "K",
+      "seed": 1,
+      "measure": "certifies",
+      "final_nr": 0.0,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "R",
+      "seed": 2,
+      "measure": "payoff",
+      "final_nr": -0.02812654031627507,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "K",
+      "seed": 2,
+      "measure": "payoff",
+      "final_nr": -0.034024050336194975,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "R",
+      "seed": 2,
+      "measure": "mutual",
+      "final_nr": -0.00034925267244755747,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "K",
+      "seed": 2,
+      "measure": "mutual",
+      "final_nr": -0.013646634642327278,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "R",
+      "seed": 2,
+      "measure": "certifies",
+      "final_nr": -0.000347981706104593,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "K",
+      "seed": 2,
+      "measure": "certifies",
+      "final_nr": -0.013645854046530126,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "E",
+      "seed": 0,
+      "measure": "payoff",
+      "final_nr": -0.0051156563460486295,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "E",
+      "seed": 0,
+      "measure": "mutual",
+      "final_nr": -0.0006707188159282376,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "E",
+      "seed": 0,
+      "measure": "certifies",
+      "final_nr": -0.0007029053420805969,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "E",
+      "seed": 1,
+      "measure": "payoff",
+      "final_nr": 1.0316782402786138,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "E",
+      "seed": 1,
+      "measure": "mutual",
+      "final_nr": 1.0001292759437546,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "E",
+      "seed": 1,
+      "measure": "certifies",
+      "final_nr": 1.0001350183624973,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "E",
+      "seed": 2,
+      "measure": "payoff",
+      "final_nr": 1.0127122751015254,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "E",
+      "seed": 2,
+      "measure": "mutual",
+      "final_nr": 1.00051742698653,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "E",
+      "seed": 2,
+      "measure": "certifies",
+      "final_nr": 1.0005130697774898,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "E",
+      "seed": 0,
+      "measure": "payoff",
+      "final_nr": 1.0339106279544859,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "E",
+      "seed": 0,
+      "measure": "mutual",
+      "final_nr": 1.000227702123901,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "E",
+      "seed": 0,
+      "measure": "certifies",
+      "final_nr": 1.0002259489857401,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "E",
+      "seed": 1,
+      "measure": "payoff",
+      "final_nr": 1.0057529583199056,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "E",
+      "seed": 1,
+      "measure": "mutual",
+      "final_nr": 1.0000499781618593,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "E",
+      "seed": 1,
+      "measure": "certifies",
+      "final_nr": 1.0000770178681455,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "E",
+      "seed": 2,
+      "measure": "payoff",
+      "final_nr": 1.0006735606704396,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "E",
+      "seed": 2,
+      "measure": "mutual",
+      "final_nr": 0.9998142535214857,
+      "t_max": 150
+    },
+    {
+      "cond": "C1sd",
+      "arm": "E",
+      "seed": 2,
+      "measure": "certifies",
+      "final_nr": 0.9997911881394864,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "P",
+      "seed": 0,
+      "measure": "payoff",
+      "final_nr": 0.013317772080260333,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "P",
+      "seed": 0,
+      "measure": "mutual",
+      "final_nr": -0.015891867127294255,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "P",
+      "seed": 0,
+      "measure": "certifies",
+      "final_nr": -0.015907735136209984,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "P",
+      "seed": 1,
+      "measure": "payoff",
+      "final_nr": 0.028102667237237616,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "P",
+      "seed": 1,
+      "measure": "mutual",
+      "final_nr": -0.01590759291852662,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "P",
+      "seed": 1,
+      "measure": "certifies",
+      "final_nr": -0.015907735136209984,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "P",
+      "seed": 2,
+      "measure": "payoff",
+      "final_nr": 0.00117006848820571,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "P",
+      "seed": 2,
+      "measure": "mutual",
+      "final_nr": -0.04929199963056011,
+      "t_max": 150
+    },
+    {
+      "cond": "C1",
+      "arm": "P",
+      "seed": 2,
+      "measure": "certifies",
+      "final_nr": -0.049291435613062234,
+      "t_max": 150
+    }
+  ],
+  "colors": {
+    "R": "#C4650D",
+    "K": "#988453",
+    "E": "#2E6E4E",
+    "P": "#B9605B"
+  }
+}

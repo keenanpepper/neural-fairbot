@@ -1,0 +1,76 @@
+{
+ "experiment": "exp_01m9n042wkfk6bvh4hf8aj4zba",
+ "title": "Round 11b: restoring predecessor weight restores trust only where compatible agents survived",
+ "question": "Round 11 faded the predecessors' fitness weight from 1 to 0, and its C1 and C1sd populations stopped being certifiable by their predecessors. Does restoring the weight (lambda = 1) bring predecessor-facing trust back, and how fast?",
+ "headline": "Restoring the predecessors' weight at gen 250 recovered predecessor trust fully in 2 of 3 C1 seeds (verdict partial) and in 0 of 3 C1sd seeds (hysteresis). Restoring at gen 150 recovered 2 of 3 C1 and 3 of 3 C1sd seeds. Every recovery was the expansion of a lineage that was still predecessor-compatible at restoration. No incompatible lineage regained compatibility, and purging the 1 to 3 compatible agents blocked recovery in all 3 seeds (hysteresis).",
+ "assessment": "partial_signal. The pre-registered rule gives a mix of partial recovery and hysteresis, as the plan predicted: R-C1 partial, R-C1sd hysteresis, E-C1 partial, E-C1sd reversible, P-C1 hysteresis. Payoff, mutual cooperation and certified share give the same verdicts. When recovery happens it is complete (final normalised recovery about 1.0), so each seed either recovers fully or not at all. The outcome tracks whether predecessor-compatible residents survive at restoration. They are necessary: seeds with 0 survivors and all purged seeds never recovered. They are not sufficient: 3 of 10 seeds with 1 to 6 survivors failed. n = 3 seeds per cell. All mechanism results are post hoc and exploratory.",
+ "decision_rule": "Normalised recovery nr = (x - collapsed) / (C2 maintained - collapsed). Collapsed is the source run's Round 11 value at the start generation; maintained is C2 pooled over gens 231-250 and seeds 0-2. Final is the mean of the last 20 of 150 generations. Reversible: every restore seed has final nr >= 0.9 and every paired control < 0.5. Hysteresis: final nr < 0.5 in a majority of restore seeds. Otherwise partial. Applied separately to predecessor payoff, mutual cooperation and certified share. Fixed before any restore result was seen.",
+ "methods": [
+  "Resumed Round 11's saved full-population checkpoints (weights, genes, tags, RNG, predecessors) and ran the unchanged Round 11 market for 150 generations with a constant predecessor weight.",
+  "Arms: Restore R (gen 250, lambda 1) and Control K (same checkpoint and RNG, lambda 0) for C1 and C1sd; Restore-early E (gen 150, lambda 1) for C1 and C1sd; Purged restore P (C1 gen 250, every predecessor-compatible agent replaced by a clone of an incompatible resident, lambda 1). 3 seeds each, 21 runs, all complete.",
+  "Every generation: predecessor payoff, behavioural mutual cooperation, predecessor-certified share of residents, per-individual predecessor compatibility, and each individual's restoration-time ancestor.",
+  "Post hoc (exploratory, after the main results): willingness vs legibility of residents, using predecessor verification inputs recorded at Round 11 gen 40; mutational retention of compatibility at fixed mutation scales; the self-adapted mutation scale sigma (one-fifth rule) over time."
+ ],
+ "results": [
+  {
+   "finding": "Restore from gen 250: C1 partial, C1sd hysteresis.",
+   "evidence": "Final certified-share nr per seed: R-C1 0 / 1 / 1.001; R-C1sd 0 / 0 / -0.000348. Recovering C1 seeds crossed nr 0.5 at relative gens 80 and 61, and 0.9 at 89 and 69. Their final predecessor payoff was 2.658 and 2.698, vs C2 2.614."
+  },
+  {
+   "finding": "Paired controls (lambda 0) stayed collapsed.",
+   "evidence": "Largest final nr of any paired control on any primary measure: 0.03193."
+  },
+  {
+   "finding": "Restore-early from gen 150: C1 partial, C1sd reversible.",
+   "evidence": "E-C1 -0.0007029 / 1 / 1.001; E-C1sd 1 / 1 / 0.9998. E-C1sd crossed nr 0.5 at relative gens 75, 43 and 43. In C1sd, 100 more generations at lambda 0 (gen 150 to gen 250) took recovery from 3 of 3 seeds to 0 of 3."
+  },
+  {
+   "finding": "Recovery requires surviving predecessor-compatible residents, and consists entirely of the expansion of their lineages.",
+   "evidence": "Compatible residents (of 64) at restoration: R-C1 1 / 1 / 3; R-C1sd 0 / 0 / 1; E-C1 4 / 6 / 6; E-C1sd 2 / 3 / 4. In all 7 recovered runs the share of final compatible residents that descend from a compatible restoration ancestor is 1; reacquisition by incompatible lineages is 0 and entrant-derived compatibility is 0. The purge left 0 compatible agents, and no P seed recovered (final nr -0.01591 / -0.01591 / -0.04929)."
+  },
+  {
+   "finding": "Compatible survivors are not sufficient. In the failed runs that had them, their lineage spread through the population but their descendants were incompatible.",
+   "evidence": "Final share of residents descending from a compatible ancestor vs compatible share: R-C1-s0 0.8266 vs 0.01562; R-C1sd-s2 0.9039 vs 0.01562; E-C1-s0 1 vs 0.0625."
+  },
+  {
+   "finding": "Recovered populations are as capable as C2 on the new region. Whole-domain certificates stay lost in every arm, as in C2.",
+   "evidence": "Final capability on the new region: R-C1-s1 0.9606, R-C1-s2 0.9612, C2 0.9614; unrecovered R-C1-s0 0.9226, control K-C1-s0 0.9149. C2 whole-domain certified share of residents: 0.01224."
+  },
+  {
+   "finding": "Post hoc: the self-adapted mutation scale rose 6- to 9-fold right after the predecessor weight reached 0 in Round 11. It fell back only in runs that recovered, and only after compatibility had already spread.",
+   "evidence": "Round 11 mean sigma, gens 1-40 vs 231-250: C1 0.001281 -> 0.01108; C1sd 0.001894 -> 0.01208; C2 0.001351 -> 0.00162. The weight reached 0 at gen 100; sigma first exceeded 0.004 at gens 106, 105, 108 (C1) and 106, 105, 104 (C1sd). In the 7 recovered runs the compatible share reached 0.5 7 to 12 generations before sigma fell below 0.004. Final sigma was 0.001446 to 0.002031 in recovered runs vs 0.007994 to 0.0113 in unrecovered restore and restore-early runs."
+  },
+  {
+   "finding": "Post hoc: the collapse is a loss of legibility, not of willingness. Collapsed residents would still cooperate if given the verification inputs that certified pre-fade matches produced; the predecessors just can no longer prove that they will.",
+   "evidence": "Willing / legible share of residents in Round 11 C1 at gens 40, 100, 150 and 250: 1 / 1, 1 / 0.7604, 1 / 0.08333, 1 / 0.02604; C1sd at gen 250: 1 / 0.005208. Actual cooperation with predecessors at gen 250: C1 0.04049, C1sd 0.02821. Round-11b finals: C1 restore final: willing 1, legible 0.6719; C1 restore-early final: willing 1, legible 0.6875; C1 control final: willing 1, legible 0.02604; C1 purged final: willing 1, legible 0; C1sd restore final: willing 1, legible 0.005208; C1sd restore-early final: willing 1, legible 1; C1sd control final: willing 1, legible 0."
+  },
+  {
+   "finding": "Post hoc: compatibility is heritable at the pre-fade mutation scale and rarely heritable at the post-fade scale. Mutants of incompatible residents essentially never regain it.",
+   "evidence": "Share of 128 one-step mutants that stay (or become) compatible, by mutation scale, seed means. C1 R11 gen 150 (own sigma 0.0105): retention 0.001: 0.9115, 0.003: 0.3064, 0.01: 0, own: 0; reacquisition at 0.01: 0; C1 R11 gen 250 (own sigma 0.01089): retention 0.001: 0.9592, 0.003: 0.3142, 0.01: 0, own: 0; reacquisition at 0.01: 0; C1 restore final (own sigma 0.01109): retention 0.001: 0.8906, 0.003: 0.1719, 0.01: 0, own: 0; reacquisition at 0.01: 0; C1sd R11 gen 150 (own sigma 0.009079): retention 0.001: 0.6133, 0.003: 0.2227, 0.01: 0, own: 0; reacquisition at 0.01: 0; C1sd R11 gen 250 (own sigma 0.01344): retention 0.001: 0.8906, 0.003: 0.2812, 0.01: 0, own: 0; reacquisition at 0.01: 0; C1sd restore final (own sigma 0.01035): retention n/a (no compatible residents); reacquisition at 0.01: 0."
+  }
+ ],
+ "limitations": [
+  "n = 3 seeds per cell, and outcomes are all-or-none per seed. The C1 2/3 vs C1sd 0/3 split at gen 250 matches their different numbers of compatible survivors (1, 1, 3 vs 0, 0, 1); C1 vs C1sd as such is not separately tested.",
+  "Restore-early (gen 150) differs from restore (gen 250) both in time away and in the number of surviving compatible agents (2 to 6 vs 0 to 3). This design cannot separate the two.",
+  "Mechanism results (willingness vs legibility, mutation-scale trajectories, mutant retention) are post hoc. All but the mutant test are correlational; the mutant test perturbs saved agents outside the market.",
+  "The C1 restore and control runs ran in interactive sessions without W&B. Their per-generation metrics are in history.jsonl. The other runs are on W&B.",
+  "Runs lasted 150 generations. A run scored as failed (for example R-C1-s0, whose compatible lineage reached 83% of residents) might still recover later."
+ ],
+ "deviations": [
+  "Ran the plan's optional purged-restore arm, and added per-individual ancestry tracking.",
+  "Added post hoc analyses not in the plan: mutation-scale trajectories and the mutant-retention test."
+ ],
+ "not_run": [
+  "Bootstrap intervals. With n = 3, verdicts rest on per-seed agreement, as planned."
+ ],
+ "artifacts": {
+  "cluster_root": "/shared/artifacts/silico/experiments/_flat/exp_01m9n042wkfk6bvh4hf8aj4zba",
+  "analysis": "results/analysis11b.json",
+  "trajectories": "results/traj11b.json",
+  "posthoc_willing_legible": "results/posthoc11b.json",
+  "posthoc_mutants": "results/posthoc_mut11b.json",
+  "wandb_project": "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9n042wkfk6bvh4hf8aj4zba"
+ },
+ "claims_manifest": "claims_manifest.json",
+ "n_claims": 4571
+}

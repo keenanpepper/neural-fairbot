@@ -1,0 +1,67 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/smoke11b",
+ "concurrency": 4,
+ "threads": 2,
+ "common": [
+  "--wandb",
+  "0",
+  "--pop_every",
+  "0"
+ ],
+ "runs": [
+  {
+   "name": "S-ctrl240-C1-s0",
+   "args": [
+    "--resume_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9mtq09tfzprzaxg4ymgtjtt/market11/C1-s0/pop_g240.pt",
+    "--lam_const",
+    "0.0",
+    "--gens",
+    "245",
+    "--arm",
+    "ctrl_check"
+   ]
+  },
+  {
+   "name": "S-restore-C1-s0",
+   "args": [
+    "--resume_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9mtq09tfzprzaxg4ymgtjtt/market11/C1-s0/pop_g250.pt",
+    "--lam_const",
+    "1.0",
+    "--gens",
+    "252",
+    "--arm",
+    "restore"
+   ]
+  },
+  {
+   "name": "S-purge-C1-s0",
+   "args": [
+    "--resume_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9mtq09tfzprzaxg4ymgtjtt/market11/C1-s0/pop_g250.pt",
+    "--lam_const",
+    "1.0",
+    "--gens",
+    "251",
+    "--arm",
+    "purged",
+    "--purge",
+    "1"
+   ]
+  },
+  {
+   "name": "S-restore-C1sd-s0",
+   "args": [
+    "--resume_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9mtq09tfzprzaxg4ymgtjtt/market11/C1sd-s0/pop_g250.pt",
+    "--lam_const",
+    "1.0",
+    "--gens",
+    "251",
+    "--arm",
+    "restore"
+   ]
+  }
+ ]
+}

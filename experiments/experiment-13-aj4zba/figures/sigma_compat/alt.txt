@@ -1,0 +1,1 @@
+Top: self-adapted mutation scale per seed on a log axis. In Round 11, C1 and C1sd sigma rose from about 0.0013 to about 0.01 between gens 100 and 125 while C2 stayed near 0.0015; in round-11b branches sigma falls back only in runs that recover. Bottom: share of residents compatible with the predecessors in the restore, control and restore-early branches.

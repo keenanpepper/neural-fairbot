@@ -1,0 +1,1 @@
+Predecessor payoff, mutual cooperation and certified share over generations 0-400 for C1 and C1sd: Round 11 history to gen 250, then restore (predecessor weight 1) and control (weight 0) branches per seed, with the C2 maintained level as a reference line.

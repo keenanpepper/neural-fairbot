@@ -1,0 +1,1 @@
+PASS: 7 nonempty figures with alt text and private briefs; 25 table rows; provenance, links, 21 completed runs, verdict values, sandbox restrictions and no manifest verified.

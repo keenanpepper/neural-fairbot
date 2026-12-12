@@ -1,0 +1,1 @@
+Stacked shares of residents that are willing (cooperate when given the historical proof inputs) and legible (certified by most predecessors), for Round 11 generations 40-250 and the final populations of each round-11b arm, in C1 and C1sd.
