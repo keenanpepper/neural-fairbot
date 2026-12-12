@@ -1,0 +1,1 @@
+Three stacked line panels over generations 0-80 for C1, C2 and C1sd (one line per seed): the actual mean fitness of proof-demanding minus test-accepting agents, the mutual cooperation rate in mixed proof x test pairings, and the resident proof-demand share.

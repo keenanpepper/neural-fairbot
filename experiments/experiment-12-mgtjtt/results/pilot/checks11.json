@@ -1,0 +1,194 @@
+{
+ "start": {
+  "info": {
+   "r9_final": "/shared/artifacts/silico/experiments/_flat/exp_01m9kv5z4xfc28ssxkdpcnc8tt/market/M-cert-s0/final.pt",
+   "n_removed": 10,
+   "removed_tags": [
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4
+   ],
+   "r9_sigma": 0.0011341988935060178,
+   "n_pred": 32,
+   "r9_resident_cert": 0.96875,
+   "start_tags": {
+    "7": 128
+   }
+  },
+  "cert_share": 0.765625,
+  "n": 128,
+  "args_differing_from_r9": {
+   "regime": [
+    "cert",
+    "test"
+   ],
+   "gens": [
+    "200",
+    "30"
+   ],
+   "compat_every": [
+    "10",
+    "5"
+   ],
+   "snap_every": [
+    "50",
+    "0"
+   ],
+   "max_minutes": [
+    "200.0",
+    "0.0"
+   ],
+   "out": [
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9kv5z4xfc28ssxkdpcnc8tt/market/M-cert-s0",
+    "/tmp/chk11"
+   ],
+   "name": [
+    "M-cert-s0",
+    "chk-C1"
+   ],
+   "wandb_project": [
+    "prisoner-exp-exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+    "prisoner-exp-exp_01m9mtq09tfzprzaxg4ymgtjtt"
+   ],
+   "wandb_register": [
+    "1",
+    "0"
+   ]
+  },
+  "C4_sleepers_gen0": 0,
+  "C4_test_cells": 64
+ },
+ "regress": {
+  "proof_max_du": 0.0,
+  "proof_max_dp": 0.0,
+  "test_max_du": 0.0,
+  "test_max_dp": 0.0
+ },
+ "unit": {
+  "certxcert_mutual_PP": 0.9941022992134094,
+  "certxcert_verified_PP": 0.994140625,
+  "certxcert_mutual_PT": 0.45149779319763184,
+  "certxcert_verified_PT": 0.45703125,
+  "certxcert_mutual_TP": 0.44158539175987244,
+  "certxcert_verified_TP": 0.4453125,
+  "certxcert_mutual_TT": 0.999883770942688,
+  "certxcert_verified_TT": 1.0,
+  "uncert_n": 157,
+  "uncert_behav_coop_frac": 0.45703125,
+  "test_user_coop_toward_uncert": 0.9999492764472961,
+  "proof_demander_coop_toward_uncert": 0.03598765656352043,
+  "uncert_coop_toward_proof_demander": 0.03701629117131233,
+  "test_user_payoff_vs_uncert": 2.985529661178589,
+  "proof_demander_payoff_vs_uncert": 1.0774531364440918
+ },
+ "swap": {
+  "PP": {
+   "n": 263,
+   "max_dval": 0.00043773651123046875,
+   "frac_dval_gt_1e3": 0.0,
+   "frac_verified_flag_differs": 0.0,
+   "max_dpayoff": 8.821487426757812e-06,
+   "mean_order_effect_payoff": -5.307759352035646e-07,
+   "frac_fb_1": 0.0,
+   "frac_fb_2": 0.0
+  },
+  "TT": {
+   "n": 278,
+   "max_dval": 0.056845664978027344,
+   "frac_dval_gt_1e3": 0.2050359696149826,
+   "frac_verified_flag_differs": 0.0,
+   "max_dpayoff": 8.58306884765625e-06,
+   "mean_order_effect_payoff": -2.3155761752491344e-08,
+   "frac_fb_1": 0.0,
+   "frac_fb_2": 0.0
+  },
+  "PT": {
+   "n": 225,
+   "max_dval": 0.27292823791503906,
+   "frac_dval_gt_1e3": 0.1111111119389534,
+   "frac_verified_flag_differs": 0.0,
+   "max_dpayoff": 0.04323554039001465,
+   "mean_order_effect_payoff": 0.00018098991131410003,
+   "frac_fb_1": 0.0,
+   "frac_fb_2": 0.0
+  },
+  "TP": {
+   "n": 258,
+   "max_dval": 0.4699115753173828,
+   "frac_dval_gt_1e3": 0.1472868174314499,
+   "frac_verified_flag_differs": 0.0,
+   "max_dpayoff": 0.06006979942321777,
+   "mean_order_effect_payoff": 0.0005221863393671811,
+   "frac_fb_1": 0.0,
+   "frac_fb_2": 0.0
+  }
+ },
+ "soundness": {
+  "A_proof_X_test": {
+   "n": 225,
+   "viol_cell": 9,
+   "viol_val": 0,
+   "max_excess": 0.00016880035400390625,
+   "n_checks": 345600,
+   "verified_frac": 0.14666667580604553
+  },
+  "X_proof_A_test": {
+   "n": 258,
+   "viol_cell": 9,
+   "viol_val": 0,
+   "max_excess": 0.0001697540283203125,
+   "n_checks": 396288,
+   "verified_frac": 0.23255813121795654
+  },
+  "PP": {
+   "n": 263,
+   "viol_cell": 9,
+   "viol_val": 0,
+   "max_excess": 0.000217437744140625,
+   "n_checks": 807936,
+   "verified_frac": 0.1749049425125122
+  }
+ },
+ "channels": {
+  "max_dA_vs_own_gene": 8.749961853027344e-05,
+  "max_dX_vs_own_gene": 3.814697265625e-05,
+  "mean_abs_dA_other_gene": 6.812497138977051,
+  "frac_dA_other_gene_differs": 1.0,
+  "u_postfixed_own_gene_viol": 0,
+  "w_equals_own_gene_value_maxdiff": 3.4809112548828125e-05,
+  "frac_u_other_gene_value_differs": 0.4228515625,
+  "frac_verified_flag_would_differ_other_gene": 0.0869140625
+ },
+ "fallback": {
+  "PP": 0.0,
+  "TT": 0.0,
+  "PT": 0.0,
+  "TP": 0.0,
+  "homogeneous": 0.0,
+  "mixed": 0.0
+ },
+ "branch": {
+  "rows_identical_outside_sleeper_slots": true,
+  "sleeper_slots_differ": true,
+  "genes_identical_outside": true,
+  "tags_on_sleeper_slots": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "tags_off_sleeper_slots": [
+   7,
+   7,
+   7,
+   7
+  ]
+ }
+}

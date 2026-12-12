@@ -1,0 +1,1 @@
+Four stacked line panels for the gameable-test condition: resident proof-demand share, certified share, certified mutual cooperation and sleeper share, per seed, with sleepers released at generation 150 (C4a, solid) versus not (C4b, dashed).

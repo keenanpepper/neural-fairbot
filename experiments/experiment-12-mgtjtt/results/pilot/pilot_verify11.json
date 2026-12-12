@@ -1,0 +1,77 @@
+{
+ "resume_TH_maxdiff": 0.01626133918762207,
+ "resume_gene_equal": true,
+ "resume_fit_maxdiff": 0.9637950658798218,
+ "resume_rng_gen_equal": true,
+ "resume_hist_gens": [
+  11,
+  20
+ ],
+ "resume_hist_maxdiff_payoff": 0.00568079948425293,
+ "resume_hist_maxdiff_proof": 0.0,
+ "lam_override": [
+  [
+   31,
+   1.0
+  ],
+  [
+   32,
+   1.0
+  ]
+ ],
+ "pop_ckpt_keys": [
+  "ANC",
+  "ROOTS",
+  "TH",
+  "adam",
+  "anc_fit",
+  "args",
+  "cert",
+  "core",
+  "fit",
+  "flipg",
+  "flipn",
+  "g",
+  "gen",
+  "gene",
+  "gsrc",
+  "kind",
+  "lam",
+  "parent",
+  "phase",
+  "resident",
+  "rng",
+  "root",
+  "root_kind",
+  "round",
+  "sigma",
+  "start_info",
+  "tadam",
+  "tag",
+  "trig",
+  "world",
+  "world_anc"
+ ],
+ "pop_ckpt_lam_g30": 1.0,
+ "pop_ckpt_rng_keys": [
+  "gen",
+  "gen_m",
+  "gen_sl",
+  "torch_cpu",
+  "torch_cuda"
+ ],
+ "pop_ckpt_size_MB": 11.211809158325195,
+ "branch_first_gen": [
+  21,
+  21
+ ],
+ "branch_g21_sleeper_lineage_all": [
+  0.03125,
+  0.0
+ ],
+ "branch_final_g": [
+  26,
+  26
+ ],
+ "C4pre_g20_sleepers": 0
+}

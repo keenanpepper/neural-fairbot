@@ -1,0 +1,1 @@
+Two stacked line panels: the frozen predecessors' mean payoff against all successors and the share of resident successors the predecessors can certify, per seed for C1, C2, C3 and C1sd; fade window shaded.

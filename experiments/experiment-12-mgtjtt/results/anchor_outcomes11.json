@@ -1,0 +1,1049 @@
+{
+ "note": "Post hoc: decompose resident-vs-predecessor matches into CC / CD / DC / DD (successor action first).\n\nUses the logged per-match means over resident successors (top half by fitness) x all 32 predecessors:\n  pS = anchor/succ_coop_res, pP = anchor/pred_coop_res, US = anchor/succ_payoff_res, UP = anchor/pred_payoff_vs_res.\nPer cell the payoff is the expected PD payoff (R=3, T=5, S=0, P=1) with independent actions, so the joint outcome\nshares averaged over cells and pairs are exactly linear in these four means:\n  CC = 1 + 4 pP - pS - US   (cross-check: CC' = 1 + 4 pS - pP - UP)\n  CD = pS - CC (successor cooperates, predecessor defects)   DC = pP - CC (successor defects, predecessor cooperates)\n  DD = 1 - pS - pP + CC\n",
+ "runs": {
+  "C1-s0": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.999025821685791,
+    "anchor/pred_coop_res": 0.9990160465240479,
+    "anchor/succ_payoff_res": 2.9980244636535645,
+    "anchor/pred_payoff_vs_res": 2.9980735778808594,
+    "anchor/fit_mean": 2.8642427921295166,
+    "anchor/pred_certifies_res": 0.9990234375,
+    "anchor/mutual_coop_res": 0.9990137815475464,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9990139007568359,
+    "CD": 1.1920928955078125e-05,
+    "DC": 2.1457672119140625e-06,
+    "DD": 0.0009720325469970703,
+    "CC_check": 0.9990136623382568,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.9639958111863387,
+    "anchor/pred_coop_res": 0.9634747034625003,
+    "anchor/succ_payoff_res": 2.92644432971352,
+    "anchor/pred_payoff_vs_res": 2.9290497930426347,
+    "anchor/fit_mean": 2.5360435184679533,
+    "anchor/pred_certifies_res": 0.9638928865131579,
+    "anchor/mutual_coop_res": 0.9634563546431693,
+    "fade/lambda": 0.2,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9634586729501429,
+    "CD": 0.0005371382361958332,
+    "DC": 1.6030512357434468e-05,
+    "DD": 0.03598815830130386,
+    "CC_check": 0.9634587482402197,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.26780579313635827,
+    "anchor/pred_coop_res": 0.26134744510054586,
+    "anchor/succ_payoff_res": 1.516710501909256,
+    "anchor/pred_payoff_vs_res": 1.549002230167389,
+    "anchor/fit_mean": 1.3623330414295196,
+    "anchor/pred_certifies_res": 0.261279296875,
+    "anchor/mutual_coop_res": 0.2606802128255367,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.2608734853565693,
+    "CD": 0.006932307779788982,
+    "DC": 0.0004739597439765708,
+    "DD": 0.7317202471196652,
+    "CC_check": 0.260873497277498,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.03250982044264674,
+    "anchor/pred_coop_res": 0.017307990789413454,
+    "anchor/succ_payoff_res": 1.0207089900970459,
+    "anchor/pred_payoff_vs_res": 1.0967181742191314,
+    "anchor/fit_mean": 1.1213303923606872,
+    "anchor/pred_certifies_res": 0.015625,
+    "anchor/mutual_coop_res": 0.015664470847696066,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.016013152617961213,
+    "CD": 0.016496667824685528,
+    "DC": 0.0012948381714522408,
+    "DD": 0.966195341385901,
+    "CC_check": 0.01601311676204209,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  },
+  "C1-s1": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.9985284805297852,
+    "anchor/pred_coop_res": 0.9985183477401733,
+    "anchor/succ_payoff_res": 2.9970333576202393,
+    "anchor/pred_payoff_vs_res": 2.997084140777588,
+    "anchor/fit_mean": 2.834012985229492,
+    "anchor/pred_certifies_res": 0.99853515625,
+    "anchor/mutual_coop_res": 0.9985114932060242,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.998511552810669,
+    "CD": 1.6927719116210938e-05,
+    "DC": 6.794929504394531e-06,
+    "DD": 0.0014647245407104492,
+    "CC_check": 0.9985114336013794,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.9704494664543554,
+    "anchor/pred_coop_res": 0.9701692116887946,
+    "anchor/succ_payoff_res": 2.940067215969688,
+    "anchor/pred_payoff_vs_res": 2.941468464700799,
+    "anchor/fit_mean": 2.598275159534655,
+    "anchor/pred_certifies_res": 0.9704204358552632,
+    "anchor/mutual_coop_res": 0.9701601298231828,
+    "fade/lambda": 0.2,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9701601643311348,
+    "CD": 0.00028930212322053617,
+    "DC": 9.047357659719424e-06,
+    "DD": 0.02954148618798491,
+    "CC_check": 0.970160189427828,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.28100666776299477,
+    "anchor/pred_coop_res": 0.2728919547051191,
+    "anchor/succ_payoff_res": 1.5377181887626648,
+    "anchor/pred_payoff_vs_res": 1.5782917499542237,
+    "anchor/fit_mean": 1.4020021915435792,
+    "anchor/pred_certifies_res": 0.2733642578125,
+    "anchor/mutual_coop_res": 0.27284276820719244,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.2728429622948172,
+    "CD": 0.008163705468177573,
+    "DC": 4.8992410301929024e-05,
+    "DD": 0.7189443398267032,
+    "CC_check": 0.27284296639263617,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.03468337077647447,
+    "anchor/pred_coop_res": 0.015683948900550602,
+    "anchor/succ_payoff_res": 1.0124252140522003,
+    "anchor/pred_payoff_vs_res": 1.1074223160743712,
+    "anchor/fit_mean": 1.1366046905517577,
+    "anchor/pred_certifies_res": 0.015625,
+    "anchor/mutual_coop_res": 0.015625774022191764,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.015627210773527578,
+    "CD": 0.019056160002946895,
+    "DC": 5.6738127023024665e-05,
+    "DD": 0.9652598910965026,
+    "CC_check": 0.015627218130976006,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  },
+  "C1-s2": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.999505341053009,
+    "anchor/pred_coop_res": 0.999504566192627,
+    "anchor/succ_payoff_res": 2.9990148544311523,
+    "anchor/pred_payoff_vs_res": 2.999018430709839,
+    "anchor/fit_mean": 2.834956645965576,
+    "anchor/pred_certifies_res": 0.99951171875,
+    "anchor/mutual_coop_res": 0.9994982481002808,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9994980692863464,
+    "CD": 7.271766662597656e-06,
+    "DC": 6.496906280517578e-06,
+    "DD": 0.0004881620407104492,
+    "CC_check": 0.9994983673095703,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.978017132533224,
+    "anchor/pred_coop_res": 0.9778878092765808,
+    "anchor/succ_payoff_res": 2.955664697446321,
+    "anchor/pred_payoff_vs_res": 2.956311250987806,
+    "anchor/fit_mean": 2.5788238550487317,
+    "anchor/pred_certifies_res": 0.97802734375,
+    "anchor/mutual_coop_res": 0.9778693977155184,
+    "fade/lambda": 0.2,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9778694071267782,
+    "CD": 0.0001477254064458089,
+    "DC": 1.840214980264321e-05,
+    "DD": 0.02196446531697338,
+    "CC_check": 0.9778694698685086,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.3055353682488203,
+    "anchor/pred_coop_res": 0.30395393669605253,
+    "anchor/succ_payoff_res": 1.606361448764801,
+    "anchor/pred_payoff_vs_res": 1.6142686605453491,
+    "anchor/fit_mean": 1.4324376702308654,
+    "anchor/pred_certifies_res": 0.3042236328125,
+    "anchor/mutual_coop_res": 0.30391888618469237,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.3039189297705889,
+    "CD": 0.0016164384782314523,
+    "DC": 3.500692546365425e-05,
+    "DD": 0.694429624825716,
+    "CC_check": 0.30391887575387955,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.05744929742068052,
+    "anchor/pred_coop_res": 0.04691958613693714,
+    "anchor/succ_payoff_res": 1.0833537340164185,
+    "anchor/pred_payoff_vs_res": 1.136002290248871,
+    "anchor/fit_mean": 1.131077128648758,
+    "anchor/pred_certifies_res": 0.046875,
+    "anchor/mutual_coop_res": 0.0468745693564415,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.04687531311064941,
+    "CD": 0.010573984310031113,
+    "DC": 4.427302628773333e-05,
+    "DD": 0.9425064295530318,
+    "CC_check": 0.04687531329691397,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  },
+  "C1sd-s0": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.9985551834106445,
+    "anchor/pred_coop_res": 0.9985275268554688,
+    "anchor/succ_payoff_res": 2.9970297813415527,
+    "anchor/pred_payoff_vs_res": 2.9971683025360107,
+    "anchor/fit_mean": 2.8642263412475586,
+    "anchor/pred_certifies_res": 0.99853515625,
+    "anchor/mutual_coop_res": 0.9985250234603882,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9985251426696777,
+    "CD": 3.0040740966796875e-05,
+    "DC": 2.384185791015625e-06,
+    "DD": 0.0014424324035644531,
+    "CC_check": 0.9985249042510986,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.9649419972771093,
+    "anchor/pred_coop_res": 0.9644578318846854,
+    "anchor/succ_payoff_res": 2.9284546751725045,
+    "anchor/pred_payoff_vs_res": 2.9308755272313167,
+    "anchor/fit_mean": 2.5308389538212825,
+    "anchor/pred_certifies_res": 0.9648180509868421,
+    "anchor/mutual_coop_res": 0.9644316089780707,
+    "fade/lambda": 0.2,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9644346550891281,
+    "CD": 0.0005073421879812079,
+    "DC": 2.3176795557300345e-05,
+    "DD": 0.035034825927333424,
+    "CC_check": 0.9644346299924353,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.21014360785484315,
+    "anchor/pred_coop_res": 0.2061114776879549,
+    "anchor/succ_payoff_res": 1.408816832304001,
+    "anchor/pred_payoff_vs_res": 1.4289774179458619,
+    "anchor/fit_mean": 1.321224582195282,
+    "anchor/pred_certifies_res": 0.20615234375,
+    "anchor/mutual_coop_res": 0.20537218041718006,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.20548547059297562,
+    "CD": 0.004658137261867534,
+    "DC": 0.0006260070949792862,
+    "DD": 0.7892303850501776,
+    "CC_check": 0.20548553578555584,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.024920627754181624,
+    "anchor/pred_coop_res": 0.0018790892092511058,
+    "anchor/succ_payoff_res": 0.9823247998952865,
+    "anchor/pred_payoff_vs_res": 1.0975324988365174,
+    "anchor/fit_mean": 1.1340890765190124,
+    "anchor/pred_certifies_res": 0.0,
+    "anchor/mutual_coop_res": 5.8362260278954634e-05,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.00027092918753635065,
+    "CD": 0.024649698566645274,
+    "DC": 0.0016081600217147552,
+    "DD": 0.9734712122241037,
+    "CC_check": 0.0002709229709580985,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  },
+  "C1sd-s1": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.9995054006576538,
+    "anchor/pred_coop_res": 0.9994941353797913,
+    "anchor/succ_payoff_res": 2.998983383178711,
+    "anchor/pred_payoff_vs_res": 2.999039649963379,
+    "anchor/fit_mean": 2.8340187072753906,
+    "anchor/pred_certifies_res": 0.99951171875,
+    "anchor/mutual_coop_res": 0.9994878768920898,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9994877576828003,
+    "CD": 1.7642974853515625e-05,
+    "DC": 6.377696990966797e-06,
+    "DD": 0.0004882216453552246,
+    "CC_check": 0.9994878172874451,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.9633743668857374,
+    "anchor/pred_coop_res": 0.9628520607948303,
+    "anchor/succ_payoff_res": 2.925192581979852,
+    "anchor/pred_payoff_vs_res": 2.927804055966829,
+    "anchor/fit_mean": 2.535049375734831,
+    "anchor/pred_certifies_res": 0.96337890625,
+    "anchor/mutual_coop_res": 0.9628413099991647,
+    "fade/lambda": 0.2,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9628412943137321,
+    "CD": 0.0005330725720052998,
+    "DC": 1.076648109821221e-05,
+    "DD": 0.03661486663316438,
+    "CC_check": 0.9628413507812899,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.20709238834679128,
+    "anchor/pred_coop_res": 0.20512771867215635,
+    "anchor/succ_payoff_res": 1.4083485841751098,
+    "anchor/pred_payoff_vs_res": 1.4181719422340393,
+    "anchor/fit_mean": 1.3027242004871369,
+    "anchor/pred_certifies_res": 0.2056640625,
+    "anchor/mutual_coop_res": 0.20506892427802087,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.20506990216672438,
+    "CD": 0.002022486180066896,
+    "DC": 5.781650543196237e-05,
+    "DD": 0.7928497951477769,
+    "CC_check": 0.20506989248096952,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.024072179291397332,
+    "anchor/pred_coop_res": 0.005530286625980807,
+    "anchor/succ_payoff_res": 0.9925772905349731,
+    "anchor/pred_payoff_vs_res": 1.0852867364883423,
+    "anchor/fit_mean": 1.12220556139946,
+    "anchor/pred_certifies_res": 0.00546875,
+    "anchor/mutual_coop_res": 0.005469710464976174,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.0054716766775527725,
+    "CD": 0.01860050261384456,
+    "DC": 5.860994842803429e-05,
+    "DD": 0.9758692107601746,
+    "CC_check": 0.00547169405126624,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  },
+  "C1sd-s2": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.9985285997390747,
+    "anchor/pred_coop_res": 0.9985281825065613,
+    "anchor/succ_payoff_res": 2.9970624446868896,
+    "anchor/pred_payoff_vs_res": 2.9970645904541016,
+    "anchor/fit_mean": 2.834959030151367,
+    "anchor/pred_certifies_res": 0.99853515625,
+    "anchor/mutual_coop_res": 0.9985216856002808,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9985216856002808,
+    "CD": 6.9141387939453125e-06,
+    "DC": 6.496906280517578e-06,
+    "DD": 0.0014649033546447754,
+    "CC_check": 0.998521625995636,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.970077605623948,
+    "anchor/pred_coop_res": 0.9698204523638675,
+    "anchor/succ_payoff_res": 2.939395026156777,
+    "anchor/pred_payoff_vs_res": 2.9406808175538717,
+    "anchor/fit_mean": 2.513286828994751,
+    "anchor/pred_certifies_res": 0.9700863486842105,
+    "anchor/mutual_coop_res": 0.9698090584654557,
+    "fade/lambda": 0.2,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9698091776747453,
+    "CD": 0.00026842794920267643,
+    "DC": 1.1274689122209303e-05,
+    "DD": 0.029911119686929832,
+    "CC_check": 0.9698091525780526,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.20191152766346931,
+    "anchor/pred_coop_res": 0.19899006523191928,
+    "anchor/succ_payoff_res": 1.395093846321106,
+    "anchor/pred_payoff_vs_res": 1.4097011983394623,
+    "anchor/fit_mean": 1.3003695249557494,
+    "anchor/pred_certifies_res": 0.1990966796875,
+    "anchor/mutual_coop_res": 0.19895405620336531,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.19895488694310193,
+    "CD": 0.0029566407203673872,
+    "DC": 3.517828881735574e-05,
+    "DD": 0.7980532940477133,
+    "CC_check": 0.19895484708249578,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.03539276644587517,
+    "anchor/pred_coop_res": 0.01528361369855702,
+    "anchor/succ_payoff_res": 1.0105024993419647,
+    "anchor/pred_payoff_vs_res": 1.111048263311386,
+    "anchor/fit_mean": 1.1408883452415466,
+    "anchor/pred_certifies_res": 0.015234375,
+    "anchor/mutual_coop_res": 0.015234602428972722,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.01523918900638832,
+    "CD": 0.02015357743948685,
+    "DC": 4.44246921686986e-05,
+    "DD": 0.9645628088619561,
+    "CC_check": 0.015239188773557677,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  },
+  "C2-s0": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.9995111227035522,
+    "anchor/pred_coop_res": 0.9995035529136658,
+    "anchor/succ_payoff_res": 2.999001979827881,
+    "anchor/pred_payoff_vs_res": 2.999039649963379,
+    "anchor/fit_mean": 2.864253520965576,
+    "anchor/pred_certifies_res": 0.99951171875,
+    "anchor/mutual_coop_res": 0.9995012283325195,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.99950110912323,
+    "CD": 1.0013580322265625e-05,
+    "DC": 2.4437904357910156e-06,
+    "DD": 0.0004864335060119629,
+    "CC_check": 0.9995012879371643,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.9982276527505172,
+    "anchor/pred_coop_res": 0.9982043253748041,
+    "anchor/succ_payoff_res": 2.996391509708605,
+    "anchor/pred_payoff_vs_res": 2.996508096393786,
+    "anchor/fit_mean": 2.642046275891756,
+    "anchor/pred_certifies_res": 0.9982267680921053,
+    "anchor/mutual_coop_res": 0.998198085709622,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.998198139040094,
+    "CD": 2.9513710423145767e-05,
+    "DC": 6.186334710056585e-06,
+    "DD": 0.0017661609147727741,
+    "CC_check": 0.998198189233479,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.9983164578676224,
+    "anchor/pred_coop_res": 0.9982920169830323,
+    "anchor/succ_payoff_res": 2.996566367149353,
+    "anchor/pred_payoff_vs_res": 2.996688437461853,
+    "anchor/fit_mean": 2.6475229501724242,
+    "anchor/pred_certifies_res": 0.9983154296875,
+    "anchor/mutual_coop_res": 0.9982851326465607,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9982852429151534,
+    "CD": 3.1214952468938684e-05,
+    "DC": 6.774067878856371e-06,
+    "DD": 0.0016767680644987903,
+    "CC_check": 0.9982853770256046,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.9963648706674576,
+    "anchor/pred_coop_res": 0.9962998658418656,
+    "anchor/succ_payoff_res": 2.9925427794456483,
+    "anchor/pred_payoff_vs_res": 2.9928677082061768,
+    "anchor/fit_mean": 2.5733675003051757,
+    "anchor/pred_certifies_res": 0.9963623046875,
+    "anchor/mutual_coop_res": 0.996291720867157,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9962918132543566,
+    "CD": 7.305741310104086e-05,
+    "DC": 8.052587509022047e-06,
+    "DD": 0.003627076745033375,
+    "CC_check": 0.9962919086217878,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  },
+  "C2-s1": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.9985288381576538,
+    "anchor/pred_coop_res": 0.9985178112983704,
+    "anchor/succ_payoff_res": 2.9970312118530273,
+    "anchor/pred_payoff_vs_res": 2.997086524963379,
+    "anchor/fit_mean": 2.8340096473693848,
+    "anchor/pred_certifies_res": 0.99853515625,
+    "anchor/mutual_coop_res": 0.9985113143920898,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9985111951828003,
+    "CD": 1.7642974853515625e-05,
+    "DC": 6.616115570068359e-06,
+    "DD": 0.001464545726776123,
+    "CC_check": 0.998511016368866,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.9989380114956906,
+    "anchor/pred_coop_res": 0.9988944781453986,
+    "anchor/succ_payoff_res": 2.9977540467914783,
+    "anchor/pred_payoff_vs_res": 2.9979717355025444,
+    "anchor/fit_mean": 2.6560659785019722,
+    "anchor/pred_certifies_res": 0.9989463404605263,
+    "anchor/mutual_coop_res": 0.9988858637056852,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9988858542944254,
+    "CD": 5.215720126516832e-05,
+    "DC": 8.623850973110692e-06,
+    "DD": 0.001053364653336275,
+    "CC_check": 0.9988858323348189,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.9990402489900589,
+    "anchor/pred_coop_res": 0.999001631140709,
+    "anchor/succ_payoff_res": 2.997973680496216,
+    "anchor/pred_payoff_vs_res": 2.9981667757034303,
+    "anchor/fit_mean": 2.680168330669403,
+    "anchor/pred_certifies_res": 0.9990478515625,
+    "anchor/mutual_coop_res": 0.9989925891160965,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9989925950765608,
+    "CD": 4.765391349814685e-05,
+    "DC": 9.036064148149059e-06,
+    "DD": 0.0009507149457929076,
+    "CC_check": 0.9989925891160967,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.9986738175153732,
+    "anchor/pred_coop_res": 0.9986462891101837,
+    "anchor/succ_payoff_res": 2.997274613380432,
+    "anchor/pred_payoff_vs_res": 2.9974121689796447,
+    "anchor/fit_mean": 2.66547976732254,
+    "anchor/pred_certifies_res": 0.998681640625,
+    "anchor/mutual_coop_res": 0.9986367255449295,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9986367255449293,
+    "CD": 3.709197044388102e-05,
+    "DC": 9.563565254389061e-06,
+    "DD": 0.0013166189193724032,
+    "CC_check": 0.9986368119716649,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  },
+  "C2-s2": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.999993085861206,
+    "anchor/pred_coop_res": 0.999993085861206,
+    "anchor/succ_payoff_res": 2.999992847442627,
+    "anchor/pred_payoff_vs_res": 2.999993085861206,
+    "anchor/fit_mean": 2.834960460662842,
+    "anchor/pred_certifies_res": 1.0,
+    "anchor/mutual_coop_res": 0.9999861717224121,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9999864101409912,
+    "CD": 6.67572021484375e-06,
+    "DC": 6.67572021484375e-06,
+    "DD": 2.384185791015625e-07,
+    "CC_check": 0.9999861717224121,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.998623766397175,
+    "anchor/pred_coop_res": 0.998629723724566,
+    "anchor/succ_payoff_res": 2.9972796565607975,
+    "anchor/pred_payoff_vs_res": 2.997249829141717,
+    "anchor/fit_mean": 2.6496894359588623,
+    "anchor/pred_certifies_res": 0.9986379523026315,
+    "anchor/mutual_coop_res": 0.9986154782144647,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9986154719402918,
+    "CD": 8.294456883217727e-06,
+    "DC": 1.4251784274277313e-05,
+    "DD": 0.0013619818185507393,
+    "CC_check": 0.9986155127224166,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.9990619838237762,
+    "anchor/pred_coop_res": 0.9990477472543716,
+    "anchor/succ_payoff_res": 2.9980918645858763,
+    "anchor/pred_payoff_vs_res": 2.9981629610061646,
+    "anchor/fit_mean": 2.642790126800537,
+    "anchor/pred_certifies_res": 0.999072265625,
+    "anchor/mutual_coop_res": 0.9990371555089951,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9990371406078342,
+    "CD": 2.4843215941983132e-05,
+    "DC": 1.0606646537403286e-05,
+    "DD": 0.000927409529686396,
+    "CC_check": 0.9990372270345684,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.9985017985105514,
+    "anchor/pred_coop_res": 0.9984978258609771,
+    "anchor/succ_payoff_res": 2.9970033168792725,
+    "anchor/pred_payoff_vs_res": 2.9970230937004088,
+    "anchor/fit_mean": 2.603540670871735,
+    "anchor/pred_certifies_res": 0.9985107421875,
+    "anchor/mutual_coop_res": 0.9984862118959427,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 0.0,
+    "CC": 0.9984861880540845,
+    "CD": 1.5610456466919054e-05,
+    "DC": 1.1637806892617064e-05,
+    "DD": 0.0014865636825559525,
+    "CC_check": 0.9984862744808201,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  },
+  "C3-s0": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.9995123744010925,
+    "anchor/pred_coop_res": 0.9995041489601135,
+    "anchor/succ_payoff_res": 2.999001979827881,
+    "anchor/pred_payoff_vs_res": 2.9990432262420654,
+    "anchor/fit_mean": 2.864314079284668,
+    "anchor/pred_certifies_res": 0.99951171875,
+    "anchor/mutual_coop_res": 0.9995021224021912,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9995022416114807,
+    "CD": 1.0132789611816406e-05,
+    "DC": 1.9073486328125e-06,
+    "DD": 0.0004857182502746582,
+    "CC_check": 0.9995021224021912,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.9834786904485602,
+    "anchor/pred_coop_res": 0.9834704367738021,
+    "anchor/succ_payoff_res": 2.966937366284822,
+    "anchor/pred_payoff_vs_res": 2.9669786879890845,
+    "anchor/fit_mean": 2.725269970140959,
+    "anchor/pred_certifies_res": 0.9834755345394737,
+    "anchor/mutual_coop_res": 0.983465618208835,
+    "fade/lambda": 0.2,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9834656903618257,
+    "CD": 1.3000086734438199e-05,
+    "DC": 4.746411976341847e-06,
+    "DD": 0.01651656313946348,
+    "CC_check": 0.9834656370313541,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.9656740307807923,
+    "anchor/pred_coop_res": 0.9656475156545639,
+    "anchor/succ_payoff_res": 2.9312761545181276,
+    "anchor/pred_payoff_vs_res": 2.931408679485321,
+    "anchor/fit_mean": 2.685061752796173,
+    "anchor/pred_certifies_res": 0.9656494140625,
+    "anchor/mutual_coop_res": 0.9656397223472595,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9656398773193358,
+    "CD": 3.415346145652087e-05,
+    "DC": 7.638335228099535e-06,
+    "DD": 0.03431833088397962,
+    "CC_check": 0.9656399279832839,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.8167815625667572,
+    "anchor/pred_coop_res": 0.8168078184127807,
+    "anchor/succ_payoff_res": 2.6336899161338807,
+    "anchor/pred_payoff_vs_res": 2.6335586071014405,
+    "anchor/fit_mean": 2.4191584944725038,
+    "anchor/pred_certifies_res": 0.8167724609375,
+    "anchor/mutual_coop_res": 0.8167596876621246,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.8167597949504848,
+    "CD": 2.1767616272372337e-05,
+    "DC": 4.802346229593191e-05,
+    "DD": 0.1831704139709469,
+    "CC_check": 0.8167598247528072,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  },
+  "C3-s1": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.9990171790122986,
+    "anchor/pred_coop_res": 0.9990057349205017,
+    "anchor/succ_payoff_res": 2.9980063438415527,
+    "anchor/pred_payoff_vs_res": 2.998063564300537,
+    "anchor/fit_mean": 2.834019660949707,
+    "anchor/pred_certifies_res": 0.9990234375,
+    "anchor/mutual_coop_res": 0.9989994764328003,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9989994168281555,
+    "CD": 1.7762184143066406e-05,
+    "DC": 6.318092346191406e-06,
+    "DD": 0.0009765028953552246,
+    "CC_check": 0.9989994168281555,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.9924923589355067,
+    "anchor/pred_coop_res": 0.9924792427765695,
+    "anchor/succ_payoff_res": 2.9849496264206734,
+    "anchor/pred_payoff_vs_res": 2.9850152291749654,
+    "anchor/fit_mean": 2.8072539003271806,
+    "anchor/pred_certifies_res": 0.9924958881578947,
+    "anchor/mutual_coop_res": 0.992474985750098,
+    "fade/lambda": 0.2,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9924749857500976,
+    "CD": 1.7373185409064185e-05,
+    "DC": 4.257026471887748e-06,
+    "DD": 0.007503384038021421,
+    "CC_check": 0.9924749637904915,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.9658901482820511,
+    "anchor/pred_coop_res": 0.9658793181180954,
+    "anchor/succ_payoff_res": 2.9317540287971497,
+    "anchor/pred_payoff_vs_res": 2.931808149814606,
+    "anchor/fit_mean": 2.741439962387085,
+    "anchor/pred_certifies_res": 0.9658935546875,
+    "anchor/mutual_coop_res": 0.9658730775117874,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9658730953931807,
+    "CD": 1.7052888870439098e-05,
+    "DC": 6.222724914684008e-06,
+    "DD": 0.03410362899303421,
+    "CC_check": 0.9658731251955026,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.8928982824087143,
+    "anchor/pred_coop_res": 0.8928876191377639,
+    "anchor/succ_payoff_res": 2.785775399208069,
+    "anchor/pred_payoff_vs_res": 2.7858288168907164,
+    "anchor/fit_mean": 2.5957817792892457,
+    "anchor/pred_certifies_res": 0.8928955078125,
+    "anchor/mutual_coop_res": 0.8928767204284668,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.8928767949342724,
+    "CD": 2.1487474441861387e-05,
+    "DC": 1.08242034915218e-05,
+    "DD": 0.1070908933877942,
+    "CC_check": 0.892876693606377,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  },
+  "C3-s2": {
+   "last_gen": 250,
+   "g0": {
+    "anchor/succ_coop_res": 0.9990167021751404,
+    "anchor/pred_coop_res": 0.9990162253379822,
+    "anchor/succ_payoff_res": 2.9980387687683105,
+    "anchor/pred_payoff_vs_res": 2.9980411529541016,
+    "anchor/fit_mean": 2.8349599838256836,
+    "anchor/pred_certifies_res": 0.9990234375,
+    "anchor/mutual_coop_res": 0.9990094304084778,
+    "fade/lambda": 1.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9990094304084778,
+    "CD": 7.271766662597656e-06,
+    "DC": 6.794929504394531e-06,
+    "DD": 0.0009765028953552246,
+    "CC_check": 0.9990094304084778,
+    "n_gens": 1,
+    "gens": [
+     0,
+     0
+    ]
+   },
+   "g81_99": {
+    "anchor/succ_coop_res": 0.9880672254060444,
+    "anchor/pred_coop_res": 0.9880689727632623,
+    "anchor/succ_payoff_res": 2.976148567701641,
+    "anchor/pred_payoff_vs_res": 2.976139834052638,
+    "anchor/fit_mean": 2.7215026428824975,
+    "anchor/pred_certifies_res": 0.9880756578947368,
+    "anchor/mutual_coop_res": 0.9880600665744982,
+    "fade/lambda": 0.2,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9880600979453638,
+    "CD": 7.12746068065595e-06,
+    "DC": 8.87481789857425e-06,
+    "DD": 0.011923899776057012,
+    "CC_check": 0.988060094808278,
+    "n_gens": 19,
+    "gens": [
+     81,
+     99
+    ]
+   },
+   "g101_120": {
+    "anchor/succ_coop_res": 0.9199882775545121,
+    "anchor/pred_coop_res": 0.9199907541275024,
+    "anchor/succ_payoff_res": 2.8399943709373474,
+    "anchor/pred_payoff_vs_res": 2.8399818539619446,
+    "anchor/fit_mean": 2.5775834202766417,
+    "anchor/pred_certifies_res": 0.9199951171875,
+    "anchor/mutual_coop_res": 0.9199803918600082,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.9199803680181509,
+    "CD": 7.909536361205838e-06,
+    "DC": 1.0386109351556705e-05,
+    "DD": 0.08000133633613637,
+    "CC_check": 0.9199805021286012,
+    "n_gens": 20,
+    "gens": [
+     101,
+     120
+    ]
+   },
+   "g231_250": {
+    "anchor/succ_coop_res": 0.38656081855297086,
+    "anchor/pred_coop_res": 0.3865436241030693,
+    "anchor/succ_payoff_res": 1.7730968832969665,
+    "anchor/pred_payoff_vs_res": 1.7731828391551971,
+    "anchor/fit_mean": 1.6436834514141083,
+    "anchor/pred_certifies_res": 0.3865234375,
+    "anchor/mutual_coop_res": 0.3865168184041977,
+    "fade/lambda": 0.0,
+    "gene/proof_share_residents": 1.0,
+    "CC": 0.3865167945623398,
+    "CD": 4.402399063108131e-05,
+    "DC": 2.6829540729522705e-05,
+    "DD": 0.6134123519062996,
+    "CC_check": 0.386516810953617,
+    "n_gens": 20,
+    "gens": [
+     231,
+     250
+    ]
+   }
+  }
+ }
+}

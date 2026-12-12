@@ -1,0 +1,30 @@
+experiment: 12
+eid: "exp_01m9mtq09tfzprzaxg4ymgtjtt"
+title: "Round 11: do successors keep demanding proofs once the predecessors stop mattering?"
+date: "2026-12-12"
+status: complete
+data:
+  start_populations: "exp_01m9kv5z4xfc28ssxkdpcnc8tt market/M-cert-s{0,1,2}/final.pt"
+outputs:
+  analysis: results/analysis11.json
+  figdata: results/figdata11.json
+  anchor_outcomes: results/anchor_outcomes11.json
+  legibility_summary: results/legibility11_summary.json
+  report_summary: report_summary.json
+  claims_manifest: claims_manifest.json
+  histories: results/market/hist/<run>.jsonl
+  population_checkpoints: /shared/artifacts/silico/experiments/_flat/exp_01m9mtq09tfzprzaxg4ymgtjtt/market11/<run>/pop_g{gen:03d}.pt
+  legibility_outputs: /shared/artifacts/silico/experiments/_flat/exp_01m9mtq09tfzprzaxg4ymgtjtt/legibility11
+  report: /srv/silico-state/_shared/silico/experiments/exp_01m9mtq09tfzprzaxg4ymgtjtt/apps/index.html
+  wandb: https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9mtq09tfzprzaxg4ymgtjtt
+results:
+  DEMAND: abandoned
+  SUPPLY: lost
+  rule1_original: abandoned
+  C4a: "trap in all seeds; no return"
+  predecessors_C1_g231_250_DD: [0.9662, 0.9653, 0.9425]
+  first_failure_mode_gen100: "positive margin certified, mutual fixed point not reached"
+slurm_jobs:
+  - {id: "55365", role: pilot interactive session}
+  - {id: "55374", role: main fan-out (6 tasks, 1 H200 each)}
+  - {id: "55446", role: legibility CPU interactive session}

@@ -1,0 +1,1 @@
+Small multiples, two rows by six columns: share of residents demanding proofs (top) and share with a whole-domain certificate (bottom) over 250 generations for C1, C2, C3, C4a, C4b and C1sd, one line per seed; predecessor fade window (generations 50-100) shaded and the C4 sleeper switch at generation 150 marked.
