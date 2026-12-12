@@ -27,9 +27,9 @@ Headline results (all numbers traceable through `claims_manifest.json`; narrativ
 - C3 PASS only on the pre-registered fallback (flagged): median clamp distance 0.05359 > 0.05 (n = 72) on old-region-certified
   residents from payoff-only runs that never grew, so it says nothing about entanglement after growth.
 - Part S PASS: cross-recipe certified mutual cooperation after evolution 0.9252 [0.8798, 0.9682].
-- Part R: certified share stays >= 0.5 in every completed certification setting (edge: mutation size 3e-3, 0.5086);
-  sleepers 0 under certification; sampled testing never keeps certified cooperation. Job 54775 (invader rate x4,
-  4 sampled tests, third seeds of 4 settings) was still queued when the report was published.
+- Part R: mean certified share stays >= 0.5 in every certification setting (3 seeds each, 5 for the default; edge:
+  mutation size 3e-3, 0.5102 [0.4906, 0.5266]; invader rate x4 0.5820); sleepers 0 under certification; sampled
+  testing never keeps certified cooperation (at most 0.002604).
 - Part P: PrudentBot lineage takes over all residents at both CooperateRock weights.
 
 ## Layout

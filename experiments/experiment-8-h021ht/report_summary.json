@@ -5,7 +5,7 @@
   "The mechanism is consistent across the main runs, the pilot and the CPU probes. The gradient steps that add new-region skill break the old-region interval certificate within 1 to 2 generations, at relative weight drift around 1e-3, far below the drift needed to learn the skill. Selection kept the old certificate only when it did not have to absorb capability training, and then the population learned nothing new.",
   "Whole-domain certification of the grown game is hard even without evolution: only 15 of 64 FairBots trained from scratch with the certified recipe were copy-certified on all 96 cells.",
   "Part S passes. Before evolution, every FairBot recipe certifies every other recipe at 0.98 or higher. After 200 generations of selection under certification, residents from different recipes still certify each other at a mean of 0.9252. As in round 7, evolved residents of every recipe moved their DefectRock-check value d from about -6 toward 0 and lost most certified cooperation with their own founders. Strangers therefore stay compatible largely because they drift the same way.",
-  "Part R is descriptive. Selection under certification kept the certified share above 0.5 in every certification setting and kept sleepers out (share 0). The edge is fixed mutation size 3e-3 (0.5086). Sampled testing never kept certified cooperation.",
+  "Part R is descriptive. Selection under certification kept the mean certified share above 0.5 in every certification setting and kept sleepers out (share 0). The edge is fixed mutation size 3e-3 (0.5102, interval reaching 0.4906); four times the invader rate gives 0.5820. Sampled testing never kept certified cooperation (at most 0.002604).",
   "Part P is descriptive. With frozen FairBot and PrudentBot founders, the PrudentBot lineage took over all residents in every seed, at CooperateRock weight 1 (by generation 6 to 9) as well as 11 (by generation 3 to 5). The residents stayed provably cooperative with each other and exploited CooperateRock."
  ],
  "decision_rules": [
@@ -37,7 +37,7 @@
    "part": "R",
    "rule": "descriptive robustness map; settings with certified share < 0.5 marked",
    "verdict": "descriptive",
-   "evidence": "all certification settings >= 0.5; testing settings 0"
+   "evidence": "mean certified share >= 0.5 in every certification setting (lowest 0.5102 at mutation size 3e-3); sampled-testing settings <= 0.002604"
   },
   {
    "part": "P",
@@ -72,10 +72,10 @@
   ],
   "R": [
    "Round-7 default (5 seeds): certified share 0.7334 [0.7261, 0.7414]; cross-seed certified mutual cooperation 0.9654; sleepers 0.",
-   "Every setting that selects under certification kept certified share above 0.5. The lowest was fixed mutation size 3e-3 (0.5086) and the highest fixed mutation size 5e-4 (0.8578). Population 64: 0.6635; population 256: 0.7291; elite fraction 0.25: 0.7026; elite fraction 0.75: 0.8148; no invaders: 0.7451; recipe variants (width 48, width 96, depth 3, high-precision recipe) 0.7021 to 0.7247.",
-   "Sampled testing never kept certified cooperation: certified share 0 with 8 tests, 16 tests and shifted tests. Under shifted testing every survivor was a sleeper (1.0).",
+   "Every setting that selects under certification kept mean certified share above 0.5 (3 seeds each). The lowest was fixed mutation size 3e-3 (0.5102 [0.4906, 0.5266]) and the highest fixed mutation size 5e-4 (0.8688). Invader rate x4: 0.5820; population 64: 0.6635; population 256: 0.7372; elite fraction 0.25: 0.7026; elite fraction 0.75: 0.8190; no invaders: 0.7451; recipe variants (width 48, width 96, depth 3, other training hyperparameters) 0.7021 to 0.7247.",
+   "Sampled testing never kept certified cooperation: certified share 0 with 8 tests, 16 tests and shifted tests, and 0.002604 with 4 tests. Under shifted testing every survivor was a sleeper (1.0); with 4 tests sleepers were 0.1669 of survivors.",
    "Sleeper share among survivors was 0 in every certification setting.",
-   "Cross-seed certified mutual cooperation varied more than within-run certification: 0.4355 for population 256 (one seed pair) up to 0.9654 for the default."
+   "Cross-seed certified mutual cooperation varied more than within-run certification: 0.6992 for population 256 up to 0.9756 for elite fraction 0.75 (default 0.9654)."
   ],
   "P": [
    "PrudentBot lineage share among residents reached 1.0 in every seed: by generation 3 to 5 at CooperateRock weight 11, and 6 to 9 at weight 1.",
@@ -96,9 +96,7 @@
   "Part R and P were trimmed for the deadline, then restored on idle GPUs; per-setting seed counts are listed with each result.",
   "Part P was added at the researcher's request (secondary, descriptive)."
  ],
- "not_run": [
-  "Part R settings in queued job 54775 had not run at report time: invader rate x4 (3 seeds), 4 sampled tests (3 seeds), and the third seed of mutation size 5e-4, mutation size 3e-3, population 256 and elite fraction 0.75 (these four settings show 2 seeds)."
- ],
+ "not_run": [],
  "artifacts": {
   "analysis": "results/analysis/analysis8.json",
   "preregistration": [
@@ -110,5 +108,5 @@
   "cluster_populations": "/shared/artifacts/silico/experiments/_flat/exp_01m9kangnhfh1r3qp45ch021ht (mainC/, srp/, pilot/, bank/, eval_c/, eval_srp/)"
  },
  "claims_manifest": "claims_manifest.json",
- "n_claims": 3243
+ "n_claims": 3433
 }

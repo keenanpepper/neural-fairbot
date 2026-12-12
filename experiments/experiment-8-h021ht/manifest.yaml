@@ -24,7 +24,7 @@ results:
   C2: "FAIL - sleeper share among survivors 0.5253 [0.4656, 0.5789] under certification; 1.0 under sampled testing"
   C3: "PASS on the pre-registered fallback (flagged) - old-region-certified, non-growing residents, median clamp distance 0.05359 > 0.05, n = 72; uninformative about growth"
   S: "PASS - cross-recipe certified mutual cooperation after evolution 0.9252 [0.8798, 0.9682]"
-  R: "descriptive - certified share >= 0.5 in every completed certification setting (min 0.5086 at mutation 3e-3); sleepers 0 under certification; sampled testing 0"
+  R: "descriptive - mean certified share >= 0.5 in every certification setting (min 0.5102 [0.4906, 0.5266] at mutation 3e-3); sleepers 0 under certification; sampled testing <= 0.002604"
   P: "descriptive - PrudentBot lineage share of residents 1.0 at CooperateRock weight 1 and 11"
 slurm_jobs:
   - {id: 53571, what: "Part C pilot", state: COMPLETED}
@@ -41,4 +41,4 @@ slurm_jobs:
   - {id: 54516, what: "Part S/R/P evaluation", state: COMPLETED}
   - {id: 54584, what: "restored runs P-cr1, R-sig1.5e-3, R-N64, R-el0.25 + eval", state: COMPLETED}
   - {id: 54677, what: "Part C evaluation", state: COMPLETED}
-  - {id: 54775, what: "restored runs R-N256-s2, R-inv4x, R-test-n4, R-sig5e-4-s1, R-sig3e-3-s1, R-el0.75-s1 + eval", state: "PENDING (queued, Priority) when the report was published"}
+  - {id: 54775, what: "restored runs R-N256-s2, R-inv4x, R-test-n4, R-sig5e-4-s1, R-sig3e-3-s1, R-el0.75-s1 + eval", state: COMPLETED}

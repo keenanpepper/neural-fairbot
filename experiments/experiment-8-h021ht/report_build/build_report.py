@@ -181,7 +181,12 @@ edge=min(certrows,key=lambda r:r['certified_share']['mean'])
 r_by_setting={r['setting']:r for r in Rrows}
 r_large=r_by_setting['R-N256']; r_base=r_by_setting['R-base']
 pair_note=' (one seed pair)' if r_large['certified_share']['n']==2 else ''
-Rtext=f"Across completed certification settings, mean certified share remains ≥0.5, with the edge at {esc(edge['label'])} ({fmt(edge['certified_share']['mean'])}); sleepers remain absent. Cross-seed certified cooperation varies: {fmt(r_large['strangers_cert']['mean'])} for population 256{pair_note}, versus {fmt(r_base['strangers_cert']['mean'])} for the default; this variability is descriptive, not a failed pre-registered rule."
+rcert=[r for r in certrows if r['setting'].startswith('R-') and r.get('strangers_cert')]
+x_max=max(rcert,key=lambda r:r['strangers_cert']['mean'])
+testrows=[r for r in Rrows if r['group']=='testing']
+t_max=max(r['certified_share']['mean'] for r in testrows)
+seed_note='3 seeds each, 5 for the default' if all(r['certified_share']['n']>=3 for r in Rrows) else 'completed seeds only'
+Rtext=f"Across certification settings ({seed_note}), mean certified share remains ≥0.5, with the edge at {esc(edge['label'])} ({fmt(edge['certified_share']['mean'])}, interval down to {fmt(edge['certified_share']['lo'])}); sleepers remain absent. Cross-seed certified cooperation varies from {fmt(r_large['strangers_cert']['mean'])} for population 256{pair_note} to {fmt(x_max['strangers_cert']['mean'])} for {esc(x_max['label'])} (default {fmt(r_base['strangers_cert']['mean'])}); this variability is descriptive, not a failed pre-registered rule."
 body=f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Learning a new skill broke the certified commitment</title><script src="assets/plotly.min.js" crossorigin="anonymous"></script></head><body>
 <header class="report-header"><h1>Learning a new skill broke the certified commitment in every condition; differently built FairBots still certify each other</h1></header>
@@ -192,7 +197,7 @@ body=f'''<!doctype html>
 <h2>Main takeaways</h2><ul>
 <li>Every Part C condition failed to produce whole-domain-certified residents, and task training also erased the old-region certificate. <a href="#c_slide">Compare capability growth and certification</a>.</li>
 <li>Differently built <code>FairBot</code> populations still certify each other after evolution, but they share a drift away from their founders. <a href="#s_heat">Inspect cross-recipe cooperation</a>.</li>
-<li>Selection remains robust across the completed certification settings; <code>PrudentBot</code> lineages take over in the secondary competition test. <a href="#r_map">Inspect the robustness map</a> and <a href="#p_lineage">lineage trajectories</a>.</li>
+<li>Selection remains robust across certification settings; <code>PrudentBot</code> lineages take over in the secondary competition test. <a href="#r_map">Inspect the robustness map</a> and <a href="#p_lineage">lineage trajectories</a>.</li>
 </ul></section>
 <section data-sources="{sources('report_summary.json','results/analysis/analysis8.json','results/preregistration.json')}">
 <h2>Part C: capability growth lost the certificate</h2>
@@ -221,8 +226,8 @@ body=f'''<!doctype html>
 <h2>Secondary results</h2><h3>Part R: robustness of selection under certification</h3>
 <p>{Rtext}</p>
 {Rnotes}
-<p>Sampled testing never retained certified cooperation in the completed settings. The map reports seed means over the last 10 generations for certified share and last 20 for sleepers, plus final cross-seed cooperation; hover shows available 95% intervals, and every setting lists its completed seed count.</p>
-{figure('r_map','Robustness across completed settings','Certification settings retain cooperative share while sampled-testing settings do not.','Compare certified share, sleeper share and cross-seed compatibility by setting.',['All completed settings','Visible per-setting seed counts','Three bounded outcomes','95% intervals','No pass/fail interpretation of cross-seed variation'],'The map separates retention within populations from compatibility between seeds.','Points show means with 95% intervals; seed counts refer to runs and cross-seed intervals use population resampling.', ['results/analysis/analysis8.json','src/figdata8.py'])}
+<p>Sampled testing never retained certified cooperation (at most {fmt(t_max)} across the four testing settings). The map reports seed means over the last 10 generations for certified share and last 20 for sleepers, plus final cross-seed cooperation; hover shows available 95% intervals, and every setting lists its seed count.</p>
+{figure('r_map','Robustness across settings','Certification settings retain cooperative share while sampled-testing settings do not.','Compare certified share, sleeper share and cross-seed compatibility by setting.',['All settings','Visible per-setting seed counts','Three bounded outcomes','95% intervals','No pass/fail interpretation of cross-seed variation'],'The map separates retention within populations from compatibility between seeds.','Points show means with 95% intervals; seed counts refer to runs and cross-seed intervals use population resampling.', ['results/analysis/analysis8.json','src/figdata8.py'])}
 <h3>Part P: PrudentBot lineages take over</h3>
 <p><code>PrudentBot</code> lineages took over all residents by generations 6–9 at <code>CooperateRock</code> weight 1 and generations 3–5 at weight 11, while retaining certified share near 0.86 and exploiting <code>CooperateRock</code>. The descriptive trajectories average three seeds per weight; the two panels separate lineage membership from certification.</p>
 {figure('p_lineage','PrudentBot lineage and certified share','PrudentBot lineages take over while populations retain certification.','Compare takeover timing and certified share at the two weights.',['Two CooperateRock weights','Lineage and certified-share panels','All logged generations','Seed means without uncertainty bands'],'The time courses distinguish takeover from the retained fraction with a certificate.','Lines show seed-mean resident lineage share and certified share over generations at each opponent weight.', ['results/analysis/analysis8.json','src/figdata8.py'])}
@@ -234,7 +239,7 @@ body=f'''<!doctype html>
 <section data-sources="{sources('report_summary.json','results/feas9/feas9_summary.json')}"><h2>Limitations</h2><ul>
 <li>Tiny networks and a lookup-task stand-in limit the claim to learning a new codebook region, not open-ended improvement.</li>
 <li>The verifier and training methods constrain Part C: tighter verification or certificate-preserving architectures could change the result. Exploratory filtered and gated-growth probes gained at most +0.16 capability without whole-domain certification.</li>
-<li>Three seeds per main condition yield at most 10 distinct bootstrap resamples, understating uncertainty; partially completed Part R settings have fewer seeds.</li>
+<li>Three seeds per main condition yield at most 10 distinct bootstrap resamples, understating uncertainty.</li>
 </ul></section>
 <section><h2>Resources</h2><h3>Artifacts</h3><ul>
 <li><a href="assets/evidence/analysis8.json">Analysis</a>: decision statistics and per-condition outputs</li>

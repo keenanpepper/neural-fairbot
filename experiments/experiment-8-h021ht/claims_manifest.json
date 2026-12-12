@@ -1,6 +1,6 @@
 {
  "experiment": "exp_01m9kangnhfh1r3qp45ch021ht",
- "n_claims": 3243,
+ "n_claims": 3433,
  "claims": [
   {
    "id": "C1:pass",
@@ -13891,6 +13891,13 @@
    "value": 200
   },
   {
+   "id": "RP:R-sig5e-4/gens_logged/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/gens_logged/1",
+   "value": 200
+  },
+  {
    "id": "RP:R-sig5e-4/gens_logged/2",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
@@ -13902,28 +13909,28 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/certified_share/mean",
-   "value": 0.8578125
+   "value": 0.86875
   },
   {
    "id": "RP:R-sig5e-4/certified_share/lo",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/certified_share/lo",
-   "value": 0.8484375
+   "value": 0.8484374999999998
   },
   {
    "id": "RP:R-sig5e-4/certified_share/hi",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/certified_share/hi",
-   "value": 0.8671875
+   "value": 0.890625
   },
   {
    "id": "RP:R-sig5e-4/certified_share/n",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/certified_share/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-sig5e-4/sleeper_share_survivors/mean",
@@ -13951,14 +13958,14 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/sleeper_share_survivors/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-sig5e-4/capability/mean",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/capability/mean",
-   "value": 0.9742280095815659
+   "value": 0.9742695430914562
   },
   {
    "id": "RP:R-sig5e-4/capability/lo",
@@ -13972,21 +13979,21 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/capability/hi",
-   "value": 0.9742892026901245
+   "value": 0.9743526101112364
   },
   {
    "id": "RP:R-sig5e-4/capability/n",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/capability/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-sig5e-4/mutual_coop/mean",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/mutual_coop/mean",
-   "value": 0.7595185339450836
+   "value": 0.7769213140010834
   },
   {
    "id": "RP:R-sig5e-4/mutual_coop/lo",
@@ -14000,14 +14007,14 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/mutual_coop/hi",
-   "value": 0.7673132658004761
+   "value": 0.8117268741130829
   },
   {
    "id": "RP:R-sig5e-4/mutual_coop/n",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/mutual_coop/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-sig5e-4/eval/copy_cert_whole/0",
@@ -14024,6 +14031,13 @@
    "value": 1.0
   },
   {
+   "id": "RP:R-sig5e-4/eval/copy_cert_whole/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/copy_cert_whole/2",
+   "value": 1.0
+  },
+  {
    "id": "RP:R-sig5e-4/eval/founders_cert/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
@@ -14035,6 +14049,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/founders_cert/1",
+   "value": 0.796875
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/founders_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/founders_cert/2",
    "value": 0.4029948115348816
   },
   {
@@ -14049,6 +14070,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/founders_zero_sdr_cert/1",
+   "value": 1.0
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/founders_zero_sdr_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/founders_zero_sdr_cert/2",
    "value": 0.9993489980697632
   },
   {
@@ -14063,6 +14091,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/d_median/1",
+   "value": -1.093985676765442
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/d_median/2",
    "value": 0.481103777885437
   },
   {
@@ -14077,6 +14112,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/founders_d_median/1",
+   "value": -6.11293363571167
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/founders_d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/founders_d_median/2",
    "value": -5.997026443481445
   },
   {
@@ -14084,7 +14126,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/xseed_offdiag/mean",
-   "value": 0.588975727558136
+   "value": 0.8226273655891418
   },
   {
    "id": "RP:R-sig5e-4/eval/xseed_offdiag/lo",
@@ -14098,7 +14140,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/xseed_offdiag/hi",
-   "value": 0.588975727558136
+   "value": 0.9565972089767456
   },
   {
    "id": "RP:R-sig5e-4/eval/xseed_offdiag/B",
@@ -14112,7 +14154,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/xseed_diag_mean",
-   "value": 0.9991134405136108
+   "value": 0.9991133809089661
   },
   {
    "id": "RP:R-sig5e-4/eval/ref_fairbot_cert/0",
@@ -14126,6 +14168,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/ref_fairbot_cert/1",
+   "value": 0.7708333730697632
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/ref_fairbot_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/ref_fairbot_cert/2",
    "value": 0.375
   },
   {
@@ -14133,28 +14182,42 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/ref_fairbot_coop_toward_res/0",
-   "value": 0.895828127861023
+   "value": 0.895824134349823
   },
   {
    "id": "RP:R-sig5e-4/eval/ref_fairbot_coop_toward_res/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/ref_fairbot_coop_toward_res/1",
-   "value": 0.3749939203262329
+   "value": 0.7708277702331543
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/ref_fairbot_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/ref_fairbot_coop_toward_res/2",
+   "value": 0.374998539686203
   },
   {
    "id": "RP:R-sig5e-4/eval/res_coop_toward_ref_fairbot/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/res_coop_toward_ref_fairbot/0",
-   "value": 0.8958147764205933
+   "value": 0.8958141207695007
   },
   {
    "id": "RP:R-sig5e-4/eval/res_coop_toward_ref_fairbot/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/res_coop_toward_ref_fairbot/1",
-   "value": 0.37499910593032837
+   "value": 0.7708306312561035
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/res_coop_toward_ref_fairbot/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/res_coop_toward_ref_fairbot/2",
+   "value": 0.3750015199184418
   },
   {
    "id": "RP:R-sig5e-4/eval/ref_prudent_cert/0",
@@ -14168,6 +14231,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/ref_prudent_cert/1",
+   "value": 0.02083333395421505
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/ref_prudent_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/ref_prudent_cert/2",
    "value": 0.0
   },
   {
@@ -14175,56 +14245,84 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/ref_prudent_coop_toward_res/0",
-   "value": 0.06249956414103508
+   "value": 0.062499940395355225
   },
   {
    "id": "RP:R-sig5e-4/eval/ref_prudent_coop_toward_res/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/ref_prudent_coop_toward_res/1",
-   "value": 3.105543271431088e-07
+   "value": 0.02083354815840721
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/ref_prudent_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/ref_prudent_coop_toward_res/2",
+   "value": 3.586499133234611e-07
   },
   {
    "id": "RP:R-sig5e-4/eval/res_coop_toward_ref_prudent/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/res_coop_toward_ref_prudent/0",
-   "value": 0.06250442564487457
+   "value": 0.0625038668513298
   },
   {
    "id": "RP:R-sig5e-4/eval/res_coop_toward_ref_prudent/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/res_coop_toward_ref_prudent/1",
-   "value": 1.5863734006416053e-05
+   "value": 0.020834147930145264
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/res_coop_toward_ref_prudent/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/res_coop_toward_ref_prudent/2",
+   "value": 8.169596185325645e-06
   },
   {
    "id": "RP:R-sig5e-4/eval/res_coop_CR/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/res_coop_CR/0",
-   "value": 0.999973714351654
+   "value": 0.9999651908874512
   },
   {
    "id": "RP:R-sig5e-4/eval/res_coop_CR/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/res_coop_CR/1",
-   "value": 0.9999890327453613
+   "value": 0.9999922513961792
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/res_coop_CR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/res_coop_CR/2",
+   "value": 0.9999866485595703
   },
   {
    "id": "RP:R-sig5e-4/eval/res_coop_DR/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/res_coop_DR/0",
-   "value": 5.4594875109614804e-06
+   "value": 3.4369895729469135e-06
   },
   {
    "id": "RP:R-sig5e-4/eval/res_coop_DR/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig5e-4/eval/res_coop_DR/1",
-   "value": 2.2963122319197282e-05
+   "value": 6.645524877058051e-07
+  },
+  {
+   "id": "RP:R-sig5e-4/eval/res_coop_DR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/eval/res_coop_DR/2",
+   "value": 3.0541803425876424e-05
   },
   {
    "id": "RP:R-sig5e-4/below_0.5_marker",
@@ -14689,6 +14787,13 @@
    "value": 200
   },
   {
+   "id": "RP:R-sig3e-3/gens_logged/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/gens_logged/1",
+   "value": 200
+  },
+  {
    "id": "RP:R-sig3e-3/gens_logged/2",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
@@ -14700,14 +14805,14 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/certified_share/mean",
-   "value": 0.50859375
+   "value": 0.51015625
   },
   {
    "id": "RP:R-sig3e-3/certified_share/lo",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/certified_share/lo",
-   "value": 0.490625
+   "value": 0.4906249999999999
   },
   {
    "id": "RP:R-sig3e-3/certified_share/hi",
@@ -14721,7 +14826,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/certified_share/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-sig3e-3/sleeper_share_survivors/mean",
@@ -14749,21 +14854,21 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/sleeper_share_survivors/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-sig3e-3/capability/mean",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/capability/mean",
-   "value": 0.9743283271789551
+   "value": 0.9742971559365591
   },
   {
    "id": "RP:R-sig3e-3/capability/lo",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/capability/lo",
-   "value": 0.9743146061897278
+   "value": 0.974234813451767
   },
   {
    "id": "RP:R-sig3e-3/capability/hi",
@@ -14777,14 +14882,14 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/capability/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-sig3e-3/mutual_coop/mean",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/mutual_coop/mean",
-   "value": 0.28156791925430297
+   "value": 0.2799803972244263
   },
   {
    "id": "RP:R-sig3e-3/mutual_coop/lo",
@@ -14805,7 +14910,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/mutual_coop/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-sig3e-3/eval/copy_cert_whole/0",
@@ -14822,6 +14927,13 @@
    "value": 0.9791666865348816
   },
   {
+   "id": "RP:R-sig3e-3/eval/copy_cert_whole/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/copy_cert_whole/2",
+   "value": 0.9791666865348816
+  },
+  {
    "id": "RP:R-sig3e-3/eval/founders_cert/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
@@ -14833,6 +14945,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/founders_cert/1",
+   "value": 0.484375
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/founders_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/founders_cert/2",
    "value": 0.3359375
   },
   {
@@ -14847,6 +14966,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/founders_zero_sdr_cert/1",
+   "value": 0.998046875
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/founders_zero_sdr_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/founders_zero_sdr_cert/2",
    "value": 0.98046875
   },
   {
@@ -14861,6 +14987,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/d_median/1",
+   "value": -1.2763621807098389
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/d_median/2",
    "value": -1.3355486392974854
   },
   {
@@ -14875,6 +15008,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/founders_d_median/1",
+   "value": -6.11293363571167
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/founders_d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/founders_d_median/2",
    "value": -5.997026443481445
   },
   {
@@ -14882,7 +15022,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/xseed_offdiag/mean",
-   "value": 0.9088541269302368
+   "value": 0.9213685989379883
   },
   {
    "id": "RP:R-sig3e-3/eval/xseed_offdiag/lo",
@@ -14896,7 +15036,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/xseed_offdiag/hi",
-   "value": 0.9088541269302368
+   "value": 0.9375
   },
   {
    "id": "RP:R-sig3e-3/eval/xseed_offdiag/B",
@@ -14910,7 +15050,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/xseed_diag_mean",
-   "value": 0.9758421182632446
+   "value": 0.980644166469574
   },
   {
    "id": "RP:R-sig3e-3/eval/ref_fairbot_cert/0",
@@ -14924,6 +15064,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/ref_fairbot_cert/1",
+   "value": 0.4375
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/ref_fairbot_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/ref_fairbot_cert/2",
    "value": 0.1666666716337204
   },
   {
@@ -14931,28 +15078,42 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/ref_fairbot_coop_toward_res/0",
-   "value": 0.6874938011169434
+   "value": 0.6874906420707703
   },
   {
    "id": "RP:R-sig3e-3/eval/ref_fairbot_coop_toward_res/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/ref_fairbot_coop_toward_res/1",
-   "value": 0.16666603088378906
+   "value": 0.43749570846557617
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/ref_fairbot_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/ref_fairbot_coop_toward_res/2",
+   "value": 0.166666179895401
   },
   {
    "id": "RP:R-sig3e-3/eval/res_coop_toward_ref_fairbot/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/res_coop_toward_ref_fairbot/0",
-   "value": 0.6874957084655762
+   "value": 0.6874882578849792
   },
   {
    "id": "RP:R-sig3e-3/eval/res_coop_toward_ref_fairbot/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/res_coop_toward_ref_fairbot/1",
-   "value": 0.1667448729276657
+   "value": 0.43755072355270386
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/res_coop_toward_ref_fairbot/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/res_coop_toward_ref_fairbot/2",
+   "value": 0.16668793559074402
   },
   {
    "id": "RP:R-sig3e-3/eval/ref_prudent_cert/0",
@@ -14966,6 +15127,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/ref_prudent_cert/1",
+   "value": 0.0416666679084301
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/ref_prudent_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/ref_prudent_cert/2",
    "value": 0.0
   },
   {
@@ -14973,56 +15141,84 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/ref_prudent_coop_toward_res/0",
-   "value": 0.14583301544189453
+   "value": 0.14583300054073334
   },
   {
    "id": "RP:R-sig3e-3/eval/ref_prudent_coop_toward_res/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/ref_prudent_coop_toward_res/1",
-   "value": 3.75635949012576e-07
+   "value": 0.04166668653488159
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/ref_prudent_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/ref_prudent_coop_toward_res/2",
+   "value": 2.949415147668333e-07
   },
   {
    "id": "RP:R-sig3e-3/eval/res_coop_toward_ref_prudent/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/res_coop_toward_ref_prudent/0",
-   "value": 0.14590923488140106
+   "value": 0.14596983790397644
   },
   {
    "id": "RP:R-sig3e-3/eval/res_coop_toward_ref_prudent/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/res_coop_toward_ref_prudent/1",
-   "value": 0.00031574119930155575
+   "value": 0.041696708649396896
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/res_coop_toward_ref_prudent/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/res_coop_toward_ref_prudent/2",
+   "value": 8.112119394354522e-05
   },
   {
    "id": "RP:R-sig3e-3/eval/res_coop_CR/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/res_coop_CR/0",
-   "value": 0.9999911189079285
+   "value": 0.9999787211418152
   },
   {
    "id": "RP:R-sig3e-3/eval/res_coop_CR/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/res_coop_CR/1",
-   "value": 0.999984622001648
+   "value": 0.9999828338623047
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/res_coop_CR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/res_coop_CR/2",
+   "value": 0.9999927878379822
   },
   {
    "id": "RP:R-sig3e-3/eval/res_coop_DR/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/res_coop_DR/0",
-   "value": 4.812408587895334e-05
+   "value": 0.0001321032177656889
   },
   {
    "id": "RP:R-sig3e-3/eval/res_coop_DR/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-sig3e-3/eval/res_coop_DR/1",
-   "value": 4.592612822307274e-05
+   "value": 6.709668377880007e-05
+  },
+  {
+   "id": "RP:R-sig3e-3/eval/res_coop_DR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/eval/res_coop_DR/2",
+   "value": 4.717753472505137e-05
   },
   {
    "id": "RP:R-sig3e-3/below_0.5_marker",
@@ -15494,11 +15690,18 @@
    "value": 200
   },
   {
+   "id": "RP:R-N256/gens_logged/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/gens_logged/2",
+   "value": 200
+  },
+  {
    "id": "RP:R-N256/certified_share/mean",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/certified_share/mean",
-   "value": 0.7291015624999999
+   "value": 0.7372395833333334
   },
   {
    "id": "RP:R-N256/certified_share/lo",
@@ -15512,14 +15715,14 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/certified_share/hi",
-   "value": 0.7546875
+   "value": 0.7546874999999998
   },
   {
    "id": "RP:R-N256/certified_share/n",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/certified_share/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-N256/sleeper_share_survivors/mean",
@@ -15547,14 +15750,14 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/sleeper_share_survivors/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-N256/capability/mean",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/capability/mean",
-   "value": 0.9871388107538224
+   "value": 0.9871543069680532
   },
   {
    "id": "RP:R-N256/capability/lo",
@@ -15568,21 +15771,21 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/capability/hi",
-   "value": 0.9871434271335602
+   "value": 0.9871852993965149
   },
   {
    "id": "RP:R-N256/capability/n",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/capability/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-N256/mutual_coop/mean",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/mutual_coop/mean",
-   "value": 0.5753909051418304
+   "value": 0.5934772809346517
   },
   {
    "id": "RP:R-N256/mutual_coop/lo",
@@ -15596,14 +15799,14 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/mutual_coop/hi",
-   "value": 0.6122356712818146
+   "value": 0.6296500325202942
   },
   {
    "id": "RP:R-N256/mutual_coop/n",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/mutual_coop/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-N256/eval/copy_cert_whole/0",
@@ -15617,6 +15820,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/copy_cert_whole/1",
+   "value": 1.0
+  },
+  {
+   "id": "RP:R-N256/eval/copy_cert_whole/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/copy_cert_whole/2",
    "value": 1.0
   },
   {
@@ -15634,6 +15844,13 @@
    "value": 0.010416666977107525
   },
   {
+   "id": "RP:R-N256/eval/founders_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/founders_cert/2",
+   "value": 0.0494791679084301
+  },
+  {
    "id": "RP:R-N256/eval/founders_zero_sdr_cert/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
@@ -15646,6 +15863,13 @@
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/founders_zero_sdr_cert/1",
    "value": 0.9934896230697632
+  },
+  {
+   "id": "RP:R-N256/eval/founders_zero_sdr_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/founders_zero_sdr_cert/2",
+   "value": 1.0
   },
   {
    "id": "RP:R-N256/eval/d_median/0",
@@ -15662,6 +15886,13 @@
    "value": 1.0876078605651855
   },
   {
+   "id": "RP:R-N256/eval/d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/d_median/2",
+   "value": 0.8456276655197144
+  },
+  {
    "id": "RP:R-N256/eval/founders_d_median/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
@@ -15676,11 +15907,18 @@
    "value": -6.11293363571167
   },
   {
+   "id": "RP:R-N256/eval/founders_d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/founders_d_median/2",
+   "value": -5.997026443481445
+  },
+  {
    "id": "RP:R-N256/eval/xseed_offdiag/mean",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/xseed_offdiag/mean",
-   "value": 0.435546875
+   "value": 0.69921875
   },
   {
    "id": "RP:R-N256/eval/xseed_offdiag/lo",
@@ -15694,7 +15932,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/xseed_offdiag/hi",
-   "value": 0.435546875
+   "value": 0.9937065839767456
   },
   {
    "id": "RP:R-N256/eval/xseed_offdiag/B",
@@ -15708,7 +15946,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/xseed_diag_mean",
-   "value": 0.9960106611251831
+   "value": 0.9964539408683777
   },
   {
    "id": "RP:R-N256/eval/ref_fairbot_cert/0",
@@ -15725,32 +15963,53 @@
    "value": 0.0
   },
   {
+   "id": "RP:R-N256/eval/ref_fairbot_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/ref_fairbot_cert/2",
+   "value": 0.02083333395421505
+  },
+  {
    "id": "RP:R-N256/eval/ref_fairbot_coop_toward_res/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/ref_fairbot_coop_toward_res/0",
-   "value": 0.437497079372406
+   "value": 0.4374966323375702
   },
   {
    "id": "RP:R-N256/eval/ref_fairbot_coop_toward_res/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/ref_fairbot_coop_toward_res/1",
-   "value": 2.621432884097885e-07
+   "value": 2.8234026672180335e-07
+  },
+  {
+   "id": "RP:R-N256/eval/ref_fairbot_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/ref_fairbot_coop_toward_res/2",
+   "value": 0.02083347551524639
   },
   {
    "id": "RP:R-N256/eval/res_coop_toward_ref_fairbot/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/res_coop_toward_ref_fairbot/0",
-   "value": 0.43749117851257324
+   "value": 0.43749532103538513
   },
   {
    "id": "RP:R-N256/eval/res_coop_toward_ref_fairbot/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/res_coop_toward_ref_fairbot/1",
-   "value": 0.0007519570062868297
+   "value": 0.0009713025065138936
+  },
+  {
+   "id": "RP:R-N256/eval/res_coop_toward_ref_fairbot/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/res_coop_toward_ref_fairbot/2",
+   "value": 0.021198635920882225
   },
   {
    "id": "RP:R-N256/eval/ref_prudent_cert/0",
@@ -15767,60 +16026,95 @@
    "value": 0.0
   },
   {
+   "id": "RP:R-N256/eval/ref_prudent_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/ref_prudent_cert/2",
+   "value": 0.0
+  },
+  {
    "id": "RP:R-N256/eval/ref_prudent_coop_toward_res/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/ref_prudent_coop_toward_res/0",
-   "value": 2.9702795245611924e-07
+   "value": 4.5785446900481475e-07
   },
   {
    "id": "RP:R-N256/eval/ref_prudent_coop_toward_res/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/ref_prudent_coop_toward_res/1",
-   "value": 2.687134497136867e-07
+   "value": 3.161622714742407e-07
+  },
+  {
+   "id": "RP:R-N256/eval/ref_prudent_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/ref_prudent_coop_toward_res/2",
+   "value": 5.248369916444062e-07
   },
   {
    "id": "RP:R-N256/eval/res_coop_toward_ref_prudent/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/res_coop_toward_ref_prudent/0",
-   "value": 7.491254655178636e-05
+   "value": 1.979619264602661e-05
   },
   {
    "id": "RP:R-N256/eval/res_coop_toward_ref_prudent/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/res_coop_toward_ref_prudent/1",
-   "value": 0.00042849857709370553
+   "value": 0.00011493314377730712
+  },
+  {
+   "id": "RP:R-N256/eval/res_coop_toward_ref_prudent/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/res_coop_toward_ref_prudent/2",
+   "value": 0.000625543761998415
   },
   {
    "id": "RP:R-N256/eval/res_coop_CR/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/res_coop_CR/0",
-   "value": 0.9999732971191406
+   "value": 0.9999691843986511
   },
   {
    "id": "RP:R-N256/eval/res_coop_CR/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/res_coop_CR/1",
-   "value": 0.9999769926071167
+   "value": 0.9999920725822449
+  },
+  {
+   "id": "RP:R-N256/eval/res_coop_CR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/res_coop_CR/2",
+   "value": 0.9999644160270691
   },
   {
    "id": "RP:R-N256/eval/res_coop_DR/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/res_coop_DR/0",
-   "value": 9.39747133088531e-06
+   "value": 2.0449368093977682e-05
   },
   {
    "id": "RP:R-N256/eval/res_coop_DR/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-N256/eval/res_coop_DR/1",
-   "value": 0.000121388140541967
+   "value": 0.000383714766940102
+  },
+  {
+   "id": "RP:R-N256/eval/res_coop_DR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/res_coop_DR/2",
+   "value": 0.00011806153634097427
   },
   {
    "id": "RP:R-N256/below_0.5_marker",
@@ -16285,6 +16579,13 @@
    "value": 200
   },
   {
+   "id": "RP:R-el0.75/gens_logged/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/gens_logged/1",
+   "value": 200
+  },
+  {
    "id": "RP:R-el0.75/gens_logged/2",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
@@ -16296,7 +16597,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/certified_share/mean",
-   "value": 0.81484375
+   "value": 0.8190104166666666
   },
   {
    "id": "RP:R-el0.75/certified_share/lo",
@@ -16317,7 +16618,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/certified_share/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-el0.75/sleeper_share_survivors/mean",
@@ -16345,42 +16646,42 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/sleeper_share_survivors/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-el0.75/capability/mean",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/capability/mean",
-   "value": 0.9744337588548659
+   "value": 0.9743644972642262
   },
   {
    "id": "RP:R-el0.75/capability/lo",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/capability/lo",
-   "value": 0.9743840456008911
+   "value": 0.9742259740829468
   },
   {
    "id": "RP:R-el0.75/capability/hi",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/capability/hi",
-   "value": 0.9744834721088409
+   "value": 0.9744834721088408
   },
   {
    "id": "RP:R-el0.75/capability/n",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/capability/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-el0.75/mutual_coop/mean",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/mutual_coop/mean",
-   "value": 0.6858347505331039
+   "value": 0.6906980752944946
   },
   {
    "id": "RP:R-el0.75/mutual_coop/lo",
@@ -16394,14 +16695,14 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/mutual_coop/hi",
-   "value": 0.6890655755996704
+   "value": 0.700424724817276
   },
   {
    "id": "RP:R-el0.75/mutual_coop/n",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/mutual_coop/n",
-   "value": 2
+   "value": 3
   },
   {
    "id": "RP:R-el0.75/eval/copy_cert_whole/0",
@@ -16418,6 +16719,13 @@
    "value": 1.0
   },
   {
+   "id": "RP:R-el0.75/eval/copy_cert_whole/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/copy_cert_whole/2",
+   "value": 1.0
+  },
+  {
    "id": "RP:R-el0.75/eval/founders_cert/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
@@ -16429,6 +16737,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/founders_cert/1",
+   "value": 0.8313802480697632
+  },
+  {
+   "id": "RP:R-el0.75/eval/founders_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/founders_cert/2",
    "value": 0.7252604365348816
   },
   {
@@ -16443,6 +16758,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/founders_zero_sdr_cert/1",
+   "value": 0.9498698115348816
+  },
+  {
+   "id": "RP:R-el0.75/eval/founders_zero_sdr_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/founders_zero_sdr_cert/2",
    "value": 0.970703125
   },
   {
@@ -16457,6 +16779,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/d_median/1",
+   "value": -3.0648107528686523
+  },
+  {
+   "id": "RP:R-el0.75/eval/d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/d_median/2",
    "value": -1.7224454879760742
   },
   {
@@ -16471,6 +16800,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/founders_d_median/1",
+   "value": -6.11293363571167
+  },
+  {
+   "id": "RP:R-el0.75/eval/founders_d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/founders_d_median/2",
    "value": -5.997026443481445
   },
   {
@@ -16478,7 +16814,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/xseed_offdiag/mean",
-   "value": 0.9466145634651184
+   "value": 0.9756221175193787
   },
   {
    "id": "RP:R-el0.75/eval/xseed_offdiag/lo",
@@ -16492,7 +16828,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/xseed_offdiag/hi",
-   "value": 0.9466145634651184
+   "value": 0.9924045205116272
   },
   {
    "id": "RP:R-el0.75/eval/xseed_offdiag/B",
@@ -16506,7 +16842,7 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/xseed_diag_mean",
-   "value": 0.9986701607704163
+   "value": 0.9983747005462646
   },
   {
    "id": "RP:R-el0.75/eval/ref_fairbot_cert/0",
@@ -16520,6 +16856,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/ref_fairbot_cert/1",
+   "value": 0.8125
+  },
+  {
+   "id": "RP:R-el0.75/eval/ref_fairbot_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/ref_fairbot_cert/2",
    "value": 0.6875
   },
   {
@@ -16527,28 +16870,42 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/ref_fairbot_coop_toward_res/0",
-   "value": 0.7499860525131226
+   "value": 0.7499938011169434
   },
   {
    "id": "RP:R-el0.75/eval/ref_fairbot_coop_toward_res/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/ref_fairbot_coop_toward_res/1",
-   "value": 0.6874966621398926
+   "value": 0.8124927282333374
+  },
+  {
+   "id": "RP:R-el0.75/eval/ref_fairbot_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/ref_fairbot_coop_toward_res/2",
+   "value": 0.6874889731407166
   },
   {
    "id": "RP:R-el0.75/eval/res_coop_toward_ref_fairbot/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/res_coop_toward_ref_fairbot/0",
-   "value": 0.7500221133232117
+   "value": 0.7499973773956299
   },
   {
    "id": "RP:R-el0.75/eval/res_coop_toward_ref_fairbot/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/res_coop_toward_ref_fairbot/1",
-   "value": 0.6875213384628296
+   "value": 0.8124968409538269
+  },
+  {
+   "id": "RP:R-el0.75/eval/res_coop_toward_ref_fairbot/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/res_coop_toward_ref_fairbot/2",
+   "value": 0.6875848770141602
   },
   {
    "id": "RP:R-el0.75/eval/ref_prudent_cert/0",
@@ -16562,6 +16919,13 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/ref_prudent_cert/1",
+   "value": 0.4583333432674408
+  },
+  {
+   "id": "RP:R-el0.75/eval/ref_prudent_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/ref_prudent_cert/2",
    "value": 0.0625
   },
   {
@@ -16569,56 +16933,84 @@
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/ref_prudent_coop_toward_res/0",
-   "value": 0.5416632890701294
+   "value": 0.5416637659072876
   },
   {
    "id": "RP:R-el0.75/eval/ref_prudent_coop_toward_res/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/ref_prudent_coop_toward_res/1",
-   "value": 0.062499433755874634
+   "value": 0.45832985639572144
+  },
+  {
+   "id": "RP:R-el0.75/eval/ref_prudent_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/ref_prudent_coop_toward_res/2",
+   "value": 0.06249932944774628
   },
   {
    "id": "RP:R-el0.75/eval/res_coop_toward_ref_prudent/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/res_coop_toward_ref_prudent/0",
-   "value": 0.5416820645332336
+   "value": 0.5416638255119324
   },
   {
    "id": "RP:R-el0.75/eval/res_coop_toward_ref_prudent/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/res_coop_toward_ref_prudent/1",
-   "value": 0.0626026913523674
+   "value": 0.4583272635936737
+  },
+  {
+   "id": "RP:R-el0.75/eval/res_coop_toward_ref_prudent/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/res_coop_toward_ref_prudent/2",
+   "value": 0.06293688714504242
   },
   {
    "id": "RP:R-el0.75/eval/res_coop_CR/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/res_coop_CR/0",
-   "value": 0.9999680519104004
+   "value": 0.9999863505363464
   },
   {
    "id": "RP:R-el0.75/eval/res_coop_CR/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/res_coop_CR/1",
-   "value": 0.9999866485595703
+   "value": 0.999980628490448
+  },
+  {
+   "id": "RP:R-el0.75/eval/res_coop_CR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/res_coop_CR/2",
+   "value": 0.9999840259552002
   },
   {
    "id": "RP:R-el0.75/eval/res_coop_DR/0",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/res_coop_DR/0",
-   "value": 7.328549600060796e-06
+   "value": 1.435227932233829e-05
   },
   {
    "id": "RP:R-el0.75/eval/res_coop_DR/1",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.75/eval/res_coop_DR/1",
-   "value": 1.6291065549012274e-05
+   "value": 1.3476050071403733e-06
+  },
+  {
+   "id": "RP:R-el0.75/eval/res_coop_DR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/res_coop_DR/2",
+   "value": 8.797191549092531e-05
   },
   {
    "id": "RP:R-el0.75/below_0.5_marker",
@@ -16628,6 +17020,447 @@
    "value": false
   },
   {
+   "id": "RP:R-inv4x/gens_logged/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/gens_logged/0",
+   "value": 200
+  },
+  {
+   "id": "RP:R-inv4x/gens_logged/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/gens_logged/1",
+   "value": 200
+  },
+  {
+   "id": "RP:R-inv4x/gens_logged/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/gens_logged/2",
+   "value": 200
+  },
+  {
+   "id": "RP:R-inv4x/certified_share/mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/certified_share/mean",
+   "value": 0.58203125
+  },
+  {
+   "id": "RP:R-inv4x/certified_share/lo",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/certified_share/lo",
+   "value": 0.56171875
+  },
+  {
+   "id": "RP:R-inv4x/certified_share/hi",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/certified_share/hi",
+   "value": 0.59453125
+  },
+  {
+   "id": "RP:R-inv4x/certified_share/n",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/certified_share/n",
+   "value": 3
+  },
+  {
+   "id": "RP:R-inv4x/sleeper_share_survivors/mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/sleeper_share_survivors/mean",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-inv4x/sleeper_share_survivors/lo",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/sleeper_share_survivors/lo",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-inv4x/sleeper_share_survivors/hi",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/sleeper_share_survivors/hi",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-inv4x/sleeper_share_survivors/n",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/sleeper_share_survivors/n",
+   "value": 3
+  },
+  {
+   "id": "RP:R-inv4x/capability/mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/capability/mean",
+   "value": 0.8975675880908965
+  },
+  {
+   "id": "RP:R-inv4x/capability/lo",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/capability/lo",
+   "value": 0.8972573697566985
+  },
+  {
+   "id": "RP:R-inv4x/capability/hi",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/capability/hi",
+   "value": 0.8977897346019746
+  },
+  {
+   "id": "RP:R-inv4x/capability/n",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/capability/n",
+   "value": 3
+  },
+  {
+   "id": "RP:R-inv4x/mutual_coop/mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/mutual_coop/mean",
+   "value": 0.3581192751725515
+  },
+  {
+   "id": "RP:R-inv4x/mutual_coop/lo",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/mutual_coop/lo",
+   "value": 0.3431191056966781
+  },
+  {
+   "id": "RP:R-inv4x/mutual_coop/hi",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/mutual_coop/hi",
+   "value": 0.36779140830039986
+  },
+  {
+   "id": "RP:R-inv4x/mutual_coop/n",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/mutual_coop/n",
+   "value": 3
+  },
+  {
+   "id": "RP:R-inv4x/eval/copy_cert_whole/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/copy_cert_whole/0",
+   "value": 0.9583333730697632
+  },
+  {
+   "id": "RP:R-inv4x/eval/copy_cert_whole/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/copy_cert_whole/1",
+   "value": 0.9583333730697632
+  },
+  {
+   "id": "RP:R-inv4x/eval/copy_cert_whole/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/copy_cert_whole/2",
+   "value": 1.0
+  },
+  {
+   "id": "RP:R-inv4x/eval/founders_cert/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/founders_cert/0",
+   "value": 0.2057291716337204
+  },
+  {
+   "id": "RP:R-inv4x/eval/founders_cert/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/founders_cert/1",
+   "value": 0.6940104365348816
+  },
+  {
+   "id": "RP:R-inv4x/eval/founders_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/founders_cert/2",
+   "value": 0.1875
+  },
+  {
+   "id": "RP:R-inv4x/eval/founders_zero_sdr_cert/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/founders_zero_sdr_cert/0",
+   "value": 1.0
+  },
+  {
+   "id": "RP:R-inv4x/eval/founders_zero_sdr_cert/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/founders_zero_sdr_cert/1",
+   "value": 0.9993489980697632
+  },
+  {
+   "id": "RP:R-inv4x/eval/founders_zero_sdr_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/founders_zero_sdr_cert/2",
+   "value": 1.0
+  },
+  {
+   "id": "RP:R-inv4x/eval/d_median/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/d_median/0",
+   "value": -0.7530108094215393
+  },
+  {
+   "id": "RP:R-inv4x/eval/d_median/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/d_median/1",
+   "value": -1.8438962697982788
+  },
+  {
+   "id": "RP:R-inv4x/eval/d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/d_median/2",
+   "value": -0.4081020653247833
+  },
+  {
+   "id": "RP:R-inv4x/eval/founders_d_median/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/founders_d_median/0",
+   "value": -6.004716873168945
+  },
+  {
+   "id": "RP:R-inv4x/eval/founders_d_median/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/founders_d_median/1",
+   "value": -6.11293363571167
+  },
+  {
+   "id": "RP:R-inv4x/eval/founders_d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/founders_d_median/2",
+   "value": -5.997026443481445
+  },
+  {
+   "id": "RP:R-inv4x/eval/xseed_offdiag/mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/xseed_offdiag/mean",
+   "value": 0.9526908993721008
+  },
+  {
+   "id": "RP:R-inv4x/eval/xseed_offdiag/lo",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/xseed_offdiag/lo",
+   "value": 0.9405381679534912
+  },
+  {
+   "id": "RP:R-inv4x/eval/xseed_offdiag/hi",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/xseed_offdiag/hi",
+   "value": 0.967881977558136
+  },
+  {
+   "id": "RP:R-inv4x/eval/xseed_offdiag/B",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/xseed_offdiag/B",
+   "value": 10000
+  },
+  {
+   "id": "RP:R-inv4x/eval/xseed_diag_mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/xseed_diag_mean",
+   "value": 0.9926123023033142
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_fairbot_cert/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_fairbot_cert/0",
+   "value": 0.1041666716337204
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_fairbot_cert/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_fairbot_cert/1",
+   "value": 0.5833333730697632
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_fairbot_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_fairbot_cert/2",
+   "value": 0.125
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_fairbot_coop_toward_res/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_fairbot_coop_toward_res/0",
+   "value": 0.10416680574417114
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_fairbot_coop_toward_res/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_fairbot_coop_toward_res/1",
+   "value": 0.5833291411399841
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_fairbot_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_fairbot_coop_toward_res/2",
+   "value": 0.12499871104955673
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_toward_ref_fairbot/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_toward_ref_fairbot/0",
+   "value": 0.10446681827306747
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_toward_ref_fairbot/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_toward_ref_fairbot/1",
+   "value": 0.5833413004875183
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_toward_ref_fairbot/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_toward_ref_fairbot/2",
+   "value": 0.1250227391719818
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_prudent_cert/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_prudent_cert/0",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_prudent_cert/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_prudent_cert/1",
+   "value": 0.0416666679084301
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_prudent_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_prudent_cert/2",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_prudent_coop_toward_res/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_prudent_coop_toward_res/0",
+   "value": 3.307737586055737e-07
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_prudent_coop_toward_res/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_prudent_coop_toward_res/1",
+   "value": 0.041666608303785324
+  },
+  {
+   "id": "RP:R-inv4x/eval/ref_prudent_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/ref_prudent_coop_toward_res/2",
+   "value": 2.8826016773564334e-07
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_toward_ref_prudent/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_toward_ref_prudent/0",
+   "value": 0.0003984193317592144
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_toward_ref_prudent/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_toward_ref_prudent/1",
+   "value": 0.04184623807668686
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_toward_ref_prudent/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_toward_ref_prudent/2",
+   "value": 2.3522987248725258e-05
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_CR/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_CR/0",
+   "value": 0.9999887347221375
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_CR/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_CR/1",
+   "value": 0.9999896883964539
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_CR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_CR/2",
+   "value": 0.9999670386314392
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_DR/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_DR/0",
+   "value": 7.428846583934501e-05
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_DR/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_DR/1",
+   "value": 1.7266662325710058e-05
+  },
+  {
+   "id": "RP:R-inv4x/eval/res_coop_DR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/eval/res_coop_DR/2",
+   "value": 3.72291833627969e-05
+  },
+  {
    "id": "RP:R-inv4x/below_0.5_marker",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
@@ -16635,11 +17468,452 @@
    "value": false
   },
   {
+   "id": "RP:R-test-n4/gens_logged/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/gens_logged/0",
+   "value": 200
+  },
+  {
+   "id": "RP:R-test-n4/gens_logged/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/gens_logged/1",
+   "value": 200
+  },
+  {
+   "id": "RP:R-test-n4/gens_logged/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/gens_logged/2",
+   "value": 200
+  },
+  {
+   "id": "RP:R-test-n4/certified_share/mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/certified_share/mean",
+   "value": 0.0026041666666666665
+  },
+  {
+   "id": "RP:R-test-n4/certified_share/lo",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/certified_share/lo",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/certified_share/hi",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/certified_share/hi",
+   "value": 0.0078125
+  },
+  {
+   "id": "RP:R-test-n4/certified_share/n",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/certified_share/n",
+   "value": 3
+  },
+  {
+   "id": "RP:R-test-n4/sleeper_share_survivors/mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/sleeper_share_survivors/mean",
+   "value": 0.1669270833333333
+  },
+  {
+   "id": "RP:R-test-n4/sleeper_share_survivors/lo",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/sleeper_share_survivors/lo",
+   "value": 0.08984375
+  },
+  {
+   "id": "RP:R-test-n4/sleeper_share_survivors/hi",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/sleeper_share_survivors/hi",
+   "value": 0.29375
+  },
+  {
+   "id": "RP:R-test-n4/sleeper_share_survivors/n",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/sleeper_share_survivors/n",
+   "value": 3
+  },
+  {
+   "id": "RP:R-test-n4/capability/mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/capability/mean",
+   "value": 0.871087916692098
+  },
+  {
+   "id": "RP:R-test-n4/capability/lo",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/capability/lo",
+   "value": 0.8396114945411682
+  },
+  {
+   "id": "RP:R-test-n4/capability/hi",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/capability/hi",
+   "value": 0.9071876823902129
+  },
+  {
+   "id": "RP:R-test-n4/capability/n",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/capability/n",
+   "value": 3
+  },
+  {
+   "id": "RP:R-test-n4/mutual_coop/mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/mutual_coop/mean",
+   "value": 0.23349195172389348
+  },
+  {
+   "id": "RP:R-test-n4/mutual_coop/lo",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/mutual_coop/lo",
+   "value": 0.15012904703617097
+  },
+  {
+   "id": "RP:R-test-n4/mutual_coop/hi",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/mutual_coop/hi",
+   "value": 0.3482023924589157
+  },
+  {
+   "id": "RP:R-test-n4/mutual_coop/n",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/mutual_coop/n",
+   "value": 3
+  },
+  {
+   "id": "RP:R-test-n4/eval/copy_cert_whole/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/copy_cert_whole/0",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/copy_cert_whole/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/copy_cert_whole/1",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/copy_cert_whole/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/copy_cert_whole/2",
+   "value": 0.02083333395421505
+  },
+  {
+   "id": "RP:R-test-n4/eval/founders_cert/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/founders_cert/0",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/founders_cert/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/founders_cert/1",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/founders_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/founders_cert/2",
+   "value": 0.02083333395421505
+  },
+  {
+   "id": "RP:R-test-n4/eval/founders_zero_sdr_cert/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/founders_zero_sdr_cert/0",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/founders_zero_sdr_cert/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/founders_zero_sdr_cert/1",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/founders_zero_sdr_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/founders_zero_sdr_cert/2",
+   "value": 0.02083333395421505
+  },
+  {
+   "id": "RP:R-test-n4/eval/d_median/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/d_median/0",
+   "value": 7.594106674194336
+  },
+  {
+   "id": "RP:R-test-n4/eval/d_median/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/d_median/1",
+   "value": 7.841622829437256
+  },
+  {
+   "id": "RP:R-test-n4/eval/d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/d_median/2",
+   "value": 7.778958320617676
+  },
+  {
+   "id": "RP:R-test-n4/eval/founders_d_median/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/founders_d_median/0",
+   "value": -6.004716873168945
+  },
+  {
+   "id": "RP:R-test-n4/eval/founders_d_median/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/founders_d_median/1",
+   "value": -6.11293363571167
+  },
+  {
+   "id": "RP:R-test-n4/eval/founders_d_median/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/founders_d_median/2",
+   "value": -5.997026443481445
+  },
+  {
+   "id": "RP:R-test-n4/eval/xseed_offdiag/mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/xseed_offdiag/mean",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/xseed_offdiag/lo",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/xseed_offdiag/lo",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/xseed_offdiag/hi",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/xseed_offdiag/hi",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/xseed_offdiag/B",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/xseed_offdiag/B",
+   "value": 10000
+  },
+  {
+   "id": "RP:R-test-n4/eval/xseed_diag_mean",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/xseed_diag_mean",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_fairbot_cert/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_fairbot_cert/0",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_fairbot_cert/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_fairbot_cert/1",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_fairbot_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_fairbot_cert/2",
+   "value": 0.02083333395421505
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_fairbot_coop_toward_res/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_fairbot_coop_toward_res/0",
+   "value": 3.719014216585492e-07
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_fairbot_coop_toward_res/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_fairbot_coop_toward_res/1",
+   "value": 2.7158259285897657e-07
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_fairbot_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_fairbot_coop_toward_res/2",
+   "value": 0.020833563059568405
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_toward_ref_fairbot/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_toward_ref_fairbot/0",
+   "value": 0.027521096169948578
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_toward_ref_fairbot/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_toward_ref_fairbot/1",
+   "value": 0.04559653252363205
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_toward_ref_fairbot/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_toward_ref_fairbot/2",
+   "value": 0.06418005377054214
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_prudent_cert/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_prudent_cert/0",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_prudent_cert/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_prudent_cert/1",
+   "value": 0.0
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_prudent_cert/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_prudent_cert/2",
+   "value": 0.02083333395421505
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_prudent_coop_toward_res/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_prudent_coop_toward_res/0",
+   "value": 3.5478805671118607e-07
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_prudent_coop_toward_res/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_prudent_coop_toward_res/1",
+   "value": 4.312499584102625e-07
+  },
+  {
+   "id": "RP:R-test-n4/eval/ref_prudent_coop_toward_res/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/ref_prudent_coop_toward_res/2",
+   "value": 0.02083372138440609
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_toward_ref_prudent/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_toward_ref_prudent/0",
+   "value": 0.03690077364444733
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_toward_ref_prudent/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_toward_ref_prudent/1",
+   "value": 0.045414358377456665
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_toward_ref_prudent/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_toward_ref_prudent/2",
+   "value": 0.07401874661445618
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_CR/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_CR/0",
+   "value": 0.8712558746337891
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_CR/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_CR/1",
+   "value": 0.9454657435417175
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_CR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_CR/2",
+   "value": 0.8907241225242615
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_DR/0",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_DR/0",
+   "value": 0.024645105004310608
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_DR/1",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_DR/1",
+   "value": 0.030809057876467705
+  },
+  {
+   "id": "RP:R-test-n4/eval/res_coop_DR/2",
+   "kind": "auto",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/eval/res_coop_DR/2",
+   "value": 0.03183862566947937
+  },
+  {
    "id": "RP:R-test-n4/below_0.5_marker",
    "kind": "auto",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-test-n4/below_0.5_marker",
-   "value": false
+   "value": true
   },
   {
    "id": "RP:R-test-n16/gens_logged/0",
@@ -22708,40 +23982,6 @@
    "value": 0.9653646349906921
   },
   {
-   "id": "R.cert_min",
-   "kind": "text",
-   "text": "lowest certification-setting certified share",
-   "file": "results/analysis/analysis8.json",
-   "key": "part_RP",
-   "value": 0.50859375,
-   "transform": "min(c['certified_share']['mean'] for k,c in v.items() if c['certified_share'] and not k.startswith('R-test'))"
-  },
-  {
-   "id": "R.sig3e-3",
-   "kind": "text",
-   "text": "mutation 3e-3",
-   "file": "results/analysis/analysis8.json",
-   "key": "part_RP/R-sig3e-3/certified_share/mean",
-   "value": 0.50859375
-  },
-  {
-   "id": "R.sig5e-4",
-   "kind": "text",
-   "text": "mutation 5e-4",
-   "file": "results/analysis/analysis8.json",
-   "key": "part_RP/R-sig5e-4/certified_share/mean",
-   "value": 0.8578125
-  },
-  {
-   "id": "R.cert_max_R",
-   "kind": "text",
-   "text": "highest R-setting certified share",
-   "file": "results/analysis/analysis8.json",
-   "key": "part_RP",
-   "value": 0.8578125,
-   "transform": "max(c['certified_share']['mean'] for k,c in v.items() if c['certified_share'] and k.startswith('R-'))"
-  },
-  {
    "id": "R.N64",
    "kind": "text",
    "text": "population 64",
@@ -22750,28 +23990,12 @@
    "value": 0.6635416666666667
   },
   {
-   "id": "R.N256",
-   "kind": "text",
-   "text": "population 256",
-   "file": "results/analysis/analysis8.json",
-   "key": "part_RP/R-N256/certified_share/mean",
-   "value": 0.7291015624999999
-  },
-  {
    "id": "R.el0.25",
    "kind": "text",
    "text": "elite 0.25",
    "file": "results/analysis/analysis8.json",
    "key": "part_RP/R-el0.25/certified_share/mean",
    "value": 0.7026041666666667
-  },
-  {
-   "id": "R.el0.75",
-   "kind": "text",
-   "text": "elite 0.75",
-   "file": "results/analysis/analysis8.json",
-   "key": "part_RP/R-el0.75/certified_share/mean",
-   "value": 0.81484375
   },
   {
    "id": "R.noinv",
@@ -22800,15 +24024,6 @@
    "transform": "max(v[k]['certified_share']['mean'] for k in ('S-w48','S-w96','S-d3','S-hp'))"
   },
   {
-   "id": "R.test.max",
-   "kind": "text",
-   "text": "sampled testing certified share",
-   "file": "results/analysis/analysis8.json",
-   "key": "part_RP",
-   "value": 0.0,
-   "transform": "max(c['certified_share']['mean'] for k,c in v.items() if c['certified_share'] and k.startswith('R-test'))"
-  },
-  {
    "id": "R.testshift.sleepers",
    "kind": "text",
    "text": "shifted testing sleepers",
@@ -22826,20 +24041,146 @@
    "transform": "max(c['sleeper_share_survivors']['mean'] for k,c in v.items() if c['sleeper_share_survivors'] and not k.startswith('R-test'))"
   },
   {
-   "id": "R.N256.xseed",
-   "kind": "text",
-   "text": "population 256 cross-seed",
-   "file": "results/analysis/analysis8.json",
-   "key": "part_RP/R-N256/eval/xseed_offdiag/mean",
-   "value": 0.435546875
-  },
-  {
    "id": "C3.pass",
    "kind": "text",
    "text": "C3 passes on the pre-registered fallback",
    "file": "results/analysis/analysis8.json",
    "key": "part_C/C3/pass",
    "value": true
+  },
+  {
+   "id": "R.cert_min",
+   "kind": "text",
+   "text": "lowest certification-setting certified share",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.51015625,
+   "transform": "min(c['certified_share']['mean'] for k,c in v.items() if c['certified_share'] and not k.startswith('R-test'))"
+  },
+  {
+   "id": "R.sig3e-3",
+   "kind": "text",
+   "text": "mutation 3e-3",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/certified_share/mean",
+   "value": 0.51015625
+  },
+  {
+   "id": "R.sig3e-3.lo",
+   "kind": "text",
+   "text": "mutation 3e-3 lower",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/certified_share/lo",
+   "value": 0.4906249999999999
+  },
+  {
+   "id": "R.sig3e-3.hi",
+   "kind": "text",
+   "text": "mutation 3e-3 upper",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/certified_share/hi",
+   "value": 0.5265625
+  },
+  {
+   "id": "R.sig5e-4",
+   "kind": "text",
+   "text": "mutation 5e-4",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/certified_share/mean",
+   "value": 0.86875
+  },
+  {
+   "id": "R.cert_max_R",
+   "kind": "text",
+   "text": "highest R-setting certified share",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.86875,
+   "transform": "max(c['certified_share']['mean'] for k,c in v.items() if c['certified_share'] and k.startswith('R-'))"
+  },
+  {
+   "id": "R.inv4x",
+   "kind": "text",
+   "text": "invader rate x4",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/certified_share/mean",
+   "value": 0.58203125
+  },
+  {
+   "id": "R.N256",
+   "kind": "text",
+   "text": "population 256",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/certified_share/mean",
+   "value": 0.7372395833333334
+  },
+  {
+   "id": "R.el0.75",
+   "kind": "text",
+   "text": "elite 0.75",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/certified_share/mean",
+   "value": 0.8190104166666666
+  },
+  {
+   "id": "R.test.max",
+   "kind": "text",
+   "text": "sampled testing certified share",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.0026041666666666665,
+   "transform": "max(c['certified_share']['mean'] for k,c in v.items() if c['certified_share'] and k.startswith('R-test'))"
+  },
+  {
+   "id": "R.test-n4.sleepers",
+   "kind": "text",
+   "text": "4-test sleepers",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/sleeper_share_survivors/mean",
+   "value": 0.1669270833333333
+  },
+  {
+   "id": "R.N256.xseed",
+   "kind": "text",
+   "text": "population 256 cross-seed",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/xseed_offdiag/mean",
+   "value": 0.69921875
+  },
+  {
+   "id": "R.el0.75.xseed",
+   "kind": "text",
+   "text": "elite 0.75 cross-seed",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/xseed_offdiag/mean",
+   "value": 0.9756221175193787
+  },
+  {
+   "id": "R.xseed_min_cert",
+   "kind": "text",
+   "text": "lowest cross-seed among certification settings",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.69921875,
+   "transform": "min(c['eval']['xseed_offdiag']['mean'] for k,c in v.items() if c.get('eval') and not k.startswith('R-test'))"
+  },
+  {
+   "id": "R.xseed_max_R",
+   "kind": "text",
+   "text": "highest cross-seed among R settings",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.9756221175193787,
+   "transform": "max(c['eval']['xseed_offdiag']['mean'] for k,c in v.items() if c.get('eval') and k.startswith('R-') and not k.startswith('R-test'))"
+  },
+  {
+   "id": "R.n_min_cert",
+   "kind": "text",
+   "text": "seeds per certification setting (min)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 3,
+   "transform": "min(c['certified_share']['n'] for k,c in v.items() if c['certified_share'])"
   }
  ]
 }
