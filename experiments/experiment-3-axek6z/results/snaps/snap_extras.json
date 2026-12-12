@@ -1,0 +1,90 @@
+{
+ "same_weights_replicate": [
+  {
+   "config": "gru_canon-R3",
+   "snapshot_probe": 0.058544978778070154,
+   "full_eval_probe": 0.10458487634074003,
+   "abs_diff": 0.04603989756266987
+  },
+  {
+   "config": "gru_canon-R3nc",
+   "snapshot_probe": 0.1934555141105213,
+   "full_eval_probe": 0.18158671453750383,
+   "abs_diff": 0.01186879957301748
+  }
+ ],
+ "basic": [
+  {
+   "config": "gru_canon-R3",
+   "step": 5000,
+   "p_exact": 0.8884368075756356,
+   "p_exact_lo": 0.8311120596015826,
+   "p_exact_hi": 0.9255003556609154,
+   "eligible_frac": 0.95,
+   "n_agents_body": 30
+  },
+  {
+   "config": "gru_canon-R3",
+   "step": 10000,
+   "p_exact": 0.9169927383773029,
+   "p_exact_lo": 0.8737099980935454,
+   "p_exact_hi": 0.9602754786610603,
+   "eligible_frac": 0.95,
+   "n_agents_body": 34
+  },
+  {
+   "config": "gru_canon-R3",
+   "step": 15000,
+   "p_exact": 0.9105768656707369,
+   "p_exact_lo": 0.8529010671307333,
+   "p_exact_hi": 0.9612894669175148,
+   "eligible_frac": 0.975,
+   "n_agents_body": 32
+  },
+  {
+   "config": "gru_canon-R3",
+   "step": 20000,
+   "p_exact": 0.8786948520340957,
+   "p_exact_lo": 0.8343404871062375,
+   "p_exact_hi": 0.9342846711399033,
+   "eligible_frac": 0.9,
+   "n_agents_body": 35
+  },
+  {
+   "config": "gru_canon-R3nc",
+   "step": 5000,
+   "p_exact": 0.8285355684347451,
+   "p_exact_lo": 0.7401932555250823,
+   "p_exact_hi": 0.914221316576004,
+   "eligible_frac": 0.875,
+   "n_agents_body": 26
+  },
+  {
+   "config": "gru_canon-R3nc",
+   "step": 10000,
+   "p_exact": 0.8924851454241434,
+   "p_exact_lo": 0.8384374229994137,
+   "p_exact_hi": 0.9465328678488731,
+   "eligible_frac": 0.95,
+   "n_agents_body": 30
+  },
+  {
+   "config": "gru_canon-R3nc",
+   "step": 15000,
+   "p_exact": 0.8981900915481674,
+   "p_exact_lo": 0.8478067204312538,
+   "p_exact_hi": 0.948573462665081,
+   "eligible_frac": 0.95,
+   "n_agents_body": 28
+  },
+  {
+   "config": "gru_canon-R3nc",
+   "step": 20000,
+   "p_exact": 0.795006119619029,
+   "p_exact_lo": 0.7094776700108923,
+   "p_exact_hi": 0.8482121298469792,
+   "eligible_frac": 0.825,
+   "n_agents_body": 24
+  }
+ ]
+}

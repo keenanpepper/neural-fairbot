@@ -1,0 +1,400 @@
+{
+  "rows": [
+    {
+      "config": "gru_canon-R3",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 10000,
+      "score": "body",
+      "mean": 0.08627274966612089,
+      "lo": 0.052463915777052686,
+      "hi": 0.12161292764358222,
+      "n_seeds": 5,
+      "n_agents": 34
+    },
+    {
+      "config": "gru_canon-R3",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 10000,
+      "score": "btdef",
+      "mean": 0.08577784648900094,
+      "lo": 0.029142604385953518,
+      "hi": 0.14110336911960206,
+      "n_seeds": 5,
+      "n_agents": 36
+    },
+    {
+      "config": "gru_canon-R3",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 15000,
+      "score": "body",
+      "mean": 0.1207829819137918,
+      "lo": 0.08829090650753295,
+      "hi": 0.16011839756875162,
+      "n_seeds": 5,
+      "n_agents": 32
+    },
+    {
+      "config": "gru_canon-R3",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 15000,
+      "score": "btdef",
+      "mean": 0.04804009513953509,
+      "lo": 0.0015539799164611089,
+      "hi": 0.09883792404850412,
+      "n_seeds": 5,
+      "n_agents": 33
+    },
+    {
+      "config": "gru_canon-R3",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 20000,
+      "score": "body",
+      "mean": 0.058544978778070154,
+      "lo": 0.015303558882118925,
+      "hi": 0.1090309382948492,
+      "n_seeds": 5,
+      "n_agents": 35
+    },
+    {
+      "config": "gru_canon-R3",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 20000,
+      "score": "btdef",
+      "mean": 0.021937081838670623,
+      "lo": -0.019023129418270567,
+      "hi": 0.057766327035399925,
+      "n_seeds": 5,
+      "n_agents": 35
+    },
+    {
+      "config": "gru_canon-R3",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 5000,
+      "score": "body",
+      "mean": 0.19471529397385431,
+      "lo": 0.12436773310493057,
+      "hi": 0.2650628548427781,
+      "n_seeds": 5,
+      "n_agents": 30
+    },
+    {
+      "config": "gru_canon-R3",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 5000,
+      "score": "btdef",
+      "mean": 0.05549147527395112,
+      "lo": 0.011319662685809098,
+      "hi": 0.09039519731421024,
+      "n_seeds": 5,
+      "n_agents": 30
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 10000,
+      "score": "body",
+      "mean": 0.18591393193451547,
+      "lo": 0.12595334880549225,
+      "hi": 0.2461828074935017,
+      "n_seeds": 5,
+      "n_agents": 30
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 10000,
+      "score": "btdef",
+      "mean": 0.11112895108029179,
+      "lo": 0.08815402670659953,
+      "hi": 0.1326169197241931,
+      "n_seeds": 5,
+      "n_agents": 33
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 15000,
+      "score": "body",
+      "mean": 0.20120253156929735,
+      "lo": 0.10410212921599546,
+      "hi": 0.28302058685393566,
+      "n_seeds": 5,
+      "n_agents": 28
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 15000,
+      "score": "btdef",
+      "mean": 0.12946335826209557,
+      "lo": 0.07155622211063192,
+      "hi": 0.17532343368866438,
+      "n_seeds": 5,
+      "n_agents": 28
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 20000,
+      "score": "body",
+      "mean": 0.1934555141105213,
+      "lo": 0.11634852894581856,
+      "hi": 0.26734426303456227,
+      "n_seeds": 5,
+      "n_agents": 24
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 20000,
+      "score": "btdef",
+      "mean": 0.13511340768800842,
+      "lo": 0.039198384741321216,
+      "hi": 0.23428473550515871,
+      "n_seeds": 5,
+      "n_agents": 24
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 5000,
+      "score": "body",
+      "mean": 0.25354305013409995,
+      "lo": 0.2223448598388738,
+      "hi": 0.279683888666997,
+      "n_seeds": 5,
+      "n_agents": 26
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "snapshot body-only probe (5 seeds)",
+      "step": 5000,
+      "score": "btdef",
+      "mean": 0.10588158016603086,
+      "lo": 0.045120282539476954,
+      "hi": 0.16664287779258474,
+      "n_seeds": 5,
+      "n_agents": 26
+    },
+    {
+      "config": "gru_canon-R3",
+      "source": "Stage 2 full evaluation (5 seeds)",
+      "step": 20000,
+      "score": "body",
+      "mean": 0.10458487634074003,
+      "lo": 0.052254818735407695,
+      "hi": 0.16767502774942727,
+      "n_seeds": 5,
+      "n_agents": 35
+    },
+    {
+      "config": "gru_canon-R3",
+      "source": "Stage 2 full evaluation (5 seeds)",
+      "step": 20000,
+      "score": "btdef",
+      "mean": 0.0339631340208201,
+      "lo": -0.003381836091135655,
+      "hi": 0.06961373541853391,
+      "n_seeds": 5,
+      "n_agents": 35
+    },
+    {
+      "config": "gru_canon-R3",
+      "source": "Stage 1 pilot (seeds 0-1)",
+      "step": 5000,
+      "score": "body",
+      "mean": 0.29521083824395655,
+      "lo": 0.24869543588942006,
+      "hi": 0.3417262405984931,
+      "n_seeds": 2,
+      "n_agents": 10
+    },
+    {
+      "config": "gru_canon-R3",
+      "source": "Stage 1 pilot (seeds 0-1)",
+      "step": 5000,
+      "score": "btdef",
+      "mean": 0.15442879224567496,
+      "lo": 0.10997220233825611,
+      "hi": 0.19888538215309381,
+      "n_seeds": 2,
+      "n_agents": 11
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "Stage 2 full evaluation (5 seeds)",
+      "step": 20000,
+      "score": "body",
+      "mean": 0.18158671453750383,
+      "lo": 0.13770216982656472,
+      "hi": 0.21764877894272408,
+      "n_seeds": 5,
+      "n_agents": 24
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "Stage 2 full evaluation (5 seeds)",
+      "step": 20000,
+      "score": "btdef",
+      "mean": 0.1062948348543917,
+      "lo": 0.05129835240232448,
+      "hi": 0.16569506857388963,
+      "n_seeds": 5,
+      "n_agents": 24
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "Stage 1 pilot (seeds 0-1)",
+      "step": 5000,
+      "score": "body",
+      "mean": 0.373111933152402,
+      "lo": 0.33716754371389035,
+      "hi": 0.4090563225909136,
+      "n_seeds": 2,
+      "n_agents": 9
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "source": "Stage 1 pilot (seeds 0-1)",
+      "step": 5000,
+      "score": "btdef",
+      "mean": 0.16488457727800343,
+      "lo": 0.13219649367965758,
+      "hi": 0.1975726608763493,
+      "n_seeds": 2,
+      "n_agents": 9
+    }
+  ],
+  "round2_refs": [
+    {
+      "config": "r2-gru_canon-C5",
+      "score": "body",
+      "mean": 0.2570951278159526,
+      "lo": 0.2242602183148154,
+      "hi": 0.29880611759810044,
+      "n_seeds": 5,
+      "n_agents": 34
+    },
+    {
+      "config": "r2-gru_canon-C5",
+      "score": "btdef",
+      "mean": 0.15104754360629216,
+      "lo": 0.13391522734205602,
+      "hi": 0.17075158027642856,
+      "n_seeds": 5,
+      "n_agents": 36
+    },
+    {
+      "config": "r2-gru-C5",
+      "score": "body",
+      "mean": 0.06134248194374929,
+      "lo": 0.023189431399797893,
+      "hi": 0.10350605246602906,
+      "n_seeds": 5,
+      "n_agents": 40
+    },
+    {
+      "config": "r2-gru-C5",
+      "score": "btdef",
+      "mean": 0.051225605730473946,
+      "lo": 0.03198929345069246,
+      "hi": 0.06644130263243823,
+      "n_seeds": 5,
+      "n_agents": 40
+    }
+  ],
+  "basic": [
+    {
+      "config": "gru_canon-R3",
+      "step": 5000,
+      "p_exact": 0.8884368075756356,
+      "p_exact_lo": 0.8311120596015826,
+      "p_exact_hi": 0.9255003556609154,
+      "eligible_frac": 0.95,
+      "n_agents_body": 30
+    },
+    {
+      "config": "gru_canon-R3",
+      "step": 10000,
+      "p_exact": 0.9169927383773029,
+      "p_exact_lo": 0.8737099980935454,
+      "p_exact_hi": 0.9602754786610603,
+      "eligible_frac": 0.95,
+      "n_agents_body": 34
+    },
+    {
+      "config": "gru_canon-R3",
+      "step": 15000,
+      "p_exact": 0.9105768656707369,
+      "p_exact_lo": 0.8529010671307333,
+      "p_exact_hi": 0.9612894669175148,
+      "eligible_frac": 0.975,
+      "n_agents_body": 32
+    },
+    {
+      "config": "gru_canon-R3",
+      "step": 20000,
+      "p_exact": 0.8786948520340957,
+      "p_exact_lo": 0.8343404871062375,
+      "p_exact_hi": 0.9342846711399033,
+      "eligible_frac": 0.9,
+      "n_agents_body": 35
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "step": 5000,
+      "p_exact": 0.8285355684347451,
+      "p_exact_lo": 0.7401932555250823,
+      "p_exact_hi": 0.914221316576004,
+      "eligible_frac": 0.875,
+      "n_agents_body": 26
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "step": 10000,
+      "p_exact": 0.8924851454241434,
+      "p_exact_lo": 0.8384374229994137,
+      "p_exact_hi": 0.9465328678488731,
+      "eligible_frac": 0.95,
+      "n_agents_body": 30
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "step": 15000,
+      "p_exact": 0.8981900915481674,
+      "p_exact_lo": 0.8478067204312538,
+      "p_exact_hi": 0.948573462665081,
+      "eligible_frac": 0.95,
+      "n_agents_body": 28
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "step": 20000,
+      "p_exact": 0.795006119619029,
+      "p_exact_lo": 0.7094776700108923,
+      "p_exact_hi": 0.8482121298469792,
+      "eligible_frac": 0.825,
+      "n_agents_body": 24
+    }
+  ],
+  "same_weights_replicate": [
+    {
+      "config": "gru_canon-R3",
+      "snapshot_probe": 0.058544978778070154,
+      "full_eval_probe": 0.10458487634074003,
+      "abs_diff": 0.04603989756266987
+    },
+    {
+      "config": "gru_canon-R3nc",
+      "snapshot_probe": 0.1934555141105213,
+      "full_eval_probe": 0.18158671453750383,
+      "abs_diff": 0.01186879957301748
+    }
+  ],
+  "threshold": 0.1,
+  "source": [
+    "results/snaps/summary.json",
+    "results/stage2/summary.json",
+    "results/stage1/summary.json"
+  ]
+}

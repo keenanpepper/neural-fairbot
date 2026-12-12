@@ -1,0 +1,1 @@
+Three stacked panels of held-out FTI versus edit radius on a log axis for blind, targeted and body-only defector variants, one line per configuration with 95% seed-bootstrap intervals.

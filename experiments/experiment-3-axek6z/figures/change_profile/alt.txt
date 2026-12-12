@@ -1,0 +1,1 @@
+Two panels for the R3nc canonicalised GRU population: readout share of the weight change and effective rank of the recurrent-weight change, versus edit radius, for six probe arms. Body-only arms have zero readout share; body-only defectors have W_hh change rank near 5 to 14 versus about 30 for preserving variants.

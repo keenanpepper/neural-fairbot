@@ -1,0 +1,87 @@
+{
+ "device": "cuda",
+ "torch": "2.11.0+cu130",
+ "threads": 18,
+ "cuda_name": "NVIDIA H200",
+ "formats": {
+  "gru_canon": {
+   "kind": "gru_canon",
+   "config": {
+    "H": 32,
+    "C": 16,
+    "self_read": false,
+    "in_gain": 9.797958971132712,
+    "P": 4833,
+    "T": 303,
+    "kind": "gru_canon",
+    "opts": {
+     "H": 32,
+     "C": 16,
+     "gmn_d": 16,
+     "gmn_hid": 24,
+     "gmn_k": 8,
+     "gmn_rounds": 3,
+     "gmn_bound": 0.0,
+     "gmn_norm": false
+    }
+   },
+   "perm_same_player_max_dP": 1.1920928955078125e-07,
+   "perm_reading_max_dP": 0.0,
+   "perm_reading_max_dlogit": 0.0,
+   "perm_code_rel_dist_min": 1.3684426546096802,
+   "logit_std_random_pairs": 0.08419426530599594,
+   "gradcheck_max_err_rel_to_max_grad": 1.76048859517987e-10,
+   "reads_per_s_fwd": 24333.17322858438,
+   "reads_per_s_fwdbwd": 6890.093423640499,
+   "peak_mem_gb": 0.384026624
+  },
+  "gmn": {
+   "kind": "gmn",
+   "config": {
+    "kind": "gmn",
+    "d": 16,
+    "hid": 24,
+    "k_tag": 8,
+    "rounds": 3,
+    "P": 5449,
+    "n_nodes": 317,
+    "n_dir_edges": 10960,
+    "tag_seed": 20261209,
+    "bound": 8.0,
+    "node_norm": true,
+    "opts": {
+     "H": 32,
+     "C": 16,
+     "gmn_d": 16,
+     "gmn_hid": 24,
+     "gmn_k": 8,
+     "gmn_rounds": 3,
+     "gmn_bound": 8.0,
+     "gmn_norm": true
+    }
+   },
+   "perm_same_player_max_dP": 1.1920928955078125e-07,
+   "perm_reading_max_dP": 5.960464477539063e-08,
+   "perm_reading_max_dlogit": 8.940696716308594e-08,
+   "perm_code_rel_dist_min": 1.3379771709442139,
+   "logit_std_random_pairs": 0.1506003439426422,
+   "gradcheck_max_err_rel_to_max_grad": 7.285551626615732e-10,
+   "gmn_vs_naive_max_abs": 1.662558757331567e-09,
+   "gmn_bound_check": {
+    "scaled_reader_logit": [
+     -8.0,
+     8.0
+    ],
+    "raw": [
+     -327.4036876174904,
+     451.1566659001382
+    ],
+    "max_abs_logit": 8.0,
+    "bound": 8.0
+   },
+   "reads_per_s_fwd": 50312.78070723479,
+   "reads_per_s_fwdbwd": 20222.39608261661,
+   "peak_mem_gb": 4.226864128
+  }
+ }
+}
