@@ -1,0 +1,38 @@
+experiment: 13
+eid: "exp_01m9n042wkfk6bvh4hf8aj4zba"
+title: "Round 11b: does restoring the predecessors' economic weight restore trustworthiness?"
+date: "2026-12-12"
+status: complete
+data:
+  round11_populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9mtq09tfzprzaxg4ymgtjtt/market11"
+outputs:
+  cluster_root: "/shared/artifacts/silico/experiments/_flat/exp_01m9n042wkfk6bvh4hf8aj4zba"
+  runs: "market11b/<arm>-<cond>-s<seed>/ (21 runs: R/K x C1/C1sd, E x C1/C1sd, P-C1; history.jsonl, pop snapshots, final)"
+  collected: "analysis11b/collected.json (job 55791)"
+  posthoc_cluster: "analysis11b/posthoc11b_*.json, analysis11b/posthoc_mut11b_*.json"
+  results:
+    - results/analysis11b.json
+    - results/traj11b.json
+    - results/posthoc11b.json
+    - results/posthoc_mut11b.json
+    - results/report_text11b.json
+    - report_summary.json
+    - claims_manifest.json
+  figures: [trajectory, final_recovery, early_purged, ancestry, sigma_compat, willing_legible, mutants]
+results:
+  verdicts: {R-C1: partial, R-C1sd: hysteresis, E-C1: partial, E-C1sd: reversible, P-C1: hysteresis}
+  recovered_runs: "7 of 18 restore-type runs (R-C1 s1,s2; E-C1 s1,s2; E-C1sd s0,s1,s2); 0 of 6 controls"
+  assessment: partial_signal
+slurm_jobs:
+  - {id: "55409", what: "interactive session: C1 restore/control chunks"}
+  - {id: "55421", what: "market batch runs"}
+  - {id: "55422", what: "market batch runs"}
+  - {id: "55423", what: "market batch runs"}
+  - {id: "55512", what: "C1 finish"}
+  - {id: "55529", what: "failed (RNG bug), superseded"}
+  - {id: "55515", what: "post hoc willing/legible on Round 11 states"}
+  - {id: "55580", what: "mutant test pilot"}
+  - {id: "55708", what: "post hoc mutant test on Round 11 states (gen-40 tasks hit the time limit)"}
+  - {id: "55780", what: "post hoc willing/legible on finals"}
+  - {id: "55781", what: "post hoc mutant test on finals (pending at report time; not in report)"}
+  - {id: "55791", what: "collect"}

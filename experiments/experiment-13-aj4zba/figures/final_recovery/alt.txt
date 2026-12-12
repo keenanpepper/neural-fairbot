@@ -1,0 +1,1 @@
+Final 20-generation normalised recovery (0 = collapsed start, 1 = C2 maintained level) per seed for control, restore, restore-early and purged arms in C1 and C1sd, for predecessor payoff, mutual cooperation and certified share.

@@ -1,0 +1,1 @@
+Predecessor payoff and certified share for C1 and C1sd: Round 11 history to gen 250, restore-early branches (predecessor weight 1 from gen 150) and, for C1, purged-restore branches from gen 250, per seed, with the C2 maintained level as a reference line.

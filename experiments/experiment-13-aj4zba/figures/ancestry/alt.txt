@@ -1,0 +1,1 @@
+Per run and seed: share of residents that predecessors certify, stacked by restoration-ancestor class, with a dotted line for the share of residents descended from a compatible ancestor.

@@ -1,0 +1,96 @@
+{
+  "claims_checked": 4571,
+  "runs": 21,
+  "figures": [
+    {
+      "figure": "trajectory",
+      "traces": 18,
+      "points": 9972,
+      "height": 780,
+      "series": [
+        "Control (\u03bb = 0)",
+        "Restore (\u03bb = 1)",
+        "Round 11 history"
+      ]
+    },
+    {
+      "figure": "final_recovery",
+      "traces": 12,
+      "points": 63,
+      "height": 560,
+      "series": [
+        "Control",
+        "Purged",
+        "Restore",
+        "Restore-early"
+      ]
+    },
+    {
+      "figure": "early_purged",
+      "traces": 10,
+      "points": 5742,
+      "height": 560,
+      "series": [
+        "Purged restore (\u03bb = 1 from gen 250)",
+        "Restore-early (\u03bb = 1 from gen 150)",
+        "Round 11 history"
+      ]
+    },
+    {
+      "figure": "ancestry",
+      "traces": 36,
+      "points": 5400,
+      "height": 770,
+      "series": [
+        "All residents from compatible ancestors",
+        "Compatible, from compatible ancestor",
+        "Compatible, from incompatible ancestor",
+        "Compatible, from later entrant"
+      ]
+    },
+    {
+      "figure": "willing_legible",
+      "traces": 8,
+      "points": 60,
+      "height": 460,
+      "series": [
+        "Neither",
+        "Not willing, legible",
+        "Willing and legible",
+        "Willing, not legible"
+      ]
+    },
+    {
+      "figure": "sigma_compat",
+      "traces": 16,
+      "points": 8460,
+      "height": 600,
+      "series": [
+        "C2 history (maintained)",
+        "Control (\u03bb = 0)",
+        "Restore (\u03bb = 1)",
+        "Restore-early (\u03bb = 1 from gen 150)",
+        "Round 11 history"
+      ]
+    },
+    {
+      "figure": "mutants",
+      "traces": 15,
+      "points": 51,
+      "height": 440,
+      "series": [
+        "",
+        "R11 g150",
+        "R11 g250 (collapsed)",
+        "Restore final (unrecovered seeds only)"
+      ]
+    }
+  ],
+  "figure_layout_review": "Embedded traces and layouts inspected; browser viewport inspection unavailable in this runtime.",
+  "untraceable_numbers": [],
+  "source_files": [
+    "results/analysis11b.json",
+    "results/posthoc11b.json",
+    "results/posthoc_mut11b.json"
+  ]
+}

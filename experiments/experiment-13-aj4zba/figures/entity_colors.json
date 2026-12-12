@@ -1,0 +1,87 @@
+{
+ "C2 choice, predecessors kept (maintained baseline)": {
+  "color": "#4E728A",
+  "key": "C2",
+  "kind": "condition (Round 11)"
+ },
+ "Restore, predecessor weight 1": {
+  "color": "#C4650D",
+  "key": "R",
+  "kind": "arm"
+ },
+ "Control, predecessor weight 0": {
+  "color": "#988453",
+  "key": "K",
+  "kind": "arm"
+ },
+ "Restore-early, from gen 150": {
+  "color": "#2E6E4E",
+  "key": "E",
+  "kind": "arm"
+ },
+ "Purged restore": {
+  "color": "#B9605B",
+  "key": "P",
+  "kind": "arm"
+ },
+ "Round 11 history before restoration": {
+  "color": "#31362E",
+  "key": "hist",
+  "kind": "series"
+ },
+ "Compatible agents from a compatible restoration ancestor": {
+  "color": "#7495AB",
+  "key": "canc",
+  "kind": "ancestor class"
+ },
+ "Compatible agents from an incompatible restoration ancestor": {
+  "color": "#84713A",
+  "key": "ianc",
+  "kind": "ancestor class"
+ },
+ "Compatible agents from post-restoration entrants": {
+  "color": "#B9605B",
+  "key": "ent",
+  "kind": "ancestor class"
+ },
+ "Residents descended from a compatible ancestor (any compatibility)": {
+  "color": "#31362E",
+  "key": "lineage",
+  "kind": "series"
+ },
+ "Willing and legible (post hoc)": {
+  "color": "#2E6E4E",
+  "key": "WL",
+  "kind": "post-hoc class"
+ },
+ "Willing, not legible (post hoc)": {
+  "color": "#C4650D",
+  "key": "WnL",
+  "kind": "post-hoc class"
+ },
+ "Not willing, legible (post hoc)": {
+  "color": "#7495AB",
+  "key": "nWL",
+  "kind": "post-hoc class"
+ },
+ "Neither willing nor legible (post hoc)": {
+  "color": "#988453",
+  "key": "nWnL",
+  "kind": "post-hoc class"
+ },
+ "Round 11 state, gen 40 (before the fade, post hoc mutant test)": {
+  "color": "#7495AB",
+  "key": "mut_g40",
+  "kind": "post-hoc state"
+ },
+ "Round 11 state, gen 150 (post hoc mutant test)": {
+  "color": "#4E728A",
+  "key": "mut_g150",
+  "kind": "post-hoc state"
+ },
+ "Round 11 state, gen 250 (collapsed, post hoc mutant test)": {
+  "color": "#31362E",
+  "key": "mut_g250",
+  "kind": "post-hoc state"
+ }
+}

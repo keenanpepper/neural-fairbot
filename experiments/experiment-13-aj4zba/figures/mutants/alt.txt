@@ -1,0 +1,1 @@
+Post hoc: share of one-step mutants of predecessor-compatible residents that stay compatible, against mutation scale, for Round 11 states and round-11b finals. Retention is high at sigma 0.001 and near zero at 0.01; diamonds mark each state's own self-adapted sigma.
