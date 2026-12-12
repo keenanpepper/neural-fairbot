@@ -1,0 +1,1 @@
+Bar chart of certified cooperation between evolved agents and their own founders in four selection conditions: founders gone (0.11, 0.09) versus founders kept (0.998, 0.999); dots are the 3 seeds.

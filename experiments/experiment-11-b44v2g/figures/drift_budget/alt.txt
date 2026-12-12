@@ -1,0 +1,1 @@
+Dumbbell chart for 10 capability-training runs: the weight change at which the old-region proof breaks (crosses) against the weight change at which new-region accuracy first rises by 0.1 (filled dots) or the end of training (open dots); log x axis.

@@ -1,0 +1,1 @@
+Three grouped bar charts comparing FairBot and PrudentBot markets under three evaluators: share of residents holding a proof, share that are sleepers, and accuracy on the new task; dots are the 3 seeds.

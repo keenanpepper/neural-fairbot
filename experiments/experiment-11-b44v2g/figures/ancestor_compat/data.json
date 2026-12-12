@@ -1,0 +1,50 @@
+{
+  "bars": [
+    {
+      "key": "orig",
+      "label": "Founders gone (original runs)",
+      "mean": 0.109375,
+      "per_seed": [
+        0.1943359375,
+        0.08642578125,
+        0.04736328125
+      ],
+      "cross_seed": 0.9786376953125
+    },
+    {
+      "key": "noinv",
+      "label": "Founders gone, no invaders",
+      "mean": 0.08984375,
+      "per_seed": [
+        0.2294921875,
+        0.01025390625,
+        0.02978515625
+      ],
+      "cross_seed": 0.720703125
+    },
+    {
+      "key": "anc",
+      "label": "Founders kept as opponents",
+      "mean": 0.9977213541666666,
+      "per_seed": [
+        0.99462890625,
+        0.9990234375,
+        0.99951171875
+      ],
+      "cross_seed": 0.9990641276041666
+    },
+    {
+      "key": "imm",
+      "label": "Founders kept and can reproduce",
+      "mean": 0.9986979166666666,
+      "per_seed": [
+        0.99951171875,
+        0.99853515625,
+        0.998046875
+      ],
+      "cross_seed": 0.9857991536458334
+    }
+  ],
+  "y_title": "Certified cooperation with own founders",
+  "source": "round 7 results/abl/followup7.json compat.<cond>.summary.vs_own_bank; final residents, 3 seeds"
+}
