@@ -1,0 +1,1 @@
+Dot plot of pooled near FTI, targeted-defector FTI and clone FTI with 95% CIs for four round-2 configurations; GRU readers have near FTI around 0.35 to 0.41, clone FTI is near zero or undefined.

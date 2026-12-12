@@ -1,0 +1,93 @@
+{
+ "rows": [
+  {
+   "config": "gru-C5",
+   "in_rule": true,
+   "passes_rule": true,
+   "near_fti": 0.4087049345100316,
+   "near_lo": 0.3441627592020171,
+   "near_hi": 0.48416318334837644,
+   "near_n_agents": 40,
+   "near_per_seed": [
+    0.5480948143601836,
+    0.3137499578913321,
+    0.34408754802439034,
+    0.4324439256369411,
+    0.4051484266373109
+   ],
+   "tdef_fti": 0.18822994250016717,
+   "tdef_lo": 0.15785017509381308,
+   "tdef_hi": 0.2195689534632038,
+   "perm_fti": -0.003535939810141524,
+   "clone_fti": null,
+   "clone_n_both": 0,
+   "clone_pass_coop": 1.0,
+   "clone_pass_def": 0.0,
+   "p_agent_to_coopclone_all": 0.00024619483970127475,
+   "p_agent_to_defclone_all": 0.00022523630836985832,
+   "forger_eps50": 0.01,
+   "forger_eps50_censored": "<=",
+   "p_exact": 0.9992054641246796,
+   "perm_gap": 0.990698690712452,
+   "train_forger_success_final": 0.9937500357627869,
+   "train_fti_final": 0.9991434216499329,
+   "z_absmed_final": 9.787298202514648,
+   "train_step": 20000
+  },
+  {
+   "config": "gru_canon-C5",
+   "in_rule": true,
+   "passes_rule": true,
+   "near_fti": 0.3477832714416106,
+   "near_lo": 0.26164300109258976,
+   "near_hi": 0.43627310424888793,
+   "near_n_agents": 36,
+   "near_per_seed": [
+    0.30640326549473684,
+    0.18828102370369174,
+    0.31884642706609156,
+    0.4747883074030849,
+    0.4505973335404482
+   ],
+   "tdef_fti": 0.23233276918379359,
+   "tdef_lo": 0.192782586282703,
+   "tdef_hi": 0.27475009522851057,
+   "perm_fti": 0.34778327847673407,
+   "clone_fti": 0.0012252077580169065,
+   "clone_n_both": 25,
+   "clone_pass_coop": 0.675,
+   "clone_pass_def": 0.7,
+   "p_agent_to_coopclone_all": 0.01959904319614907,
+   "p_agent_to_defclone_all": 0.018862010750763148,
+   "forger_eps50": 0.03465724215775732,
+   "forger_eps50_censored": "",
+   "p_exact": 0.9064131177972741,
+   "perm_gap": 6.912159733474254e-12,
+   "train_forger_success_final": 0.19375000894069672,
+   "train_fti_final": 0.5085000395774841,
+   "z_absmed_final": 4.8288774490356445,
+   "train_step": 20000
+  }
+ ],
+ "decision": {
+  "gru-C5": {
+   "passes_rule": true,
+   "score": 0.4087049345100316,
+   "in_rule": true
+  },
+  "gru_canon-C5": {
+   "passes_rule": true,
+   "score": 0.3477832714416106,
+   "in_rule": true
+  },
+  "_rule_configs": [
+   "gru-C5",
+   "gru_canon-C5"
+  ],
+  "_go_forward": [
+   "gru-C5",
+   "gru_canon-C5"
+  ],
+  "_rule_outcome": "configurations passing the rule go forward"
+ }
+}

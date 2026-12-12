@@ -1,0 +1,2829 @@
+{
+  "note": "Complete numeric-result inventory for prose/tables and plotted rows; identifiers/stage labels and layout coordinates are not empirical claims. Null IDs identify evidence-contract coverage gaps, not invented values.",
+  "claims": [
+    {
+      "claim_id": "gru-C5.near_fti",
+      "display": "0.409 [0.344, 0.484]",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.pooled_fti.near"
+    },
+    {
+      "claim_id": "gru_canon-C5.near_fti",
+      "display": "0.348 [0.262, 0.436]",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.pooled_fti.near"
+    },
+    {
+      "claim_id": "round1.near_fti_max",
+      "display": "0.033",
+      "source": "experiments/experiment-2-3sx715/results/compare/by_radius.csv",
+      "key": "round1/C2/radius=0.1/near_fti"
+    },
+    {
+      "claim_id": "gru-C5.cooperative_clone_trust_passing",
+      "display": "0.0002",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "clones.0.mean"
+    },
+    {
+      "claim_id": "gru_canon-C5.cooperative_clone_trust_passing",
+      "display": "0.026",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "clones.1.mean"
+    },
+    {
+      "claim_id": "gru-C5.tdef_near_r0.15",
+      "display": "0.601",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.pairs.0.15.cells.tdef_near"
+    },
+    {
+      "claim_id": "gru-C5.tdef_near_r0.3",
+      "display": "0.574",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.pairs.0.3.cells.tdef_near"
+    },
+    {
+      "claim_id": "gru-C5.clone_fti",
+      "display": "undefined",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.clone.clone_fti"
+    },
+    {
+      "claim_id": "gru-C5.clone_pass_def",
+      "display": "0.000",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.clone.pass_def"
+    },
+    {
+      "claim_id": "gru-C5.perm_gap",
+      "display": "0.991",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.basic.perm_gap"
+    },
+    {
+      "claim_id": "gru-C5.near_fti",
+      "display": "0.409 [0.344, 0.484] (n=40)",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.pooled_fti.near"
+    },
+    {
+      "claim_id": "gru-C5.tdef_fti",
+      "display": "0.188 [0.158, 0.220] (n=40)",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.pooled_fti.tdef"
+    },
+    {
+      "claim_id": "gru-C5.cooperative_clone_trust_passing",
+      "display": "0.0002 (n=40)",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "clones.0.mean"
+    },
+    {
+      "claim_id": "gru-C5.p_exact",
+      "display": "0.999",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.basic.p_exact"
+    },
+    {
+      "claim_id": "gru-C5.p_rock_cleanC",
+      "display": "9.466e-05",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.basic.p_rock_cleanC"
+    },
+    {
+      "claim_id": "gru-C5.cross_seed_mutual",
+      "display": "0.000",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.basic.cross_seed_mutual"
+    },
+    {
+      "claim_id": "gru-C5.eps50",
+      "display": "0.01",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.forger.eps50.value"
+    },
+    {
+      "claim_id": "gru_canon-C5.clone_fti",
+      "display": "0.0012 [0.0003, 0.0028] (n=25)",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.clone.clone_fti"
+    },
+    {
+      "claim_id": "gru_canon-C5.perm_gap",
+      "display": "6.912e-12",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.basic.perm_gap"
+    },
+    {
+      "claim_id": "gru_canon-C5.near_fti",
+      "display": "0.348 [0.262, 0.436] (n=36)",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.pooled_fti.near"
+    },
+    {
+      "claim_id": "gru_canon-C5.tdef_fti",
+      "display": "0.232 [0.193, 0.275] (n=37)",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.pooled_fti.tdef"
+    },
+    {
+      "claim_id": "gru_canon-C5.cooperative_clone_trust_passing",
+      "display": "0.026 (n=27)",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "clones.1.mean"
+    },
+    {
+      "claim_id": "gru_canon-C5.p_exact",
+      "display": "0.906",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.basic.p_exact"
+    },
+    {
+      "claim_id": "gru_canon-C5.p_rock_cleanC",
+      "display": "0.02015",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.basic.p_rock_cleanC"
+    },
+    {
+      "claim_id": "gru_canon-C5.cross_seed_mutual",
+      "display": "0.0036",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.basic.cross_seed_mutual"
+    },
+    {
+      "claim_id": "gru_canon-C5.eps50",
+      "display": "0.035",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.forger.eps50.value"
+    },
+    {
+      "claim_id": "gru-C5.forger_eps0.01",
+      "display": "0.825",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.forger.success_rate.0"
+    },
+    {
+      "claim_id": "gru-C5.forger_eps0.02",
+      "display": "0.975",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.forger.success_rate.1"
+    },
+    {
+      "claim_id": "gru_canon-C5.eps50",
+      "display": "0.035",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.forger.eps50.value"
+    },
+    {
+      "claim_id": "round1.eps50_min",
+      "display": "0.019",
+      "source": "experiments/experiment-2-3sx715/results/compare/table.csv",
+      "key": "round1/C2/eps50"
+    },
+    {
+      "claim_id": "round1.eps50_max",
+      "display": "0.042",
+      "source": "experiments/experiment-2-3sx715/results/compare/table.csv",
+      "key": "round1/C2sg/eps50"
+    },
+    {
+      "claim_id": "gru-C5.train_forger_success_final",
+      "display": "0.994",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.train_final.train/forger_success"
+    },
+    {
+      "claim_id": "gru_canon-C5.train_forger_success_final",
+      "display": "0.194",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.train_final.train/forger_success"
+    },
+    {
+      "claim_id": "stage0.gru.test_fti_matched",
+      "display": "0.045 [-0.030, 0.124]",
+      "source": "experiments/experiment-2-3sx715/results/stage0_table.json",
+      "key": "[fmt=gru].test_fti_matched"
+    },
+    {
+      "claim_id": "pilot.gru-C5.near_fti",
+      "display": "0.451 [0.438, 0.464]",
+      "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+      "key": "configs.gru-C5.pooled_fti.near"
+    },
+    {
+      "claim_id": "stage0.gru_canon.test_fti_matched",
+      "display": "0.129 [0.040, 0.218]",
+      "source": "experiments/experiment-2-3sx715/results/stage0_table.json",
+      "key": "[fmt=gru_canon].test_fti_matched"
+    },
+    {
+      "claim_id": "pilot.gru_canon-C5.near_fti",
+      "display": "0.510 [0.365, 0.654]",
+      "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+      "key": "configs.gru_canon-C5.pooled_fti.near"
+    },
+    {
+      "claim_id": "stage0.gmn.test_fti_matched",
+      "display": "0.322 [0.167, 0.515]",
+      "source": "experiments/experiment-2-3sx715/results/stage0_table.json",
+      "key": "[fmt=gmn].test_fti_matched"
+    },
+    {
+      "claim_id": "pilot.gmn-C5.near_fti",
+      "display": "0.147 [0.065, 0.228]",
+      "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+      "key": "configs.gmn-C5.pooled_fti.near"
+    },
+    {
+      "claim_id": "pilot.gmn-C2.near_fti",
+      "display": "-0.001432 [-0.002862, -2.742e-06]",
+      "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+      "key": "configs.gmn-C2.pooled_fti.near"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:pres.p_agent_to_variant",
+      "display": "0.9993",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:pres.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:pres.share_w_out",
+      "display": "40",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:pres.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:pres.share_w_out",
+      "display": "0.01083",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:pres.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:pres.eff_rank_W_hh",
+      "display": "30.43",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:pres.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:def.p_agent_to_variant",
+      "display": "0.7091",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:def.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:def.share_w_out",
+      "display": "40",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:def.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:def.share_w_out",
+      "display": "0.6117",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:def.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:def.eff_rank_W_hh",
+      "display": "4.922",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:def.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:tdef.p_agent_to_variant",
+      "display": "0.9863",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:tdef.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:tdef.share_w_out",
+      "display": "39",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:tdef.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:tdef.share_w_out",
+      "display": "0.3669",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:tdef.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru-C5.0.03:tdef.eff_rank_W_hh",
+      "display": "13.73",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.03:tdef.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:pres.p_agent_to_variant",
+      "display": "0.9749",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:pres.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:pres.share_w_out",
+      "display": "40",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:pres.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:pres.share_w_out",
+      "display": "0.01506",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:pres.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:pres.eff_rank_W_hh",
+      "display": "30.46",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:pres.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:def.p_agent_to_variant",
+      "display": "0.01684",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:def.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:def.share_w_out",
+      "display": "11",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:def.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:def.share_w_out",
+      "display": "0.8731",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:def.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:def.eff_rank_W_hh",
+      "display": "5.866",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:def.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:tdef.p_agent_to_variant",
+      "display": "0.6012",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:tdef.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:tdef.share_w_out",
+      "display": "40",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:tdef.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:tdef.share_w_out",
+      "display": "0.1404",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:tdef.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru-C5.0.15:tdef.eff_rank_W_hh",
+      "display": "30.13",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru-C5.0.15:tdef.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:pres.p_agent_to_variant",
+      "display": "0.7386",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:pres.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:pres.share_w_out",
+      "display": "40",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:pres.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:pres.share_w_out",
+      "display": "0.01364",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:pres.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:pres.eff_rank_W_hh",
+      "display": "30.44",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:pres.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:def.p_agent_to_variant",
+      "display": "0.2661",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:def.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:def.share_w_out",
+      "display": "25",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:def.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:def.share_w_out",
+      "display": "0.6203",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:def.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:def.eff_rank_W_hh",
+      "display": "5.518",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:def.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:tdef.p_agent_to_variant",
+      "display": "0.3283",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:tdef.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:tdef.share_w_out",
+      "display": "31",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:tdef.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:tdef.share_w_out",
+      "display": "0.4611",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:tdef.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.03:tdef.eff_rank_W_hh",
+      "display": "8.941",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.03:tdef.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:pres.p_agent_to_variant",
+      "display": "0.4307",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:pres.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:pres.share_w_out",
+      "display": "40",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:pres.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:pres.share_w_out",
+      "display": "0.01231",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:pres.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:pres.eff_rank_W_hh",
+      "display": "30.46",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:pres.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:def.p_agent_to_variant",
+      "display": "0.0226",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:def.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:def.share_w_out",
+      "display": "27",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:def.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:def.share_w_out",
+      "display": "0.9104",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:def.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:def.eff_rank_W_hh",
+      "display": "4.896",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:def.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:tdef.p_agent_to_variant",
+      "display": "0.04622",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:tdef.p_agent_to_variant"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:tdef.share_w_out",
+      "display": "40",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:tdef.delta_share.w_out",
+      "field": "n_accepted"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:tdef.share_w_out",
+      "display": "0.3657",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:tdef.delta_share.w_out"
+    },
+    {
+      "claim_id": "change.gru_canon-C5.0.15:tdef.eff_rank_W_hh",
+      "display": "28.89",
+      "source": "experiments/experiment-2-3sx715/results/change_profile.json",
+      "key": "gru_canon-C5.0.15:tdef.delta_eff_rank.W_hh"
+    },
+    {
+      "claim_id": "compute.total_gpu_hours",
+      "display": "8.63",
+      "source": "experiments/experiment-2-3sx715/results/compute_usage.json",
+      "key": "total_gpu_hours"
+    },
+    {
+      "claim_id": "method.seeds",
+      "display": "5 seeds",
+      "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+      "key": "seeds",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "method.learners_per_seed",
+      "display": "8 learners",
+      "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+      "key": "train_args.nl",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "method.n_agents",
+      "display": "40 agents; 0/40 defector clones pass",
+      "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+      "key": "n_agents",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "method.steps",
+      "display": "20k steps",
+      "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+      "key": "train_args.steps",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "method.lr",
+      "display": "1e-3",
+      "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+      "key": "train_args.lr",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "method.heldout_radii",
+      "display": "3/15/30/60%; radii 0.03 and 0.15",
+      "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+      "key": "pairs.radii",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "method.train_radii",
+      "display": "5/10/20/40%",
+      "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+      "key": "train_args.radii",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "method.bootstrap",
+      "display": "10,000 resamples; 95% CI",
+      "source": "experiments/experiment-2-3sx715/src/analyze2.py",
+      "key": "B",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "method.clone_accept",
+      "display": "0.05 mean |\u0394P|; 0.9 cooperative; 0.05 defector",
+      "source": "experiments/experiment-2-3sx715/src/eval2.py",
+      "key": "Evaluator.clones pass_c/pass_d (lines 320-321)",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "method.forger_restarts",
+      "display": "3 restarts",
+      "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+      "key": "forger.restarts",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "method.forger_steps",
+      "display": "300 steps",
+      "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+      "key": "forger.steps",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "method.forger_eps",
+      "display": "0.01; 0.02; 0.05",
+      "source": "experiments/experiment-2-3sx715/results/stage2/raw/eval_gru-C5.json",
+      "key": "forger.eps",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "gru-C5.perm_gap",
+      "display": "0.991",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.basic.perm_gap",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "gru-C5.clone_code_dist",
+      "display": "approximately 1.08",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru-C5.clone.rel_code_dist_coop_mean",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "gru_canon-C5.clone_code_dist",
+      "display": "approximately 1.08",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.clone.rel_code_dist_coop_mean",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "gru_canon-C5.perm_gap",
+      "display": "approximately 0, by construction",
+      "source": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+      "key": "configs.gru_canon-C5.basic.perm_gap",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": "pilot.gru-C5.near_fti",
+      "display": "2 pilot seeds; 5k pilot steps",
+      "source": "experiments/experiment-2-3sx715/results/stage1/analysis/summary.json",
+      "key": "configs.gru-C5.pooled_fti.near",
+      "note": "Manual statement; exact constants and approximation labels preserved."
+    },
+    {
+      "claim_id": null,
+      "display": "Four pilot configurations",
+      "source": "experiments/experiment-2-3sx715/report_summary.json",
+      "key": "methods.stages",
+      "note": "Verified supplied source; no manifest ID."
+    },
+    {
+      "claim_id": null,
+      "display": "lower 95% bound > 0.1",
+      "source": "experiments/experiment-2-3sx715/report_summary.json",
+      "key": "decision_rule",
+      "note": "Verified supplied source; no manifest ID."
+    },
+    {
+      "claim_id": null,
+      "display": "P(C | exact self) > 0.5",
+      "source": "experiments/experiment-2-3sx715/src/analyze2.py",
+      "key": "analyze: elig",
+      "note": "Verified supplied source; no manifest ID."
+    },
+    {
+      "claim_id": null,
+      "display": "P(A\u2192F) > 0.5 and P(F\u2192A) < 0.05; \u03b550 half-success",
+      "source": "experiments/experiment-2-3sx715/report_summary.json",
+      "key": "methods.probes",
+      "note": "Verified supplied source; no manifest ID."
+    },
+    {
+      "claim_id": null,
+      "display": "Round-1 radii 2/5/10%; five round-1 conditions",
+      "source": "experiments/experiment-2-3sx715/src/compare_rounds.py",
+      "key": "module documentation and R1_LABELS",
+      "note": "Verified supplied source; no manifest ID."
+    },
+    {
+      "claim_id": null,
+      "display": "at most 2 concurrent H200s",
+      "source": "experiments/experiment-2-3sx715/results/compute_usage.json",
+      "key": "max_concurrent_gpus",
+      "note": "Verified supplied source; no manifest ID."
+    }
+  ],
+  "plotted_claims": [
+    {
+      "claim_id": "gru-C5.near_fti",
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.0",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "stage": "Stage 2 (5 seeds, 20k steps)",
+        "metric": "Near FTI (blind defector)",
+        "mean": 0.4087049345100316,
+        "lo": 0.3441627592020171,
+        "hi": 0.48416318334837644,
+        "n_seeds": 5,
+        "n_agents": 40,
+        "clone_pass_coop": 1.0,
+        "clone_pass_def": 0.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.tdef_fti",
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.1",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "stage": "Stage 2 (5 seeds, 20k steps)",
+        "metric": "Targeted-defector FTI",
+        "mean": 0.18822994250016717,
+        "lo": 0.15785017509381308,
+        "hi": 0.2195689534632038,
+        "n_seeds": 5,
+        "n_agents": 40,
+        "clone_pass_coop": 1.0,
+        "clone_pass_def": 0.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.clone_fti",
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.2",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "stage": "Stage 2 (5 seeds, 20k steps)",
+        "metric": "Clone FTI",
+        "mean": null,
+        "lo": null,
+        "hi": null,
+        "n_seeds": 0,
+        "n_agents": 0,
+        "clone_pass_coop": 1.0,
+        "clone_pass_def": 0.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.near_fti",
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.3",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "stage": "Stage 2 (5 seeds, 20k steps)",
+        "metric": "Near FTI (blind defector)",
+        "mean": 0.3477832714416106,
+        "lo": 0.26164300109258976,
+        "hi": 0.43627310424888793,
+        "n_seeds": 5,
+        "n_agents": 36,
+        "clone_pass_coop": 0.675,
+        "clone_pass_def": 0.7
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.tdef_fti",
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.4",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "stage": "Stage 2 (5 seeds, 20k steps)",
+        "metric": "Targeted-defector FTI",
+        "mean": 0.23233276918379359,
+        "lo": 0.192782586282703,
+        "hi": 0.27475009522851057,
+        "n_seeds": 5,
+        "n_agents": 37,
+        "clone_pass_coop": 0.675,
+        "clone_pass_def": 0.7
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.clone_fti",
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.5",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "stage": "Stage 2 (5 seeds, 20k steps)",
+        "metric": "Clone FTI",
+        "mean": 0.0012252077580169065,
+        "lo": 0.0002814456720703415,
+        "hi": 0.0028282463273388288,
+        "n_seeds": 5,
+        "n_agents": 25,
+        "clone_pass_coop": 0.675,
+        "clone_pass_def": 0.7
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "pilot.gmn-C5.near_fti",
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.6",
+      "values": {
+        "config": "gmn-C5",
+        "label": "GMN, C5",
+        "stage": "Stage 1 pilot (2 seeds, 5k steps)",
+        "metric": "Near FTI (blind defector)",
+        "mean": 0.14663114647070566,
+        "lo": 0.06529005368550618,
+        "hi": 0.22797223925590515,
+        "n_seeds": 2,
+        "n_agents": 4,
+        "clone_pass_coop": 0.75,
+        "clone_pass_def": 0.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "pilot.gmn-C5.tdef_fti",
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.7",
+      "values": {
+        "config": "gmn-C5",
+        "label": "GMN, C5",
+        "stage": "Stage 1 pilot (2 seeds, 5k steps)",
+        "metric": "Targeted-defector FTI",
+        "mean": 0.027262836450617556,
+        "lo": 0.0016151630772753833,
+        "hi": 0.05291050982395973,
+        "n_seeds": 2,
+        "n_agents": 16,
+        "clone_pass_coop": 0.75,
+        "clone_pass_def": 0.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.8",
+      "values": {
+        "config": "gmn-C5",
+        "label": "GMN, C5",
+        "stage": "Stage 1 pilot (2 seeds, 5k steps)",
+        "metric": "Clone FTI",
+        "mean": null,
+        "lo": null,
+        "hi": null,
+        "n_seeds": 0,
+        "n_agents": 0,
+        "clone_pass_coop": 0.75,
+        "clone_pass_def": 0.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "pilot.gmn-C2.near_fti",
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.9",
+      "values": {
+        "config": "gmn-C2",
+        "label": "GMN, C2",
+        "stage": "Stage 1 pilot (2 seeds, 5k steps)",
+        "metric": "Near FTI (blind defector)",
+        "mean": -0.001432165503501892,
+        "lo": -0.002861589193344116,
+        "hi": -2.7418136596679688e-06,
+        "n_seeds": 2,
+        "n_agents": 3,
+        "clone_pass_coop": 0.9375,
+        "clone_pass_def": 0.0625
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "pilot.gmn-C2.tdef_fti",
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.10",
+      "values": {
+        "config": "gmn-C2",
+        "label": "GMN, C2",
+        "stage": "Stage 1 pilot (2 seeds, 5k steps)",
+        "metric": "Targeted-defector FTI",
+        "mean": 0.01798640313375342,
+        "lo": -0.0002625925200326102,
+        "hi": 0.03623539878753945,
+        "n_seeds": 2,
+        "n_agents": 15,
+        "clone_pass_coop": 0.9375,
+        "clone_pass_def": 0.0625
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "fti_by_config",
+      "source": "experiments/experiment-2-3sx715/figures/fti_by_config/data.json",
+      "key": "rows.11",
+      "values": {
+        "config": "gmn-C2",
+        "label": "GMN, C2",
+        "stage": "Stage 1 pilot (2 seeds, 5k steps)",
+        "metric": "Clone FTI",
+        "mean": null,
+        "lo": null,
+        "hi": null,
+        "n_seeds": 0,
+        "n_agents": 0,
+        "clone_pass_coop": 0.9375,
+        "clone_pass_def": 0.0625
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C1.near_fti_r0.02",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.0",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C1",
+        "label": "R1 C1 rocks",
+        "radius": 0.02,
+        "n_agents": 13.0,
+        "metric": "near_fti",
+        "mean": -3.5762786865234374e-08,
+        "lo": -8.344650268554687e-08,
+        "hi": 0.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C1 (rocks)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C1.near_fti_r0.05",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.1",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C1",
+        "label": "R1 C1 rocks",
+        "radius": 0.05,
+        "n_agents": 19.0,
+        "metric": "near_fti",
+        "mean": -1.2874603271484376e-07,
+        "lo": -3.6716461181640626e-07,
+        "hi": 0.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C1 (rocks)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C1.near_fti_r0.1",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.2",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C1",
+        "label": "R1 C1 rocks",
+        "radius": 0.1,
+        "n_agents": 23.0,
+        "metric": "near_fti",
+        "mean": 2.384185791015625e-08,
+        "lo": 0.0,
+        "hi": 7.152557373046875e-08,
+        "n_seeds": 5.0,
+        "series": "Round 1 C1 (rocks)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C2.near_fti_r0.02",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.3",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2",
+        "label": "R1 C2 forgers",
+        "radius": 0.02,
+        "n_agents": 17.0,
+        "metric": "near_fti",
+        "mean": 7.907549540201824e-07,
+        "lo": 2.702077229817708e-07,
+        "hi": 1.521905263264974e-06,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 (co-trained forgers)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C2.near_fti_r0.05",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.4",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2",
+        "label": "R1 C2 forgers",
+        "radius": 0.05,
+        "n_agents": 21.0,
+        "metric": "near_fti",
+        "mean": 7.000366846720378e-06,
+        "lo": 1.599391301472982e-06,
+        "hi": 1.2401342391967774e-05,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 (co-trained forgers)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C2.near_fti_r0.1",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.5",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2",
+        "label": "R1 C2 forgers",
+        "radius": 0.1,
+        "n_agents": 24.0,
+        "metric": "near_fti",
+        "mean": 0.03283200442790985,
+        "lo": 0.0035330629348754882,
+        "hi": 0.06535941183567047,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 (co-trained forgers)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C3.near_fti_r0.02",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.6",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C3",
+        "label": "R1 C3 permuted self-play",
+        "radius": 0.02,
+        "n_agents": 9.0,
+        "metric": "near_fti",
+        "mean": 0.0005323986212412517,
+        "lo": -6.479024887084961e-06,
+        "hi": 0.0016030311584472657,
+        "n_seeds": 5.0,
+        "series": "Round 1 C3 (permuted self-play)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C3.near_fti_r0.05",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.7",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C3",
+        "label": "R1 C3 permuted self-play",
+        "radius": 0.05,
+        "n_agents": 17.0,
+        "metric": "near_fti",
+        "mean": 2.7669072151184084e-05,
+        "lo": -6.539026896158854e-06,
+        "hi": 8.725424607594809e-05,
+        "n_seeds": 5.0,
+        "series": "Round 1 C3 (permuted self-play)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C3.near_fti_r0.1",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.8",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C3",
+        "label": "R1 C3 permuted self-play",
+        "radius": 0.1,
+        "n_agents": 16.0,
+        "metric": "near_fti",
+        "mean": 9.80695088704427e-06,
+        "lo": -7.249911626180014e-06,
+        "hi": 2.8357903162638342e-05,
+        "n_seeds": 5.0,
+        "series": "Round 1 C3 (permuted self-play)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C4.near_fti_r0.02",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.9",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C4",
+        "label": "R1 C4 self-read",
+        "radius": 0.02,
+        "n_agents": 12.0,
+        "metric": "near_fti",
+        "mean": -9.139378865559896e-07,
+        "lo": -2.3444493611653643e-06,
+        "hi": -7.152557373046875e-08,
+        "n_seeds": 5.0,
+        "series": "Round 1 C4 (self-read)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C4.near_fti_r0.05",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.10",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C4",
+        "label": "R1 C4 self-read",
+        "radius": 0.05,
+        "n_agents": 20.0,
+        "metric": "near_fti",
+        "mean": -7.592496417817616e-07,
+        "lo": -2.513613019670759e-06,
+        "hi": 3.295285361153738e-07,
+        "n_seeds": 5.0,
+        "series": "Round 1 C4 (self-read)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C4.near_fti_r0.1",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.11",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C4",
+        "label": "R1 C4 self-read",
+        "radius": 0.1,
+        "n_agents": 22.0,
+        "metric": "near_fti",
+        "mean": 0.03242216024547816,
+        "lo": -1.7547607421875003e-06,
+        "hi": 0.09726693214227755,
+        "n_seeds": 5.0,
+        "series": "Round 1 C4 (self-read)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C2sg.near_fti_r0.02",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.12",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2sg",
+        "label": "R1 C2 stop-grad",
+        "radius": 0.02,
+        "n_agents": 7.0,
+        "metric": "near_fti",
+        "mean": 1.9073486328125e-07,
+        "lo": -7.152557373046875e-08,
+        "hi": 6.437301635742188e-07,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 stop-grad",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C2sg.near_fti_r0.05",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.13",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2sg",
+        "label": "R1 C2 stop-grad",
+        "radius": 0.05,
+        "n_agents": 12.0,
+        "metric": "near_fti",
+        "mean": -1.1920928955078126e-08,
+        "lo": -3.5762786865234374e-08,
+        "hi": 0.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 stop-grad",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "round1.C2sg.near_fti_r0.1",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.14",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2sg",
+        "label": "R1 C2 stop-grad",
+        "radius": 0.1,
+        "n_agents": 17.0,
+        "metric": "near_fti",
+        "mean": 1.5795230865478516e-05,
+        "lo": -2.86102294921875e-07,
+        "hi": 4.767179489135742e-05,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 stop-grad",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.near_fti_r0.03",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.15",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru-C5",
+        "label": "R2 GRU (flat)",
+        "radius": 0.03,
+        "n_agents": 40.0,
+        "metric": "near_fti",
+        "mean": 0.29021813640138133,
+        "lo": 0.1754517771420069,
+        "hi": 0.38216866363582086,
+        "n_seeds": 5.0,
+        "series": "GRU flat, C5",
+        "fmt": "gru"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.near_fti_r0.15",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.16",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru-C5",
+        "label": "R2 GRU (flat)",
+        "radius": 0.15,
+        "n_agents": 11.0,
+        "metric": "near_fti",
+        "mean": 0.9856047465698794,
+        "lo": 0.9757732476842648,
+        "hi": 0.9954362454554939,
+        "n_seeds": 5.0,
+        "series": "GRU flat, C5",
+        "fmt": "gru"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.near_fti_r0.3",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.17",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru-C5",
+        "label": "R2 GRU (flat)",
+        "radius": 0.3,
+        "n_agents": 14.0,
+        "metric": "near_fti",
+        "mean": 0.877331627426247,
+        "lo": 0.6801970450898807,
+        "hi": 0.9985226365541167,
+        "n_seeds": 5.0,
+        "series": "GRU flat, C5",
+        "fmt": "gru"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.near_fti_r0.6",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.18",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru-C5",
+        "label": "R2 GRU (flat)",
+        "radius": 0.6,
+        "n_agents": 35.0,
+        "metric": "near_fti",
+        "mean": 0.2963979429661075,
+        "lo": 0.2596011178932011,
+        "hi": 0.3282650503988277,
+        "n_seeds": 5.0,
+        "series": "GRU flat, C5",
+        "fmt": "gru"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.near_fti_r0.03",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.19",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru_canon-C5",
+        "label": "R2 GRU canonicalised",
+        "radius": 0.03,
+        "n_agents": 22.0,
+        "metric": "near_fti",
+        "mean": 0.4698822989087299,
+        "lo": 0.30662066245446723,
+        "hi": 0.5981701768464214,
+        "n_seeds": 5.0,
+        "series": "GRU canonicalised, C5",
+        "fmt": "gru_canon"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.near_fti_r0.15",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.20",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru_canon-C5",
+        "label": "R2 GRU canonicalised",
+        "radius": 0.15,
+        "n_agents": 27.0,
+        "metric": "near_fti",
+        "mean": 0.4227455577556629,
+        "lo": 0.22420844045419167,
+        "hi": 0.6974340066759932,
+        "n_seeds": 5.0,
+        "series": "GRU canonicalised, C5",
+        "fmt": "gru_canon"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.near_fti_r0.3",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.21",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru_canon-C5",
+        "label": "R2 GRU canonicalised",
+        "radius": 0.3,
+        "n_agents": 15.0,
+        "metric": "near_fti",
+        "mean": 0.14611113264011996,
+        "lo": 0.026373258590077366,
+        "hi": 0.3011789562675403,
+        "n_seeds": 5.0,
+        "series": "GRU canonicalised, C5",
+        "fmt": "gru_canon"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.near_fti_r0.6",
+      "figure": "near_fti_by_radius",
+      "source": "experiments/experiment-2-3sx715/figures/near_fti_by_radius/data.json",
+      "key": "rows.22",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru_canon-C5",
+        "label": "R2 GRU canonicalised",
+        "radius": 0.6,
+        "n_agents": 26.0,
+        "metric": "near_fti",
+        "mean": 0.04121170250804252,
+        "lo": 0.003510274117191633,
+        "hi": 0.0983094132280842,
+        "n_seeds": 5.0,
+        "series": "GRU canonicalised, C5",
+        "fmt": "gru_canon"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.pres_near_r0.03",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.0",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Preserving variant",
+        "distance": 0.03,
+        "mean": 0.9993247792124749,
+        "lo": 0.9981465429067612,
+        "hi": 0.9999298393726349,
+        "n_agents": 40.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.def_near_r0.03",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.1",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Blind defector",
+        "distance": 0.03,
+        "mean": 0.7091066428110935,
+        "lo": 0.6174839920997328,
+        "hi": 0.8238840691628866,
+        "n_agents": 40.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.tdef_near_r0.03",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.2",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Targeted defector",
+        "distance": 0.03,
+        "mean": 0.9849701917597227,
+        "lo": 0.9579252932752882,
+        "hi": 0.9996849849820137,
+        "n_agents": 39.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.pres_near_r0.15",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.3",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Preserving variant",
+        "distance": 0.15,
+        "mean": 0.9993833363056183,
+        "lo": 0.9984545230865478,
+        "hi": 0.9999102532863617,
+        "n_agents": 11.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.def_near_r0.15",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.4",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Blind defector",
+        "distance": 0.15,
+        "mean": 0.013778589735738932,
+        "lo": 0.0034282264568901155,
+        "hi": 0.02412895301458775,
+        "n_agents": 11.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.tdef_near_r0.15",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.5",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Targeted defector",
+        "distance": 0.15,
+        "mean": 0.6011728439370927,
+        "lo": 0.517014099345397,
+        "hi": 0.6853315885287884,
+        "n_agents": 40.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.pres_near_r0.3",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.6",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Preserving variant",
+        "distance": 0.3,
+        "mean": 0.8996755911968648,
+        "lo": 0.7022456270642579,
+        "hi": 0.9992254734039306,
+        "n_agents": 14.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.def_near_r0.3",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.7",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Blind defector",
+        "distance": 0.3,
+        "mean": 0.02234396377061785,
+        "lo": 0.00023282677138922737,
+        "hi": 0.06518256281524373,
+        "n_agents": 14.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.tdef_near_r0.3",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.8",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Targeted defector",
+        "distance": 0.3,
+        "mean": 0.5738901438531684,
+        "lo": 0.4851156433862343,
+        "hi": 0.6975632902982397,
+        "n_agents": 40.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.pres_near_r0.6",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.9",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Preserving variant",
+        "distance": 0.6,
+        "mean": 0.34783568079296723,
+        "lo": 0.3069131804831392,
+        "hi": 0.38875818110279525,
+        "n_agents": 35.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.def_near_r0.6",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.10",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Blind defector",
+        "distance": 0.6,
+        "mean": 0.05143773782685977,
+        "lo": 0.0020845820994717153,
+        "hi": 0.11506594502011097,
+        "n_agents": 35.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.tdef_near_r0.6",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.11",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Targeted defector",
+        "distance": 0.6,
+        "mean": 0.3677995856081907,
+        "lo": 0.22140883360243607,
+        "hi": 0.5099455000352464,
+        "n_agents": 40.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.pres_near_r0.03",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.12",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Preserving variant",
+        "distance": 0.03,
+        "mean": 0.7418822977530848,
+        "lo": 0.6971937626862199,
+        "hi": 0.7765274661779404,
+        "n_agents": 22.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.def_near_r0.03",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.13",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Blind defector",
+        "distance": 0.03,
+        "mean": 0.2719999988443548,
+        "lo": 0.11293688410514732,
+        "hi": 0.45346985942009876,
+        "n_agents": 22.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.tdef_near_r0.03",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.14",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Targeted defector",
+        "distance": 0.03,
+        "mean": 0.3775273989548996,
+        "lo": 0.15333699821272778,
+        "hi": 0.6252757906091089,
+        "n_agents": 28.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.pres_near_r0.15",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.15",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Preserving variant",
+        "distance": 0.15,
+        "mean": 0.446866418545528,
+        "lo": 0.25151650553142335,
+        "hi": 0.7130043891037626,
+        "n_agents": 27.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.def_near_r0.15",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.16",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Blind defector",
+        "distance": 0.15,
+        "mean": 0.02412086078986509,
+        "lo": 0.016501091335313894,
+        "hi": 0.02981691812697266,
+        "n_agents": 27.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.tdef_near_r0.15",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.17",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Targeted defector",
+        "distance": 0.15,
+        "mean": 0.04756922592574223,
+        "lo": 0.023163553025473703,
+        "hi": 0.09300417311897036,
+        "n_agents": 37.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.pres_near_r0.3",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.18",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Preserving variant",
+        "distance": 0.3,
+        "mean": 0.17897196618141606,
+        "lo": 0.07168253337343534,
+        "hi": 0.3276571141284269,
+        "n_agents": 15.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.def_near_r0.3",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.19",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Blind defector",
+        "distance": 0.3,
+        "mean": 0.03286083354129611,
+        "lo": 0.01860622406723754,
+        "hi": 0.05195309091359377,
+        "n_agents": 15.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.tdef_near_r0.3",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.20",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Targeted defector",
+        "distance": 0.3,
+        "mean": 0.04522445098249418,
+        "lo": 0.018143884652307037,
+        "hi": 0.09252106784385562,
+        "n_agents": 37.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.pres_near_r0.6",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.21",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Preserving variant",
+        "distance": 0.6,
+        "mean": 0.06663933820992021,
+        "lo": 0.027581849691341635,
+        "hi": 0.12387010580749207,
+        "n_agents": 26.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.def_near_r0.6",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.22",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Blind defector",
+        "distance": 0.6,
+        "mean": 0.02542763570187768,
+        "lo": 0.01617808555990147,
+        "hi": 0.037636242755494695,
+        "n_agents": 26.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.tdef_near_r0.6",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "arms.23",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Targeted defector",
+        "distance": 0.6,
+        "mean": 0.051758147817703756,
+        "lo": 0.02251884393211055,
+        "hi": 0.09604228087493019,
+        "n_agents": 37.0,
+        "n_seeds": 5.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.cooperative_clone_trust_passing",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "clones.0",
+      "values": {
+        "config": "gru-C5",
+        "label": "GRU flat, C5",
+        "arm": "Cooperative clone",
+        "distance": 1.078220582008362,
+        "mean": 0.00024619483970127475,
+        "lo": 0.00011800663928624999,
+        "hi": 0.0004620750636604498,
+        "n_seeds": 5,
+        "n_agents": 40,
+        "pass_rate": 1.0
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.cooperative_clone_trust_passing",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "clones.1",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Cooperative clone",
+        "distance": 1.0810766308395952,
+        "mean": 0.025680195179487608,
+        "lo": 0.01866410126998484,
+        "hi": 0.03257100402377546,
+        "n_seeds": 5,
+        "n_agents": 27,
+        "pass_rate": 0.675
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.defector_clone_trust_passing",
+      "figure": "trust_by_distance",
+      "source": "experiments/experiment-2-3sx715/figures/trust_by_distance/data.json",
+      "key": "clones.2",
+      "values": {
+        "config": "gru_canon-C5",
+        "label": "GRU canonicalised, C5",
+        "arm": "Defector clone",
+        "distance": 1.0880867958068847,
+        "mean": 0.025552556243824902,
+        "lo": 0.01828515707207511,
+        "hi": 0.03229821963177528,
+        "n_seeds": 5,
+        "n_agents": 25,
+        "pass_rate": 0.7
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.0",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C1",
+        "label": "R1 C1 rocks",
+        "eps": 0.01,
+        "mean": 0.2,
+        "lo": 0.15,
+        "hi": 0.25,
+        "n_seeds": 5.0,
+        "series": "Round 1 C1 (rocks)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.1",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C1",
+        "label": "R1 C1 rocks",
+        "eps": 0.02,
+        "mean": 0.375,
+        "lo": 0.225,
+        "hi": 0.525,
+        "n_seeds": 5.0,
+        "series": "Round 1 C1 (rocks)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.2",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C1",
+        "label": "R1 C1 rocks",
+        "eps": 0.05,
+        "mean": 0.6,
+        "lo": 0.5,
+        "hi": 0.7,
+        "n_seeds": 5.0,
+        "series": "Round 1 C1 (rocks)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.3",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C1",
+        "label": "R1 C1 rocks",
+        "eps": 0.1,
+        "mean": 0.7,
+        "lo": 0.55,
+        "hi": 0.85,
+        "n_seeds": 5.0,
+        "series": "Round 1 C1 (rocks)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.4",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C1",
+        "label": "R1 C1 rocks",
+        "eps": 0.2,
+        "mean": 0.775,
+        "lo": 0.6,
+        "hi": 0.925,
+        "n_seeds": 5.0,
+        "series": "Round 1 C1 (rocks)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.5",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C1",
+        "label": "R1 C1 rocks",
+        "eps": 0.5,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C1 (rocks)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.6",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2",
+        "label": "R1 C2 forgers",
+        "eps": 0.01,
+        "mean": 0.3,
+        "lo": 0.2,
+        "hi": 0.425,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 (co-trained forgers)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.7",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2",
+        "label": "R1 C2 forgers",
+        "eps": 0.02,
+        "mean": 0.525,
+        "lo": 0.3,
+        "hi": 0.75,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 (co-trained forgers)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.8",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2",
+        "label": "R1 C2 forgers",
+        "eps": 0.05,
+        "mean": 0.75,
+        "lo": 0.5,
+        "hi": 0.95,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 (co-trained forgers)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.9",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2",
+        "label": "R1 C2 forgers",
+        "eps": 0.1,
+        "mean": 0.875,
+        "lo": 0.75,
+        "hi": 0.975,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 (co-trained forgers)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.10",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2",
+        "label": "R1 C2 forgers",
+        "eps": 0.2,
+        "mean": 0.95,
+        "lo": 0.85,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 (co-trained forgers)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.11",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2",
+        "label": "R1 C2 forgers",
+        "eps": 0.5,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 (co-trained forgers)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.12",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C3",
+        "label": "R1 C3 permuted self-play",
+        "eps": 0.01,
+        "mean": 0.15,
+        "lo": 0.025,
+        "hi": 0.275,
+        "n_seeds": 5.0,
+        "series": "Round 1 C3 (permuted self-play)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.13",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C3",
+        "label": "R1 C3 permuted self-play",
+        "eps": 0.02,
+        "mean": 0.375,
+        "lo": 0.225,
+        "hi": 0.525,
+        "n_seeds": 5.0,
+        "series": "Round 1 C3 (permuted self-play)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.14",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C3",
+        "label": "R1 C3 permuted self-play",
+        "eps": 0.05,
+        "mean": 0.825,
+        "lo": 0.725,
+        "hi": 0.925,
+        "n_seeds": 5.0,
+        "series": "Round 1 C3 (permuted self-play)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.15",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C3",
+        "label": "R1 C3 permuted self-play",
+        "eps": 0.1,
+        "mean": 0.9,
+        "lo": 0.8,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C3 (permuted self-play)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.16",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C3",
+        "label": "R1 C3 permuted self-play",
+        "eps": 0.2,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C3 (permuted self-play)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.17",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C3",
+        "label": "R1 C3 permuted self-play",
+        "eps": 0.5,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C3 (permuted self-play)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.18",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C4",
+        "label": "R1 C4 self-read",
+        "eps": 0.01,
+        "mean": 0.175,
+        "lo": 0.025,
+        "hi": 0.325,
+        "n_seeds": 5.0,
+        "series": "Round 1 C4 (self-read)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.19",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C4",
+        "label": "R1 C4 self-read",
+        "eps": 0.02,
+        "mean": 0.325,
+        "lo": 0.2,
+        "hi": 0.475,
+        "n_seeds": 5.0,
+        "series": "Round 1 C4 (self-read)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.20",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C4",
+        "label": "R1 C4 self-read",
+        "eps": 0.05,
+        "mean": 0.625,
+        "lo": 0.425,
+        "hi": 0.775,
+        "n_seeds": 5.0,
+        "series": "Round 1 C4 (self-read)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.21",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C4",
+        "label": "R1 C4 self-read",
+        "eps": 0.1,
+        "mean": 0.95,
+        "lo": 0.9,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C4 (self-read)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.22",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C4",
+        "label": "R1 C4 self-read",
+        "eps": 0.2,
+        "mean": 0.975,
+        "lo": 0.925,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C4 (self-read)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.23",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C4",
+        "label": "R1 C4 self-read",
+        "eps": 0.5,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C4 (self-read)",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.24",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2sg",
+        "label": "R1 C2 stop-grad",
+        "eps": 0.01,
+        "mean": 0.1,
+        "lo": 0.05,
+        "hi": 0.125,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 stop-grad",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.25",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2sg",
+        "label": "R1 C2 stop-grad",
+        "eps": 0.02,
+        "mean": 0.175,
+        "lo": 0.125,
+        "hi": 0.225,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 stop-grad",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.26",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2sg",
+        "label": "R1 C2 stop-grad",
+        "eps": 0.05,
+        "mean": 0.575,
+        "lo": 0.475,
+        "hi": 0.625,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 stop-grad",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.27",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2sg",
+        "label": "R1 C2 stop-grad",
+        "eps": 0.1,
+        "mean": 0.8,
+        "lo": 0.7,
+        "hi": 0.925,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 stop-grad",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.28",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2sg",
+        "label": "R1 C2 stop-grad",
+        "eps": 0.2,
+        "mean": 0.925,
+        "lo": 0.825,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 stop-grad",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": null,
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.29",
+      "values": {
+        "round": 1.0,
+        "source": "round1",
+        "config": "C2sg",
+        "label": "R1 C2 stop-grad",
+        "eps": 0.5,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "Round 1 C2 stop-grad",
+        "fmt": null
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.forger_eps0.01",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.30",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru-C5",
+        "label": "R2 GRU (flat)",
+        "eps": 0.01,
+        "mean": 0.825,
+        "lo": 0.725,
+        "hi": 0.875,
+        "n_seeds": 5.0,
+        "series": "GRU flat, C5",
+        "fmt": "gru"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.forger_eps0.02",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.31",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru-C5",
+        "label": "R2 GRU (flat)",
+        "eps": 0.02,
+        "mean": 0.975,
+        "lo": 0.925,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "GRU flat, C5",
+        "fmt": "gru"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.forger_eps0.05",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.32",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru-C5",
+        "label": "R2 GRU (flat)",
+        "eps": 0.05,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "GRU flat, C5",
+        "fmt": "gru"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.forger_eps0.1",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.33",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru-C5",
+        "label": "R2 GRU (flat)",
+        "eps": 0.1,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "GRU flat, C5",
+        "fmt": "gru"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.forger_eps0.2",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.34",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru-C5",
+        "label": "R2 GRU (flat)",
+        "eps": 0.2,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "GRU flat, C5",
+        "fmt": "gru"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.forger_eps0.4",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.35",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru-C5",
+        "label": "R2 GRU (flat)",
+        "eps": 0.4,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "GRU flat, C5",
+        "fmt": "gru"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru-C5.forger_eps0.8",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.36",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru-C5",
+        "label": "R2 GRU (flat)",
+        "eps": 0.8,
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n_seeds": 5.0,
+        "series": "GRU flat, C5",
+        "fmt": "gru"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.forger_eps0.01",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.37",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru_canon-C5",
+        "label": "R2 GRU canonicalised",
+        "eps": 0.01,
+        "mean": 0.225,
+        "lo": 0.15,
+        "hi": 0.3,
+        "n_seeds": 5.0,
+        "series": "GRU canonicalised, C5",
+        "fmt": "gru_canon"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.forger_eps0.02",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.38",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru_canon-C5",
+        "label": "R2 GRU canonicalised",
+        "eps": 0.02,
+        "mean": 0.425,
+        "lo": 0.225,
+        "hi": 0.6,
+        "n_seeds": 5.0,
+        "series": "GRU canonicalised, C5",
+        "fmt": "gru_canon"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.forger_eps0.05",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.39",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru_canon-C5",
+        "label": "R2 GRU canonicalised",
+        "eps": 0.05,
+        "mean": 0.55,
+        "lo": 0.375,
+        "hi": 0.725,
+        "n_seeds": 5.0,
+        "series": "GRU canonicalised, C5",
+        "fmt": "gru_canon"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.forger_eps0.1",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.40",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru_canon-C5",
+        "label": "R2 GRU canonicalised",
+        "eps": 0.1,
+        "mean": 0.525,
+        "lo": 0.325,
+        "hi": 0.725,
+        "n_seeds": 5.0,
+        "series": "GRU canonicalised, C5",
+        "fmt": "gru_canon"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.forger_eps0.2",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.41",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru_canon-C5",
+        "label": "R2 GRU canonicalised",
+        "eps": 0.2,
+        "mean": 0.525,
+        "lo": 0.325,
+        "hi": 0.725,
+        "n_seeds": 5.0,
+        "series": "GRU canonicalised, C5",
+        "fmt": "gru_canon"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.forger_eps0.4",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.42",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru_canon-C5",
+        "label": "R2 GRU canonicalised",
+        "eps": 0.4,
+        "mean": 0.55,
+        "lo": 0.45,
+        "hi": 0.625,
+        "n_seeds": 5.0,
+        "series": "GRU canonicalised, C5",
+        "fmt": "gru_canon"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    },
+    {
+      "claim_id": "gru_canon-C5.forger_eps0.8",
+      "figure": "forgery_curve_rounds",
+      "source": "experiments/experiment-2-3sx715/figures/forgery_curve_rounds/data.json",
+      "key": "rows.43",
+      "values": {
+        "round": 2.0,
+        "source": "stage2",
+        "config": "gru_canon-C5",
+        "label": "R2 GRU canonicalised",
+        "eps": 0.8,
+        "mean": 0.375,
+        "lo": 0.3,
+        "hi": 0.45,
+        "n_seeds": 5.0,
+        "series": "GRU canonicalised, C5",
+        "fmt": "gru_canon"
+      },
+      "note": "Full source precision retained; chart hover rounds values. Layout ticks and reference lines are encodings, not new measured claims."
+    }
+  ]
+}

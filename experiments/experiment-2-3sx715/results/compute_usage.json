@@ -1,0 +1,19 @@
+{
+  "source": "sacct -X Elapsed for every allocation of this experiment (1 H200 each); queried 2026-12-10",
+  "jobs_minutes": {
+    "45322 interactive (Stage 0, pilots start)": 60.02,
+    "45523 pilot finish gmn": 30.2,
+    "45524 pilot finish gru": 41.1,
+    "45729 stage2 gru-C5 chunk 1": 54.13,
+    "45730 stage2 gru_canon-C5 chunk 1 (+ gmn-C2 clone rerun)": 54.55,
+    "45731 stage2 gru_canon-C5 chunk 2": 51.9,
+    "45732 stage2 gru-C5 chunk 2": 51.75,
+    "45879 stage2 gru-C5 finish + eval": 81.9,
+    "45880 stage2 gru_canon-C5 finish + eval": 88.93,
+    "45881 safety net (nothing left)": 1.7,
+    "45882 safety net (nothing left)": 1.43
+  },
+  "total_gpu_hours": 8.63,
+  "budget_gpu_hours": 15,
+  "max_concurrent_gpus": 2
+}

@@ -1,0 +1,1 @@
+Line chart of white-box forgery success versus budget on a log axis: the round-2 flat GRU is fooled at 1 to 2 percent of its weight norm, the canonicalised GRU about half the time from 5 percent, similar to or worse than round 1.

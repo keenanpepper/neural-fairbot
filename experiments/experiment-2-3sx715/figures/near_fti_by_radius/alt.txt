@@ -1,0 +1,1 @@
+Line chart of near FTI versus probe radius on a log axis: round-1 conditions stay near zero at radii 0.02 to 0.1, round-2 GRU readers reach 0.3 to 0.99 at radii 0.03 to 0.6.
