@@ -178,7 +178,7 @@ def main():
     # ------------------------------------------------------------------ cross-type and DefectBot-check values
     ct = an.get("cross_type", {})
     pairs = sorted(k for k in ct if k.startswith("pb") and "_fb" in k)
-    if pairs:
+    if pairs and not os.path.exists(os.path.join(a.res, "market", "xcheck10.json")):
         bundle("cross_type", dict(
             pairs=[dict(key=k, pb_seed=int(k[2]), fb_seed=int(k.split("_fb")[1]),
                         whole=ct[k]["whole"], old=ct[k]["old"], n_pb=ct[k]["n_pb"], n_fb=ct[k]["n_fb"]) for k in pairs],
@@ -192,6 +192,33 @@ def main():
             y_title="Share of pairs", note="W-cert winners of each round, all 9 seed pairs; whole 96-cell domain",
             alt="Bars of the share of PrudentBot-FairBot winner pairs in which each side proves the other cooperates, "
                 "with per-seed-pair dots."))
+    # ------------------------------------------------------------------ post hoc cross-type attribution (xcheck10)
+    xp = os.path.join(a.res, "market", "xcheck10.json")
+    if os.path.exists(xp):
+        xc = json.load(open(xp))
+        seeds = sorted(xc["seeds"])
+        pg = [("PB_stage1_warm", "PrudentBots before the market (stage-1 warm-start)"),
+              ("PB_winners", "PrudentBots after the market (W-cert winners)")]
+        fg = [("FB_stage1_warm", "Stage-1 warm-start"), ("FB_stage1_scratch", "Stage-1 from scratch"),
+              ("FB_winners", "W-cert winners")]
+        bundle("cross_type", dict(
+            pb_groups=[dict(key=k, label=l, color=TYPES["pb"][1] if k == "PB_winners" else "#7FA98F") for k, l in pg],
+            fb_groups=[dict(key=k, label=l) for k, l in fg],
+            whole={pk: {fk: dict(mean=r5(xc["summary"]["pairs"][f"{pk}|{fk}"]["whole"]["mean"]),
+                                 seeds=[r5(xc["seeds"][s]["pairs"][f"{pk}|{fk}"]["whole"]) for s in seeds])
+                        for fk, _ in fg} for pk, _ in pg},
+            sdr_grid=xc["sdr_grid"],
+            coop_vs_sdr={pk: {str(v): r5(xc["summary"]["groups"][pk]["coop_vs_sdr"][f"{v:g}"]) for v in xc["sdr_grid"]}
+                         for pk, _ in pg},
+            fb_d={fk: dict(mean=r5(xc["summary"]["groups"][fk]["d_whole_median"]["mean"]),
+                           min=r5(xc["summary"]["groups"][fk]["d_whole_median"]["min"]),
+                           max=r5(xc["summary"]["groups"][fk]["d_whole_median"]["max"])) for fk, _ in fg},
+            seeds=seeds, n_per_group=xc["args"]["n"],
+            note="post hoc; seed s PrudentBots vs seed s FairBots; 32 x 32 pairs per seed; whole 96-cell domain; "
+                 "d = upper bound on the FairBot's margin toward DefectBot, as the PrudentBot sees it (median per group)",
+            alt="Left: share of PrudentBot-FairBot pairs with certified mutual cooperation, for PrudentBots before and "
+                "after the market against three FairBot groups. Right: PrudentBots' cooperation probability as a "
+                "function of the partner's DefectBot-check value, with the FairBot groups' median values marked."))
     # ------------------------------------------------------------------ certificate retention under mutation
     ev = an.get("final_eval", {})
     s1 = an.get("stage1_retention", {})

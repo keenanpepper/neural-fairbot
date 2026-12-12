@@ -40,6 +40,17 @@ for i, p in enumerate(P):
                       row=r, col=c)
     fig.update_yaxes(title_text=p["y_title"], range=[0, 1.05], row=r, col=c)
     fig.update_xaxes(title_text="Builder" if p["key"] == "yield" else "Verifier", row=r, col=c)
-fig.update_layout(barmode="group", scattermode="group", legend=dict(orientation="h", y=-0.16))
-apply_theme(fig, height=640)
+# layout for narrow (640 px) report columns: short panel titles, two-line verifier ticks (ported from the report build)
+SHORT = ["A. Builder yield", "B. Certified-builder lineages", "C. Sleepers among residents", "D. CooperateBot cooperation"]
+for ann, title in zip(fig.layout.annotations, SHORT):
+    ann.text = title
+    ann.font.size = 13
+VT = {"Proofs (W-cert)": "Proofs<br>W-cert", "Spot tests, old cells": "Spot tests<br>old cells",
+      "Spot tests, all cells": "Spot tests<br>all cells"}
+for ax in ("xaxis2", "xaxis3", "xaxis4"):
+    fig.layout[ax].update(tickmode="array", tickvals=list(VT), ticktext=list(VT.values()), tickangle=0)
+fig.update_xaxes(title_standoff=10)
+fig.update_layout(barmode="group", scattermode="group", legend=dict(orientation="h", y=-0.15),
+                  margin=dict(l=60, r=25, t=50, b=105))
+apply_theme(fig, height=740)
 save_figure_bundle(fig, NAME, root=os.path.dirname(HERE), data=data, alt=data["alt"])

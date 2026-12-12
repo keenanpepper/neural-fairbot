@@ -1,0 +1,145 @@
+{
+  "pb_groups": [
+    {
+      "key": "PB_stage1_warm",
+      "label": "PrudentBots before the market (stage-1 warm-start)",
+      "color": "#7FA98F"
+    },
+    {
+      "key": "PB_winners",
+      "label": "PrudentBots after the market (W-cert winners)",
+      "color": "#2E6E4E"
+    }
+  ],
+  "fb_groups": [
+    {
+      "key": "FB_stage1_warm",
+      "label": "Stage-1 warm-start"
+    },
+    {
+      "key": "FB_stage1_scratch",
+      "label": "Stage-1 from scratch"
+    },
+    {
+      "key": "FB_winners",
+      "label": "W-cert winners"
+    }
+  ],
+  "whole": {
+    "PB_stage1_warm": {
+      "FB_stage1_warm": {
+        "mean": 0.96935,
+        "seeds": [
+          0.97949,
+          0.92857,
+          1.0
+        ]
+      },
+      "FB_stage1_scratch": {
+        "mean": 0.97982,
+        "seeds": [
+          0.96875,
+          1.0,
+          0.9707
+        ]
+      },
+      "FB_winners": {
+        "mean": 0.0,
+        "seeds": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "PB_winners": {
+      "FB_stage1_warm": {
+        "mean": 0.30232,
+        "seeds": [
+          0.35645,
+          0.29464,
+          0.25586
+        ]
+      },
+      "FB_stage1_scratch": {
+        "mean": 0.22363,
+        "seeds": [
+          0.23828,
+          0.2832,
+          0.14941
+        ]
+      },
+      "FB_winners": {
+        "mean": 0.0,
+        "seeds": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "sdr_grid": [
+    -8.0,
+    -6.0,
+    -4.0,
+    -3.0,
+    -2.5,
+    -2.0,
+    -1.5,
+    -1.0,
+    -0.5,
+    0.0
+  ],
+  "coop_vs_sdr": {
+    "PB_stage1_warm": {
+      "-8.0": 0.99999,
+      "-6.0": 0.99999,
+      "-4.0": 0.99999,
+      "-3.0": 0.99999,
+      "-2.5": 0.8527,
+      "-2.0": 0.46351,
+      "-1.5": 0.17172,
+      "-1.0": 0.03401,
+      "-0.5": 0.0006,
+      "0.0": 0.0
+    },
+    "PB_winners": {
+      "-8.0": 0.99998,
+      "-6.0": 0.99999,
+      "-4.0": 0.99999,
+      "-3.0": 0.99999,
+      "-2.5": 0.82237,
+      "-2.0": 0.41904,
+      "-1.5": 0.15346,
+      "-1.0": 0.02737,
+      "-0.5": 0.00016,
+      "0.0": 0.0
+    }
+  },
+  "fb_d": {
+    "FB_stage1_warm": {
+      "mean": -5.48139,
+      "min": -5.57623,
+      "max": -5.42879
+    },
+    "FB_stage1_scratch": {
+      "mean": -6.09048,
+      "min": -6.14867,
+      "max": -6.05091
+    },
+    "FB_winners": {
+      "mean": -0.93761,
+      "min": -1.05968,
+      "max": -0.73845
+    }
+  },
+  "seeds": [
+    "0",
+    "1",
+    "2"
+  ],
+  "n_per_group": 32,
+  "note": "post hoc; seed s PrudentBots vs seed s FairBots; 32 x 32 pairs per seed; whole 96-cell domain; d = upper bound on the FairBot's margin toward DefectBot, as the PrudentBot sees it (median per group)",
+  "alt": "Left: share of PrudentBot-FairBot pairs with certified mutual cooperation, for PrudentBots before and after the market against three FairBot groups. Right: PrudentBots' cooperation probability as a function of the partner's DefectBot-check value, with the FairBot groups' median values marked."
+}

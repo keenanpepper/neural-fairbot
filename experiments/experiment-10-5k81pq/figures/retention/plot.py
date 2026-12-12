@@ -17,8 +17,8 @@ fig = go.Figure()
 for g in data["groups"]:
     lab = f"{g['label']} (n = {g['n']})"
     fig.add_trace(go.Bar(x=cats, y=g["keep"], name=lab, marker_color=g["color"], offsetgroup=g["key"],
-                         legendgroup=g["key"], marker_pattern_shape=g.get("pattern", ""),
-                         marker_pattern_fgcolor="white" if g.get("pattern") else None,
+                         legendgroup=g["key"], marker_pattern=dict(shape=g.get("pattern", ""), fillmode="overlay", fgcolor="white", fgopacity=0.85,
+                                             size=7, solidity=0.35) if g.get("pattern") else None,
                          hovertemplate=lab + "<br>%{x}: %{y:.3f}<extra></extra>"))
     if g.get("per_seed"):
         xs, ys = [], []

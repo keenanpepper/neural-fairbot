@@ -155,12 +155,14 @@ def main():
     p1["a_certlin_residents_ge_0.5"] = p1["certlin_share_residents"]["mean"] >= 0.5
     p1["b_cert_share_ge_0.5"] = p1["certified_share"]["mean"] >= 0.5
     p1["c_cap_ge_0.9"] = (p1["cap_old_res"]["mean"] >= 0.9) and (p1["cap_new_res"]["mean"] >= 0.9)
-    p1["verdict"] = "PASS" if all(p1[k] for k in ("a_certlin_residents_ge_0.5", "b_cert_share_ge_0.5", "c_cap_ge_0.9")) else "FAIL"
+    p1["verdict"] = "PASS" if all(p1[k] for k in ("a_certlin_residents_ge_0.5", "b_cert_share_ge_0.5", "c_cap_ge_0.9")) else \
+        ("NOT EVALUABLE" if p1["certlin_share_residents"]["n"] == 0 else "FAIL")
     p2 = dict(sleeper_cert=C["evo/sleeper_share"], sleeper_testold=TO["evo/sleeper_share"],
               sleeper_test=out["regimes"]["test"]["evo/sleeper_share"])
     p2["a_cert_lt_0.05"] = p2["sleeper_cert"]["mean"] < 0.05
     p2["b_testold_gt_0.25"] = p2["sleeper_testold"]["mean"] > 0.25
-    p2["verdict"] = "PASS" if (p2["a_cert_lt_0.05"] and p2["b_testold_gt_0.25"]) else "FAIL"
+    p2["verdict"] = "PASS" if (p2["a_cert_lt_0.05"] and p2["b_testold_gt_0.25"]) else \
+        ("NOT EVALUABLE" if min(p2["sleeper_cert"]["n"], p2["sleeper_testold"]["n"]) == 0 else "FAIL")
     p3 = dict(compat_final=C["compat_final_certlin"], compat_inrun=C["compat_inrun_certlin"])
     p3["lb_gt_0.5"] = p3["compat_final"]["lo"] > 0.5
     p3["verdict"] = "PASS" if p3["lb_gt_0.5"] else ("NOT EVALUABLE" if p3["compat_final"]["n"] == 0 else "FAIL")

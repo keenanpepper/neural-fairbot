@@ -1,0 +1,1 @@
+Left: share of PrudentBot-FairBot pairs with certified mutual cooperation, for PrudentBots before and after the market against three FairBot groups. Right: PrudentBots' cooperation probability as a function of the partner's DefectBot-check value, with the FairBot groups' median values marked.

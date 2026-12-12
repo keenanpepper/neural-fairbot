@@ -2,8 +2,29 @@ experiment: 10
 eid: "exp_01m9m17cmqe4bsaa1shb5k81pq"
 title: "Round 10: do PrudentBots grow new skills the same way FairBots do?"
 date: "2026-12-12"
-status: in-progress
-data: {}
-outputs: {}
-results: {}
-slurm_jobs: []
+status: complete
+data:
+  predecessors: "round 8 (exp_01m9kangnhfh1r3qp45ch021ht) Part P evolved PrudentBot populations /shared/artifacts/silico/experiments/_flat/exp_01m9kangnhfh1r3qp45ch021ht/srp/P-cr11-s{0,1,2}/final.pt, top-32 PrudentBot-lineage by fitness"
+  fairbot_comparison: "round 9 (exp_01m9kv5z4xfc28ssxkdpcnc8tt): results/analysis9.json, stage1/stage1.json, market/eval9.json, /shared/artifacts/silico/experiments/_flat/exp_01m9kv5z4xfc28ssxkdpcnc8tt/{stage1,market}"
+  probe_inputs: "scratch/inputs (round 8 P-cr11 finals, pb_bank, round 7 ancestor-kept finals, fb_bank; not committed)"
+outputs:
+  report: "/srv/silico-state/_shared/silico/experiments/exp_01m9m17cmqe4bsaa1shb5k81pq/apps/index.html"
+  stage1_cluster: "/shared/artifacts/silico/experiments/_flat/exp_01m9m17cmqe4bsaa1shb5k81pq/stage1"
+  market_cluster: "/shared/artifacts/silico/experiments/_flat/exp_01m9m17cmqe4bsaa1shb5k81pq/market"
+  analysis: "results/analysis10.json"
+  final_eval: "results/market/eval10.json"
+  cross_type_posthoc: "results/market/xcheck10.json"
+  probe: "results/probe/probe10.json"
+  evidence: ["report_summary.json", "claims_manifest.json", "results/report_text.json"]
+  figures: ["figures/fb_vs_pb", "figures/pb_lineage", "figures/pb_cert_parts", "figures/cross_type", "figures/probe_drift", "figures/retention"]
+  wandb: "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9m17cmqe4bsaa1shb5k81pq"
+results:
+  P1: "PASS (W-cert: certified lineages 1.0 of residents; whole-domain certified share of all agents 0.7139 [0.6891, 0.7504]; capability 1.0 / 0.9999)"
+  P2: "PASS (sleeper share of residents 0 under W-cert, 1.0 under W-test-old)"
+  P3: "PASS (W-cert winners' certified cooperation with predecessors, old region, 1.0)"
+  stage1_yields: "PrudentBot scratch 202/384, warm 188/192, warmlo 189/192 (FairBot round 9: 367/384, 126/192, 56/192)"
+  cross_type: "PrudentBot x FairBot W-cert winners: 0 certified mutual cooperation (whole domain); post hoc: mainly FairBot winners' weakened DefectBot check (median -0.9376 vs -5.481 at Stage 1)"
+  probe: "exploratory: certificate breaks at drift 5.078e-4 (PrudentBot residents) vs 6.014e-4 (FairBot residents), Adam lr 1e-3"
+slurm_jobs:
+  - {id: "54830", what: "Stage 1 train (+ assemble that stopped at a save bug)", runtime: "21 min"}
+  - {id: "54882", what: "market fan-out (2 tasks x 1 GPU): Stage-1 assemble rerun, 9 market runs, eval10", runtime: "48 min / 10 min"}

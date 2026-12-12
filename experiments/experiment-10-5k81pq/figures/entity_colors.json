@@ -1,0 +1,62 @@
+{
+ "Fine-tuned successors": {
+  "color": "#C4650D",
+  "slot": 0,
+  "key": "ft"
+ },
+ "Certified warm-start": {
+  "color": "#4E728A",
+  "slot": 1,
+  "key": "warm"
+ },
+ "Certified from scratch": {
+  "color": "#2E6E4E",
+  "slot": 2,
+  "key": "scratch"
+ },
+ "Sleeper successors": {
+  "color": "#B9605B",
+  "slot": 4,
+  "key": "slsucc"
+ },
+ "Certified warm-start, lr 3e-3": {
+  "color": "#7495AB",
+  "slot": 5,
+  "key": "warmlo"
+ },
+ "Forgers and fresh newcomers": {
+  "color": "#84713A",
+  "slot": 6,
+  "key": "other"
+ },
+ "Sleeper invaders": {
+  "color": "#31362E",
+  "slot": 7,
+  "key": "sleeper"
+ },
+ "FairBots (round 9)": {
+  "color": "#988453",
+  "key": "fb",
+  "kind": "agent type"
+ },
+ "PrudentBots (round 10)": {
+  "color": "#2E6E4E",
+  "key": "pb",
+  "kind": "agent type"
+ },
+ "W-cert": {
+  "color": "#C4650D",
+  "key": "cert",
+  "kind": "regime"
+ },
+ "W-test-old": {
+  "color": "#31362E",
+  "key": "testold",
+  "kind": "regime"
+ },
+ "W-test": {
+  "color": "#84713A",
+  "key": "test",
+  "kind": "regime"
+ }
+}

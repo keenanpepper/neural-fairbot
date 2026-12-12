@@ -1,0 +1,1 @@
+Share of mutants that keep their whole-domain certificate at three mutation sizes, for FairBot and PrudentBot stage-1 cores and market winners.
