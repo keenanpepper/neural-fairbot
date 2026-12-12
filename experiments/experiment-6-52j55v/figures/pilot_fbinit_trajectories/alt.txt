@@ -1,0 +1,1 @@
+Four stacked panels against training step on a log axis for the FairBot-initialised pilot runs: fraction of copy pairs with a cooperative fixed point, median copy-map value at the cooperative end F(8), certified cooperation in cross pairs, and capability.

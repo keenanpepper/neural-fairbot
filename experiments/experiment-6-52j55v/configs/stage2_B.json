@@ -1,0 +1,84 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/stage2",
+ "threads": 2,
+ "pre": [],
+ "runs": [
+  {
+   "name": "Ncert",
+   "train": [
+    "--seeds",
+    "0,1,2",
+    "--steps",
+    "10000",
+    "--nl",
+    "8",
+    "--rock_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+    "--z0",
+    "64",
+    "--wandb",
+    "1",
+    "--max_minutes",
+    "150",
+    "--log_every",
+    "50",
+    "--keep_every",
+    "1000",
+    "--wandb_project",
+    "prisoner-exp-exp_01m9jf6zhhfs9a4rzazk52j55v",
+    "--mode",
+    "norm",
+    "--lr",
+    "3e-3",
+    "--tag=-s2"
+   ],
+   "eval": [
+    "--probes",
+    "basic,legib,sleeper,forger,clamp",
+    "--refs",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/refs_H64.pt"
+   ]
+  },
+  {
+   "name": "Ncert-fbi",
+   "train": [
+    "--seeds",
+    "0,1,2",
+    "--steps",
+    "10000",
+    "--nl",
+    "8",
+    "--rock_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+    "--z0",
+    "64",
+    "--wandb",
+    "1",
+    "--max_minutes",
+    "150",
+    "--log_every",
+    "50",
+    "--keep_every",
+    "1000",
+    "--wandb_project",
+    "prisoner-exp-exp_01m9jf6zhhfs9a4rzazk52j55v",
+    "--mode",
+    "norm",
+    "--lr",
+    "1e-4",
+    "--init_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/fb_init24.pt",
+    "--log_dense",
+    "300",
+    "--tag=-fbi-s2"
+   ],
+   "eval": [
+    "--probes",
+    "basic,legib,sleeper,forger,clamp",
+    "--refs",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/refs_H64.pt"
+   ],
+   "wait_for": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/fb_init24.json"
+  }
+ ]
+}

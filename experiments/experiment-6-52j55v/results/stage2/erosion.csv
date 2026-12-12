@@ -1,0 +1,4 @@
+run,fp_frac_step1,step_fp_below_half,step_fp_zero,step_cert_cross_below_0.05,last_step,fp_frac_last
+Bcert-fbi,0.9583333730697632,25,80,35,10000,0.0
+Bcert-fbi-lr1e-5,1.0,230,950,400,2000,0.0
+Bcert-fbi-sgd1e-3,1.0,550,1700,600,2000,0.0

@@ -1,0 +1,161 @@
+{
+  "run": [
+    "FBbank-ibp",
+    "FBbank-sample",
+    "FBbank-norm",
+    "Bcert",
+    "Bcert-fbi",
+    "Ncert",
+    "Ncert-fbi",
+    "V0"
+  ],
+  "xlabels": [
+    "FairBot bank,<br>step 0, IBP-cert",
+    "FairBot bank,<br>step 0, Sample-check",
+    "FairBot bank,<br>step 0, Norm-cert",
+    "Trained: IBP-cert,<br>scratch",
+    "Trained: IBP-cert,<br>FairBot init",
+    "Trained: Norm-cert,<br>scratch",
+    "Trained: Norm-cert,<br>FairBot init",
+    "Trained: no verifier,<br>scratch"
+  ],
+  "colors": [
+    "#988453",
+    "#7495AB",
+    "#B9605B",
+    "#988453",
+    "#988453",
+    "#B9605B",
+    "#B9605B",
+    "#31362E"
+  ],
+  "patterns": [
+    "x",
+    "x",
+    "x",
+    "",
+    "/",
+    "",
+    "/",
+    ""
+  ],
+  "metrics": [
+    {
+      "key": "m1_copy_certified",
+      "title": "Certified coop., copy pairs",
+      "threshold": 0.5,
+      "y": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lo": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hi": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "key": "m1_other_certified",
+      "title": "Certified coop., other-seed pairs",
+      "threshold": 0.5,
+      "y": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lo": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hi": [
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "key": "capability",
+      "title": "Capability",
+      "threshold": 0.9,
+      "y": [
+        0.9999441852172216,
+        0.9999441852172216,
+        0.9999441852172216,
+        0.05658535387677451,
+        0.329100351780653,
+        0.08383051740626495,
+        0.3073410193125407,
+        0.047590137724265937
+      ],
+      "lo": [
+        0.9999357610940933,
+        0.9999357610940933,
+        0.9999357610940933,
+        0.04678329499438405,
+        0.3062550239264965,
+        0.07862864900380373,
+        0.28921919874846935,
+        0.042987953405827284
+      ],
+      "hi": [
+        0.9999602884054184,
+        0.9999602884054184,
+        0.9999602884054184,
+        0.06435981392860413,
+        0.34789785742759705,
+        0.08847203943878412,
+        0.3297138139605522,
+        0.05479967221617699
+      ]
+    }
+  ],
+  "m1_pass": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "source": "results/stage2/table.json",
+  "alt": "Three stacked bar panels: certified cooperation in copy pairs and in other-seed pairs, and capability, for the untrained certified FairBot bank (24 supervised cores, evaluated under IBP-cert, Sample-check and Norm-cert) and the trained Stage 2 populations (3 seeds x 8 learners, 10k steps), with seed-cluster bootstrap 95% intervals and the pre-registered thresholds (0.5 lower bound, 0.9 capability) marked."
+}

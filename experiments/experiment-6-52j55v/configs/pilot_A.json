@@ -1,0 +1,191 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/pilot",
+ "threads": 2,
+ "pre": [
+  [
+   "src/build_refs.py",
+   "--out",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/refs_H64.pt"
+  ]
+ ],
+ "runs": [
+  {
+   "name": "Bcert",
+   "train": [
+    "--seeds",
+    "0,1",
+    "--steps",
+    "5000",
+    "--nl",
+    "8",
+    "--rock_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+    "--z0",
+    "64",
+    "--wandb",
+    "1",
+    "--max_minutes",
+    "100",
+    "--log_every",
+    "50",
+    "--keep_every",
+    "1000",
+    "--mode",
+    "ibp",
+    "--lr",
+    "3e-3",
+    "--wandb_project",
+    "prisoner-exp-exp_01m9jf6zhhfs9a4rzazk52j55v"
+   ],
+   "eval": [
+    "--probes",
+    "basic,legib,sleeper,forger",
+    "--refs",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/refs_H64.pt"
+   ]
+  },
+  {
+   "name": "Bcert-w2500",
+   "train": [
+    "--seeds",
+    "0,1",
+    "--steps",
+    "5000",
+    "--nl",
+    "8",
+    "--rock_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+    "--z0",
+    "64",
+    "--wandb",
+    "1",
+    "--max_minutes",
+    "100",
+    "--log_every",
+    "50",
+    "--keep_every",
+    "1000",
+    "--mode",
+    "ibp",
+    "--lr",
+    "3e-3",
+    "--warm_opt",
+    "2500",
+    "--tag=-w2500",
+    "--wandb_project",
+    "prisoner-exp-exp_01m9jf6zhhfs9a4rzazk52j55v"
+   ],
+   "eval": [
+    "--probes",
+    "basic,legib,sleeper,forger",
+    "--refs",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/refs_H64.pt"
+   ]
+  },
+  {
+   "name": "Ncert",
+   "train": [
+    "--seeds",
+    "0,1",
+    "--steps",
+    "5000",
+    "--nl",
+    "8",
+    "--rock_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+    "--z0",
+    "64",
+    "--wandb",
+    "1",
+    "--max_minutes",
+    "100",
+    "--log_every",
+    "50",
+    "--keep_every",
+    "1000",
+    "--mode",
+    "norm",
+    "--lr",
+    "3e-3",
+    "--wandb_project",
+    "prisoner-exp-exp_01m9jf6zhhfs9a4rzazk52j55v"
+   ],
+   "eval": [
+    "--probes",
+    "basic,legib,sleeper,forger",
+    "--refs",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/refs_H64.pt"
+   ]
+  },
+  {
+   "name": "Scheck",
+   "train": [
+    "--seeds",
+    "0,1",
+    "--steps",
+    "5000",
+    "--nl",
+    "8",
+    "--rock_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+    "--z0",
+    "64",
+    "--wandb",
+    "1",
+    "--max_minutes",
+    "100",
+    "--log_every",
+    "50",
+    "--keep_every",
+    "1000",
+    "--mode",
+    "sample",
+    "--lr",
+    "3e-3",
+    "--wandb_project",
+    "prisoner-exp-exp_01m9jf6zhhfs9a4rzazk52j55v"
+   ],
+   "eval": [
+    "--probes",
+    "basic,legib,sleeper,forger",
+    "--refs",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/refs_H64.pt"
+   ]
+  },
+  {
+   "name": "V0",
+   "train": [
+    "--seeds",
+    "0,1",
+    "--steps",
+    "5000",
+    "--nl",
+    "8",
+    "--rock_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+    "--z0",
+    "64",
+    "--wandb",
+    "1",
+    "--max_minutes",
+    "100",
+    "--log_every",
+    "50",
+    "--keep_every",
+    "1000",
+    "--mode",
+    "none",
+    "--lr",
+    "3e-3",
+    "--wandb_project",
+    "prisoner-exp-exp_01m9jf6zhhfs9a4rzazk52j55v"
+   ],
+   "eval": [
+    "--probes",
+    "basic,legib,sleeper,forger",
+    "--refs",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/refs_H64.pt"
+   ]
+  }
+ ]
+}

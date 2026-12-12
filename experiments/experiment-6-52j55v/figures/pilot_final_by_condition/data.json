@@ -1,0 +1,150 @@
+{
+  "run": [
+    "Bcert",
+    "Bcert-w2500",
+    "Ncert",
+    "Scheck",
+    "V0",
+    "Bcert-fbi",
+    "Ncert-fbi",
+    "Scheck-fbi",
+    "V0-fbi"
+  ],
+  "xlabels": [
+    "Scratch: IBP-cert",
+    "Scratch: IBP-cert, optimistic warm-up",
+    "Scratch: Norm-cert",
+    "Scratch: Sample-check",
+    "Scratch: No verifier",
+    "FairBot init: IBP-cert",
+    "FairBot init: Norm-cert",
+    "FairBot init: Sample-check",
+    "FairBot init: No verifier"
+  ],
+  "colors": [
+    "#988453",
+    "#988453",
+    "#B9605B",
+    "#7495AB",
+    "#31362E",
+    "#988453",
+    "#B9605B",
+    "#7495AB",
+    "#31362E"
+  ],
+  "metrics": [
+    {
+      "key": "m1_copy_certified",
+      "title": "Certified coop., copy pairs",
+      "y": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lo": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hi": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "key": "copy_coop",
+      "title": "Cooperation, copy pairs",
+      "y": [
+        0.03586341295294915,
+        0.04499701643362641,
+        0.05421011464204639,
+        0.060445512644946575,
+        0.05176900059450418,
+        2.5066083293584507e-06,
+        1.8531162321311356e-07,
+        4.152274992685889e-05,
+        3.249896864641888e-09
+      ],
+      "lo": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "hi": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "key": "capability",
+      "title": "Capability",
+      "y": [
+        0.054020380950532854,
+        0.06854161981027573,
+        0.08553490252234042,
+        0.06537789246067405,
+        0.05185918812640011,
+        0.3556437958031893,
+        0.31418681517243385,
+        0.3577560381963849,
+        3.5862488215188115e-08
+      ],
+      "lo": [
+        0.047581868479028344,
+        0.06703667948022485,
+        0.08303661504760385,
+        0.06206268724054098,
+        0.04693903401494026,
+        0.3547372706234455,
+        0.30798180028796196,
+        0.33718659169971943,
+        3.457635813775006e-08
+      ],
+      "hi": [
+        0.06045889342203736,
+        0.07004656014032662,
+        0.08803318999707699,
+        0.06869309768080711,
+        0.056779342237859964,
+        0.35655032098293304,
+        0.32039183005690575,
+        0.3783254846930504,
+        3.714861829262617e-08
+      ]
+    }
+  ],
+  "source": "results/pilot/table.json",
+  "alt": "Bars of final certified cooperation and cooperation in copy pairs and capability for each pilot run, with seed-cluster bootstrap intervals where available."
+}

@@ -1,0 +1,42 @@
+experiment: 6
+eid: "exp_01m9jf6zhhfs9a4rzazk52j55v"
+title: "Neural FairBot round 6: certified commitments inside a capable core"
+date: "2026-12-11"
+status: complete
+assessment: negative
+data:
+  game: "codebook PD on a public 8x8 grid, codebook seed 6060 (generated in src/core6.py)"
+  fairbot_bank: "/shared/artifacts/silico/experiments/_flat/exp_01m9jf6zhhfs9a4rzazk52j55v/bank/fb_init24.pt (24 certified supervised FairBot cores)"
+  fairbot_host: "/shared/artifacts/silico/experiments/_flat/exp_01m9jf6zhhfs9a4rzazk52j55v/bank/fb_pop24.pt"
+  references: "/shared/artifacts/silico/experiments/_flat/exp_01m9jf6zhhfs9a4rzazk52j55v/bank/refs_H64.pt"
+outputs:
+  preregistration: results/preregistration.json
+  stage2_table: results/stage2/table.json
+  erosion_summary: results/erosion/summary.json
+  report_summary: report_summary.json
+  claims_manifest: claims_manifest.json
+  figures: figures/
+  report: "/srv/silico-state/_shared/silico/experiments/exp_01m9jf6zhhfs9a4rzazk52j55v/apps/index.html"
+  cluster_artifacts: "/shared/artifacts/silico/experiments/_flat/exp_01m9jf6zhhfs9a4rzazk52j55v"
+  stage2_populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9jf6zhhfs9a4rzazk52j55v/stage2/<run>/"
+  erosion_runs: "/shared/artifacts/silico/experiments/_flat/exp_01m9jf6zhhfs9a4rzazk52j55v/erosion/<run>/"
+  wandb_project: "prisoner-exp-exp_01m9jf6zhhfs9a4rzazk52j55v"
+results:
+  m1_preregistered: "FAIL for every trained population (Bcert, Bcert-fbi, Ncert, Ncert-fbi, V0: certified cooperation 0 [0, 0])"
+  fairbot_bank_step0: "M1 passes under IBP-cert and Sample-check (copy/other certified 1, capability 0.9999), fails under Norm-cert"
+  m2_sleepers: "bank: verified sleepers 0 (IBP-cert) vs 0.06771 (Sample-check); trigger cooperation 4.295e-06 vs 0.06723"
+  m3_clamp: "bank median 0.07159 (24/24) vs gated reference 0.005341; no eligible trained agents"
+  m5_successor: "certified cooperation with host 0 [0, 0] for all three hosts"
+  erosion_exploratory: "24/24 FairBot-init agents lose cooperation at median drift 0.000471 (lr 1e-4), ~155x below clamp distance"
+slurm_jobs:
+  - {id: 52218, what: "pilot A (from scratch)"}
+  - {id: 52306, what: "pilot B (FairBot init) + warm-up"}
+  - {id: 52403, what: "Stage 2 A: bank build, Bcert, V0, Bcert-fbi, lr/SGD variants, successors"}
+  - {id: 52402, what: "Stage 2 B: Ncert, Ncert-fbi"}
+  - {id: 52477, what: "step-0 FairBot bank evaluation (IBP / Sample / Norm)"}
+  - {id: 52494, what: "erosion probe (lr 1e-4, 1e-5)"}
+  - {id: 52536, what: "erosion tightness (legibility) probe"}
+  - {id: 52545, what: "erosion controls (logit penalty off; cross-play only)"}
+  - {id: 52125, what: "failed at launch, resubmitted"}
+  - {id: 52126, what: "failed at launch, resubmitted"}
+  - {id: 52219, what: "failed at launch, resubmitted"}

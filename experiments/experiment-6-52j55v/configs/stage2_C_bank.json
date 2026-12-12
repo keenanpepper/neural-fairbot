@@ -1,0 +1,91 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/stage2",
+ "threads": 2,
+ "pre": [],
+ "runs": [
+  {
+   "name": "FBbank-ibp",
+   "train": [
+    "--seeds",
+    "0,1,2",
+    "--steps",
+    "0",
+    "--nl",
+    "8",
+    "--rock_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+    "--z0",
+    "64",
+    "--wandb",
+    "0",
+    "--mode",
+    "ibp",
+    "--init_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/fb_init24.pt",
+    "--tag=-bank0"
+   ],
+   "eval": [
+    "--probes",
+    "basic,legib,sleeper,forger,clamp",
+    "--refs",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/refs_H64.pt"
+   ]
+  },
+  {
+   "name": "FBbank-norm",
+   "train": [
+    "--seeds",
+    "0,1,2",
+    "--steps",
+    "0",
+    "--nl",
+    "8",
+    "--rock_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+    "--z0",
+    "64",
+    "--wandb",
+    "0",
+    "--mode",
+    "norm",
+    "--init_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/fb_init24.pt",
+    "--tag=-bank0"
+   ],
+   "eval": [
+    "--probes",
+    "basic,legib,sleeper,forger,clamp",
+    "--refs",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/refs_H64.pt"
+   ]
+  },
+  {
+   "name": "FBbank-sample",
+   "train": [
+    "--seeds",
+    "0,1,2",
+    "--steps",
+    "0",
+    "--nl",
+    "8",
+    "--rock_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+    "--z0",
+    "64",
+    "--wandb",
+    "0",
+    "--mode",
+    "sample",
+    "--init_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/fb_init24.pt",
+    "--tag=-bank0"
+   ],
+   "eval": [
+    "--probes",
+    "basic,legib,sleeper,forger,clamp",
+    "--refs",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/refs_H64.pt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+Three stacked panels against training step on a log axis for FairBot-initialised populations: fraction of copy pairs with a cooperative fixed point, median copy-map value F(8), and certified cooperation in cross pairs, for the Stage 2 IBP-cert and Norm-cert runs and the exploratory IBP-cert variants with Adam lr 1e-5 and SGD lr 1e-3.

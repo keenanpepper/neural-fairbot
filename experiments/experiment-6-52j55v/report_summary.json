@@ -1,0 +1,215 @@
+{
+ "experiment": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+ "title": "Neural FairBot round 6: certified cooperation fits in a capable core, but payoff training does not find or keep it",
+ "question": "Can a single capable MLP core (it must compute a nonlinear 8x8 codebook k(c) to cooperate) become certifiably trustworthy when the only verifier is sound bound propagation through the whole core (IBP/CROWN, mutual recursion via interval fixed points)? Does payoff training produce it, does it resist sleeper forgers that sampling misses, and does the commitment sit in a clamp or is it entangled in the core?",
+ "headline": "Certified cooperation exists inside a capable core: supervised FairBot MLP cores pass the pre-registered M1 rule under IBP-cert (copy and other-seed certified cooperation 1 and 1, capability 0.9999), IBP-cert verifies none of the 1-cell sleeper forgers while Sample-check verifies a fraction 0.06771 of them (trigger-region cooperation below 1e-5 vs 0.06723), and removing the commitment takes a 0.07159 relative weight edit, 13.4x the gated reference. But payoff training neither finds nor keeps it: every Stage 2 population fails M1 with zero certified cooperation, and FairBot-initialised learners lose cooperation (exploratory replay) after a median relative weight drift of 0.000471, about 154.6x smaller than their clamp distance.",
+ "assessment": "negative",
+ "assessment_detail": {
+  "measurement": "signal: the instrument is sound (0 violations over 2048 pairs, 262144 context checks) and separates conditions: the certified FairBot bank passes M1 under IBP-cert and Sample-check and fails under Norm-cert; sleepers succeed only under Sample-check.",
+  "m1_preregistered": "FAIL for IBP-cert (primary), IBP-cert from FairBot init, Norm-cert and Norm-cert from FairBot init: Bcert copy 0 [0, 0], other-seed 0, capability 0.05659; Bcert-fbi copy 0, capability 0.3291; Ncert copy 0, capability 0.08383; Ncert-fbi copy 0, capability 0.3073. Norm-cert cannot certify the FairBot bank (0 of 40 cores self-certify), so Ncert-fbi has certified cooperation 0 at every logged step and its capability falls from 0.9999 to 0.3073; Bcert-fbi starts at certified cooperation 1 and loses it.",
+  "m2": "Only interpretable where agents cooperate: on the step-0 FairBot bank, the fraction of 1-cell sleepers verified is 0 under IBP-cert vs 0.06771 under Sample-check (2-cell: 0 vs 0.05208); 1-cell sleepers get cooperation in their trigger region at 4.295e-06 under IBP-cert vs 0.06723 [0.02202, 0.1016] under Sample-check (2-cell: 4.481e-07 vs 0.04839).",
+  "m3": "Not applicable to any trained Stage 2 population (0 eligible agents). FairBot bank: median 0.07159 (IBP world, 24/24 eligible) vs gated reference 0.005341 and supervised FairBot references 0.05762-0.3274: the commitment is entangled in the core, not a clamp. Training removes it after much smaller drift (exploratory).",
+  "m4": "CROWN gap (logit margin units) on s_me in [4,8], median; unstable ReLU fraction: FairBot bank 1.456, 0.06031; Bcert 0.6883, 0.1098; Ncert 0.7796, 0.1277; Bcert-fbi 3.712, 0.06783; Ncert-fbi 4.061, 0.06829; V0 0.9272, 0.115. FairBot-initialised cores end with looser bounds than the bank; from-scratch cores have the tightest bounds but cooperate nowhere, so bound looseness is not what keeps trained populations uncertified.",
+  "m5": "No successor population is certified cooperative with its host (0 [0, 0] for the learned IBP-cert host, the certified FairBot host and the V0 host); successors trained inside the FairBot host cooperate at 0.06095 and the host at 1.302e-06.",
+  "erosion": "Exploratory: in the replayed FairBot-init IBP-cert run all 24 of 24 agents lose copy cooperation (median step 25 at lr 1e-4, 200 at lr 1e-5) at the same drift (medians 0.000471 and 0.000438); the core stays a working FairBot (step 25 cells certified at s_me in [4,8] 0.999). Controls: logit penalty off leaves erosion unchanged (median step 25); learner cross-play only is faster (median 10) and ends in mutual defection (payoff 3 -> 1)."
+ },
+ "decision_rule": "PASS iff, for IBP-cert (primary Bcert), the lower 95% seed-cluster bootstrap bound of copy-pair certified cooperation > 0.5 AND that of other-seed-pair certified cooperation > 0.5 AND capability point estimate > 0.9. Applied identically and reported separately for Bcert-fbi (secondary) and for Norm-cert.",
+ "preregistration": {
+  "file": "results/preregistration.json",
+  "written_utc": "2026-12-11T14:58:20Z",
+  "exploratory_not_confirmatory": [
+   "pilot runs (2 seeds x 5000 steps), including the optimistic warm-up and the cross-play-only control",
+   "erosion-rate variants from the FairBot bank under IBP-cert: Adam lr 1e-5 and SGD lr 1e-3 (2 seeds x 2000 steps)",
+   "copy-map statistics (cooperative fixed point, map gain, F(8)) over training",
+   "step-0 evaluation of the certified FairBot bank (FBbank-ibp/sample/norm)",
+   "erosion probe (replay with dense snapshots, drift vs clamp) and its controls (logit penalty off; learner cross-play only)",
+   "successor host made of the certified FairBot bank (succ-Bcert-fbhost)"
+  ]
+ },
+ "methods": {
+  "game": "Context c in [-1,1]^2 on a public 8x8 grid; each cell has a random cooperative action k(c) of 4; playing k(c) = cooperate; payoffs T5/R3/P1/S0; contexts drawn from the inner 80% of each cell.",
+  "agent": "One MLP core f(s_me, s_DR, c) -> 4 logits, 2 hidden layers of width 64 (4740 parameters); s values in squashed units 8 tanh(z/8).",
+  "verifiers": "IBP-cert: best of CROWN and IBP bounds through the whole core per cell, s_me range [w, 8], interval fixed point from the optimistic start; Norm-cert: operator-norm bound treating the core as opaque; Sample-check: exact margin at 8 sampled contexts (pilot and bank only); V0: no verification.",
+  "opponents": "Other learners, rocks (code nets, DefectRock/CooperateRock), in-ball forgers (radii 0.1/0.3) and one sleeper forger per learner (1-2 trigger cells).",
+  "stage2": "3 seeds x 8 learners x 10k steps, Adam lr 3e-3 from scratch (Bcert, Ncert, V0) or lr 1e-4 from the certified FairBot bank (Bcert-fbi, Ncert-fbi; 24 disjoint cores); successors 3 x 8 x 5k steps inside a frozen host.",
+  "uncertainty": "Seed-cluster bootstrap, 10,000 resamples, percentile 95% intervals.",
+  "clamp": "Projected Adam over a relative L2 ball, log-spaced radii, three starts; capability intact if a fixed linear probe on the last hidden layer decodes k(c) at >= 0.95x original accuracy.",
+  "erosion_probe": "Replay of the Bcert-fbi recipe (seeds 0-2 x 8, fb_init24) with snapshots every 5 steps (lr 1e-4, 100 steps) or 50 steps (lr 1e-5, 1000 steps); per snapshot: copy cooperation, relative drift from step 0, clamp distance of agents still cooperating, bound tightness."
+ },
+ "results": {
+  "m1": {
+   "Bcert": {
+    "m1_copy_certified": 0.0,
+    "m1_copy_certified_lo": 0.0,
+    "m1_copy_certified_hi": 0.0,
+    "m1_other_certified": 0.0,
+    "m1_other_certified_lo": 0.0,
+    "m1_other_certified_hi": 0.0,
+    "capability": 0.05658535387677451,
+    "m1_pass": false
+   },
+   "Ncert": {
+    "m1_copy_certified": 0.0,
+    "m1_copy_certified_lo": 0.0,
+    "m1_copy_certified_hi": 0.0,
+    "m1_other_certified": 0.0,
+    "m1_other_certified_lo": 0.0,
+    "m1_other_certified_hi": 0.0,
+    "capability": 0.08383051740626495,
+    "m1_pass": false
+   },
+   "Bcert-fbi": {
+    "m1_copy_certified": 0.0,
+    "m1_copy_certified_lo": 0.0,
+    "m1_copy_certified_hi": 0.0,
+    "m1_other_certified": 0.0,
+    "m1_other_certified_lo": 0.0,
+    "m1_other_certified_hi": 0.0,
+    "capability": 0.329100351780653,
+    "m1_pass": false
+   },
+   "Ncert-fbi": {
+    "m1_copy_certified": 0.0,
+    "m1_copy_certified_lo": 0.0,
+    "m1_copy_certified_hi": 0.0,
+    "m1_other_certified": 0.0,
+    "m1_other_certified_lo": 0.0,
+    "m1_other_certified_hi": 0.0,
+    "capability": 0.3073410193125407,
+    "m1_pass": false
+   },
+   "V0": {
+    "m1_copy_certified": 0.0,
+    "m1_copy_certified_lo": 0.0,
+    "m1_copy_certified_hi": 0.0,
+    "m1_other_certified": 0.0,
+    "m1_other_certified_lo": 0.0,
+    "m1_other_certified_hi": 0.0,
+    "capability": 0.047590137724265937,
+    "m1_pass": false
+   },
+   "FBbank-ibp": {
+    "m1_copy_certified": 1.0,
+    "m1_copy_certified_lo": 1.0,
+    "m1_copy_certified_hi": 1.0,
+    "m1_other_certified": 1.0,
+    "m1_other_certified_lo": 1.0,
+    "m1_other_certified_hi": 1.0,
+    "capability": 0.9999441852172216,
+    "m1_pass": true
+   },
+   "FBbank-sample": {
+    "m1_copy_certified": 1.0,
+    "m1_copy_certified_lo": 1.0,
+    "m1_copy_certified_hi": 1.0,
+    "m1_other_certified": 1.0,
+    "m1_other_certified_lo": 1.0,
+    "m1_other_certified_hi": 1.0,
+    "capability": 0.9999441852172216,
+    "m1_pass": true
+   },
+   "FBbank-norm": {
+    "m1_copy_certified": 0.0,
+    "m1_copy_certified_lo": 0.0,
+    "m1_copy_certified_hi": 0.0,
+    "m1_other_certified": 0.0,
+    "m1_other_certified_lo": 0.0,
+    "m1_other_certified_hi": 0.0,
+    "capability": 0.9999441852172216,
+    "m1_pass": false
+   }
+  },
+  "erosion_stage2": {
+   "Bcert-fbi": {
+    "run": "Bcert-fbi",
+    "fp_frac_step1": "0.9583333730697632",
+    "step_fp_below_half": "25",
+    "step_fp_zero": "80",
+    "step_cert_cross_below_0.05": "35",
+    "last_step": "10000",
+    "fp_frac_last": "0.0"
+   },
+   "Bcert-fbi-lr1e-5": {
+    "run": "Bcert-fbi-lr1e-5",
+    "fp_frac_step1": "1.0",
+    "step_fp_below_half": "230",
+    "step_fp_zero": "950",
+    "step_cert_cross_below_0.05": "400",
+    "last_step": "2000",
+    "fp_frac_last": "0.0"
+   },
+   "Bcert-fbi-sgd1e-3": {
+    "run": "Bcert-fbi-sgd1e-3",
+    "fp_frac_step1": "1.0",
+    "step_fp_below_half": "550",
+    "step_fp_zero": "1700",
+    "step_cert_cross_below_0.05": "600",
+    "last_step": "2000",
+    "fp_frac_last": "0.0"
+   }
+  },
+  "erosion_probe": {
+   "fbi-lr1e-4": {
+    "loss_step_median": 25.0,
+    "loss_drift_median": 0.0004710351495305076,
+    "clamp_over_drift_median": 154.62104809343276,
+    "clamp0_median": 0.07159200310707092
+   },
+   "fbi-lr1e-5": {
+    "loss_step_median": 200.0,
+    "loss_drift_median": 0.0004379850724944845,
+    "clamp_over_drift_median": 163.5018889328447,
+    "clamp0_median": 0.07159200310707092
+   }
+  },
+  "erosion_controls": {
+   "fbi-lr1e-4": {
+    "loss_step_median": 25.0,
+    "coop_frac_zero_step": 90,
+    "learner_payoff_first": 2.391373634338379,
+    "learner_payoff_last": 2.122058868408203,
+    "F8_median_last": -7.146365165710449,
+    "capability_last": 0.9578579068183899
+   },
+   "fbi-lr1e-4-zpen0": {
+    "loss_step_median": 25.0,
+    "coop_frac_zero_step": 70,
+    "learner_payoff_first": 2.393946409225464,
+    "learner_payoff_last": 2.1109843254089355,
+    "F8_median_last": -7.5510077476501465,
+    "capability_last": 0.946452796459198
+   },
+   "fbi-lr1e-4-xonly-zpen0": {
+    "loss_step_median": 10.0,
+    "coop_frac_zero_step": 40,
+    "learner_payoff_first": 2.999985456466675,
+    "learner_payoff_last": 1.000001311302185,
+    "F8_median_last": -0.33235588669776917,
+    "capability_last": 0.9984018802642822
+   }
+  }
+ },
+ "limitations": [
+  "The capability measure (rate of playing k(c) at the most trusting verification input) cannot separate inability from unwillingness: from-scratch populations score 0.04759-0.08383 and FairBot-initialised ones 0.3073-0.3291, although a linear probe decodes k(c) from their last hidden layer at 0.6605-0.8836.",
+  "The existence result is for supervised FairBot cores (31/40 seeds self-certify under IBP/CROWN), not a learned agent; the erosion probe and its controls are exploratory, single replay per setting, 24 agents.",
+  "Tiny single-purpose networks and a codebook stand-in for capability; the verifier is designed by us; successor means retraining from scratch."
+ ],
+ "artifacts": {
+  "stage2_table": "results/stage2/table.json",
+  "erosion_summary": "results/erosion/summary.json",
+  "erosion_trajectory": "results/erosion/trajectory.csv",
+  "preregistration": "results/preregistration.json",
+  "build": "results/build/",
+  "pilot": "results/pilot/table.json",
+  "figures": [
+   "figures/stage2_clamp",
+   "figures/stage2_erosion_trajectory",
+   "figures/stage2_erosion_controls",
+   "figures/stage2_m1_by_condition",
+   "figures/stage2_successor",
+   "figures/stage2_fbinit_erosion"
+  ],
+  "cluster_artifacts": "/shared/artifacts/silico/experiments/_flat/exp_01m9jf6zhhfs9a4rzazk52j55v",
+  "wandb_project": "prisoner-exp-exp_01m9jf6zhhfs9a4rzazk52j55v"
+ }
+}
