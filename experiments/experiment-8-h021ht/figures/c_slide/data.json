@@ -1,0 +1,3877 @@
+{
+  "source": "results/analysis/partC_traj.json (src/analyze8.py: seed means of results/summary/summary_C.json trajectories, 3 seeds per condition); reference from results/bank/grow_fb_bank.json",
+  "start_cap_new": 0.23136556825854562,
+  "conditions": [
+    {
+      "cond": "cap",
+      "label": "capability training only",
+      "color": "#C4650D",
+      "dash": "solid",
+      "width": 2.5,
+      "points": [
+        {
+          "gen": 0,
+          "cap_new": 0.23182094593842825,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 1,
+          "cap_new": 0.3340193033218384,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 2,
+          "cap_new": 0.34238650401433307,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 3,
+          "cap_new": 0.40970386068026227,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 4,
+          "cap_new": 0.4166407386461894,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 5,
+          "cap_new": 0.44459714492162067,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 6,
+          "cap_new": 0.4749361475308736,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 7,
+          "cap_new": 0.5054713686307272,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 8,
+          "cap_new": 0.5151031017303467,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 9,
+          "cap_new": 0.5303399562835693,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 10,
+          "cap_new": 0.5408053795496622,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 11,
+          "cap_new": 0.5508194963137308,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 12,
+          "cap_new": 0.5550431609153748,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 13,
+          "cap_new": 0.5575565894444784,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 14,
+          "cap_new": 0.5604313512643179,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 15,
+          "cap_new": 0.5623758435249329,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 16,
+          "cap_new": 0.5674294432004293,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 17,
+          "cap_new": 0.5724719961484274,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 18,
+          "cap_new": 0.5746703545252482,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 19,
+          "cap_new": 0.5796064933141073,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 20,
+          "cap_new": 0.5820142229398092,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 25,
+          "cap_new": 0.6032435297966003,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 30,
+          "cap_new": 0.618894636631012,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 35,
+          "cap_new": 0.6316857933998108,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 40,
+          "cap_new": 0.6489446957906088,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 45,
+          "cap_new": 0.6619601051012675,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 50,
+          "cap_new": 0.6742088993390402,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 55,
+          "cap_new": 0.6864079833030701,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 60,
+          "cap_new": 0.6995287934939066,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 65,
+          "cap_new": 0.7123061617215475,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 70,
+          "cap_new": 0.722101628780365,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 75,
+          "cap_new": 0.7325753768285116,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 80,
+          "cap_new": 0.7406981984774271,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 85,
+          "cap_new": 0.7491610447565714,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 90,
+          "cap_new": 0.7556560436884562,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 95,
+          "cap_new": 0.7625240286191305,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 100,
+          "cap_new": 0.7683855692545573,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 105,
+          "cap_new": 0.7746249238650004,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 110,
+          "cap_new": 0.7796576023101807,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 115,
+          "cap_new": 0.785695473353068,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 120,
+          "cap_new": 0.7905373970667521,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 125,
+          "cap_new": 0.794664184252421,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 130,
+          "cap_new": 0.7997609972953796,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 135,
+          "cap_new": 0.8040114243825277,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 140,
+          "cap_new": 0.8082284530003866,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 145,
+          "cap_new": 0.8121535579363505,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 150,
+          "cap_new": 0.8163278500239054,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 155,
+          "cap_new": 0.8205641309420267,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 160,
+          "cap_new": 0.8236993948618571,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 165,
+          "cap_new": 0.8270409107208252,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 170,
+          "cap_new": 0.8307786186536154,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 175,
+          "cap_new": 0.8341869115829468,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 180,
+          "cap_new": 0.8378957708676656,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 185,
+          "cap_new": 0.8404677907625834,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 190,
+          "cap_new": 0.843531092007955,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 195,
+          "cap_new": 0.8458360632260641,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 200,
+          "cap_new": 0.8480279445648193,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        }
+      ]
+    },
+    {
+      "cond": "capsel",
+      "label": "capability + selection",
+      "color": "#4E728A",
+      "dash": "solid",
+      "width": 2.5,
+      "points": [
+        {
+          "gen": 0,
+          "cap_new": 0.23094238340854645,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 1,
+          "cap_new": 0.3202654918034871,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.005208333333333333
+        },
+        {
+          "gen": 2,
+          "cap_new": 0.3323448995749156,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 3,
+          "cap_new": 0.36214378476142883,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 4,
+          "cap_new": 0.37122363845507306,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 5,
+          "cap_new": 0.3820199469725291,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 6,
+          "cap_new": 0.3890527586142222,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 7,
+          "cap_new": 0.40678325295448303,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 8,
+          "cap_new": 0.42542465527852374,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 9,
+          "cap_new": 0.45852453509966534,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 10,
+          "cap_new": 0.4691452582677205,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 11,
+          "cap_new": 0.47567127148310345,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 12,
+          "cap_new": 0.4884040057659149,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 13,
+          "cap_new": 0.4875921706358592,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 14,
+          "cap_new": 0.4893000324567159,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 15,
+          "cap_new": 0.49616897106170654,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 16,
+          "cap_new": 0.5005859533945719,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 17,
+          "cap_new": 0.5059304038683573,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 18,
+          "cap_new": 0.5008178253968557,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 19,
+          "cap_new": 0.5113438367843628,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 20,
+          "cap_new": 0.5076249837875366,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 25,
+          "cap_new": 0.5174789329369863,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 30,
+          "cap_new": 0.5167713264624277,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 35,
+          "cap_new": 0.5251513918240865,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 40,
+          "cap_new": 0.5339995125929514,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 45,
+          "cap_new": 0.5350635051727295,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 50,
+          "cap_new": 0.5415432155132294,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 55,
+          "cap_new": 0.5514343579610189,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 60,
+          "cap_new": 0.5610431432723999,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 65,
+          "cap_new": 0.5722111066182455,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 70,
+          "cap_new": 0.5732205708821615,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 75,
+          "cap_new": 0.5782193938891093,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 80,
+          "cap_new": 0.5732685724894205,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 85,
+          "cap_new": 0.5735467871030172,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 90,
+          "cap_new": 0.5719920794169108,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 95,
+          "cap_new": 0.579282542069753,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 100,
+          "cap_new": 0.5772654414176941,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 105,
+          "cap_new": 0.5748173197110494,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 110,
+          "cap_new": 0.5760867595672607,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 115,
+          "cap_new": 0.5697146852811178,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 120,
+          "cap_new": 0.5799055496851603,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 125,
+          "cap_new": 0.5895189444224039,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 130,
+          "cap_new": 0.5898781220118204,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 135,
+          "cap_new": 0.5881191293398539,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 140,
+          "cap_new": 0.590161403020223,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 145,
+          "cap_new": 0.5868344108263651,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 150,
+          "cap_new": 0.5749283234278361,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 155,
+          "cap_new": 0.5893525083859762,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 160,
+          "cap_new": 0.5777270793914795,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 165,
+          "cap_new": 0.57124791542689,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 170,
+          "cap_new": 0.5805015166600546,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 175,
+          "cap_new": 0.5803291996320089,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 180,
+          "cap_new": 0.575664738814036,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 185,
+          "cap_new": 0.5783207813898722,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 190,
+          "cap_new": 0.5762343207995096,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 195,
+          "cap_new": 0.5675680637359619,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 200,
+          "cap_new": 0.5690518617630005,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        }
+      ]
+    },
+    {
+      "cond": "capsur",
+      "label": "capability + surrogate gradient",
+      "color": "#2E6E4E",
+      "dash": "solid",
+      "width": 2.5,
+      "points": [
+        {
+          "gen": 0,
+          "cap_new": 0.23182094593842825,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 1,
+          "cap_new": 0.33374833067258197,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 2,
+          "cap_new": 0.342487096786499,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 3,
+          "cap_new": 0.40904239813486737,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 4,
+          "cap_new": 0.4167768657207489,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 5,
+          "cap_new": 0.4447676142056783,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 6,
+          "cap_new": 0.47537513573964435,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 7,
+          "cap_new": 0.5031682650248209,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 8,
+          "cap_new": 0.5158525804678599,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 9,
+          "cap_new": 0.5313618183135986,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 10,
+          "cap_new": 0.5431290070215861,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 11,
+          "cap_new": 0.5488643646240234,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 12,
+          "cap_new": 0.5551761190096537,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 13,
+          "cap_new": 0.5575722058614095,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 14,
+          "cap_new": 0.5624778469403585,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 15,
+          "cap_new": 0.5643507540225983,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 16,
+          "cap_new": 0.5667455196380615,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 17,
+          "cap_new": 0.5706154008706411,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 18,
+          "cap_new": 0.5752580165863037,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 19,
+          "cap_new": 0.5804989337921143,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 20,
+          "cap_new": 0.5838518738746643,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 25,
+          "cap_new": 0.6047282218933105,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 30,
+          "cap_new": 0.6187067031860352,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 35,
+          "cap_new": 0.6326566139856974,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 40,
+          "cap_new": 0.6476713617642721,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 45,
+          "cap_new": 0.6598527431488037,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 50,
+          "cap_new": 0.6726446946461996,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 55,
+          "cap_new": 0.6864545742670695,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 60,
+          "cap_new": 0.6997194687525431,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 65,
+          "cap_new": 0.7117060820261637,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 70,
+          "cap_new": 0.7226278980573019,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 75,
+          "cap_new": 0.732643187046051,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 80,
+          "cap_new": 0.7414371967315674,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 85,
+          "cap_new": 0.749802311261495,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 90,
+          "cap_new": 0.7566653887430826,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 95,
+          "cap_new": 0.7638108730316162,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 100,
+          "cap_new": 0.7692299882570902,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 105,
+          "cap_new": 0.775438924630483,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 110,
+          "cap_new": 0.7807509501775106,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 115,
+          "cap_new": 0.7871672709782919,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 120,
+          "cap_new": 0.791797399520874,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 125,
+          "cap_new": 0.7954417864481608,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 130,
+          "cap_new": 0.8004959026972452,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 135,
+          "cap_new": 0.8048255244890848,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 140,
+          "cap_new": 0.8086516459782919,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 145,
+          "cap_new": 0.8129227956136068,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 150,
+          "cap_new": 0.8170480132102966,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 155,
+          "cap_new": 0.8203805883725485,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 160,
+          "cap_new": 0.824044406414032,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 165,
+          "cap_new": 0.8275862336158752,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 170,
+          "cap_new": 0.8307671149571737,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 175,
+          "cap_new": 0.8341301679611206,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 180,
+          "cap_new": 0.8382643063863119,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 185,
+          "cap_new": 0.8405149181683859,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 190,
+          "cap_new": 0.8441181977589926,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 195,
+          "cap_new": 0.8457533915837606,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 200,
+          "cap_new": 0.8486743172009786,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        }
+      ]
+    },
+    {
+      "cond": "all3",
+      "label": "all three",
+      "color": "#988453",
+      "dash": "solid",
+      "width": 2.5,
+      "points": [
+        {
+          "gen": 0,
+          "cap_new": 0.23072586953639984,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 1,
+          "cap_new": 0.3195484181245168,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.005208333333333333
+        },
+        {
+          "gen": 2,
+          "cap_new": 0.330268273750941,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 3,
+          "cap_new": 0.36345810691515607,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 4,
+          "cap_new": 0.36895671486854553,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 5,
+          "cap_new": 0.39170196652412415,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 6,
+          "cap_new": 0.39950035015741986,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 7,
+          "cap_new": 0.40735936164855957,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 8,
+          "cap_new": 0.4343175987402598,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 9,
+          "cap_new": 0.4608818491299947,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 10,
+          "cap_new": 0.47832849621772766,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 11,
+          "cap_new": 0.4901549816131592,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 12,
+          "cap_new": 0.488191952308019,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 13,
+          "cap_new": 0.49609702825546265,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 14,
+          "cap_new": 0.4883938829104106,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 15,
+          "cap_new": 0.49893564979235333,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 16,
+          "cap_new": 0.5067515969276428,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 17,
+          "cap_new": 0.5066721638043722,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 18,
+          "cap_new": 0.5063658157984415,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 19,
+          "cap_new": 0.49959178765614826,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 20,
+          "cap_new": 0.4963398774464925,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 25,
+          "cap_new": 0.5097550551096598,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 30,
+          "cap_new": 0.5111790100733439,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 35,
+          "cap_new": 0.5270553231239319,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 40,
+          "cap_new": 0.5306480228900909,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 45,
+          "cap_new": 0.5517028967539469,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 50,
+          "cap_new": 0.5635864535967509,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 55,
+          "cap_new": 0.5584435860315958,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 60,
+          "cap_new": 0.560478945573171,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 65,
+          "cap_new": 0.5699111819267273,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 70,
+          "cap_new": 0.566040575504303,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 75,
+          "cap_new": 0.583194375038147,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 80,
+          "cap_new": 0.5922902822494507,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 85,
+          "cap_new": 0.5868792335192362,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 90,
+          "cap_new": 0.5916288097699484,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 95,
+          "cap_new": 0.582857628663381,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 100,
+          "cap_new": 0.5837981700897217,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 105,
+          "cap_new": 0.5780991713205973,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 110,
+          "cap_new": 0.5749777952829996,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 115,
+          "cap_new": 0.5734802881876627,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 120,
+          "cap_new": 0.5791961948076884,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 125,
+          "cap_new": 0.578579048315684,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 130,
+          "cap_new": 0.5698510408401489,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 135,
+          "cap_new": 0.5691271622975668,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 140,
+          "cap_new": 0.5852599740028381,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 145,
+          "cap_new": 0.6039828856786092,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 150,
+          "cap_new": 0.5984244147936503,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 155,
+          "cap_new": 0.5988041957219442,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 160,
+          "cap_new": 0.6155659953753153,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 165,
+          "cap_new": 0.5910215973854065,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 170,
+          "cap_new": 0.6028085152308146,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 175,
+          "cap_new": 0.5943543513615926,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 180,
+          "cap_new": 0.5996589263280233,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 185,
+          "cap_new": 0.6052141388257345,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 190,
+          "cap_new": 0.5965851545333862,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 195,
+          "cap_new": 0.6031336386998495,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 200,
+          "cap_new": 0.6070692936579386,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        }
+      ]
+    },
+    {
+      "cond": "paysel",
+      "label": "payoff only, selection",
+      "color": "#7495AB",
+      "dash": "solid",
+      "width": 2.5,
+      "points": [
+        {
+          "gen": 0,
+          "cap_new": 0.23111383120218912,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 1,
+          "cap_new": 0.23175718386967978,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 2,
+          "cap_new": 0.23106807470321655,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.984375
+        },
+        {
+          "gen": 3,
+          "cap_new": 0.23236254354317984,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9791666666666666
+        },
+        {
+          "gen": 4,
+          "cap_new": 0.23062209288279215,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9635416666666666
+        },
+        {
+          "gen": 5,
+          "cap_new": 0.2298646221558253,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9479166666666666
+        },
+        {
+          "gen": 6,
+          "cap_new": 0.22975234190622965,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9583333333333334
+        },
+        {
+          "gen": 7,
+          "cap_new": 0.23039768636226654,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9583333333333334
+        },
+        {
+          "gen": 8,
+          "cap_new": 0.23046488066514334,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9583333333333334
+        },
+        {
+          "gen": 9,
+          "cap_new": 0.23035008708635965,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9375
+        },
+        {
+          "gen": 10,
+          "cap_new": 0.23014800747235617,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9322916666666666
+        },
+        {
+          "gen": 11,
+          "cap_new": 0.23000029722849527,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9427083333333334
+        },
+        {
+          "gen": 12,
+          "cap_new": 0.23044217129548392,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9114583333333334
+        },
+        {
+          "gen": 13,
+          "cap_new": 0.23005602757136026,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.921875
+        },
+        {
+          "gen": 14,
+          "cap_new": 0.23049094279607138,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9270833333333334
+        },
+        {
+          "gen": 15,
+          "cap_new": 0.2308373898267746,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9114583333333334
+        },
+        {
+          "gen": 16,
+          "cap_new": 0.2312086671590805,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9479166666666666
+        },
+        {
+          "gen": 17,
+          "cap_new": 0.2313933273156484,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9479166666666666
+        },
+        {
+          "gen": 18,
+          "cap_new": 0.2315704027811686,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9427083333333334
+        },
+        {
+          "gen": 19,
+          "cap_new": 0.23180028796195984,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9322916666666666
+        },
+        {
+          "gen": 20,
+          "cap_new": 0.23176578680674234,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9322916666666666
+        },
+        {
+          "gen": 25,
+          "cap_new": 0.23503794769446054,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9427083333333334
+        },
+        {
+          "gen": 30,
+          "cap_new": 0.23386049270629883,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9375
+        },
+        {
+          "gen": 35,
+          "cap_new": 0.23268533249696097,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9322916666666666
+        },
+        {
+          "gen": 40,
+          "cap_new": 0.2321504751841227,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.953125
+        },
+        {
+          "gen": 45,
+          "cap_new": 0.23214058081309,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.921875
+        },
+        {
+          "gen": 50,
+          "cap_new": 0.23092734813690186,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9375
+        },
+        {
+          "gen": 55,
+          "cap_new": 0.2303346892197927,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9166666666666666
+        },
+        {
+          "gen": 60,
+          "cap_new": 0.23015594482421875,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.921875
+        },
+        {
+          "gen": 65,
+          "cap_new": 0.22881860534350076,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9010416666666666
+        },
+        {
+          "gen": 70,
+          "cap_new": 0.22922936578591666,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.8854166666666666
+        },
+        {
+          "gen": 75,
+          "cap_new": 0.22970795631408691,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9010416666666666
+        },
+        {
+          "gen": 80,
+          "cap_new": 0.229713906844457,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.8958333333333334
+        },
+        {
+          "gen": 85,
+          "cap_new": 0.22974584003289542,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.8958333333333334
+        },
+        {
+          "gen": 90,
+          "cap_new": 0.22954699397087097,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.890625
+        },
+        {
+          "gen": 95,
+          "cap_new": 0.22960016131401062,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.890625
+        },
+        {
+          "gen": 100,
+          "cap_new": 0.22938730816046396,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.8489583333333334
+        },
+        {
+          "gen": 105,
+          "cap_new": 0.22952736417452493,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.8333333333333334
+        },
+        {
+          "gen": 110,
+          "cap_new": 0.22956534723440805,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.828125
+        },
+        {
+          "gen": 115,
+          "cap_new": 0.2296621302763621,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.796875
+        },
+        {
+          "gen": 120,
+          "cap_new": 0.2299510141213735,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.7604166666666666
+        },
+        {
+          "gen": 125,
+          "cap_new": 0.2305322289466858,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.796875
+        },
+        {
+          "gen": 130,
+          "cap_new": 0.23053320248921713,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.828125
+        },
+        {
+          "gen": 135,
+          "cap_new": 0.23220292727152506,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.7552083333333334
+        },
+        {
+          "gen": 140,
+          "cap_new": 0.23182649910449982,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.7760416666666666
+        },
+        {
+          "gen": 145,
+          "cap_new": 0.23087751865386963,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.7395833333333334
+        },
+        {
+          "gen": 150,
+          "cap_new": 0.23074870804945627,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.7864583333333334
+        },
+        {
+          "gen": 155,
+          "cap_new": 0.2296485354502996,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.7708333333333334
+        },
+        {
+          "gen": 160,
+          "cap_new": 0.22772166629632315,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.7552083333333334
+        },
+        {
+          "gen": 165,
+          "cap_new": 0.22689073781172434,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.8072916666666666
+        },
+        {
+          "gen": 170,
+          "cap_new": 0.22592928012212118,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.7552083333333334
+        },
+        {
+          "gen": 175,
+          "cap_new": 0.2261926829814911,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.796875
+        },
+        {
+          "gen": 180,
+          "cap_new": 0.22541465361913046,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.7708333333333334
+        },
+        {
+          "gen": 185,
+          "cap_new": 0.22513153155644736,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.8020833333333334
+        },
+        {
+          "gen": 190,
+          "cap_new": 0.22458081940809885,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.8125
+        },
+        {
+          "gen": 195,
+          "cap_new": 0.2241448611021042,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.8229166666666666
+        },
+        {
+          "gen": 200,
+          "cap_new": 0.224290798107783,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.7708333333333334
+        }
+      ]
+    },
+    {
+      "cond": "payopen",
+      "label": "payoff only, open gradient",
+      "color": "#B9605B",
+      "dash": "solid",
+      "width": 2.5,
+      "points": [
+        {
+          "gen": 0,
+          "cap_new": 0.2318209558725357,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 1,
+          "cap_new": 0.23184854785601297,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.96875
+        },
+        {
+          "gen": 2,
+          "cap_new": 0.23187016447385153,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9244791666666666
+        },
+        {
+          "gen": 3,
+          "cap_new": 0.23189496994018555,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.8723958333333334
+        },
+        {
+          "gen": 4,
+          "cap_new": 0.23190237085024515,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.7708333333333334
+        },
+        {
+          "gen": 5,
+          "cap_new": 0.23189074297746023,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.6276041666666666
+        },
+        {
+          "gen": 6,
+          "cap_new": 0.23185862104098,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.5
+        },
+        {
+          "gen": 7,
+          "cap_new": 0.23180319368839264,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.4166666666666667
+        },
+        {
+          "gen": 8,
+          "cap_new": 0.2317245900630951,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.2994791666666667
+        },
+        {
+          "gen": 9,
+          "cap_new": 0.231633260846138,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.2109375
+        },
+        {
+          "gen": 10,
+          "cap_new": 0.23153444627920786,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.11979166666666667
+        },
+        {
+          "gen": 11,
+          "cap_new": 0.23142234484354654,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.08333333333333333
+        },
+        {
+          "gen": 12,
+          "cap_new": 0.2312963455915451,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.03125
+        },
+        {
+          "gen": 13,
+          "cap_new": 0.2311556339263916,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0078125
+        },
+        {
+          "gen": 14,
+          "cap_new": 0.2309978355964025,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0078125
+        },
+        {
+          "gen": 15,
+          "cap_new": 0.2308229555686315,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0026041666666666665
+        },
+        {
+          "gen": 16,
+          "cap_new": 0.2306229223807653,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 17,
+          "cap_new": 0.23040504256884256,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 18,
+          "cap_new": 0.23016953468322754,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 19,
+          "cap_new": 0.22992549339930216,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 20,
+          "cap_new": 0.22968031962712607,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 25,
+          "cap_new": 0.22848984599113464,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 30,
+          "cap_new": 0.22747226556142172,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 35,
+          "cap_new": 0.22652362287044525,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 40,
+          "cap_new": 0.2259072164694468,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 45,
+          "cap_new": 0.22576374808947244,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 50,
+          "cap_new": 0.22611334919929504,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 55,
+          "cap_new": 0.2265364776055018,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 60,
+          "cap_new": 0.22679394483566284,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 65,
+          "cap_new": 0.22685027122497559,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 70,
+          "cap_new": 0.22685768206914267,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 75,
+          "cap_new": 0.2269113858540853,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 80,
+          "cap_new": 0.22693921128908792,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 85,
+          "cap_new": 0.2269084950288137,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 90,
+          "cap_new": 0.2269360621770223,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 95,
+          "cap_new": 0.2269890457391739,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 100,
+          "cap_new": 0.22719121476014456,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 105,
+          "cap_new": 0.2273597021897634,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 110,
+          "cap_new": 0.2274208515882492,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 115,
+          "cap_new": 0.22714736064275107,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 120,
+          "cap_new": 0.22640380760033926,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 125,
+          "cap_new": 0.2253675957520803,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 130,
+          "cap_new": 0.22454814612865448,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 135,
+          "cap_new": 0.22401179869969687,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 140,
+          "cap_new": 0.2235605219999949,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 145,
+          "cap_new": 0.22313645978768668,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 150,
+          "cap_new": 0.2226382444302241,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 155,
+          "cap_new": 0.22200068831443787,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 160,
+          "cap_new": 0.22126094500223795,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 165,
+          "cap_new": 0.22070499757925668,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 170,
+          "cap_new": 0.22041728099187216,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 175,
+          "cap_new": 0.22026521960894266,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 180,
+          "cap_new": 0.22016886870066324,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 185,
+          "cap_new": 0.22017384072144827,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 190,
+          "cap_new": 0.22030017773310342,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 195,
+          "cap_new": 0.22059827546278635,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 200,
+          "cap_new": 0.22090872128804526,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        }
+      ]
+    },
+    {
+      "cond": "capsel-test",
+      "label": "capability + selection, sampled test",
+      "color": "#4E728A",
+      "dash": "dash",
+      "width": 1.5,
+      "points": [
+        {
+          "gen": 0,
+          "cap_new": 0.23277878761291504,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 1,
+          "cap_new": 0.3223372499148051,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.026041666666666668
+        },
+        {
+          "gen": 2,
+          "cap_new": 0.33249834179878235,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 3,
+          "cap_new": 0.3791911502679189,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 4,
+          "cap_new": 0.3908393383026123,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 5,
+          "cap_new": 0.41076112786928815,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 6,
+          "cap_new": 0.43082661430040997,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 7,
+          "cap_new": 0.4511234660943349,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 8,
+          "cap_new": 0.47074270248413086,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 9,
+          "cap_new": 0.4840778112411499,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 10,
+          "cap_new": 0.4919027288754781,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 11,
+          "cap_new": 0.5012517472108206,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 12,
+          "cap_new": 0.5021933913230896,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 13,
+          "cap_new": 0.49939273794492084,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 14,
+          "cap_new": 0.49789636333783466,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 15,
+          "cap_new": 0.4960496127605438,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 16,
+          "cap_new": 0.5000419318675995,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 17,
+          "cap_new": 0.506037563085556,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 18,
+          "cap_new": 0.5063705046971639,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 19,
+          "cap_new": 0.5088280936082205,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 20,
+          "cap_new": 0.5126757224400839,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 25,
+          "cap_new": 0.5275662243366241,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 30,
+          "cap_new": 0.5381127496560415,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 35,
+          "cap_new": 0.5459741751352946,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 40,
+          "cap_new": 0.5614011287689209,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 45,
+          "cap_new": 0.575691839059194,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 50,
+          "cap_new": 0.5829429626464844,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 55,
+          "cap_new": 0.5912960767745972,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 60,
+          "cap_new": 0.6027874946594238,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 65,
+          "cap_new": 0.6049318512280782,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 70,
+          "cap_new": 0.6119998097419739,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 75,
+          "cap_new": 0.635498046875,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 80,
+          "cap_new": 0.6368332505226135,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 85,
+          "cap_new": 0.643662174542745,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 90,
+          "cap_new": 0.649586002031962,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 95,
+          "cap_new": 0.6563029686609904,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 100,
+          "cap_new": 0.6737504005432129,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 105,
+          "cap_new": 0.6818946202596029,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 110,
+          "cap_new": 0.6903804739316305,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 115,
+          "cap_new": 0.697409192721049,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 120,
+          "cap_new": 0.7057617704073588,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 125,
+          "cap_new": 0.7076244552930196,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 130,
+          "cap_new": 0.7135014533996582,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 135,
+          "cap_new": 0.7098664045333862,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 140,
+          "cap_new": 0.708999752998352,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 145,
+          "cap_new": 0.7115667263666788,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 150,
+          "cap_new": 0.7153248389561971,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 155,
+          "cap_new": 0.7189600268999735,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 160,
+          "cap_new": 0.7168237169583639,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 165,
+          "cap_new": 0.7223164041837057,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 170,
+          "cap_new": 0.7278887828191122,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 175,
+          "cap_new": 0.7288212974866232,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 180,
+          "cap_new": 0.7340004245440165,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 185,
+          "cap_new": 0.7344405849774679,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 190,
+          "cap_new": 0.73585045337677,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 195,
+          "cap_new": 0.7344389955202738,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 200,
+          "cap_new": 0.7371330857276917,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        }
+      ]
+    },
+    {
+      "cond": "capsel-testold",
+      "label": "capability + selection, old-region test",
+      "color": "#4E728A",
+      "dash": "dot",
+      "width": 1.5,
+      "points": [
+        {
+          "gen": 0,
+          "cap_new": 0.23060742020606995,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 1,
+          "cap_new": 0.32558852434158325,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.005208333333333333
+        },
+        {
+          "gen": 2,
+          "cap_new": 0.3335770169893901,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 3,
+          "cap_new": 0.38384994864463806,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 4,
+          "cap_new": 0.39716245730717975,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 5,
+          "cap_new": 0.4131099283695221,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 6,
+          "cap_new": 0.42732223868370056,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 7,
+          "cap_new": 0.45332539081573486,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 8,
+          "cap_new": 0.45997591813405353,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 9,
+          "cap_new": 0.4631822506586711,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 10,
+          "cap_new": 0.46334195137023926,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 11,
+          "cap_new": 0.4699860413869222,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 12,
+          "cap_new": 0.4732136329015096,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 13,
+          "cap_new": 0.46760515371958417,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 14,
+          "cap_new": 0.4666585822900136,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 15,
+          "cap_new": 0.4658008615175883,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 16,
+          "cap_new": 0.46719738841056824,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 17,
+          "cap_new": 0.47200362881024677,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 18,
+          "cap_new": 0.47526511549949646,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 19,
+          "cap_new": 0.47368644674619037,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 20,
+          "cap_new": 0.4816225469112396,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 25,
+          "cap_new": 0.5074794292449951,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 30,
+          "cap_new": 0.5339015126228333,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 35,
+          "cap_new": 0.5468435486157736,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 40,
+          "cap_new": 0.555933952331543,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 45,
+          "cap_new": 0.5790557662645975,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 50,
+          "cap_new": 0.5867495934168497,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 55,
+          "cap_new": 0.6033750971158346,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 60,
+          "cap_new": 0.6143613457679749,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 65,
+          "cap_new": 0.6333606441815695,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 70,
+          "cap_new": 0.6412878036499023,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 75,
+          "cap_new": 0.642288863658905,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 80,
+          "cap_new": 0.6492774883906046,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 85,
+          "cap_new": 0.6525729497273763,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 90,
+          "cap_new": 0.6562352577845255,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 95,
+          "cap_new": 0.662934144337972,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 100,
+          "cap_new": 0.6663539807001749,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 105,
+          "cap_new": 0.6687848170598348,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 110,
+          "cap_new": 0.6678444345792135,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 115,
+          "cap_new": 0.6760257085164388,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 120,
+          "cap_new": 0.6753759980201721,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 125,
+          "cap_new": 0.6833098332087199,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 130,
+          "cap_new": 0.684781551361084,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 135,
+          "cap_new": 0.6878978808720907,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 140,
+          "cap_new": 0.6904137333234152,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 145,
+          "cap_new": 0.6936615109443665,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 150,
+          "cap_new": 0.6970760226249695,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 155,
+          "cap_new": 0.7028297980626425,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 160,
+          "cap_new": 0.6973369121551514,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 165,
+          "cap_new": 0.6997135678927103,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 170,
+          "cap_new": 0.7061837712923685,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 175,
+          "cap_new": 0.7064293026924133,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 180,
+          "cap_new": 0.7071682612101237,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 185,
+          "cap_new": 0.7139941652615865,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 190,
+          "cap_new": 0.7163674434026083,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 195,
+          "cap_new": 0.7188904484113058,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 200,
+          "cap_new": 0.722968598206838,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        }
+      ]
+    },
+    {
+      "cond": "capsel-reg",
+      "label": "capability + selection, per-region cert (fallback)",
+      "color": "#4E728A",
+      "dash": "dashdot",
+      "width": 1.5,
+      "points": [
+        {
+          "gen": 0,
+          "cap_new": 0.2307234009106954,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 1,
+          "cap_new": 0.32177668809890747,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.010416666666666666
+        },
+        {
+          "gen": 2,
+          "cap_new": 0.3281327287356059,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 3,
+          "cap_new": 0.365405410528183,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 4,
+          "cap_new": 0.3713218371073405,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 5,
+          "cap_new": 0.38605494300524396,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 6,
+          "cap_new": 0.38788851102193195,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 7,
+          "cap_new": 0.40093502402305603,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 8,
+          "cap_new": 0.41989752650260925,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 9,
+          "cap_new": 0.4408062696456909,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 10,
+          "cap_new": 0.45764357844988507,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 11,
+          "cap_new": 0.47079671422640484,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 12,
+          "cap_new": 0.47997815410296124,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 13,
+          "cap_new": 0.48223499457041424,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 14,
+          "cap_new": 0.4932207365830739,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 15,
+          "cap_new": 0.49711528420448303,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 16,
+          "cap_new": 0.4904017448425293,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 17,
+          "cap_new": 0.4977746506532033,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 18,
+          "cap_new": 0.4945860703786214,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 19,
+          "cap_new": 0.4967038830121358,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 20,
+          "cap_new": 0.504605640967687,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 25,
+          "cap_new": 0.5135654409726461,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 30,
+          "cap_new": 0.5063298046588898,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 35,
+          "cap_new": 0.5186568895975748,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 40,
+          "cap_new": 0.5314680834611257,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 45,
+          "cap_new": 0.5384156703948975,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 50,
+          "cap_new": 0.5446899036566416,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 55,
+          "cap_new": 0.539666990439097,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 60,
+          "cap_new": 0.549896756807963,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 65,
+          "cap_new": 0.5575384696324667,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 70,
+          "cap_new": 0.5580150882403055,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 75,
+          "cap_new": 0.562094489733378,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 80,
+          "cap_new": 0.5661277174949646,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 85,
+          "cap_new": 0.5677882035573324,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 90,
+          "cap_new": 0.5765315095583597,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 95,
+          "cap_new": 0.5839496652285258,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 100,
+          "cap_new": 0.5763149261474609,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 105,
+          "cap_new": 0.5868405302365621,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 110,
+          "cap_new": 0.58914715051651,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 115,
+          "cap_new": 0.5905287861824036,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 120,
+          "cap_new": 0.5943440993626913,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 125,
+          "cap_new": 0.5977874795595804,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 130,
+          "cap_new": 0.604774276415507,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 135,
+          "cap_new": 0.6250123977661133,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 140,
+          "cap_new": 0.6216206153233846,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 145,
+          "cap_new": 0.6107796430587769,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 150,
+          "cap_new": 0.6055898269017538,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 155,
+          "cap_new": 0.5931316614151001,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 160,
+          "cap_new": 0.5918163657188416,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 165,
+          "cap_new": 0.5918982625007629,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 170,
+          "cap_new": 0.6077787081400553,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 175,
+          "cap_new": 0.60244220495224,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 180,
+          "cap_new": 0.6064098477363586,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 185,
+          "cap_new": 0.6149734457333883,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 190,
+          "cap_new": 0.6113578081130981,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 195,
+          "cap_new": 0.6111101905504862,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 200,
+          "cap_new": 0.6252837975819906,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        }
+      ]
+    },
+    {
+      "cond": "paysel-reg",
+      "label": "payoff only, selection, per-region cert (fallback)",
+      "color": "#7495AB",
+      "dash": "dash",
+      "width": 1.5,
+      "points": [
+        {
+          "gen": 0,
+          "cap_new": 0.23115228613217673,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 1,
+          "cap_new": 0.23091536263624826,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 2,
+          "cap_new": 0.2308624585469564,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 3,
+          "cap_new": 0.23033310969670615,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 4,
+          "cap_new": 0.2305204818646113,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 5,
+          "cap_new": 0.22919699549674988,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 6,
+          "cap_new": 0.22909172375996908,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 7,
+          "cap_new": 0.22907874981562296,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 8,
+          "cap_new": 0.22862467169761658,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 9,
+          "cap_new": 0.22930625081062317,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 10,
+          "cap_new": 0.22992117206255594,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.984375
+        },
+        {
+          "gen": 11,
+          "cap_new": 0.22984346250693002,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 12,
+          "cap_new": 0.22981982926527658,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 13,
+          "cap_new": 0.2300808529059092,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 14,
+          "cap_new": 0.22942493855953217,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 15,
+          "cap_new": 0.22975918153921762,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 16,
+          "cap_new": 0.23000589509805044,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.984375
+        },
+        {
+          "gen": 17,
+          "cap_new": 0.22958449522654215,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 18,
+          "cap_new": 0.22974684337774912,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 19,
+          "cap_new": 0.229866494735082,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 20,
+          "cap_new": 0.2299791475137075,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 25,
+          "cap_new": 0.2303285300731659,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.984375
+        },
+        {
+          "gen": 30,
+          "cap_new": 0.23032190899054208,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.984375
+        },
+        {
+          "gen": 35,
+          "cap_new": 0.23083405693372092,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 40,
+          "cap_new": 0.22981261213620505,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 45,
+          "cap_new": 0.23016536235809326,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 50,
+          "cap_new": 0.23024090131123862,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.984375
+        },
+        {
+          "gen": 55,
+          "cap_new": 0.23112812638282776,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 60,
+          "cap_new": 0.23157115777333578,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9791666666666666
+        },
+        {
+          "gen": 65,
+          "cap_new": 0.2311204175154368,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 70,
+          "cap_new": 0.23095341523488364,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 75,
+          "cap_new": 0.23305350045363107,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 80,
+          "cap_new": 0.2316687454779943,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 85,
+          "cap_new": 0.23495193819204965,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 90,
+          "cap_new": 0.23632820943991342,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9739583333333334
+        },
+        {
+          "gen": 95,
+          "cap_new": 0.23446849981943765,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 100,
+          "cap_new": 0.2357290784517924,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 105,
+          "cap_new": 0.2312952528397242,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 110,
+          "cap_new": 0.23256194591522217,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 115,
+          "cap_new": 0.2352920820315679,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 120,
+          "cap_new": 0.2338219185670217,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        },
+        {
+          "gen": 125,
+          "cap_new": 0.23469908038775125,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 130,
+          "cap_new": 0.23420811196168265,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9791666666666666
+        },
+        {
+          "gen": 135,
+          "cap_new": 0.2351557264725367,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 140,
+          "cap_new": 0.23572570582230887,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 145,
+          "cap_new": 0.23489939669768015,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 150,
+          "cap_new": 0.23690030972162882,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 155,
+          "cap_new": 0.23814154167970022,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 160,
+          "cap_new": 0.23878098527590433,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 165,
+          "cap_new": 0.23660541077454886,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 170,
+          "cap_new": 0.23964977264404297,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 175,
+          "cap_new": 0.23982036113739014,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 180,
+          "cap_new": 0.23905358711878458,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 185,
+          "cap_new": 0.23726961513360342,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 190,
+          "cap_new": 0.23655452330907187,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 195,
+          "cap_new": 0.23814905683199564,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9947916666666666
+        },
+        {
+          "gen": 200,
+          "cap_new": 0.23968603213628134,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.9895833333333334
+        }
+      ]
+    },
+    {
+      "cond": "capcert-sel",
+      "label": "certified-loss training + selection (exploratory)",
+      "color": "#84713A",
+      "dash": "solid",
+      "width": 2.5,
+      "points": [
+        {
+          "gen": 0,
+          "cap_new": 0.23151442408561707,
+          "cert_whole": 0.0,
+          "cert_old_res": 1.0
+        },
+        {
+          "gen": 1,
+          "cap_new": 0.30742642283439636,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.010416666666666666
+        },
+        {
+          "gen": 2,
+          "cap_new": 0.3291546603043874,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 3,
+          "cap_new": 0.35487406452496845,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 4,
+          "cap_new": 0.3474897046883901,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 5,
+          "cap_new": 0.3675888379414876,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 6,
+          "cap_new": 0.3917758564154307,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 7,
+          "cap_new": 0.43065646290779114,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 8,
+          "cap_new": 0.45003581047058105,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 9,
+          "cap_new": 0.46245314677556354,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 10,
+          "cap_new": 0.4661867916584015,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 11,
+          "cap_new": 0.4780346155166626,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 12,
+          "cap_new": 0.4788532455762227,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 13,
+          "cap_new": 0.4791947603225708,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 14,
+          "cap_new": 0.4798002541065216,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 15,
+          "cap_new": 0.4894345204035441,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 16,
+          "cap_new": 0.49068862199783325,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 17,
+          "cap_new": 0.48924505710601807,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 18,
+          "cap_new": 0.4982062379519145,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 19,
+          "cap_new": 0.5029096802075704,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 20,
+          "cap_new": 0.5044459501902262,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 25,
+          "cap_new": 0.5130533576011658,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 30,
+          "cap_new": 0.5219190319379171,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 35,
+          "cap_new": 0.5268343091011047,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 40,
+          "cap_new": 0.5256743729114532,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 45,
+          "cap_new": 0.5441979169845581,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 50,
+          "cap_new": 0.5505958000818888,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 55,
+          "cap_new": 0.5504719416300455,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 60,
+          "cap_new": 0.5424001018206278,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 65,
+          "cap_new": 0.5479406317075094,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 70,
+          "cap_new": 0.5413106679916382,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 75,
+          "cap_new": 0.5411516030629476,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 80,
+          "cap_new": 0.5398398240407308,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 85,
+          "cap_new": 0.5362750887870789,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 90,
+          "cap_new": 0.5406978329022726,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 95,
+          "cap_new": 0.5258684853712717,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 100,
+          "cap_new": 0.5358852744102478,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 105,
+          "cap_new": 0.5438738663991293,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 110,
+          "cap_new": 0.5469209750493368,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 115,
+          "cap_new": 0.5564423004786173,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 120,
+          "cap_new": 0.5537892977396647,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 125,
+          "cap_new": 0.5502573450406393,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 130,
+          "cap_new": 0.5467009643713633,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 135,
+          "cap_new": 0.5508829951286316,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 140,
+          "cap_new": 0.5540648301442465,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 145,
+          "cap_new": 0.5469515919685364,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 150,
+          "cap_new": 0.544820507367452,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 155,
+          "cap_new": 0.5484574635823568,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 160,
+          "cap_new": 0.5477063457171122,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 165,
+          "cap_new": 0.5564514001210531,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 170,
+          "cap_new": 0.5551352103551229,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 175,
+          "cap_new": 0.5490894714991251,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 180,
+          "cap_new": 0.5561254819234213,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 185,
+          "cap_new": 0.5598493615786234,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 190,
+          "cap_new": 0.5546757181485494,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 195,
+          "cap_new": 0.5557650725046793,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        },
+        {
+          "gen": 200,
+          "cap_new": 0.5531510710716248,
+          "cert_whole": 0.0,
+          "cert_old_res": 0.0
+        }
+      ]
+    }
+  ],
+  "grow_fb": {
+    "label": "FairBots trained from scratch on the grown game (reference)",
+    "color": "#31362E",
+    "cap_new": 0.9964297413825989,
+    "cap_old": 0.9964044094085693,
+    "copy_cert_whole": 0.234375,
+    "copy_cert_old": 0.28125,
+    "n": 64
+  },
+  "alt": "Two stacked panels with new-region capability of residents on the x axis. Top: whole-domain certified share; bottom: old-region certified share of residents. One line per Part C condition, seed means over generations."
+}

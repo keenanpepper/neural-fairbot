@@ -1,0 +1,120 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank_logs",
+ "concurrency": 6,
+ "threads": 2,
+ "pre": [],
+ "common": [],
+ "runs": [
+  {
+   "name": "pb",
+   "cmd": [
+    "src/bank8.py",
+    "--recipe",
+    "pb",
+    "--out",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank",
+    "--n",
+    "192"
+   ]
+  },
+  {
+   "name": "d3",
+   "cmd": [
+    "src/bank8.py",
+    "--recipe",
+    "d3",
+    "--out",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank",
+    "--n",
+    "160"
+   ]
+  },
+  {
+   "name": "w96",
+   "cmd": [
+    "src/bank8.py",
+    "--recipe",
+    "w96",
+    "--out",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank",
+    "--n",
+    "160"
+   ]
+  },
+  {
+   "name": "w48",
+   "cmd": [
+    "src/bank8.py",
+    "--recipe",
+    "w48",
+    "--out",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank",
+    "--n",
+    "160"
+   ]
+  },
+  {
+   "name": "hp",
+   "cmd": [
+    "src/bank8.py",
+    "--recipe",
+    "hp",
+    "--out",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank",
+    "--n",
+    "160"
+   ]
+  },
+  {
+   "name": "b64x",
+   "cmd": [
+    "src/bank8.py",
+    "--recipe",
+    "b64x",
+    "--out",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank",
+    "--n",
+    "96"
+   ]
+  }
+ ],
+ "post": [
+  [
+   "src/xrec8.py",
+   "--out",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/xrec",
+   "--name",
+   "gen0_banks",
+   "--max_n",
+   "32",
+   "--M",
+   "32",
+   "--set",
+   "base-r7a=64:/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt:0-32",
+   "--set",
+   "base-r7b=64:/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt:32-64",
+   "--set",
+   "w48-a=48:$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/w48_bank.pt:0-32",
+   "--set",
+   "w48-b=48:$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/w48_bank.pt:32-64",
+   "--set",
+   "w96-a=96:$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/w96_bank.pt:0-32",
+   "--set",
+   "w96-b=96:$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/w96_bank.pt:32-64",
+   "--set",
+   "d3-a=64x64x64:$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/d3_bank.pt:0-32",
+   "--set",
+   "d3-b=64x64x64:$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/d3_bank.pt:32-64",
+   "--set",
+   "hp-a=64:$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/hp_bank.pt:0-32",
+   "--set",
+   "hp-b=64:$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/hp_bank.pt:32-64",
+   "--set",
+   "b64x-a=64:$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/b64x_bank.pt:0-32",
+   "--set",
+   "b64x-b=64:$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/b64x_bank.pt:32-64",
+   "--set",
+   "pb-a=64:$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/pb_bank.pt:0-16"
+  ]
+ ]
+}

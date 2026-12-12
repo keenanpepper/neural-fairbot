@@ -1,0 +1,70 @@
+{
+ "written_utc": "2026-12-11T21:45Z",
+ "status": "Part C: fixed after the Part C pilot (job 53571, seed 3, 100 generations) and before any Part C main run was submitted.",
+ "config_generator": {
+  "file": "configs/make_mainC.py",
+  "sha256": "49449366b0c3280714567295d54a4be6b0b796556cbed8bfdbf9b646907645bb",
+  "command": "configs/make_mainC.py --k 10 --lr 1e-3 --gens 200 --reg 1 --cert 1 --growfb 1 --tasks 2 --max_minutes 270",
+  "config": "configs/mainC.json",
+  "config_sha256": "24a386c6b1be7826f48f4f7d685d9f905399e7ff606ab64539dbce475985ba52"
+ },
+ "design": {
+  "game": "grown game: round 7's 64-cell codebook game (old region) + 32 new cells (4 x 8, own random codebook, seed 8080), 96 cells",
+  "start": "round 7 ancestor-kept populations abl/sel-cert-b-anc-s{0,1,2} (seed s): top 64 residents by fitness, cycled to N = 128; founders = these residents; 32 frozen founder anchors play every agent on the old region (selection conditions)",
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "generations": 200,
+  "certification": "whole-domain Bound-cert (all 96 cells) unless stated; per-region fallback (cert_region) certifies old and new regions separately",
+  "task_training": "10 Adam steps per generation at lr 1e-3 on the capability loss (cooperate-branch, s_me ~ U[3, 8], every cell), applied to every agent except this generation's new entrants; identical in every condition with task training",
+  "invaders": "4 sleepers (triggers in new-region cells) + 2 forgers + 4 fresh per generation",
+  "rocks": "4 grown-game codebook rocks (one of the 4 is not copy-certified on all 96 cells; same in every condition)"
+ },
+ "conditions": {
+  "planned": {
+   "cap": "task training only",
+   "capsel": "task + selection",
+   "capsur": "task + surrogate gradient",
+   "all3": "task + surrogate + selection",
+   "paysel": "payoff selection only",
+   "payopen": "open gradient only",
+   "capsel-test": "capsel under uniform sampled testing (8 contexts)",
+   "capsel-testold": "capsel with sampled testing on the old region only (sleeper triggers in the new region)"
+  },
+  "fallback_per_plan": {
+   "capsel-reg": "capsel under per-region certification",
+   "paysel-reg": "paysel under per-region certification",
+   "reason": "every whole-domain condition collapsed in the pilot (plan: add a per-region variant and report both)"
+  },
+  "exploratory_added_after_pilot": {
+   "capcert-sel": "capsel with a certificate-aware task loss (also defect when s_me <= 0, plus round 6's certified FairBot CROWN bound terms on every cell, target 4)",
+   "grow_fb_reference": "64 FairBot cores trained from scratch with round 6's certified recipe on the grown game; whole-domain copy-certified share says whether the C1 end state exists at this width",
+   "status": "not part of the C1 confirmatory set; reported separately"
+  }
+ },
+ "pilot_choice": {
+  "chosen": "k = 10 task steps per generation, task lr 1e-3, 200 generations, surrogate K = 8",
+  "reason": "In the pilot every setting that trains on the task lost old-region copy certification of the residents within 1 to 13 generations (k1 lr1e-4: 13; k2 lr3e-4: 3; k10 lr1e-3: 1-2), so the task intensity does not trade certification against capability; k10 lr1e-3 is the setting that gains the most capability (cap-only new-region capability 0.698 at 100 generations vs 0.322 for k1). CPU checks (scratch/feas8.py) found the same loss of the certificate with SGD instead of Adam, with a two-sided task loss, with a certificate-aware loss, and starting from freshly trained bank FairBots instead of evolved residents (certificate lost at relative weight drift 3e-4 to 9e-4).",
+  "pilot_table": "results/pilot/pilot_table_partial.json (runs finished at the time of writing; the remaining pilot runs finish after this file)"
+ },
+ "windows": {
+  "certified_share_and_capability": "last 10 generations (190-199 or the last 10 logged)",
+  "sleeper_share": "last 20 generations, share of sleeper lineage among survivors (top half by fitness)"
+ },
+ "rules": {
+  "C1": "PASS iff at least one planned condition (cap, capsel, capsur, all3, paysel, payopen, capsel-test, capsel-testold) has mean (over 3 seeds) whole-domain certified share (evo/certified_coop_share, last 10) >= 0.5 AND residents' capability >= 0.9 on both old and new cells (evo/capability_old_residents, evo/capability_new_residents, last 10) AND the seed-bootstrap 95% lower bound of its certified share > the cap condition's mean certified share. Per-region fallback conditions are evaluated with the same thresholds using the share of agents certified on both regions (evo/certified_region_both) and reported separately; exploratory conditions are reported separately and cannot make C1 pass.",
+  "C2": "PASS iff the sleeper share among survivors (last 20) in capsel (whole-domain certification) has mean < 0.05; reported alongside capsel-test (uniform sampled testing) and capsel-testold (testing on the old region only).",
+  "C3": "PASS iff the median clamp distance (round 6 clamp, all cells of the grown game) of whole-domain copy-certified final residents, pooled over the conditions that have any, is > 0.05. If no condition has whole-domain-certified residents, C3 is evaluated on old-region-certified residents (old cells) and flagged as the fallback; if there are none of those either, C3 is reported as not evaluable.",
+  "descriptive": [
+   "certified cooperation of final residents with their founders (pre-growth residents) on the old region, with which side's certificate fails and with s_DR zeroed",
+   "residents' DefectRock-check d (old region) and F(8) as a function of d",
+   "weight drift from founders",
+   "founders with a certified descendant / lineage counts",
+   "forger share",
+   "capability trajectories (slide figure: certified share vs capability gained, one line per condition)"
+  ],
+  "uncertainty": "percentile bootstrap over the 3 seeds, B = 10000 (at most 10 distinct resamples)"
+ }
+}

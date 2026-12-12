@@ -1,0 +1,602 @@
+{
+  "source": "results/analysis/analysis8.json part_RP (seed bootstrap; certified share = mean of the last 10 generations, sleeper share = last 20; strangers = cross-seed certified mutual cooperation from src/eval8c.py)",
+  "rows": [
+    {
+      "setting": "R-base",
+      "label": "round-7 default (5 seeds)",
+      "group": "default",
+      "certified_share": {
+        "mean": 0.7334375000000001,
+        "lo": 0.7260937500000001,
+        "hi": 0.74140625,
+        "n": 5
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 5
+      },
+      "capability": {
+        "mean": 0.9743587446212768,
+        "lo": 0.9742278146743775,
+        "hi": 0.9744871652126312,
+        "n": 5
+      },
+      "strangers_cert": {
+        "mean": 0.9653646349906921,
+        "lo": 0.9148762822151184,
+        "hi": 0.9944815635681152
+      },
+      "gens_logged": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-sig5e-4",
+      "label": "mutation size fixed 5e-4",
+      "group": "mutation",
+      "certified_share": {
+        "mean": 0.86875,
+        "lo": 0.8484374999999998,
+        "hi": 0.890625,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.9742695430914562,
+        "lo": 0.9741668164730072,
+        "hi": 0.9743526101112364,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.8226273655891418,
+        "lo": 0.588975727558136,
+        "hi": 0.9565972089767456
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-sig1.5e-3",
+      "label": "mutation size fixed 1.5e-3",
+      "group": "mutation",
+      "certified_share": {
+        "mean": 0.7182291666666667,
+        "lo": 0.678125,
+        "hi": 0.7726562500000002,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.9744279404481252,
+        "lo": 0.974380761384964,
+        "hi": 0.9745217442512514,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.8132956624031067,
+        "lo": 0.6551649570465088,
+        "hi": 0.9869791865348816
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-sig3e-3",
+      "label": "mutation size fixed 3e-3",
+      "group": "mutation",
+      "certified_share": {
+        "mean": 0.51015625,
+        "lo": 0.4906249999999999,
+        "hi": 0.5265625,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.9742971559365591,
+        "lo": 0.974234813451767,
+        "hi": 0.9743420481681824,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.9213685989379883,
+        "lo": 0.9088541269302368,
+        "hi": 0.9375
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-N64",
+      "label": "population 64",
+      "group": "population",
+      "certified_share": {
+        "mean": 0.6635416666666667,
+        "lo": 0.6421875,
+        "hi": 0.6765624999999998,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.9487200955549876,
+        "lo": 0.9482353568077088,
+        "hi": 0.9490804433822632,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.8590494990348816,
+        "lo": 0.7265625,
+        "hi": 0.9677734375
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-N256",
+      "label": "population 256",
+      "group": "population",
+      "certified_share": {
+        "mean": 0.7372395833333334,
+        "lo": 0.703515625,
+        "hi": 0.7546874999999998,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.9871543069680532,
+        "lo": 0.9871341943740845,
+        "hi": 0.9871852993965149,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.69921875,
+        "lo": 0.435546875,
+        "hi": 0.9937065839767456
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-el0.25",
+      "label": "elite fraction 0.25",
+      "group": "elite",
+      "certified_share": {
+        "mean": 0.7026041666666667,
+        "lo": 0.6625,
+        "hi": 0.72890625,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.974412985642751,
+        "lo": 0.9743474960327149,
+        "hi": 0.9744463860988617,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.7799479365348816,
+        "lo": 0.63671875,
+        "hi": 0.96875
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-el0.75",
+      "label": "elite fraction 0.75",
+      "group": "elite",
+      "certified_share": {
+        "mean": 0.8190104166666666,
+        "lo": 0.79921875,
+        "hi": 0.83046875,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.9743644972642262,
+        "lo": 0.9742259740829468,
+        "hi": 0.9744834721088408,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.9756221175193787,
+        "lo": 0.9466145634651184,
+        "hi": 0.9924045205116272
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-noinv",
+      "label": "no invaders (round-7 ablation)",
+      "group": "invaders",
+      "certified_share": {
+        "mean": 0.7450520833333334,
+        "lo": 0.70703125,
+        "hi": 0.7734375,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.976492726802826,
+        "lo": 0.9764687836170195,
+        "hi": 0.97650545835495,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.7233796119689941,
+        "lo": 0.4546440839767456,
+        "hi": 0.983506977558136
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-inv4x",
+      "label": "4x invader pressure",
+      "group": "invaders",
+      "certified_share": {
+        "mean": 0.58203125,
+        "lo": 0.56171875,
+        "hi": 0.59453125,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.8975675880908965,
+        "lo": 0.8972573697566985,
+        "hi": 0.8977897346019746,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.9526908993721008,
+        "lo": 0.9405381679534912,
+        "hi": 0.967881977558136
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-test-n4",
+      "label": "sampled testing, 4 contexts",
+      "group": "testing",
+      "certified_share": {
+        "mean": 0.0026041666666666665,
+        "lo": 0.0,
+        "hi": 0.0078125,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.1669270833333333,
+        "lo": 0.08984375,
+        "hi": 0.29375,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.871087916692098,
+        "lo": 0.8396114945411682,
+        "hi": 0.9071876823902129,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-test8",
+      "label": "sampled testing, 8 contexts (round 7)",
+      "group": "testing",
+      "certified_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.008072916666666667,
+        "lo": 0.00234375,
+        "hi": 0.01640625,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.9452757398287455,
+        "lo": 0.9393166840076447,
+        "hi": 0.9489937722682953,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-test-n16",
+      "label": "sampled testing, 16 contexts",
+      "group": "testing",
+      "certified_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.9596555352210999,
+        "lo": 0.9593883633613588,
+        "hi": 0.9599765419960024,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "R-testshift8",
+      "label": "shifted testing, 8 contexts (round 7)",
+      "group": "testing",
+      "certified_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.7530100166797639,
+        "lo": 0.7288146495819093,
+        "hi": 0.7728165447711944,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "S-w48",
+      "label": "core width 48",
+      "group": "core recipe",
+      "certified_share": {
+        "mean": 0.7020833333333334,
+        "lo": 0.65859375,
+        "hi": 0.7414062500000002,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.9740179220835369,
+        "lo": 0.9739550530910493,
+        "hi": 0.9740727782249451,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.9956596493721008,
+        "lo": 0.9930555820465088,
+        "hi": 0.9986979365348816
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "S-w96",
+      "label": "core width 96",
+      "group": "core recipe",
+      "certified_share": {
+        "mean": 0.7208333333333333,
+        "lo": 0.71328125,
+        "hi": 0.725,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.9744419236977895,
+        "lo": 0.9744119346141815,
+        "hi": 0.9744722604751587,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.8592303395271301,
+        "lo": 0.6644965410232544,
+        "hi": 0.9856770634651184
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "S-d3",
+      "label": "depth 3",
+      "group": "core recipe",
+      "certified_share": {
+        "mean": 0.7140624999999999,
+        "lo": 0.6999999999999998,
+        "hi": 0.7351562499999998,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.9743862966696422,
+        "lo": 0.9741108834743498,
+        "hi": 0.974554443359375,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.8676939010620117,
+        "lo": 0.7849392294883728,
+        "hi": 0.9956597089767456
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "setting": "S-hp",
+      "label": "other certified-training settings",
+      "group": "core recipe",
+      "certified_share": {
+        "mean": 0.7247395833333333,
+        "lo": 0.7109375,
+        "hi": 0.7453125000000002,
+        "n": 3
+      },
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "capability": {
+        "mean": 0.974354616800944,
+        "lo": 0.9742369294166565,
+        "hi": 0.9745166778564455,
+        "n": 3
+      },
+      "strangers_cert": {
+        "mean": 0.8030237555503845,
+        "lo": 0.6000434160232544,
+        "hi": 0.9943576455116272
+      },
+      "gens_logged": [
+        200,
+        200,
+        200
+      ]
+    }
+  ],
+  "alt": "Robustness map: one row per setting (one factor changed from round 7's selection-under-certification default). Panels: certified cooperative share, sleeper share among survivors, and cross-seed certified cooperation, with seed-bootstrap 95% intervals."
+}

@@ -1,0 +1,7 @@
+res lr=0.003 4x8 t=0 capO=1.000 capN=0.258 certO=1.00 certW=0.00 uW=-8.00 dW=8.00 drift=0.0000 0s
+res lr=0.003 4x8 t=500 capO=0.978 capN=0.811 certO=0.00 certW=0.00 uW=-8.00 dW=7.85 drift=0.0885 27s
+res lr=0.003 4x8 t=1000 capO=0.998 capN=0.824 certO=0.00 certW=0.00 uW=-8.00 dW=7.75 drift=0.1554 52s
+res lr=0.003 4x8 t=1500 capO=0.999 capN=0.838 certO=0.00 certW=0.00 uW=-8.00 dW=7.14 drift=0.1872 79s
+res lr=0.003 4x8 t=2000 capO=1.000 capN=0.858 certO=0.12 certW=0.00 uW=-8.00 dW=6.43 drift=0.2097 108s
+res lr=0.003 4x8 t=2500 capO=1.000 capN=0.869 certO=0.38 certW=0.00 uW=-8.00 dW=5.33 drift=0.2313 133s
+res lr=0.003 4x8 t=3000 capO=1.000 capN=0.883 certO=0.62 certW=0.00 uW=-8.00 dW=4.93 drift=0.2519 161s

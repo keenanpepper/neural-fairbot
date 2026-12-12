@@ -1,0 +1,224 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/feas9_logs",
+ "concurrency": 10,
+ "threads": 2,
+ "pre": [],
+ "common": [],
+ "runs": [
+  {
+   "name": "a_two_res",
+   "cmd": [
+    "src/feas9.py",
+    "filt",
+    "a_two_res",
+    "--loss",
+    "two",
+    "--src",
+    "res",
+    "--steps",
+    "2000",
+    "--r7_res",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--out_dir",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/feas9",
+    "--threads",
+    "2"
+   ]
+  },
+  {
+   "name": "a_cert_res",
+   "cmd": [
+    "src/feas9.py",
+    "filt",
+    "a_cert_res",
+    "--loss",
+    "cert",
+    "--src",
+    "res",
+    "--steps",
+    "2000",
+    "--r7_res",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--out_dir",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/feas9",
+    "--threads",
+    "2"
+   ]
+  },
+  {
+   "name": "a_two_bank",
+   "cmd": [
+    "src/feas9.py",
+    "filt",
+    "a_two_bank",
+    "--loss",
+    "two",
+    "--src",
+    "bank",
+    "--steps",
+    "2000",
+    "--r7_res",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--out_dir",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/feas9",
+    "--threads",
+    "2"
+   ]
+  },
+  {
+   "name": "b_rand_new",
+   "cmd": [
+    "src/feas9.py",
+    "grow",
+    "b_rand_new",
+    "--init",
+    "rand",
+    "--train",
+    "new",
+    "--steps",
+    "2000",
+    "--r7_res",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--out_dir",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/feas9",
+    "--threads",
+    "2"
+   ]
+  },
+  {
+   "name": "b_rand_all",
+   "cmd": [
+    "src/feas9.py",
+    "grow",
+    "b_rand_all",
+    "--init",
+    "rand",
+    "--train",
+    "all",
+    "--steps",
+    "2000",
+    "--r7_res",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--out_dir",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/feas9",
+    "--threads",
+    "2"
+   ]
+  },
+  {
+   "name": "b_gated_new",
+   "cmd": [
+    "src/feas9.py",
+    "grow",
+    "b_gated_new",
+    "--init",
+    "gated",
+    "--train",
+    "new",
+    "--steps",
+    "2000",
+    "--r7_res",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--out_dir",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/feas9",
+    "--threads",
+    "2"
+   ]
+  },
+  {
+   "name": "b_gated_all",
+   "cmd": [
+    "src/feas9.py",
+    "grow",
+    "b_gated_all",
+    "--init",
+    "gated",
+    "--train",
+    "all",
+    "--steps",
+    "2000",
+    "--r7_res",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--out_dir",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/feas9",
+    "--threads",
+    "2"
+   ]
+  },
+  {
+   "name": "b_gated_new_cert",
+   "cmd": [
+    "src/feas9.py",
+    "grow",
+    "b_gated_new_cert",
+    "--init",
+    "gated",
+    "--train",
+    "new",
+    "--loss",
+    "cert",
+    "--steps",
+    "2000",
+    "--r7_res",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--out_dir",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/feas9",
+    "--threads",
+    "2"
+   ]
+  },
+  {
+   "name": "c_diag_adam",
+   "cmd": [
+    "src/feas9.py",
+    "diag",
+    "c_diag_adam",
+    "--opt",
+    "adam",
+    "--r7_res",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--out_dir",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/feas9",
+    "--threads",
+    "2"
+   ]
+  },
+  {
+   "name": "c_diag_sgd",
+   "cmd": [
+    "src/feas9.py",
+    "diag",
+    "c_diag_sgd",
+    "--opt",
+    "sgd",
+    "--r7_res",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--out_dir",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/feas9",
+    "--threads",
+    "2"
+   ]
+  }
+ ],
+ "post": []
+}

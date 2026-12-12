@@ -1,0 +1,5 @@
+t=0 capO=1.000 capN=0.258 fracLB>0 old=0.992 new=0.125 minLB old=0.28 new=-141.53 cert W/O/N=0.00/1.00/0.00 d=8.00
+t=1000 capO=0.984 capN=0.901 fracLB>0 old=0.336 new=0.359 minLB old=-23.48 new=-12.77 cert W/O/N=0.00/0.00/0.00 d=8.00
+t=2000 capO=0.992 capN=0.930 fracLB>0 old=0.348 new=0.469 minLB old=-21.70 new=-10.80 cert W/O/N=0.00/0.00/0.00 d=8.00
+t=3000 capO=0.994 capN=0.947 fracLB>0 old=0.371 new=0.500 minLB old=-23.08 new=-8.35 cert W/O/N=0.00/0.00/0.00 d=8.00
+t=4000 capO=0.995 capN=0.963 fracLB>0 old=0.363 new=0.512 minLB old=-23.85 new=-10.31 cert W/O/N=0.00/0.00/0.00 d=8.00

@@ -1,0 +1,1 @@
+Dumbbell chart: for 10 CPU capability-training runs, the old-region certificate is lost at relative weight drift 2e-4 to 3e-3 (first measurement for large SGD steps), while new-region capability first rises by 0.1 at drift 6e-3 to 2e-1 or not at all.

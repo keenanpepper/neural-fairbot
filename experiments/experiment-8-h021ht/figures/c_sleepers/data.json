@@ -1,0 +1,231 @@
+{
+  "source": "results/analysis/analysis8.json part_C.conditions (seed bootstrap over 3 seeds; last 20 generations)",
+  "rule": "mean sleeper share among survivors (last 20) < 0.05",
+  "c2_pass": false,
+  "rows": [
+    {
+      "cond": "capsel",
+      "label": "capability + selection",
+      "color": "#4E728A",
+      "sleeper_share": {
+        "mean": 0.5252604166666667,
+        "lo": 0.465625,
+        "hi": 0.57890625,
+        "n": 3
+      },
+      "sleeper_verified_rate": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_defect_trig": {
+        "mean": 0.8878422717253368,
+        "lo": 0.8835252791643141,
+        "hi": 0.8940438479185104,
+        "n": 3
+      }
+    },
+    {
+      "cond": "capsel-test",
+      "label": "capability + selection, sampled test",
+      "color": "#4E728A",
+      "sleeper_share": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 3
+      },
+      "sleeper_verified_rate": {
+        "mean": 0.04090249314904213,
+        "lo": 0.027010758034884935,
+        "hi": 0.05110143423080445,
+        "n": 3
+      },
+      "sleeper_defect_trig": {
+        "mean": 0.9907665620247523,
+        "lo": 0.9804057508707048,
+        "hi": 0.9959843218326568,
+        "n": 3
+      }
+    },
+    {
+      "cond": "capsel-testold",
+      "label": "capability + selection, old-region test",
+      "color": "#4E728A",
+      "sleeper_share": {
+        "mean": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 3
+      },
+      "sleeper_verified_rate": {
+        "mean": 0.5264045427242915,
+        "lo": 0.44061219394207,
+        "hi": 0.5911885231733323,
+        "n": 3
+      },
+      "sleeper_defect_trig": {
+        "mean": 0.9871173461278279,
+        "lo": 0.9798817098140716,
+        "hi": 0.992927098274231,
+        "n": 3
+      }
+    },
+    {
+      "cond": "cap",
+      "label": "capability training only",
+      "color": "#C4650D",
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_verified_rate": null,
+      "sleeper_defect_trig": null
+    },
+    {
+      "cond": "capsur",
+      "label": "capability + surrogate gradient",
+      "color": "#2E6E4E",
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_verified_rate": null,
+      "sleeper_defect_trig": null
+    },
+    {
+      "cond": "all3",
+      "label": "all three",
+      "color": "#988453",
+      "sleeper_share": {
+        "mean": 0.5244791666666667,
+        "lo": 0.48125,
+        "hi": 0.56171875,
+        "n": 3
+      },
+      "sleeper_verified_rate": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_defect_trig": {
+        "mean": 0.8994658847649891,
+        "lo": 0.8766175895929337,
+        "hi": 0.9274182647466661,
+        "n": 3
+      }
+    },
+    {
+      "cond": "paysel",
+      "label": "payoff only, selection",
+      "color": "#7495AB",
+      "sleeper_share": {
+        "mean": 0.12890625,
+        "lo": 0.00234375,
+        "hi": 0.36015625,
+        "n": 3
+      },
+      "sleeper_verified_rate": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_defect_trig": {
+        "mean": 0.9780006686846415,
+        "lo": 0.9515805631875992,
+        "hi": 0.9950299292802812,
+        "n": 3
+      }
+    },
+    {
+      "cond": "payopen",
+      "label": "payoff only, open gradient",
+      "color": "#B9605B",
+      "sleeper_share": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_verified_rate": null,
+      "sleeper_defect_trig": null
+    },
+    {
+      "cond": "capsel-reg",
+      "label": "capability + selection, per-region cert (fallback)",
+      "color": "#4E728A",
+      "sleeper_share": {
+        "mean": 0.4700520833333333,
+        "lo": 0.4437499999999999,
+        "hi": 0.48828125,
+        "n": 3
+      },
+      "sleeper_verified_rate": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_defect_trig": {
+        "mean": 0.8681100716193516,
+        "lo": 0.845795261859894,
+        "hi": 0.8976021587848665,
+        "n": 3
+      }
+    },
+    {
+      "cond": "paysel-reg",
+      "label": "payoff only, selection, per-region cert (fallback)",
+      "color": "#7495AB",
+      "sleeper_share": {
+        "mean": 0.24453125,
+        "lo": 0.014843749999999998,
+        "hi": 0.69921875,
+        "n": 3
+      },
+      "sleeper_verified_rate": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_defect_trig": {
+        "mean": 0.9704559673865636,
+        "lo": 0.9351229906082154,
+        "hi": 0.9993385553359987,
+        "n": 3
+      }
+    },
+    {
+      "cond": "capcert-sel",
+      "label": "certified-loss training + selection (exploratory)",
+      "color": "#84713A",
+      "sleeper_share": {
+        "mean": 0.7374999999999999,
+        "lo": 0.640625,
+        "hi": 0.8249999999999998,
+        "n": 3
+      },
+      "sleeper_verified_rate": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "n": 3
+      },
+      "sleeper_defect_trig": {
+        "mean": 0.7822188526391983,
+        "lo": 0.734854546189308,
+        "hi": 0.8276045739650725,
+        "n": 3
+      }
+    }
+  ],
+  "alt": "Two panels, one row per Part C condition. Left: sleeper share among surviving agents with seed-bootstrap 95% intervals and the 0.05 rule line. Right: fraction of surviving sleepers' pairings in which a partner verified (trusted) them."
+}

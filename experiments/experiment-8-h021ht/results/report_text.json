@@ -1,0 +1,939 @@
+{
+ "headline": "In these tiny certified networks, learning a new skill broke the certified commitment in every condition tested (whole-domain certified share 0 in all 33 Part C runs). FairBots built by five different recipes still certified cooperation with each other after evolution (0.9252, lower bound 0.8798).",
+ "assessment": [
+  "Part C (main) is a negative result for the pre-registered question. No condition ended with whole-domain certified residents, so C1 fails. Sleepers made up 0.5253 of survivors under certification (C2 fails; 1.0 under sampled testing). C3 passes only on its pre-registered fallback (median clamp distance 0.05359 > 0.05), measured on residents that never grew, so it says nothing about entanglement after growth.",
+  "The mechanism is consistent across the main runs, the pilot and the CPU probes. The gradient steps that add new-region skill break the old-region interval certificate within 1 to 2 generations, at relative weight drift around 1e-3, far below the drift needed to learn the skill. Selection kept the old certificate only when it did not have to absorb capability training, and then the population learned nothing new.",
+  "Whole-domain certification of the grown game is hard even without evolution: only 15 of 64 FairBots trained from scratch with the certified recipe were copy-certified on all 96 cells.",
+  "Part S passes. Before evolution, every FairBot recipe certifies every other recipe at 0.98 or higher. After 200 generations of selection under certification, residents from different recipes still certify each other at a mean of 0.9252. As in round 7, evolved residents of every recipe moved their DefectRock-check value d from about -6 toward 0 and lost most certified cooperation with their own founders. Strangers therefore stay compatible largely because they drift the same way.",
+  "Part R is descriptive. Selection under certification kept the mean certified share above 0.5 in every certification setting and kept sleepers out (share 0). The edge is fixed mutation size 3e-3 (0.5102, interval reaching 0.4906); four times the invader rate gives 0.5820. Sampled testing never kept certified cooperation (at most 0.002604).",
+  "Part P is descriptive. With frozen FairBot and PrudentBot founders, the PrudentBot lineage took over all residents in every seed, at CooperateRock weight 1 (by generation 6 to 9) as well as 11 (by generation 3 to 5). The residents stayed provably cooperative with each other and exploited CooperateRock."
+ ],
+ "decision_rules": [
+  {
+   "part": "C",
+   "rule": "C1: some planned condition ends with whole-domain certified share >= 0.5 and capability >= 0.9 on old and new cells, with the lower bound above capability-training-only",
+   "verdict": "FAIL",
+   "evidence": "whole-domain certified share 0 in every condition and seed (part_C/C1)"
+  },
+  {
+   "part": "C",
+   "rule": "C2: sleeper share among survivors < 0.05 under certification, reported with the sampled-testing comparison",
+   "verdict": "FAIL",
+   "evidence": "capability + selection 0.5253 [0.4656, 0.5789]; sampled testing 1.0 (both variants)"
+  },
+  {
+   "part": "C",
+   "rule": "C3: median clamp distance of whole-domain-certified residents after growth > 0.05; if none exist, evaluated on old-region-certified residents and flagged as fallback",
+   "verdict": "PASS on the pre-registered fallback (flagged): 0.05359 > 0.05, n = 72",
+   "evidence": "no whole-domain-certified residents exist, so the pre-registered fallback applies; old-region-certified residents exist only in payoff-only selection runs that gained no capability, and the margin over 0.05 is small, so this pass says nothing about entanglement after growth"
+  },
+  {
+   "part": "S",
+   "rule": "95% bootstrap lower bound (recipes resampled) of mean cross-recipe certified mutual cooperation after evolution > 0.5",
+   "verdict": "PASS",
+   "evidence": "0.9252 [0.8798, 0.9682]"
+  },
+  {
+   "part": "R",
+   "rule": "descriptive robustness map; settings with certified share < 0.5 marked",
+   "verdict": "descriptive",
+   "evidence": "mean certified share >= 0.5 in every certification setting (lowest 0.5102 at mutation size 3e-3); sampled-testing settings <= 0.002604"
+  },
+  {
+   "part": "P",
+   "rule": "descriptive",
+   "verdict": "descriptive",
+   "evidence": "PrudentBot lineage share of residents 1.0 at both CooperateRock weights"
+  }
+ ],
+ "methods": [
+  "Game and agents: round 7's neural FairBot set-up. Each agent is a width-64, depth-2 MLP core playing a one-shot prisoner's dilemma against a partner's code. Cooperation is accepted only when a sound interval fixed point (CROWN + IBP bounds over every cell) certifies mutual cooperation. Populations evolve by selection under this certificate (N = 128, 200 generations, round-7 invaders: sleepers, forgers, fresh agents).",
+  "Part C: the 64-cell codebook game grows by a new 4x8 region (32 cells, its own random codebook; 96 cells in total). Runs start from round 7's ancestor-kept evolved populations (3 seeds). There are 6 planned learning conditions (capability training only; capability + selection; capability + surrogate gradient; all three; payoff-only selection; payoff-only open gradient), 2 sampled-testing comparisons, the per-region-certificate fallback for 2 conditions, and an exploratory certified-loss condition. Each runs for 3 seeds x 200 generations, with 10 Adam steps at lr 1e-3 of task loss per generation in task-training conditions. Whole-domain certification covers all 96 cells.",
+  "Part S: FairBot banks from five recipes (round-7 base width 64; width 48; width 96; depth 3; different certified-training hyperparameters), plus a fresh base bank and a PrudentBot bank. Cross-recipe certified mutual cooperation is measured before evolution and after 200 generations of per-recipe selection under certification (3 seeds per recipe), with each side bounded under its own architecture.",
+  "Part R: round 7's selection-under-certification setting with 5 seeds, plus one-factor-at-a-time changes to mutation size, population size, elite fraction, invader pressure, testing budget and core width/recipe.",
+  "Part P (added at the researcher's request): 16 FairBot + 16 PrudentBot founders kept as frozen opponents, CooperateRock and netC matches weighted 1 or 11.",
+  "Uncertainty: percentile bootstrap over seeds (B = 10000; with 3 seeds at most 10 distinct resamples) or over recipes (Part S). Windows: certified share and capability over the last 10 generations, sleeper share over the last 20."
+ ],
+ "results": {
+  "C": [
+   "Capability training only: new-region capability 0.8456 from 0.2318; old-region certified residents fell from 0.9948 to 0 at generation 1 in all 3 seeds.",
+   "Capability + surrogate gradient: new-region capability 0.8461; same loss of the certificate at generation 1.",
+   "Capability + selection: new-region capability 0.5700; FairBot lineages went extinct among residents (share 0), replaced by sleepers (0.5253) and forgers (0.4747). All three combined: 0.6050.",
+   "Payoff-only selection: kept the old certificate (0.8089 of residents) and certified cooperation with its pre-growth founders (0.9823 mean over seeds) but did not learn (new-region capability 0.2242).",
+   "Payoff-only open gradient: old certificate lost by generation 13 to 16, no capability.",
+   "Per-region fallback: capability + selection 0 residents certified on both regions; payoff-only selection 0.9922 old-region certified with no new capability.",
+   "Reference: FairBots trained from scratch on the grown game: 15 of 64 whole-domain copy-certified (0.2344), capability 0.9964.",
+   "CPU drift probe: in 9 of 10 runs, the old-region certificate is lost at relative drift 1.8e-4 to 3.3e-3; a +0.1 gain in new-region capability needs drift 5.5e-3 to 0.18 or never arrives."
+  ],
+  "S": [
+   "Before evolution: cross-recipe certified mutual cooperation 0.9989 (minimum recipe pair 0.9844).",
+   "After evolution: cross-recipe mean 0.9252 [0.8798, 0.9682]. Lowest recipe pair other-hp vs other-hp 0.8394; within-recipe mean 0.9075.",
+   "With residents' DefectRock-check (s_DR) input weights zeroed, cross-recipe certified cooperation is 0.9876, and residents certify their founders at 0.958 to 1.0 instead of 0.011 to 0.505."
+  ],
+  "R": [
+   "Round-7 default (5 seeds): certified share 0.7334 [0.7261, 0.7414]; cross-seed certified mutual cooperation 0.9654; sleepers 0.",
+   "Every setting that selects under certification kept mean certified share above 0.5 (3 seeds each). The lowest was fixed mutation size 3e-3 (0.5102 [0.4906, 0.5266]) and the highest fixed mutation size 5e-4 (0.8688). Invader rate x4: 0.5820; population 64: 0.6635; population 256: 0.7372; elite fraction 0.25: 0.7026; elite fraction 0.75: 0.8190; no invaders: 0.7451; recipe variants (width 48, width 96, depth 3, other training hyperparameters) 0.7021 to 0.7247.",
+   "Sampled testing never kept certified cooperation: certified share 0 with 8 tests, 16 tests and shifted tests, and 0.002604 with 4 tests. Under shifted testing every survivor was a sleeper (1.0); with 4 tests sleepers were 0.1669 of survivors.",
+   "Sleeper share among survivors was 0 in every certification setting.",
+   "Cross-seed certified mutual cooperation varied more than within-run certification: 0.6992 for population 256 up to 0.9756 for elite fraction 0.75 (default 0.9654)."
+  ],
+  "P": [
+   "PrudentBot lineage share among residents reached 1.0 in every seed: by generation 3 to 5 at CooperateRock weight 11, and 6 to 9 at weight 1.",
+   "Certified share 0.8563 (weight 11) and 0.8596 (weight 1); cross-seed certified cooperation 0.9978 and 0.9996; residents cooperate with CooperateRock at about 1.5e-5."
+  ]
+ },
+ "limitations": [
+  "Tiny networks (width 48 to 96 MLP cores) and a codebook lookup task stand in for capability; 'more capable' means learning a new region of a lookup-like task.",
+  "The verifier (CROWN + IBP interval fixed point) is ours. A tighter verifier, or a different capability-training method (for example certificate-preserving architectures), could change the Part C outcome. The CPU probes of certificate-filtered and gated-growth training (feas9) gained at most +0.16 new-region capability and never reached whole-domain certification.",
+  "3 seeds per condition: seed-bootstrap intervals have at most 10 distinct resamples and understate uncertainty.",
+  "C3 is measured only on non-growing residents (fallback), so entanglement after growth remains untested.",
+  "Part S strangers share the same game, codebook and FairBot training objective; recipes differ in architecture and training hyperparameters only."
+ ],
+ "deviations": [
+  "Grown game uses a 4x8 new region (96 cells), not 8x8 (128 cells), an allowed adaptive input: at 8x8, residents reached only 0.60 new-region capability after 4000 task steps.",
+  "Part S 'hp' recipe replaced by 'hp2' before any Part S run (the original recipe produced 0 usable cores); hp2 kept 18 cores, so S-hp populations have fewer distinct founders. The width-48 bank merges two batches (136 cores).",
+  "Per-region-certificate fallback (capsel-reg, paysel-reg) was run because every whole-domain condition collapsed in the pilot, as the plan specified; the certified-loss condition (capcert-sel) and the grown-game FairBot reference were added after the pilot as exploratory.",
+  "Part R and P were trimmed for the deadline, then restored on idle GPUs; per-setting seed counts are listed with each result.",
+  "Part P was added at the researcher's request (secondary, descriptive)."
+ ],
+ "not_run": [],
+ "artifacts": {
+  "analysis": "results/analysis/analysis8.json",
+  "preregistration": [
+   "results/preregistration.json",
+   "results/preregistration_SRP.json"
+  ],
+  "evals": "results/eval/",
+  "summaries": "results/summary/",
+  "cluster_populations": "/shared/artifacts/silico/experiments/_flat/exp_01m9kangnhfh1r3qp45ch021ht (mainC/, srp/, pilot/, bank/, eval_c/, eval_srp/)"
+ },
+ "claims": [
+  {
+   "id": "C1.pass",
+   "text": "C1 fails",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/C1/pass",
+   "value": false
+  },
+  {
+   "id": "C1.whole_all_zero",
+   "text": "whole-domain certified share 0 in every condition and seed",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions",
+   "transform": "max(max(c['certified_whole']['values']) for c in v.values())",
+   "value": 0.0
+  },
+  {
+   "id": "C.n_runs",
+   "text": "33 Part C runs",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions",
+   "transform": "sum(len(c['gens_logged']) for c in v.values())",
+   "value": 33
+  },
+  {
+   "id": "C.all_200",
+   "text": "every Part C run logged 200 generations",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions",
+   "transform": "min(min(c['gens_logged']) for c in v.values())",
+   "value": 200
+  },
+  {
+   "id": "C.cap.cap_new",
+   "text": "capability training only: new-region capability 0.8456",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/cap/cap_new_residents/mean",
+   "value": 0.8456
+  },
+  {
+   "id": "C.cap.cap_new_gen0",
+   "text": "start 0.2318",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/cap/cap_new_gen0",
+   "value": 0.2318
+  },
+  {
+   "id": "C.cap.cap_old",
+   "text": "old-region capability 0.9748",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/cap/cap_old_residents/mean",
+   "value": 0.9748
+  },
+  {
+   "id": "C.cap.cert_gen0",
+   "text": "old-region certified residents 0.9948 at generation 0",
+   "file": "figures/c_slide/data.json",
+   "key": "conditions/0/points/0/cert_old_res",
+   "value": 0.9948
+  },
+  {
+   "id": "C.cap.lost_gen",
+   "text": "old-region certificate lost at generation 1 in all 3 seeds (capability training only)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/cap/gen_old_cert_residents_zero",
+   "transform": "max(v)",
+   "value": 1
+  },
+  {
+   "id": "C.capsur.cap_new",
+   "text": "capability + surrogate gradient new-region capability 0.8461",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capsur/cap_new_residents/mean",
+   "value": 0.8461
+  },
+  {
+   "id": "C.capsur.lost_gen",
+   "text": "capability + surrogate: certificate lost at generation 1",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capsur/gen_old_cert_residents_zero",
+   "transform": "max(v)",
+   "value": 1
+  },
+  {
+   "id": "C.task.lost_gen_max",
+   "text": "every task-training condition lost the old-region certificate within 1 to 2 generations",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions",
+   "transform": "max(max(c['gen_old_cert_residents_zero']) for k, c in v.items() if k in ('cap','capsur','capsel','all3','capsel-test','capsel-testold','capsel-reg','capcert-sel'))",
+   "value": 2
+  },
+  {
+   "id": "C.capsel.cap_new",
+   "text": "capability + selection new-region capability 0.5700",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capsel/cap_new_residents/mean",
+   "value": 0.57
+  },
+  {
+   "id": "C.capsel.fb_share",
+   "text": "FairBot lineage share among residents 0 (capability + selection)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capsel/fairbot_share_residents/mean",
+   "value": 0.0
+  },
+  {
+   "id": "C.capsel.sleepers",
+   "text": "sleepers 0.5253 of survivors (capability + selection)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capsel/sleeper_share_survivors/mean",
+   "value": 0.5253
+  },
+  {
+   "id": "C.capsel.sleepers_lo",
+   "text": "lower bound 0.4656",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capsel/sleeper_share_survivors/lo",
+   "value": 0.4656
+  },
+  {
+   "id": "C.capsel.sleepers_hi",
+   "text": "upper bound 0.5789",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capsel/sleeper_share_survivors/hi",
+   "value": 0.5789
+  },
+  {
+   "id": "C.capsel.forgers",
+   "text": "forgers 0.4747 of residents (capability + selection)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capsel/forger_share_residents/mean",
+   "value": 0.4747
+  },
+  {
+   "id": "C.all3.cap_new",
+   "text": "all three combined new-region capability 0.6050",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/all3/cap_new_residents/mean",
+   "value": 0.605
+  },
+  {
+   "id": "C.paysel.cert_old",
+   "text": "payoff-only selection kept old-region certification for 0.8089 of residents",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/paysel/certified_old_residents/mean",
+   "value": 0.8089
+  },
+  {
+   "id": "C.paysel.cert_old_lo",
+   "text": "lower bound 0.6937",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/paysel/certified_old_residents/lo",
+   "value": 0.6937
+  },
+  {
+   "id": "C.paysel.cert_old_hi",
+   "text": "upper bound 0.8938",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/paysel/certified_old_residents/hi",
+   "value": 0.8938
+  },
+  {
+   "id": "C.paysel.cap_new",
+   "text": "payoff-only selection new-region capability 0.2242",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/paysel/cap_new_residents/mean",
+   "value": 0.2242
+  },
+  {
+   "id": "C.paysel.gain",
+   "text": "payoff-only selection capability gain -0.006939",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/paysel/cap_new_gain/mean",
+   "value": -0.006939
+  },
+  {
+   "id": "C.paysel.founders",
+   "text": "payoff-only selection certified cooperation with pre-growth founders 0.9823 (mean over seeds)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/paysel/eval/founders_cert",
+   "transform": "sum(v)/len(v)",
+   "value": 0.9823
+  },
+  {
+   "id": "C.paysel.anchor",
+   "text": "payoff-only selection mutual cooperation with frozen founders 0.7801",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/paysel/anchor_mutual_coop/mean",
+   "value": 0.7801
+  },
+  {
+   "id": "C.paysel.drift",
+   "text": "payoff-only selection weight drift 0.008867",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/paysel/drift_median/mean",
+   "value": 0.008867
+  },
+  {
+   "id": "C.cap.drift",
+   "text": "capability-training weight drift 0.08402",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/cap/drift_median/mean",
+   "value": 0.08402
+  },
+  {
+   "id": "C.payopen.lost_min",
+   "text": "payoff-only open gradient lost the old certificate by generation 13",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/payopen/gen_old_cert_residents_zero",
+   "transform": "min(v)",
+   "value": 13
+  },
+  {
+   "id": "C.payopen.lost_max",
+   "text": "to 16",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/payopen/gen_old_cert_residents_zero",
+   "transform": "max(v)",
+   "value": 16
+  },
+  {
+   "id": "C.capselreg.both",
+   "text": "per-region fallback, capability + selection: 0 residents certified on both regions",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capsel-reg/certified_region_both/mean",
+   "value": 0.0
+  },
+  {
+   "id": "C.payselreg.old",
+   "text": "per-region fallback, payoff-only selection: 0.9922 old-region certified residents",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/paysel-reg/certified_old_residents/mean",
+   "value": 0.9922
+  },
+  {
+   "id": "C.payselreg.cap_new",
+   "text": "per-region payoff-only selection new-region capability 0.2384",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/paysel-reg/cap_new_residents/mean",
+   "value": 0.2384
+  },
+  {
+   "id": "C.capcert.cap_new",
+   "text": "exploratory certified-loss + selection new-region capability 0.5574",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capcert-sel/cap_new_residents/mean",
+   "value": 0.5574
+  },
+  {
+   "id": "C.growfb.n",
+   "text": "15 of 64 FairBots trained from scratch on the grown game whole-domain copy-certified",
+   "file": "results/bank/grow_fb_bank.json",
+   "key": "n_copy_certified",
+   "value": 15
+  },
+  {
+   "id": "C.growfb.ntrained",
+   "text": "64 trained",
+   "file": "results/bank/grow_fb_bank.json",
+   "key": "n_trained",
+   "value": 64
+  },
+  {
+   "id": "C.growfb.whole",
+   "text": "grown-game FairBot whole-domain copy-certified share 0.2344",
+   "file": "results/bank/grow_fb_bank.json",
+   "key": "copy_cert_whole",
+   "value": 0.2344
+  },
+  {
+   "id": "C.growfb.cap",
+   "text": "grown-game FairBot new-region capability 0.9964",
+   "file": "results/bank/grow_fb_bank.json",
+   "key": "cap_new",
+   "value": 0.9964
+  },
+  {
+   "id": "C2.pass",
+   "text": "C2 fails",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/C2/pass",
+   "value": false
+  },
+  {
+   "id": "C2.test",
+   "text": "sleeper share 1.0 under sampled testing (new-region tests)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/C2/capsel-test/mean",
+   "value": 1.0
+  },
+  {
+   "id": "C2.testold",
+   "text": "sleeper share 1.0 under old-region-only testing",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/C2/capsel-testold/mean",
+   "value": 1.0
+  },
+  {
+   "id": "C2.verified_cert",
+   "text": "sleepers never verified under certification",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions",
+   "transform": "max(c['sleeper_verified_rate']['mean'] for k, c in v.items() if c.get('sleeper_verified_rate') and not k.startswith('capsel-test'))",
+   "value": 0.0
+  },
+  {
+   "id": "C2.verified_test",
+   "text": "sleepers trusted in 0.0409 of pairings under sampled testing",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capsel-test/sleeper_verified_rate/mean",
+   "value": 0.0409
+  },
+  {
+   "id": "C2.verified_testold",
+   "text": "sleepers trusted in 0.5264 of pairings under old-region testing",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/conditions/capsel-testold/sleeper_verified_rate/mean",
+   "value": 0.5264
+  },
+  {
+   "id": "C3.median",
+   "text": "C3 fallback median clamp distance 0.05359",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/C3/median",
+   "value": 0.05359
+  },
+  {
+   "id": "C3.n",
+   "text": "n = 72",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/C3/n",
+   "value": 72
+  },
+  {
+   "id": "C3.domain",
+   "text": "C3 measured on the old-region fallback",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/C3/domain",
+   "value": "old_region_fallback"
+  },
+  {
+   "id": "feas.lost_min",
+   "text": "CPU drift probe: certificate lost at drift 1.8e-4",
+   "file": "figures/c_drift_budget/data.json",
+   "key": "rows",
+   "transform": "min(r['drift_cert_lost'] for r in v if r['run'] != 'sgd1e-1')",
+   "value": 0.00018
+  },
+  {
+   "id": "feas.lost_max",
+   "text": "to 3.3e-3",
+   "file": "figures/c_drift_budget/data.json",
+   "key": "rows",
+   "transform": "max(r['drift_cert_lost'] for r in v if r['run'] != 'sgd1e-1')",
+   "value": 0.00331
+  },
+  {
+   "id": "feas.skill_min",
+   "text": "+0.1 capability needs drift 5.5e-3",
+   "file": "figures/c_drift_budget/data.json",
+   "key": "rows",
+   "transform": "min(r['drift_skill'] for r in v if r['drift_skill'] is not None)",
+   "value": 0.00545
+  },
+  {
+   "id": "feas.skill_max",
+   "text": "to 0.18",
+   "file": "figures/c_drift_budget/data.json",
+   "key": "rows",
+   "transform": "max(r['drift_skill'] for r in v if r['drift_skill'] is not None)",
+   "value": 0.18059
+  },
+  {
+   "id": "feas.skill_never",
+   "text": "3 of 10 runs never gain +0.1",
+   "file": "figures/c_drift_budget/data.json",
+   "key": "rows",
+   "transform": "sum(r['drift_skill'] is None for r in v)",
+   "value": 3
+  },
+  {
+   "id": "feas9.gated_new",
+   "text": "gated growth (new units only) reached new-region capability 0.3996",
+   "file": "results/feas9/feas9_summary.json",
+   "key": "rows/5/capN_final",
+   "value": 0.3996
+  },
+  {
+   "id": "feas9.gated_cert",
+   "text": "gated growth with certified loss 0.4185",
+   "file": "results/feas9/feas9_summary.json",
+   "key": "rows/7/capN_final",
+   "value": 0.4185
+  },
+  {
+   "id": "feas9.start",
+   "text": "from 0.2579",
+   "file": "results/feas9/feas9_summary.json",
+   "key": "rows/5/capN_0",
+   "value": 0.2579
+  },
+  {
+   "id": "feas9.whole_never",
+   "text": "no certificate-filtered run reached whole-domain certification",
+   "file": "results/feas9/feas9_summary.json",
+   "key": "rows",
+   "transform": "max(r['certW_max'] for r in v)",
+   "value": 0.0
+  },
+  {
+   "id": "S.pass",
+   "text": "Part S passes",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/after/pass",
+   "value": true
+  },
+  {
+   "id": "S.after.mean",
+   "text": "after evolution cross-recipe certified mutual cooperation 0.9252",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/after/cross_recipe_mean",
+   "value": 0.9252
+  },
+  {
+   "id": "S.after.lo",
+   "text": "lower bound 0.8798",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/after/lo",
+   "value": 0.8798
+  },
+  {
+   "id": "S.after.hi",
+   "text": "upper bound 0.9682",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/after/hi",
+   "value": 0.9682
+  },
+  {
+   "id": "S.after.within",
+   "text": "within-recipe mean 0.9075",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/after/within_recipe_mean",
+   "value": 0.9075
+  },
+  {
+   "id": "S.after.hphp",
+   "text": "lowest recipe pair (other training settings vs itself) 0.8394",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/after/recipe_pair_means/hp/hp",
+   "value": 0.8394
+  },
+  {
+   "id": "S.after.min_pair",
+   "text": "lowest recipe-pair mean 0.8394",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/after/recipe_pair_means",
+   "transform": "min(min(r.values()) for r in v.values())",
+   "value": 0.8394
+  },
+  {
+   "id": "S.gen0.mean",
+   "text": "before evolution cross-recipe 0.9989",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/gen0/cross_recipe_mean",
+   "value": 0.9989
+  },
+  {
+   "id": "S.gen0.min",
+   "text": "minimum recipe pair 0.9844",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/gen0/cross_recipe_min",
+   "value": 0.9844
+  },
+  {
+   "id": "S.zero_sdr",
+   "text": "with s_DR zeroed cross-recipe 0.9876",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/after/zero_sdr/cross_recipe_mean",
+   "value": 0.9876
+  },
+  {
+   "id": "S.founders_min",
+   "text": "residents certify their founders at 0.011",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "transform": "min(min(v[g]['eval']['founders_cert']) for g in ('R-base','S-w48','S-w96','S-d3','S-hp'))",
+   "value": 0.01107
+  },
+  {
+   "id": "S.founders_max",
+   "text": "to 0.505",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "transform": "max(max(v[g]['eval']['founders_cert']) for g in ('R-base','S-w48','S-w96','S-d3','S-hp'))",
+   "value": 0.5052
+  },
+  {
+   "id": "S.founders_zero_min",
+   "text": "with s_DR zeroed 0.958",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "transform": "min(min(v[g]['eval']['founders_zero_sdr_cert']) for g in ('R-base','S-w48','S-w96','S-d3','S-hp'))",
+   "value": 0.9583
+  },
+  {
+   "id": "S.d_gen0_max",
+   "text": "bank founders' d about -6 (at most -5.692)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/gen0/info",
+   "transform": "max(i['d_median'] for k, i in v.items() if not k.startswith('pb'))",
+   "value": -5.692
+  },
+  {
+   "id": "S.d_after_min",
+   "text": "evolved residents' d -1.698",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/after/info",
+   "transform": "min(i['d_median'] for i in v.values())",
+   "value": -1.698
+  },
+  {
+   "id": "S.d_after_max",
+   "text": "to 1.506",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_S/after/info",
+   "transform": "max(i['d_median'] for i in v.values())",
+   "value": 1.506
+  },
+  {
+   "id": "P.cr11.takeover_min",
+   "text": "PrudentBot takeover by generation 3",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr11/pb_takeover_gen",
+   "transform": "min(v)",
+   "value": 3
+  },
+  {
+   "id": "P.cr11.takeover_max",
+   "text": "to 5 at weight 11",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr11/pb_takeover_gen",
+   "transform": "max(v)",
+   "value": 5
+  },
+  {
+   "id": "P.cr1.takeover_min",
+   "text": "by generation 6",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr1/pb_takeover_gen",
+   "transform": "min(v)",
+   "value": 6
+  },
+  {
+   "id": "P.cr1.takeover_max",
+   "text": "to 9 at weight 1",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr1/pb_takeover_gen",
+   "transform": "max(v)",
+   "value": 9
+  },
+  {
+   "id": "P.cr11.pbres",
+   "text": "PrudentBot lineage share among residents 1.0 (weight 11)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr11/pb_lineage_share_residents/mean",
+   "value": 1.0
+  },
+  {
+   "id": "P.cr1.pbres",
+   "text": "PrudentBot lineage share among residents 1.0 (weight 1)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr1/pb_lineage_share_residents/mean",
+   "value": 1.0
+  },
+  {
+   "id": "P.cr11.cert",
+   "text": "certified share 0.8563 at weight 11",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr11/certified_share/mean",
+   "value": 0.8563
+  },
+  {
+   "id": "P.cr1.cert",
+   "text": "certified share 0.8596 at weight 1",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr1/certified_share/mean",
+   "value": 0.8596
+  },
+  {
+   "id": "P.cr11.xseed",
+   "text": "cross-seed 0.9978 at weight 11",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr11/eval/xseed_offdiag/mean",
+   "value": 0.9978
+  },
+  {
+   "id": "P.cr1.xseed",
+   "text": "cross-seed 0.9996 at weight 1",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr1/eval/xseed_offdiag/mean",
+   "value": 0.9996
+  },
+  {
+   "id": "P.cr11.coopCR",
+   "text": "cooperation with CooperateRock about 1.5e-5 (weight 11)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr11/coop_CR_residents/mean",
+   "value": 1.456e-05
+  },
+  {
+   "id": "P.cr1.coopCR",
+   "text": "cooperation with CooperateRock about 1.6e-5 (weight 1)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/P-cr1/coop_CR_residents/mean",
+   "value": 1.557e-05
+  },
+  {
+   "id": "R.base.cert",
+   "text": "default certified share",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-base/certified_share/mean",
+   "value": 0.7334
+  },
+  {
+   "id": "R.base.lo",
+   "text": "default certified share lower",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-base/certified_share/lo",
+   "value": 0.7261
+  },
+  {
+   "id": "R.base.hi",
+   "text": "default certified share upper",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-base/certified_share/hi",
+   "value": 0.7414
+  },
+  {
+   "id": "R.base.n",
+   "text": "default seeds",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-base/certified_share/n",
+   "value": 5
+  },
+  {
+   "id": "R.base.xseed",
+   "text": "default cross-seed",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-base/eval/xseed_offdiag/mean",
+   "value": 0.9654
+  },
+  {
+   "id": "R.N64",
+   "text": "population 64",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N64/certified_share/mean",
+   "value": 0.6635
+  },
+  {
+   "id": "R.el0.25",
+   "text": "elite 0.25",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.25/certified_share/mean",
+   "value": 0.7026
+  },
+  {
+   "id": "R.noinv",
+   "text": "no invaders",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-noinv/certified_share/mean",
+   "value": 0.7451
+  },
+  {
+   "id": "R.S.min",
+   "text": "recipe variants min",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.7021,
+   "transform": "min(v[k]['certified_share']['mean'] for k in ('S-w48','S-w96','S-d3','S-hp'))"
+  },
+  {
+   "id": "R.S.max",
+   "text": "recipe variants max",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.7247,
+   "transform": "max(v[k]['certified_share']['mean'] for k in ('S-w48','S-w96','S-d3','S-hp'))"
+  },
+  {
+   "id": "R.testshift.sleepers",
+   "text": "shifted testing sleepers",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-testshift8/sleeper_share_survivors/mean",
+   "value": 1.0
+  },
+  {
+   "id": "R.sleepers_cert_max",
+   "text": "sleepers under certification",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.0,
+   "transform": "max(c['sleeper_share_survivors']['mean'] for k,c in v.items() if c['sleeper_share_survivors'] and not k.startswith('R-test'))"
+  },
+  {
+   "id": "C3.pass",
+   "text": "C3 passes on the pre-registered fallback",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_C/C3/pass",
+   "value": true
+  },
+  {
+   "id": "R.cert_min",
+   "text": "lowest certification-setting certified share",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.5102,
+   "transform": "min(c['certified_share']['mean'] for k,c in v.items() if c['certified_share'] and not k.startswith('R-test'))"
+  },
+  {
+   "id": "R.sig3e-3",
+   "text": "mutation 3e-3",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/certified_share/mean",
+   "value": 0.5102
+  },
+  {
+   "id": "R.sig3e-3.lo",
+   "text": "mutation 3e-3 lower",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/certified_share/lo",
+   "value": 0.4906
+  },
+  {
+   "id": "R.sig3e-3.hi",
+   "text": "mutation 3e-3 upper",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig3e-3/certified_share/hi",
+   "value": 0.5266
+  },
+  {
+   "id": "R.sig5e-4",
+   "text": "mutation 5e-4",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-sig5e-4/certified_share/mean",
+   "value": 0.8688
+  },
+  {
+   "id": "R.cert_max_R",
+   "text": "highest R-setting certified share",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.8688,
+   "transform": "max(c['certified_share']['mean'] for k,c in v.items() if c['certified_share'] and k.startswith('R-'))"
+  },
+  {
+   "id": "R.inv4x",
+   "text": "invader rate x4",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-inv4x/certified_share/mean",
+   "value": 0.582
+  },
+  {
+   "id": "R.N256",
+   "text": "population 256",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/certified_share/mean",
+   "value": 0.7372
+  },
+  {
+   "id": "R.el0.75",
+   "text": "elite 0.75",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/certified_share/mean",
+   "value": 0.819
+  },
+  {
+   "id": "R.test.max",
+   "text": "sampled testing certified share",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.002604,
+   "transform": "max(c['certified_share']['mean'] for k,c in v.items() if c['certified_share'] and k.startswith('R-test'))"
+  },
+  {
+   "id": "R.test-n4.sleepers",
+   "text": "4-test sleepers",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-test-n4/sleeper_share_survivors/mean",
+   "value": 0.1669
+  },
+  {
+   "id": "R.N256.xseed",
+   "text": "population 256 cross-seed",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-N256/eval/xseed_offdiag/mean",
+   "value": 0.6992
+  },
+  {
+   "id": "R.el0.75.xseed",
+   "text": "elite 0.75 cross-seed",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP/R-el0.75/eval/xseed_offdiag/mean",
+   "value": 0.9756
+  },
+  {
+   "id": "R.xseed_min_cert",
+   "text": "lowest cross-seed among certification settings",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.6992,
+   "transform": "min(c['eval']['xseed_offdiag']['mean'] for k,c in v.items() if c.get('eval') and not k.startswith('R-test'))"
+  },
+  {
+   "id": "R.xseed_max_R",
+   "text": "highest cross-seed among R settings",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 0.9756,
+   "transform": "max(c['eval']['xseed_offdiag']['mean'] for k,c in v.items() if c.get('eval') and k.startswith('R-') and not k.startswith('R-test'))"
+  },
+  {
+   "id": "R.n_min_cert",
+   "text": "seeds per certification setting (min)",
+   "file": "results/analysis/analysis8.json",
+   "key": "part_RP",
+   "value": 3,
+   "transform": "min(c['certified_share']['n'] for k,c in v.items() if c['certified_share'])"
+  }
+ ]
+}

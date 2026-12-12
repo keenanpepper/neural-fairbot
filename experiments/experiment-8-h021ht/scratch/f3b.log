@@ -1,0 +1,4 @@
+res lr=0.003 8x8 t=1000 capO=0.9773 capN=0.5280 loss=0.504 drift=0.101 5s
+res lr=0.003 8x8 t=2000 capO=0.9872 capN=0.5776 loss=0.357 drift=0.120 11s
+res lr=0.003 8x8 t=3000 capO=0.9901 capN=0.5943 loss=0.327 drift=0.128 17s
+res lr=0.003 8x8 t=4000 capO=0.9910 capN=0.5993 loss=0.306 drift=0.131 21s

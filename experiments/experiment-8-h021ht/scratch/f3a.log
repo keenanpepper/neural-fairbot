@@ -1,0 +1,4 @@
+scratch lr=0.003 8x8 t=2000 capO=0.8655 capN=0.6659 loss=0.288 drift=6.031 10s
+scratch lr=0.003 8x8 t=4000 capO=0.9439 capN=0.7684 loss=0.161 drift=7.793 19s
+scratch lr=0.003 8x8 t=6000 capO=0.9639 capN=0.8071 loss=0.126 drift=8.442 24s
+scratch lr=0.003 8x8 t=8000 capO=0.9690 capN=0.8190 loss=0.106 drift=8.650 28s

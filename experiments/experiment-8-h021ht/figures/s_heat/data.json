@@ -1,0 +1,155 @@
+{
+  "source": "results/analysis/analysis8.json part_S (cert matrices from results/xrec/gen0_banks.json and after_S.json, src/xrec8.py); cell = mean certified mutual cooperation over agent pairs of the two recipes (self-pairs excluded)",
+  "panels": [
+    {
+      "key": "gen0",
+      "title": "before evolution (bank cores)",
+      "recipes": [
+        "base (R7 bank)",
+        "width 48",
+        "width 96",
+        "depth 3",
+        "other training settings",
+        "base (fresh bank)",
+        "PrudentBot"
+      ],
+      "matrix": [
+        [
+          1.0,
+          0.99462890625,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9658203125
+        ],
+        [
+          0.994384765625,
+          0.98681640625,
+          0.999755859375,
+          1.0,
+          0.9965277910232544,
+          0.993408203125,
+          0.97216796875
+        ],
+        [
+          1.0,
+          0.999755859375,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.97900390625
+        ],
+        [
+          1.0,
+          0.9965277910232544,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9930555522441864
+        ],
+        [
+          1.0,
+          0.9931640625,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.99609375
+        ],
+        [
+          0.9658203125,
+          0.97216796875,
+          1.0,
+          0.97900390625,
+          0.9930555522441864,
+          0.99609375,
+          1.0
+        ]
+      ],
+      "n_per_recipe": {
+        "base (R7 bank)": 64,
+        "width 48": 64,
+        "width 96": 64,
+        "depth 3": 64,
+        "other training settings": 18,
+        "base (fresh bank)": 64,
+        "PrudentBot": 32
+      }
+    },
+    {
+      "key": "after",
+      "title": "after evolution (residents)",
+      "recipes": [
+        "base (R7 bank)",
+        "width 48",
+        "width 96",
+        "depth 3",
+        "other training settings"
+      ],
+      "matrix": [
+        [
+          0.9837239583333334,
+          0.9831814236111112,
+          0.9498697916666666,
+          0.9240451388888888,
+          0.9239366319444444
+        ],
+        [
+          0.9833984375,
+          0.9905598958333334,
+          0.9585503472222222,
+          0.9507378472222222,
+          0.9162326388888888
+        ],
+        [
+          0.9516059027777778,
+          0.9595269097222222,
+          0.8806966145833334,
+          0.9011501736111112,
+          0.8985460069444444
+        ],
+        [
+          0.9141710069444444,
+          0.9398871527777778,
+          0.8929036458333334,
+          0.8430989583333334,
+          0.8529730902777778
+        ],
+        [
+          0.9256727430555556,
+          0.9191623263888888,
+          0.9000651041666666,
+          0.8591579861111112,
+          0.83935546875
+        ]
+      ],
+      "n_per_recipe": {
+        "base (R7 bank)": 96,
+        "width 48": 96,
+        "width 96": 96,
+        "depth 3": 96,
+        "other training settings": 96
+      }
+    }
+  ],
+  "after_rule": "95% bootstrap LB (recipes resampled) of mean cross-recipe certified mutual cooperation > 0.5",
+  "after_pass": true,
+  "cross_recipe_after": {
+    "cross_recipe_mean": 0.9252387152777779,
+    "lo": 0.8797975570436508,
+    "hi": 0.9682462177579365
+  },
+  "alt": "Heatmaps of certified mutual cooperation between FairBot recipes, before and after evolution. Rows and columns are recipes; off-diagonal cells are cross-recipe pairs."
+}

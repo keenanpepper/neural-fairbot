@@ -1,0 +1,4 @@
+res lr=0.001 4x4 t=1000 capO=0.9835 capN=0.7568 loss=0.173 drift=0.040 4s
+res lr=0.001 4x4 t=2000 capO=0.9908 capN=0.8105 loss=0.047 drift=0.056 9s
+res lr=0.001 4x4 t=3000 capO=0.9924 capN=0.8273 loss=0.040 drift=0.061 13s
+res lr=0.001 4x4 t=4000 capO=0.9930 capN=0.8327 loss=0.035 drift=0.062 18s
