@@ -1,0 +1,87 @@
+{
+ "gpu_type": "H200",
+ "jobs": [
+  {
+   "job_id": "50481",
+   "name": "slco-r4-rank-control",
+   "state": "TIMEOUT",
+   "elapsed": "01:40:19",
+   "gpus": 1,
+   "gpu_hours": 1.672,
+   "start_utc": "2026-12-11T03:27:45",
+   "end_utc": "2026-12-11T05:08:04"
+  },
+  {
+   "job_id": "50525",
+   "name": "slco-r4-pilot-A",
+   "state": "COMPLETED",
+   "elapsed": "01:55:42",
+   "gpus": 1,
+   "gpu_hours": 1.928,
+   "start_utc": "2026-12-11T03:53:16",
+   "end_utc": "2026-12-11T05:48:58"
+  },
+  {
+   "job_id": "50840",
+   "name": "slco-r4-pilotB-rg-plus-rankctl",
+   "state": "COMPLETED",
+   "elapsed": "00:48:08",
+   "gpus": 1,
+   "gpu_hours": 0.802,
+   "start_utc": "2026-12-11T05:27:54",
+   "end_utc": "2026-12-11T06:16:02"
+  },
+  {
+   "job_id": "50887",
+   "name": "slco-r4-stage2-Vcert",
+   "state": "COMPLETED",
+   "elapsed": "01:18:39",
+   "gpus": 1,
+   "gpu_hours": 1.311,
+   "start_utc": "2026-12-11T05:51:26",
+   "end_utc": "2026-12-11T07:10:05"
+  },
+  {
+   "job_id": "50888",
+   "name": "slco-r4-stage2-Vsim",
+   "state": "COMPLETED",
+   "elapsed": "01:18:42",
+   "gpus": 1,
+   "gpu_hours": 1.312,
+   "start_utc": "2026-12-11T06:22:07",
+   "end_utc": "2026-12-11T07:40:49"
+  },
+  {
+   "job_id": "50973",
+   "name": "slco-r4-lclone-Vcert",
+   "state": "COMPLETED",
+   "elapsed": "00:56:10",
+   "gpus": 1,
+   "gpu_hours": 0.936,
+   "start_utc": "2026-12-11T07:17:09",
+   "end_utc": "2026-12-11T08:13:19"
+  },
+  {
+   "job_id": "50974",
+   "name": "slco-r4-lclone-Vsim",
+   "state": "COMPLETED",
+   "elapsed": "00:56:12",
+   "gpus": 1,
+   "gpu_hours": 0.937,
+   "start_utc": "2026-12-11T07:46:03",
+   "end_utc": "2026-12-11T08:42:15"
+  },
+  {
+   "job_id": "51152",
+   "name": "slco-r4-stage2-topup-Vcert",
+   "state": "COMPLETED",
+   "elapsed": "01:33:18",
+   "gpus": 1,
+   "gpu_hours": 1.555,
+   "start_utc": "2026-12-11T08:14:08",
+   "end_utc": "2026-12-11T09:47:26"
+  }
+ ],
+ "total_gpu_hours": 10.453,
+ "planned_budget_gpu_hours": "about 10-12"
+}

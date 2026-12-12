@@ -1,0 +1,15 @@
+{
+  "_note": "Stable entity colors for the round-4 report (silico_figures EDITORIAL_8). V-cert is the focal condition. Round-2/3 populations appear only as references (forgery curve, rank control).",
+  "V-cert": "#C4650D",
+  "V-sim": "#4E728A",
+  "V0": "#31362E",
+  "V-cert randomized grounding (pilot)": "#B9605B",
+  "V-sim randomized grounding (pilot)": "#7495AB",
+  "Round 3 R3": "#988453",
+  "Round 3 R3nc": "#84713A",
+  "Round 2 canonicalised C5": "#2E6E4E",
+  "Round 2 flat C5": "#7495AB",
+  "gru_canon-R3": "#988453",
+  "gru_canon-R3nc": "#84713A",
+  "r2-gru_canon-C5": "#2E6E4E"
+}

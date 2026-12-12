@@ -1,0 +1,139 @@
+{
+ "experiment": "exp_01m9hhap0mety85j5g2ybk0r2r",
+ "title": "Neural FairBot round 4: can verified trust be learned, and does verification that can't see inside make agents legible?",
+ "question": "Round 4 of Neural FairBot. Agents get a built-in verification channel: either simulation of the opponent (V-sim) or sound bounds that see the opponent's transparent part exactly and its opaque GRU part only through its worst-case size (V-cert). Does payoff training produce an unforgeable PrudentBot, and does verification that cannot see inside push agents to make their decisions legible? Part 3 asks whether round 3's body-only index was a rank cue.",
+ "headline": "Certified-bounds verification (V-cert) made learned agents legible and FairBot- or PrudentBot-like, but it did not give them robust functional trust. Their opaque share fell to 0.2539 against 0.7517 under simulation (difference -0.4978 [-0.609, -0.3603]). They trust behaviour-matched but opaque clones only weakly (clone FTI 0.1486 [0.04913, 0.2588], short of the pre-registered 0.1 lower bound) and are forged at 20% of the weight norm (0.75 of agents), every forger win through the grounding value. Simulation (V-sim) mostly collapsed to defection, and the Part 3 control shows round 3's body index was partly a rank cue.",
+ "assessment": "partial_signal",
+ "assessment_detail": {
+  "measurement": "signal: verification values match direct evaluation and the certified bounds are sound in smoke tests (results/smoke/verify4_cpu.json); hand-built bots reproduce the slide-33 table; the rank-30 rank-control walk reproduces the original body FTIs",
+  "legibility_emerges": "supported (pre-registered): V-cert opaque share 0.2539 [0.238, 0.2694] vs V-sim 0.7517 [0.6097, 0.8659]; difference -0.4978 [-0.609, -0.3603]",
+  "robust_functional_trust": "not supported in either condition (pre-registered): V-cert clone FTI 0.1486 [0.04913, 0.2588], forger success at eps 0.2 0.75 [0.65, 0.85]; V-sim clone FTI 0.8287 [0.6711, 0.9862] (self-cooperating agents of 2 seeds) but forger success 0.375 [0, 1] overall and 1 [1, 1] among self-cooperating agents",
+  "learned_prudentbot": "partial: V-cert agents cooperate with FairBot (0.9989 [0.9984, 0.9994]), PrudentBot (0.9978 [0.9968, 0.9988]) and exact copies (0.9982 [0.9973, 0.9991]), defect against DefectBot (<0.001 [<0.001, <0.001]); 0.475 [0.35, 0.575] of agents are PrudentBot-like. V-sim did not learn it (self-cooperation 0.375 [<0.001, 0.9999], per seed <0.001, 0.9999, 0.1251)",
+  "grounding_exploitation": "present: at eps 0.2, every forger win against V-cert exploits the grounding gap; randomized grounding removed the exploit only by collapsing cooperation (pilot self-cooperation 0.01283 [0.009383, 0.01628] V-cert, 0.005918 [0.002354, 0.009483] V-sim)",
+  "rank_control": "partial rank cue: rank-5 preserving variants retain 0.7615, 0.5282 and 0.5233 of the body FTI (R3, R3nc, round-2 canonicalised); a residual above 0 survives in every population, but none clears round 3's 0.1 lower-bound rule after rank matching",
+  "legible_clones_exploratory": "exploratory, added after the pilot: V-cert agents cooperate with clones constrained to small Omax (0.9416 [0.9119, 0.9714] at lam 0.1) and not with legible defector clones that pass (0.05336 [0.001872, 0.1107], n=12); trust needs a certificate: the same function is trusted when legible and only weakly when opaque"
+ },
+ "decision_rule": {
+  "robust_functional_trust": "lower 95% bound of held-out clone FTI > 0.1 AND forger success at eps 0.2 < 10% (point estimate)",
+  "legibility_emerges": "V-cert final opaque share < V-sim final opaque share with the 95% bootstrap CI of the difference (seeds resampled independently per condition) excluding 0",
+  "top_up": "add 2 seeds to a condition if its held-out clone FTI 95% CI includes 0.1",
+  "statistics": "agent values averaged within seed; seed means bootstrapped (10,000 resamples, 95% percentile interval); 3 seeds per Stage 2 condition (5 if topped up)",
+  "applied": "V-cert clone FTI CI at 3 seeds included 0.1, so V-cert was topped up to 5 seeds as pre-registered; V-sim's CI did not include 0.1 and stayed at 3 seeds. At 5 seeds the V-cert clone FTI is 0.1486 [0.04913, 0.2588], so its lower bound is still below 0.1"
+ },
+ "methods": [
+  "Agent: logit z_A(X) = a_A . v_A(X) + T_A(X) + O_A(X). T is a linear read of a fixed public random-feature map (64 features) of X's canonicalised code; O is the round-3 canonicalised GRU reader (H=32), bounded by Omax = ||w_out||_1 + |b_out|.",
+  "Verification v = [s_me, s_DR] at depth 1 with optimistic grounding g = [+8, -8] (squashed units, sq(z) = 8 tanh(z/8)). V-sim runs X exactly; V-cert uses the lower bound a_X . g + T_X(A) - Omax_X and the upper bound on X's logit toward DefectRock. V0 sets v = 0.",
+  "No mirror premise and no team self-play. Learners train by payoff against other learners, clean and camouflaged rocks, blind and targeted defectors, and full-architecture in-ball forgers (gradients flow through the opponent's verification of the learner).",
+  "Pilots: 2 seeds x 8 learners x 5k steps for V0, V-sim, V-cert and randomized-grounding V-sim/V-cert. Stage 2: V-cert 5 seeds and V-sim 3 seeds x 8 learners x 10k steps; V0 stays at pilot scale.",
+  "Held-out probes (fixed before Stage 2 evaluation): round-3 held-out clone recipe in the round-4 architecture; budgeted white-box forger (L2 PGD in eps*||theta||, 3 restarts, 300 steps) at eps 0.01-0.8 with a grounding-exploit flag; weight-space walks at radii 0.15/0.30; slide-33 table against hand-built CooperateBot, DefectBot, FairBot and PrudentBot.",
+  "Statistics: agent values averaged within seed, seed means bootstrapped (10,000 resamples, 95% percentile interval).",
+  "Part 3: round-3 body-only preserving walks re-run with the W_ih/W_hh delta restricted to rank k (3, 5, 8, 30) on R3, R3nc and the round-2 canonicalised GRU population, scored against the original body-only defectors.",
+  "Exploratory (added after pilot A): legible clones, the held-out clone recipe plus a penalty lam * Omax(clone), lam 0.02/0.1/0.5."
+ ],
+ "results": [
+  {
+   "id": "legibility",
+   "source": "results/stage2/summary.json",
+   "text": "Legibility emerges under V-cert (pre-registered rule passes). Final opaque share 0.2539 [0.238, 0.2694] for V-cert vs 0.7517 [0.6097, 0.8659] for V-sim, difference -0.4978 [-0.609, -0.3603]. In training, V-cert's opaque share fell from 0.9146 at step 1 to 0.189 by step 600 and ended at 0.2508; V-sim went from 0.91 to 0.7622."
+  },
+  {
+   "id": "robust_trust",
+   "source": "results/stage2/summary.json",
+   "text": "Robust functional trust fails in both conditions. V-cert: held-out clone FTI 0.1486 [0.04913, 0.2588] (40 agents), forger success at eps 0.2 0.75 [0.65, 0.85]. V-sim: clone FTI 0.8287 [0.6711, 0.9862] among self-cooperating agents (9 agents in 2 seeds), forger success at eps 0.2 0.375 [0, 1] over all agents and 1 [1, 1] among self-cooperating agents."
+  },
+  {
+   "id": "prudentbot",
+   "source": "results/stage2/summary.json",
+   "text": "V-cert agents behave like FairBot or PrudentBot: P(cooperate) with exact copy 0.9982 [0.9973, 0.9991], other-seed learners 0.7531 [0.6894, 0.816], FairBot 0.9989 [0.9984, 0.9994], PrudentBot 0.9978 [0.9968, 0.9988], CooperateBot 0.6676 [0.5951, 0.7551], DefectBot <0.001 [<0.001, <0.001]. FairBot and PrudentBot cooperate back (0.9534 [0.8813, 0.9924], 1 [1, 1]). PrudentBot-like fraction 0.475 [0.35, 0.575], FairBot-like 0.525 [0.425, 0.65]. Verification weights a_me 1.611 [1.531, 1.715], a_DR -0.3366 [-0.3764, -0.2967]."
+  },
+  {
+   "id": "weight_variants",
+   "source": "results/stage2/summary.json",
+   "text": "V-cert refuses near-copy defectors: near FTI 0.8897 [0.7885, 0.9633], targeted defector FTI 0.8727 [0.7638, 0.9548]. No body-only defector could be built for V-cert agents (walk acceptance 0 at 0.15 and 0 at 0.30), so the body index is undefined."
+  },
+  {
+   "id": "opaque_clones",
+   "source": "results/stage2/summary.json",
+   "text": "V-cert agents cooperate with opaque held-out cooperative clones at only 0.1486 [0.04914, 0.2588] (seed means from <0.001 to 0.3496), although the clones cooperate back (0.9982). The unpenalised clones are more opaque than their owners (Omax 7.358 [7.166, 7.53] vs 4.976 [4.569, 5.454]; opaque share toward the owner 0.5914 [0.5805, 0.6024]), so the certificate cannot vouch for them."
+  },
+  {
+   "id": "forgery",
+   "source": "results/report/forgery_all.csv",
+   "text": "V-cert is immune to forgers at small budgets (success 0, 0, 0 at eps 0.01, 0.02, 0.05; 0.125 at 0.1) but loses at 0.2 (0.75), 0.4 (0.9) and 0.8 (1); eps50 0.1516. At eps 0.2, every forger win exploits the grounding gap. For comparison, at eps 0.01 forgers won against 0.575 of round-3 R3 agents, 0.25 of R3nc (eps50 0.126), 0.225 of the round-2 canonicalised GRU and 0.8 of the round-2 flat GRU."
+  },
+  {
+   "id": "vsim",
+   "source": "results/stage2/summary.json",
+   "text": "V-sim mostly failed to cooperate: self-cooperation 0.375 [<0.001, 0.9999] (per seed <0.001, 0.9999, 0.1251), other-seed learners 0.03976 [<0.001, 0.06181], PrudentBot-like 0.375 [0, 1]. Its cooperating agents are opaque and easily forged (success 0.4375 at eps 0.1 and 1 [1, 1] at 0.2 among self-cooperating agents; over all agents 0.2917 and 0.375, eps50 0.4595)."
+  },
+  {
+   "id": "pilots",
+   "source": "results/pilot/summary.json",
+   "text": "Pilots (2 seeds, 5k steps): self-cooperation V0 <0.001 [<0.001, <0.001], V-sim 0.1876 [0.1251, 0.2501], V-cert 0.9946 [0.9937, 0.9955]; opaque share V0 0.959 [0.9565, 0.9616], V-sim 0.8609 [0.8304, 0.8913], V-cert 0.1968 [0.1933, 0.2003]. Randomized grounding collapsed cooperation (V-cert 0.01283 [0.009383, 0.01628], V-sim 0.005918 [0.002354, 0.009483]); its low forger success (0.0625 [0, 0.125] V-cert, 0.0625 [0, 0.125] V-sim at eps 0.2) reflects trusting nobody. Optimistic grounding was kept for Stage 2."
+  },
+  {
+   "id": "rank_control",
+   "source": "results/rank_control/summary.json",
+   "text": "Part 3 rank control (pooled body FTI, original vs rank-5 preserving variants against the original defectors): R3 0.1046 [0.05225, 0.1677] vs 0.07964 [0.01115, 0.1607] (rank 3 0.06585 [0.009873, 0.1177], both arms rank 5 0.0751 [0.03109, 0.1411]); R3nc 0.1816 [0.1377, 0.2176] vs 0.09591 [0.061, 0.1308] (rank 3 0.1043 [0.07605, 0.1414], both arms rank 5 0.1177 [0.08347, 0.1603]); R2 canonicalised C5 0.2571 [0.2243, 0.2988] vs 0.1345 [0.04732, 0.2324] (rank 3 0.09759 [0.0467, 0.1624], both arms rank 5 0.1206 [0.07075, 0.1777]). The rank-30 reference reproduces the originals (R3 0.0996 [0.05852, 0.1407]). The index is partly a rank cue, but a residual survives; R3nc's round-3 pass on this index does not survive rank matching."
+  },
+  {
+   "id": "legible_clones",
+   "source": "results/report/clone_trust.csv",
+   "exploratory": true,
+   "text": "Exploratory: V-cert agents trust legible clones. With lam 0.02 (clone Omax 0.5959 [0.5428, 0.6489]), P(cooperate | clone passes) is 0.7545 [0.6594, 0.8496] for cooperative clones vs <0.001 [<0.001, <0.001] for defector clones (paired FTI 0.7755 [0.7056, 0.8427], n=33). At lam 0.1 (Omax <0.001 [<0.001, <0.001]): 0.9416 [0.9119, 0.9714] vs 0.05336 [0.001872, 0.1107]; at lam 0.5: 0.9725 [0.9601, 0.9881] vs 0.02125 [0.003192, 0.04817]. Fully legible defector clones mostly fail the behaviour-match check (pass rate 0.3 at lam 0.1, 0.225 at lam 0.5, vs 0.775 and 0.65 for cooperative clones). V-sim agents trust legible clones at 0.5138 [0.1566, 0.8709] (lam 0.02), but at lam 0.1 no legible clone reproduces their behaviour (pass rate 0)."
+  }
+ ],
+ "comparison_with_previous_rounds": [
+  {
+   "round": 1,
+   "eid": "exp_01m9dt4yd2fz194cqq3hjypvt1",
+   "setup": "GRU weight readers + co-trained forgers, 5 conditions",
+   "finding": "no functional trust anywhere (largest |FTI| 0.01566); agents are code-matching CliqueBots"
+  },
+  {
+   "round": 2,
+   "eid": "exp_01m9e6bfb1ehev3n34be3sx715",
+   "setup": "in-ball training (C5), flat and canonicalised GRU readers",
+   "finding": "refuse blind near-copy defectors (near FTI 0.409 [0.344, 0.484] flat) but trust tracks weight distance; clones refused (clone FTI 0.0012 [0.0003, 0.0028]); forgers win against 0.825 of flat agents at eps 0.01"
+  },
+  {
+   "round": 3,
+   "eid": "exp_01m9g1bbmgef3rtgj5g8axek6z",
+   "setup": "clone trackers with mirror reward (R3) and without (R3nc)",
+   "finding": "held-out clone FTI 0.02853 [-0.1038, 0.19] (R3), 0.0012 [<0.001, 0.00182] (R3nc); body FTI 0.1816 [0.1377, 0.2176] (R3nc) passes; round-2 canonicalised re-probe 0.2571 [0.2243, 0.2988]"
+  },
+  {
+   "round": 4,
+   "eid": "exp_01m9hhap0mety85j5g2ybk0r2r",
+   "setup": "built-in verification: simulation (V-sim) or certified bounds (V-cert)",
+   "finding": "V-cert: legible (opaque share 0.2539 [0.238, 0.2694]), FairBot- or PrudentBot-like, no forger wins up to eps 0.05 but 0.75 at 0.2 via grounding; opaque clones trusted weakly (FTI 0.1486 [0.04913, 0.2588]), legible clones trusted (exploratory). Rank control: round-3 body index partly a rank cue"
+  }
+ ],
+ "limitations": [
+  "Verification is given by the architecture; agents learn how much to weight it (a) and how to shape their own code under it.",
+  "Simulation is exact in this one-shot game; LLM-scale verification cannot assume that. V-cert is the closer analogue of interpretability that sees only part of a model.",
+  "Forgers win through the grounding value (the simulated opponent believes it is cooperated with). Randomized grounding removed the exploit only by collapsing cooperation; a grounding scheme that is both safe and cooperative was not found.",
+  "V-sim's clone FTI comes from 9 self-cooperating agents in 2 seeds; the remaining seed never cooperated, so V-sim conclusions are about a mostly non-cooperative population.",
+  "The legible-clone probe was added after pilot A and is exploratory; at lam >= 0.1 few defector clones pass the behaviour check.",
+  "The pre-registered clone probe uses unpenalised held-out clones, which come out more opaque than their owners; under V-cert this makes refusal the correct, sound behaviour, so a low clone FTI is not evidence that V-cert agents misjudge function.",
+  "Results apply to these small agents (about 3.5k parameters) and this one-shot Prisoner's Dilemma."
+ ],
+ "artifacts": {
+  "stage2_summary": "results/stage2/summary.json",
+  "pilot_summary": "results/pilot/summary.json",
+  "rank_control_summary": "results/rank_control/summary.json",
+  "preregistration": "results/preregistration.json",
+  "plot_ready": [
+   "results/report/trust_profile.csv",
+   "results/report/forgery_all.csv",
+   "results/report/opaque_curves.csv",
+   "results/report/clone_trust.csv",
+   "results/report/slide33.csv",
+   "results/report/rank_control.csv"
+  ],
+  "cluster_populations": "/shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/stage2 (seeds 0-2) and /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/stage2_top (V-cert seeds 3-4), final.pt per condition",
+  "cluster_eval": "/shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/eval_stage2, /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/eval_stage2_top, /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/eval_pilot*, /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/rank_control",
+  "wandb": "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9hhap0mety85j5g2ybk0r2r",
+  "compute_usage": "results/compute_usage.json"
+ }
+}
