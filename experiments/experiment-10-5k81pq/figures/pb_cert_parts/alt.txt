@@ -1,0 +1,1 @@
+Four panels over 200 generations, one line per verifier setting: residents holding a proof of cooperation, residents holding a proof of defecting against DefectBot, residents' cooperation with CooperateBot, and new-skill capability.

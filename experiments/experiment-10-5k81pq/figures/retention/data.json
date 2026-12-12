@@ -1,0 +1,123 @@
+{
+  "sigmas": [
+    0.001,
+    0.003,
+    0.01
+  ],
+  "groups": [
+    {
+      "key": "fb_scratch",
+      "label": "FairBot from scratch (stage 1)",
+      "color": "#988453",
+      "pattern": "",
+      "n": 64,
+      "keep": [
+        0.96484,
+        0.32617,
+        0.0
+      ],
+      "per_seed": null
+    },
+    {
+      "key": "pb_scratch",
+      "label": "PrudentBot from scratch (stage 1)",
+      "color": "#2E6E4E",
+      "pattern": "",
+      "n": 64,
+      "keep": [
+        0.92188,
+        0.2041,
+        0.0
+      ],
+      "per_seed": null
+    },
+    {
+      "key": "fb_warm",
+      "label": "FairBot warm-start (stage 1)",
+      "color": "#988453",
+      "pattern": ".",
+      "n": 64,
+      "keep": [
+        0.94238,
+        0.25293,
+        0.0
+      ],
+      "per_seed": null
+    },
+    {
+      "key": "pb_warm",
+      "label": "PrudentBot warm-start (stage 1)",
+      "color": "#2E6E4E",
+      "pattern": ".",
+      "n": 64,
+      "keep": [
+        0.97266,
+        0.56934,
+        0.0
+      ],
+      "per_seed": null
+    },
+    {
+      "key": "fb_win",
+      "label": "FairBots W-cert winners (gen 200)",
+      "color": "#988453",
+      "pattern": "/",
+      "n": 96,
+      "keep": [
+        0.6263,
+        0.0293,
+        0.0
+      ],
+      "per_seed": [
+        [
+          0.60547,
+          0.59961,
+          0.67383
+        ],
+        [
+          0.01367,
+          0.04492,
+          0.0293
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "key": "pb_win",
+      "label": "PrudentBots W-cert winners (gen 200)",
+      "color": "#2E6E4E",
+      "pattern": "/",
+      "n": 96,
+      "keep": [
+        0.71549,
+        0.03255,
+        0.0
+      ],
+      "per_seed": [
+        [
+          0.79102,
+          0.72656,
+          0.62891
+        ],
+        [
+          0.04883,
+          0.04688,
+          0.00195
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "y_title": "Mutants still certified",
+  "x_title": "Relative mutation size \u03c3",
+  "note": "copy certificate over the whole 96-cell domain; 16 mutants per certified core",
+  "alt": "Share of mutants that keep their whole-domain certificate at three mutation sizes, for FairBot and PrudentBot stage-1 cores and market winners."
+}

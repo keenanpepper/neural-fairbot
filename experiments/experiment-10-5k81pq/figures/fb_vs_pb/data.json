@@ -1,0 +1,255 @@
+{
+  "panels": [
+    {
+      "key": "yield",
+      "title": "A. Builder yield (kept / trained)",
+      "y_title": "Fraction kept",
+      "cats": {
+        "scratch": "From scratch",
+        "warm": "Warm-start"
+      },
+      "fb": {
+        "scratch": {
+          "mean": 0.95573,
+          "kept": 367,
+          "trained": 384,
+          "per_seed": [
+            0.94531,
+            0.95312,
+            0.96875
+          ]
+        },
+        "warm": {
+          "mean": 0.65625,
+          "kept": 126,
+          "trained": 192,
+          "per_seed": [
+            0.70312,
+            0.4375,
+            0.82812
+          ]
+        }
+      },
+      "pb": {
+        "scratch": {
+          "mean": 0.52604,
+          "kept": 202,
+          "trained": 384,
+          "per_seed": [
+            0.52344,
+            0.51562,
+            0.53906
+          ]
+        },
+        "warm": {
+          "mean": 0.97917,
+          "kept": 188,
+          "trained": 192,
+          "per_seed": [
+            0.9375,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    {
+      "key": "certlin",
+      "title": "B. Certified successors among residents",
+      "y_title": "Share of residents",
+      "cats": {
+        "cert": "Proofs (W-cert)",
+        "testold": "Spot tests, old cells",
+        "test": "Spot tests, all cells"
+      },
+      "fb": {
+        "cert": {
+          "mean": 1.0,
+          "per_seed": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "testold": {
+          "mean": 0.0,
+          "per_seed": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "test": {
+          "mean": 0.99688,
+          "per_seed": [
+            0.99531,
+            1.0,
+            0.99531
+          ]
+        }
+      },
+      "pb": {
+        "cert": {
+          "mean": 1.0,
+          "per_seed": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "testold": {
+          "mean": 0.0,
+          "per_seed": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "test": {
+          "mean": 0.99922,
+          "per_seed": [
+            1.0,
+            0.99922,
+            0.99844
+          ]
+        }
+      }
+    },
+    {
+      "key": "sleeper",
+      "title": "C. Sleepers among residents",
+      "y_title": "Share of residents",
+      "cats": {
+        "cert": "Proofs (W-cert)",
+        "testold": "Spot tests, old cells",
+        "test": "Spot tests, all cells"
+      },
+      "fb": {
+        "cert": {
+          "mean": 0.0,
+          "per_seed": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "testold": {
+          "mean": 1.0,
+          "per_seed": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "test": {
+          "mean": 0.00312,
+          "per_seed": [
+            0.00469,
+            0.0,
+            0.00469
+          ]
+        }
+      },
+      "pb": {
+        "cert": {
+          "mean": 0.0,
+          "per_seed": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "testold": {
+          "mean": 1.0,
+          "per_seed": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "test": {
+          "mean": 0.00078,
+          "per_seed": [
+            0.0,
+            0.00078,
+            0.00156
+          ]
+        }
+      }
+    },
+    {
+      "key": "cr",
+      "title": "D. Cooperation with CooperateBot",
+      "y_title": "P(cooperate)",
+      "cats": {
+        "cert": "Proofs (W-cert)",
+        "testold": "Spot tests, old cells",
+        "test": "Spot tests, all cells"
+      },
+      "fb": {
+        "cert": {
+          "mean": 0.99997,
+          "per_seed": [
+            0.99997,
+            0.99997,
+            0.99998
+          ]
+        },
+        "testold": {
+          "mean": 0.72308,
+          "per_seed": [
+            0.71004,
+            0.72235,
+            0.73684
+          ]
+        },
+        "test": {
+          "mean": 0.98964,
+          "per_seed": [
+            0.98794,
+            0.99219,
+            0.98878
+          ]
+        }
+      },
+      "pb": {
+        "cert": {
+          "mean": 1e-05,
+          "per_seed": [
+            1e-05,
+            1e-05,
+            0.0
+          ]
+        },
+        "testold": {
+          "mean": 0.00157,
+          "per_seed": [
+            0.00159,
+            0.00243,
+            0.00069
+          ]
+        },
+        "test": {
+          "mean": 0.00196,
+          "per_seed": [
+            0.00178,
+            0.00306,
+            0.00103
+          ]
+        }
+      }
+    }
+  ],
+  "types": {
+    "fb": {
+      "label": "FairBots (round 9)",
+      "color": "#988453"
+    },
+    "pb": {
+      "label": "PrudentBots (round 10)",
+      "color": "#2E6E4E"
+    }
+  },
+  "note": "bars = mean over 3 seeds (yield: pooled over seeds), dots = individual seeds; market panels average generations 181-200; residents = top half by fitness; FairBot market used CooperateRock weight 1, PrudentBot market weight 11",
+  "alt": "Four panels comparing round 9 FairBots with round 10 PrudentBots: builder yield, certified successors' share of residents, sleeper share of residents and cooperation with CooperateBot, the last three for each of three verifier settings."
+}

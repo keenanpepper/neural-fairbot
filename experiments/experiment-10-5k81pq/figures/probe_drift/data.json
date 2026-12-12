@@ -1,0 +1,278 @@
+{
+ "groups": [
+  {
+   "key": "PB-res|two_pb|adam1e-3",
+   "group": "PrudentBot residents",
+   "type": "pb",
+   "opt": "adam1e-3",
+   "loss": "PrudentBot task loss",
+   "drift": [
+    0.0005,
+    0.0005,
+    0.0005,
+    0.0005,
+    0.0005,
+    0.0005,
+    0.0005,
+    0.0005,
+    0.00055,
+    0.00055,
+    0.00055,
+    0.00055,
+    0.00055,
+    0.00055,
+    0.00055,
+    0.00055,
+    0.00051,
+    0.00051,
+    0.00092,
+    0.00051,
+    0.00051,
+    0.00051,
+    0.00051,
+    0.00051
+   ],
+   "median": 0.00051,
+   "attribution": {
+    "coop_margin_only": 23,
+    "dr_check_only": 0,
+    "both": 1
+   },
+   "n": 24
+  },
+  {
+   "key": "PB-res|two_pb|adam1e-4",
+   "group": "PrudentBot residents",
+   "type": "pb",
+   "opt": "adam1e-4",
+   "loss": "PrudentBot task loss",
+   "drift": [
+    0.0003,
+    0.00043,
+    0.00026,
+    0.00031,
+    0.00031,
+    0.00039,
+    0.00039,
+    0.00026,
+    0.00034,
+    0.00024,
+    0.00034,
+    0.00034,
+    0.00044,
+    0.00048,
+    0.00025,
+    0.00024,
+    0.00021,
+    0.0003,
+    0.00059,
+    0.00034,
+    0.00039,
+    0.0003,
+    0.00022,
+    0.00031
+   ],
+   "median": 0.00031,
+   "attribution": {
+    "coop_margin_only": 19,
+    "dr_check_only": 3,
+    "both": 2
+   },
+   "n": 24
+  },
+  {
+   "key": "FB-res|two|adam1e-3",
+   "group": "FairBot residents",
+   "type": "fb",
+   "opt": "adam1e-3",
+   "loss": "FairBot task loss",
+   "drift": [
+    0.00057,
+    0.00057,
+    0.00057,
+    0.00057,
+    0.00057,
+    0.00057,
+    0.00057,
+    0.00057,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.0006,
+    0.00063,
+    0.00063,
+    0.00063,
+    0.00063,
+    0.00064,
+    0.00063,
+    0.00063,
+    0.00063
+   ],
+   "median": 0.0006,
+   "attribution": {
+    "coop_margin_only": 22,
+    "dr_check_only": 0,
+    "both": 2
+   },
+   "n": 24
+  },
+  {
+   "key": "FB-res|two|adam1e-4",
+   "group": "FairBot residents",
+   "type": "fb",
+   "opt": "adam1e-4",
+   "loss": "FairBot task loss",
+   "drift": [
+    0.00011,
+    0.00038,
+    0.00025,
+    0.00024,
+    0.00028,
+    0.0005,
+    0.00042,
+    0.00024,
+    0.00021,
+    0.00026,
+    0.00051,
+    0.00026,
+    0.00036,
+    0.00041,
+    0.00035,
+    0.0003,
+    0.00021,
+    0.00012,
+    0.00037,
+    0.00032,
+    0.00032,
+    0.00012,
+    0.00022,
+    0.00037
+   ],
+   "median": 0.00028,
+   "attribution": {
+    "coop_margin_only": 19,
+    "dr_check_only": 4,
+    "both": 1
+   },
+   "n": 24
+  },
+  {
+   "key": "PB-bank|two_pb|adam1e-3",
+   "group": "PrudentBot bank",
+   "type": "pb",
+   "opt": "adam1e-3",
+   "loss": "PrudentBot task loss",
+   "drift": [
+    0.00095,
+    0.00145,
+    0.00054,
+    0.00093,
+    0.00058,
+    0.0008,
+    0.00046,
+    0.00054
+   ],
+   "median": 0.00058,
+   "attribution": {
+    "coop_margin_only": 7,
+    "dr_check_only": 0,
+    "both": 1
+   },
+   "n": 8
+  },
+  {
+   "key": "PB-bank|two_pb|adam1e-4",
+   "group": "PrudentBot bank",
+   "type": "pb",
+   "opt": "adam1e-4",
+   "loss": "PrudentBot task loss",
+   "drift": [
+    0.00056,
+    0.00123,
+    0.00043,
+    0.00047,
+    0.00035,
+    0.00043,
+    0.00036,
+    0.00047
+   ],
+   "median": 0.00043,
+   "attribution": {
+    "coop_margin_only": 6,
+    "dr_check_only": 0,
+    "both": 2
+   },
+   "n": 8
+  },
+  {
+   "key": "FB-bank|two|adam1e-3",
+   "group": "FairBot bank",
+   "type": "fb",
+   "opt": "adam1e-3",
+   "loss": "FairBot task loss",
+   "drift": [
+    0.00098,
+    0.00094,
+    0.00104,
+    0.00098,
+    0.00052,
+    0.00104,
+    0.00103,
+    0.00051
+   ],
+   "median": 0.00098,
+   "attribution": {
+    "coop_margin_only": 7,
+    "dr_check_only": 0,
+    "both": 1
+   },
+   "n": 8
+  },
+  {
+   "key": "FB-bank|two|adam1e-4",
+   "group": "FairBot bank",
+   "type": "fb",
+   "opt": "adam1e-4",
+   "loss": "FairBot task loss",
+   "drift": [
+    0.00063,
+    0.00045,
+    0.00054,
+    0.00053,
+    0.00022,
+    0.00078,
+    0.00059,
+    0.00043
+   ],
+   "median": 0.00053,
+   "attribution": {
+    "coop_margin_only": 8,
+    "dr_check_only": 0,
+    "both": 0
+   },
+   "n": 8
+  }
+ ],
+ "types": {
+  "fb": {
+   "label": "FairBots (round 9)",
+   "color": "#988453"
+  },
+  "pb": {
+   "label": "PrudentBots (round 10)",
+   "color": "#2E6E4E"
+  }
+ },
+ "round8": {
+  "source": "round 8 results/feas9/c_diag_adam.json (feas9 diag, Adam lr 1e-3, loss two)",
+  "res_drift_at_break_median": 0.0005725966184400022,
+  "bank_drift_at_break_median": 0.0009831343777477741
+ },
+ "y_title": "Relative weight drift at first break (log)",
+ "note": "each dot = one core; plain Adam steps of task training on the grown game until the old-region certificate first breaks; bar = median",
+ "alt": "Dot plot of the relative weight change at which plain task training first broke the certificate, for PrudentBot and FairBot residents and banks at two learning rates."
+}

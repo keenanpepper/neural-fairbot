@@ -1,0 +1,1 @@
+Dot plot of the relative weight change at which plain task training first broke the certificate, for PrudentBot and FairBot residents and banks at two learning rates.

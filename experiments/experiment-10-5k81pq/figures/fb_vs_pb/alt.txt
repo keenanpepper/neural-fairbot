@@ -1,0 +1,1 @@
+Four panels comparing round 9 FairBots with round 10 PrudentBots: builder yield, certified successors' share of residents, sleeper share of residents and cooperation with CooperateBot, the last three for each of three verifier settings.

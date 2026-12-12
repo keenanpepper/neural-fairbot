@@ -1,0 +1,99 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/smoke",
+ "concurrency": 2,
+ "threads": 2,
+ "pre": [],
+ "common": [
+  "--game",
+  "grow",
+  "--gx",
+  "4",
+  "--gy",
+  "8",
+  "--arch",
+  "96",
+  "--start",
+  "market",
+  "--market",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/stage1/market_s{seed}.pt",
+  "--market_types",
+  "ft,warm,scratch,slsucc",
+  "--cr_weight",
+  "11",
+  "--sel",
+  "1",
+  "--N",
+  "128",
+  "--R",
+  "32",
+  "--M",
+  "64",
+  "--elite",
+  "0.5",
+  "--n_fresh",
+  "4",
+  "--n_sleeper",
+  "4",
+  "--n_forger",
+  "2",
+  "--trig",
+  "4",
+  "--trig_pool",
+  "new",
+  "--anchors",
+  "frozen",
+  "--anc_dom",
+  "old",
+  "--anc_n",
+  "32",
+  "--n_sample",
+  "8",
+  "--compat_every",
+  "10",
+  "--probe_every",
+  "50",
+  "--snap_every",
+  "50",
+  "--wandb",
+  "1",
+  "--wandb_project",
+  "prisoner-exp-exp_01m9m17cmqe4bsaa1shb5k81pq",
+  "--device",
+  "cuda",
+  "--gens",
+  "6",
+  "--max_minutes",
+  "20.0"
+ ],
+ "runs": [
+  {
+   "name": "S-cert-s0",
+   "args": [
+    "--regime",
+    "cert",
+    "--seed",
+    "0",
+    "--wandb",
+    "0"
+   ]
+  },
+  {
+   "name": "S-testold-s0",
+   "args": [
+    "--regime",
+    "testold",
+    "--seed",
+    "0",
+    "--wandb",
+    "0"
+   ]
+  }
+ ],
+ "tasks": [
+  [
+   "S-cert-s0",
+   "S-testold-s0"
+  ]
+ ],
+ "post": []
+}
