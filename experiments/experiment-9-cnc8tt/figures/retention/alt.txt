@@ -1,0 +1,1 @@
+Share of mutants that keep their certificate at three mutation sizes, for each group of certified cores.

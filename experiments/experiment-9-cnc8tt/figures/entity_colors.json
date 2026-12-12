@@ -1,0 +1,52 @@
+{
+ "Certified warm-start": {
+  "color": "#4E728A",
+  "slot": 1,
+  "key": "warm"
+ },
+ "Certified from scratch": {
+  "color": "#2E6E4E",
+  "slot": 2,
+  "key": "scratch"
+ },
+ "grow_fb bank (round 8, width 64)": {
+  "color": "#988453",
+  "slot": 3,
+  "key": "grow_fb"
+ },
+ "Sleeper successors": {
+  "color": "#B9605B",
+  "slot": 4,
+  "key": "slsucc"
+ },
+ "Certified warm-start, lr 3e-3": {
+  "color": "#7495AB",
+  "slot": 5,
+  "key": "warmlo"
+ },
+ "Sleeper invaders": {
+  "color": "#31362E",
+  "slot": 7,
+  "key": "sleeper"
+ },
+ "Predecessors (round 7, old region)": {
+  "color": "#7495AB",
+  "slot": 5,
+  "key": "predecessor"
+ },
+ "W-cert": {
+  "color": "#C4650D",
+  "key": "cert",
+  "kind": "regime"
+ },
+ "W-test-old": {
+  "color": "#31362E",
+  "key": "testold",
+  "kind": "regime"
+ },
+ "W-test": {
+  "color": "#84713A",
+  "key": "test",
+  "kind": "regime"
+ }
+}

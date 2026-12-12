@@ -1,0 +1,37 @@
+experiment: 9
+eid: "exp_01m9kv5z4xfc28ssxkdpcnc8tt"
+title: "Round 9: certified successors in a market that demands proofs"
+date: "2026-12-12"
+status: complete
+data:
+  round7_predecessors: "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s{0,1,2}"
+  round8_ft_successors: "/shared/artifacts/silico/experiments/_flat/exp_01m9kangnhfh1r3qp45ch021ht/mainC/C-cap-s{0,1,2}"
+  round8_banks: "/shared/artifacts/silico/experiments/_flat/exp_01m9kangnhfh1r3qp45ch021ht/bank"
+outputs:
+  report: "/srv/silico-state/_shared/silico/experiments/exp_01m9kv5z4xfc28ssxkdpcnc8tt/apps/index.html"
+  stage1_cluster: "/shared/artifacts/silico/experiments/_flat/exp_01m9kv5z4xfc28ssxkdpcnc8tt/stage1"
+  market_cluster: "/shared/artifacts/silico/experiments/_flat/exp_01m9kv5z4xfc28ssxkdpcnc8tt/market"
+  pilot_cluster: "/shared/artifacts/silico/experiments/_flat/exp_01m9kv5z4xfc28ssxkdpcnc8tt/pilot"
+  analysis: "results/analysis9.json"
+  final_eval: "results/market/eval9.json"
+  decomposition: "results/market/decomp9.json"
+  histories: "results/market/hist/"
+  preregistration: "results/preregistration.json"
+  figures: "figures/{slide_lineage,cert_capability,builder_yield,retention,lineage_wtest}"
+  report_summary: "report_summary.json"
+  claims_manifest: "claims_manifest.json"
+  wandb: "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9kv5z4xfc28ssxkdpcnc8tt"
+results:
+  M1: "PASS: W-cert certified-builder share 0.9219 (ceiling; 100% of residents); certified share 0.7232 [0.6953, 0.7371]; capability 1.000 / 0.9999"
+  M2: "PASS: sleeper share of residents 0 (W-cert) vs 1.0 (W-test-old)"
+  M3: "PASS: certified mutual cooperation with predecessors 0.9989 [0.9980, 0.9995]"
+  W_test: "sleepers 0.003125, new-region capability 0.9873, certified residents 0 (lost by generation 13-42)"
+  warm_vs_scratch: "warm won 3/3 W-cert seeds, scratch 3/3 W-test seeds (exploratory; no generation-0 payoff edge)"
+  builder_yield: "scratch 367/384, warm (lr 1e-2) 126/192, warm (lr 3e-3) 56/192"
+slurm_jobs:
+  - {id: "54501", kind: "interactive session", purpose: "Stage 1 setup checks"}
+  - {id: "54506", kind: "managed job", purpose: "Stage 1 certified training (13.2 min)"}
+  - {id: "54583", kind: "interactive session", purpose: "Stage 1 assemble + pilot"}
+  - {id: "54592", kind: "managed fan-out task 0", purpose: "market runs (35 min)"}
+  - {id: "54593", kind: "managed fan-out task 1", purpose: "market runs (25 min)"}
+  - {id: "54672", kind: "interactive session", purpose: "eval9 + decomp9"}

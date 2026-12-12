@@ -1,0 +1,101 @@
+{
+ "builders": [
+  {
+   "key": "scratch",
+   "label": "Certified from scratch",
+   "color": "#2E6E4E",
+   "lr": 0.01,
+   "trained": 384,
+   "kept": 367,
+   "kept_frac": 0.9557291865348816,
+   "old_cert_frac": 0.9765625,
+   "new_cert_frac": 0.9713541865348816,
+   "per_seed_kept_frac": [
+    0.9453125,
+    0.953125,
+    0.96875
+   ],
+   "per_seed_old": [
+    0.9765625,
+    0.9765625,
+    0.9765625
+   ],
+   "per_seed_new": [
+    0.96875,
+    0.96875,
+    0.9765625
+   ]
+  },
+  {
+   "key": "warm",
+   "label": "Certified warm-start",
+   "color": "#4E728A",
+   "lr": 0.01,
+   "trained": 192,
+   "kept": 126,
+   "kept_frac": 0.65625,
+   "old_cert_frac": 0.9322916865348816,
+   "new_cert_frac": 0.71875,
+   "per_seed_kept_frac": [
+    0.703125,
+    0.4375,
+    0.828125
+   ],
+   "per_seed_old": [
+    0.9375,
+    0.984375,
+    0.875
+   ],
+   "per_seed_new": [
+    0.765625,
+    0.4375,
+    0.953125
+   ]
+  },
+  {
+   "key": "warmlo",
+   "label": "Certified warm-start, lr 3e-3",
+   "color": "#7495AB",
+   "lr": 0.003,
+   "trained": 192,
+   "kept": 56,
+   "kept_frac": 0.2916666865348816,
+   "old_cert_frac": 0.9010416865348816,
+   "new_cert_frac": 0.2916666865348816,
+   "per_seed_kept_frac": [
+    0.421875,
+    0.390625,
+    0.0625
+   ],
+   "per_seed_old": [
+    0.890625,
+    0.9375,
+    0.875
+   ],
+   "per_seed_new": [
+    0.4375,
+    0.375,
+    0.0625
+   ]
+  }
+ ],
+ "y_title": "Fraction of trained cores",
+ "metrics": [
+  [
+   "kept_frac",
+   "per_seed_kept_frac",
+   "Kept (whole-domain certified, capable)"
+  ],
+  [
+   "old_cert_frac",
+   "per_seed_old",
+   "Old-region certified"
+  ],
+  [
+   "new_cert_frac",
+   "per_seed_new",
+   "New-region certified"
+  ]
+ ],
+ "alt": "Grouped bars of the fraction of trained cores that are kept, old-region certified and new-region certified, for three builders, with per-seed dots."
+}

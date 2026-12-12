@@ -1,0 +1,10 @@
+builder,lr,init,seed,trained,kept,whole_cert,old_cert,new_cert,cap_ge_099_both
+scratch,0.01,random,0,128,121,121,125,124,128
+scratch,0.01,random,1,128,122,122,125,124,128
+scratch,0.01,random,2,128,124,124,125,125,128
+warm,0.01,predecessor (embedded),0,64,45,45,60,49,64
+warm,0.01,predecessor (embedded),1,64,28,28,63,28,62
+warm,0.01,predecessor (embedded),2,64,53,53,56,61,63
+warmlo,0.003,predecessor (embedded),0,64,27,27,57,28,64
+warmlo,0.003,predecessor (embedded),1,64,25,25,60,24,64
+warmlo,0.003,predecessor (embedded),2,64,4,4,56,4,53
