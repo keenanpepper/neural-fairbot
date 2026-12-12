@@ -1,0 +1,1 @@
+Permutation gap (cooperation with exact copy minus permuted copy) over training for each condition, mean over 40 learners.

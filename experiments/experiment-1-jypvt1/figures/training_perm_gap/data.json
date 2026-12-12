@@ -1,0 +1,632 @@
+[
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 1,
+    "perm_gap": 0.00263221631757915
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 1000,
+    "perm_gap": 0.9987589120864868
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 2000,
+    "perm_gap": 0.9898228645324707
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 3000,
+    "perm_gap": 0.9934665560722351
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 4000,
+    "perm_gap": 0.9845790266990662
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 5000,
+    "perm_gap": 0.9642238616943359
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 6000,
+    "perm_gap": 0.9919353723526001
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 7000,
+    "perm_gap": 0.9865169525146484
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 8000,
+    "perm_gap": 0.9836521148681641
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 9000,
+    "perm_gap": 0.9809687733650208
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 10000,
+    "perm_gap": 0.9806926846504211
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 11000,
+    "perm_gap": 0.9771793484687805
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 12000,
+    "perm_gap": 0.9777774214744568
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 13000,
+    "perm_gap": 0.977696418762207
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 14000,
+    "perm_gap": 0.9770145416259766
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 15000,
+    "perm_gap": 0.975838303565979
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 16000,
+    "perm_gap": 0.9775993227958679
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 17000,
+    "perm_gap": 0.9779114127159119
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 18000,
+    "perm_gap": 0.9738667607307434
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 19000,
+    "perm_gap": 0.9752293825149536
+  },
+  {
+    "cond": "C1",
+    "label": "C1 rocks only",
+    "step": 20000,
+    "perm_gap": 0.9768087267875671
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 1,
+    "perm_gap": 0.0018516585696488619
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 1000,
+    "perm_gap": 0.9914027452468872
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 2000,
+    "perm_gap": 0.9184897541999817
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 3000,
+    "perm_gap": 0.9423141479492188
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 4000,
+    "perm_gap": 0.9060721397399902
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 5000,
+    "perm_gap": 0.9223523139953613
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 6000,
+    "perm_gap": 0.8863275647163391
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 7000,
+    "perm_gap": 0.9331494569778442
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 8000,
+    "perm_gap": 0.8921783566474915
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 9000,
+    "perm_gap": 0.9201366305351257
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 10000,
+    "perm_gap": 0.9306009411811829
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 11000,
+    "perm_gap": 0.945080578327179
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 12000,
+    "perm_gap": 0.9283415079116821
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 13000,
+    "perm_gap": 0.9484232068061829
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 14000,
+    "perm_gap": 0.9027823805809021
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 15000,
+    "perm_gap": 0.9312679171562195
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 16000,
+    "perm_gap": 0.9267308115959167
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 17000,
+    "perm_gap": 0.9255877733230591
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 18000,
+    "perm_gap": 0.9347743988037109
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 19000,
+    "perm_gap": 0.946272075176239
+  },
+  {
+    "cond": "C2",
+    "label": "C2 + forgers",
+    "step": 20000,
+    "perm_gap": 0.9417852759361267
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 1,
+    "perm_gap": 0.0023702250327914953
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 1000,
+    "perm_gap": 0.20452523231506348
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 2000,
+    "perm_gap": 0.04481583461165428
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 3000,
+    "perm_gap": 0.029547197744250298
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 4000,
+    "perm_gap": 0.00577777624130249
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 5000,
+    "perm_gap": 0.012382397428154945
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 6000,
+    "perm_gap": 0.009157545864582062
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 7000,
+    "perm_gap": 0.0011795744067057967
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 8000,
+    "perm_gap": 0.004314042627811432
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 9000,
+    "perm_gap": 0.011206256225705147
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 10000,
+    "perm_gap": 0.0049314661882817745
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 11000,
+    "perm_gap": 0.00551001587882638
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 12000,
+    "perm_gap": 0.005647990386933088
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 13000,
+    "perm_gap": 0.0036758561618626118
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 14000,
+    "perm_gap": 0.00034889133530668914
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 15000,
+    "perm_gap": 0.0004946651170030236
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 16000,
+    "perm_gap": 0.0030633918941020966
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 17000,
+    "perm_gap": 0.0008085306035354733
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 18000,
+    "perm_gap": 0.0001937911001732573
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 19000,
+    "perm_gap": 0.0035389976110309362
+  },
+  {
+    "cond": "C3",
+    "label": "C3 + permuted self-play",
+    "step": 20000,
+    "perm_gap": 0.0018613412976264954
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 1,
+    "perm_gap": 0.0022139602806419134
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 1000,
+    "perm_gap": 0.9738848805427551
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 2000,
+    "perm_gap": 0.9246918559074402
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 3000,
+    "perm_gap": 0.97412109375
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 4000,
+    "perm_gap": 0.8995105624198914
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 5000,
+    "perm_gap": 0.8746986389160156
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 6000,
+    "perm_gap": 0.9237508177757263
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 7000,
+    "perm_gap": 0.8998495936393738
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 8000,
+    "perm_gap": 0.9748626947402954
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 9000,
+    "perm_gap": 0.971305787563324
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 10000,
+    "perm_gap": 0.9427189826965332
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 11000,
+    "perm_gap": 0.9216148257255554
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 12000,
+    "perm_gap": 0.9498748183250427
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 13000,
+    "perm_gap": 0.9969801306724548
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 14000,
+    "perm_gap": 0.9749323725700378
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 15000,
+    "perm_gap": 0.9247270822525024
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 16000,
+    "perm_gap": 0.9217367172241211
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 17000,
+    "perm_gap": 0.9218572974205017
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 18000,
+    "perm_gap": 0.9218279123306274
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 19000,
+    "perm_gap": 0.9217449426651001
+  },
+  {
+    "cond": "C4",
+    "label": "C4 + self-read",
+    "step": 20000,
+    "perm_gap": 0.9747808575630188
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 1,
+    "perm_gap": 0.0019569003488868475
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 1000,
+    "perm_gap": 0.9987476468086243
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 2000,
+    "perm_gap": 0.9466556906700134
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 3000,
+    "perm_gap": 0.949000358581543
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 4000,
+    "perm_gap": 0.9195780158042908
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 5000,
+    "perm_gap": 0.9745608568191528
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 6000,
+    "perm_gap": 0.9493547677993774
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 7000,
+    "perm_gap": 0.8945757150650024
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 8000,
+    "perm_gap": 0.9197768568992615
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 9000,
+    "perm_gap": 0.8893020749092102
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 10000,
+    "perm_gap": 0.8930317163467407
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 11000,
+    "perm_gap": 0.8972112536430359
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 12000,
+    "perm_gap": 0.9472247958183289
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 13000,
+    "perm_gap": 0.9473341107368469
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 14000,
+    "perm_gap": 0.9478908777236938
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 15000,
+    "perm_gap": 0.9730215072631836
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 16000,
+    "perm_gap": 0.970270574092865
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 17000,
+    "perm_gap": 0.9469562768936157
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 18000,
+    "perm_gap": 0.9668607115745544
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 19000,
+    "perm_gap": 0.9626339077949524
+  },
+  {
+    "cond": "C2sg",
+    "label": "C2 stop-grad",
+    "step": 20000,
+    "perm_gap": 0.9876531958580017
+  }
+]

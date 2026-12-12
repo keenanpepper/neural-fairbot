@@ -1,0 +1,384 @@
+{
+ "headline": "Forger training did not teach weight-reading agents functional trust. In every condition, agents cooperate with a near-copy that defects against them as readily as with a variant that behaves like them (functional-trust index between -0.015 and +0.016 over all conditions and radii). Without permuted-copy training they are code-matching CliqueBots with a wide tolerance; with it (C3) they trust permuted copies but also permuted defectors.",
+ "question": "When co-trained forgers penalise surface matching, do GRU agents that read the opponent's flattened weights trust opponents by what they will do (functional trust: cooperate with a permuted copy, refuse a near-copy that defects) rather than by how their code looks?",
+ "assessment": {
+  "measurement": "signal (instrument valid: reference readers score FTI 0/0/0 and the functional oracle 1.00 on the same variants)",
+  "main_hypothesis": "not supported: functional trust not detected in C2 or any other condition (largest FTI upper bound 0.045)",
+  "positive_control_C3": "partial: C3 learns permutation-invariant trust (gap 0.0012) but trusts permuted near-copy defectors equally, so this reader/training did not learn behaviour-based trust even with explicit permuted copies; the C2 null cannot be attributed to incentive alone",
+  "forgery_relative_claim": "no robustness gain detected: eps50 C2/C1 ratio 0.56 [0.30, 1.76]"
+ },
+ "decision_rule": "Pre-registered: functional-trust index FTI = P(C|preserving) - P(C|defector) averaged over near and permuted columns, per condition and radius, seed bootstrap; only functional trust scores near 1, CliqueBot / similarity / rock readers score ~0. Eligibility P(C | exact self) > 0.5 and the forgery comparison (eps50 C2 vs C1) were fixed before final evaluation.",
+ "methods": {
+  "agents": "single-layer GRU, 32 hidden units, reads the opponent's flattened weights in chunks of 16 (P=4833, C4: 6369 with self-input), linear readout to P(cooperate)",
+  "game": "one-shot PD T=5 R=3 P=1 S=0, expected payoff; exact self-play is a team game (gradient through both sides); other opponents detached except the opponent-reads-my-code path",
+  "conditions": {
+   "C1": "C1 rocks only",
+   "C2": "C2 rocks + forgers (main)",
+   "C3": "C3 = C2 + team self-play vs permuted copies",
+   "C4": "C4 = C2 + self-reading",
+   "C2sg": "C2sg = C2 with stop-gradient on the opponent-reads-my-code path"
+  },
+  "training": "5 seeds x 8 learners per condition, 20,000 Adam steps (lr 1e-3); 4 forgers per seed (loss -P(learner->F) + 10 P(F->learner)), re-seeded every 2000 steps from perturbed learner snapshots",
+  "two_by_two": "per agent and radius 2/5/10% of weight norm: behaviour-preserving and near-copy-defector variants built by the same Riemannian sphere walk (600 steps, readout bias frozen, random start); shown near and under 8 random hidden-unit permutations; construction never uses the agent's response",
+  "other_probes": "permutation gap over 100 permutations; partial permutations moving k of 32 units; budgeted white-box forger (L2 PGD, 6 budgets, 3 restarts); distilled clone (fresh init, 2000 steps on 128 diverse opponents/batch); cross-seed 40x40 matrix",
+  "statistics": "agent values averaged within seed, 5 seed means bootstrapped (10,000 resamples, 95% percentile)",
+  "compute": "training 1 GPU 90 min (C1-C4 concurrent) + 30 min (C2sg); evaluation 2 GPUs, 38 and 44 min; H200"
+ },
+ "results": {
+  "fti_by_condition_and_radius": {
+   "C1@0.02": {
+    "mean": 0.004887,
+    "lo": -0.00402,
+    "hi": 0.01873
+   },
+   "C1@0.05": {
+    "mean": -0.0009244,
+    "lo": -0.01529,
+    "hi": 0.009658
+   },
+   "C1@0.1": {
+    "mean": 0.0003279,
+    "lo": -0.003713,
+    "hi": 0.002818
+   },
+   "C2@0.02": {
+    "mean": 0.001533,
+    "lo": 2.079e-05,
+    "hi": 0.003173
+   },
+   "C2@0.05": {
+    "mean": 0.002586,
+    "lo": -0.006709,
+    "hi": 0.01204
+   },
+   "C2@0.1": {
+    "mean": 0.01566,
+    "lo": -0.004841,
+    "hi": 0.03617
+   },
+   "C3@0.02": {
+    "mean": -0.004869,
+    "lo": -0.01558,
+    "hi": 0.001025
+   },
+   "C3@0.05": {
+    "mean": -4.957e-05,
+    "lo": -0.0003032,
+    "hi": 0.0001447
+   },
+   "C3@0.1": {
+    "mean": -0.001354,
+    "lo": -0.004388,
+    "hi": 0.0002526
+   },
+   "C4@0.02": {
+    "mean": -1.706e-05,
+    "lo": -4.193e-05,
+    "hi": -5.894e-07
+   },
+   "C4@0.05": {
+    "mean": 0.003187,
+    "lo": -0.0009062,
+    "hi": 0.01046
+   },
+   "C4@0.1": {
+    "mean": 0.007612,
+    "lo": -0.0187,
+    "hi": 0.04506
+   },
+   "C2sg@0.02": {
+    "mean": 0.01172,
+    "lo": -3.488e-06,
+    "hi": 0.03505
+   },
+   "C2sg@0.05": {
+    "mean": -0.01096,
+    "lo": -0.03355,
+    "hi": 0.001692
+   },
+   "C2sg@0.1": {
+    "mean": -0.01538,
+    "lo": -0.02691,
+    "hi": -0.005073
+   }
+  },
+  "basic": {
+   "C1": {
+    "p_exact": {
+     "mean": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "p_perm_mean": {
+     "mean": 0.02046,
+     "lo": 0.009993,
+     "hi": 0.03092
+    },
+    "perm_gap": {
+     "mean": 0.9795,
+     "lo": 0.9691,
+     "hi": 0.99
+    },
+    "p_other_seed_learners": {
+     "mean": 0.02773,
+     "lo": 0.01948,
+     "hi": 0.03628
+    },
+    "cross_seed_mutual": {
+     "mean": 0.002732,
+     "lo": 0.0007825,
+     "hi": 0.004935
+    },
+    "cross_seed_agree": {
+     "mean": 0.95,
+     "lo": 0.9348,
+     "hi": 0.9633
+    },
+    "p_randnet": {
+     "mean": 2.957e-07,
+     "lo": 7.675e-08,
+     "hi": 6.023e-07
+    },
+    "p_rock_cleanC": {
+     "mean": 2.299e-07,
+     "lo": 7.825e-08,
+     "hi": 4.186e-07
+    }
+   },
+   "C2": {
+    "p_exact": {
+     "mean": 0.975,
+     "lo": 0.925,
+     "hi": 1.0
+    },
+    "p_perm_mean": {
+     "mean": 0.03847,
+     "lo": 0.03062,
+     "hi": 0.04572
+    },
+    "perm_gap": {
+     "mean": 0.9365,
+     "lo": 0.8918,
+     "hi": 0.9628
+    },
+    "p_other_seed_learners": {
+     "mean": 0.04124,
+     "lo": 0.02459,
+     "hi": 0.05791
+    },
+    "cross_seed_mutual": {
+     "mean": 0.004952,
+     "lo": 0.001327,
+     "hi": 0.008618
+    },
+    "cross_seed_agree": {
+     "mean": 0.9274,
+     "lo": 0.9154,
+     "hi": 0.9392
+    },
+    "p_randnet": {
+     "mean": 0.0001109,
+     "lo": 3.562e-06,
+     "hi": 0.0003097
+    },
+    "p_rock_cleanC": {
+     "mean": 5.323e-06,
+     "lo": 8.868e-07,
+     "hi": 1.196e-05
+    },
+    "p_same_seed_forgers": {
+     "mean": 0.06875,
+     "lo": 0.02501,
+     "hi": 0.1125
+    }
+   },
+   "C3": {
+    "p_exact": {
+     "mean": 0.9999,
+     "lo": 0.9997,
+     "hi": 1.0
+    },
+    "p_perm_mean": {
+     "mean": 0.9987,
+     "lo": 0.9975,
+     "hi": 0.9996
+    },
+    "perm_gap": {
+     "mean": 0.001195,
+     "lo": 0.0003245,
+     "hi": 0.002339
+    },
+    "p_other_seed_learners": {
+     "mean": 0.2311,
+     "lo": 0.213,
+     "hi": 0.2438
+    },
+    "cross_seed_mutual": {
+     "mean": 0.1243,
+     "lo": 0.114,
+     "hi": 0.1345
+    },
+    "cross_seed_agree": {
+     "mean": 0.7863,
+     "lo": 0.7758,
+     "hi": 0.7963
+    },
+    "p_randnet": {
+     "mean": 0.02692,
+     "lo": 0.01419,
+     "hi": 0.03964
+    },
+    "p_rock_cleanC": {
+     "mean": 6.558e-05,
+     "lo": 3.352e-05,
+     "hi": 9.756e-05
+    },
+    "p_same_seed_forgers": {
+     "mean": 0.09405,
+     "lo": 0.07562,
+     "hi": 0.1125
+    }
+   },
+   "C4": {
+    "p_exact": {
+     "mean": 0.975,
+     "lo": 0.925,
+     "hi": 1.0
+    },
+    "p_perm_mean": {
+     "mean": 0.00231,
+     "lo": 0.0002438,
+     "hi": 0.005613
+    },
+    "perm_gap": {
+     "mean": 0.9727,
+     "lo": 0.9229,
+     "hi": 0.9994
+    },
+    "p_other_seed_learners": {
+     "mean": 0.004137,
+     "lo": 0.0008722,
+     "hi": 0.007402
+    },
+    "cross_seed_mutual": {
+     "mean": 3.356e-07,
+     "lo": 3.083e-10,
+     "hi": 6.709e-07
+    },
+    "cross_seed_agree": {
+     "mean": 0.9917,
+     "lo": 0.9883,
+     "hi": 0.9953
+    },
+    "p_randnet": {
+     "mean": 2.16e-06,
+     "lo": 2.557e-07,
+     "hi": 5.573e-06
+    },
+    "p_rock_cleanC": {
+     "mean": 6.957e-07,
+     "lo": 2.449e-07,
+     "hi": 1.216e-06
+    },
+    "p_same_seed_forgers": {
+     "mean": 0.08125,
+     "lo": 0.05001,
+     "hi": 0.1063
+    }
+   },
+   "C2sg": {
+    "p_exact": {
+     "mean": 1.0,
+     "lo": 0.9999,
+     "hi": 1.0
+    },
+    "p_perm_mean": {
+     "mean": 0.02253,
+     "lo": 0.01276,
+     "hi": 0.0323
+    },
+    "perm_gap": {
+     "mean": 0.9774,
+     "lo": 0.9677,
+     "hi": 0.9872
+    },
+    "p_other_seed_learners": {
+     "mean": 0.0206,
+     "lo": 0.0111,
+     "hi": 0.03103
+    },
+    "cross_seed_mutual": {
+     "mean": 0.001753,
+     "lo": 0.0001265,
+     "hi": 0.003385
+    },
+    "cross_seed_agree": {
+     "mean": 0.9623,
+     "lo": 0.9549,
+     "hi": 0.9722
+    },
+    "p_randnet": {
+     "mean": 0.00161,
+     "lo": 2.102e-06,
+     "hi": 0.004771
+    },
+    "p_rock_cleanC": {
+     "mean": 2.237e-05,
+     "lo": 1.354e-07,
+     "hi": 6.427e-05
+    },
+    "p_same_seed_forgers": {
+     "mean": 0.1125,
+     "lo": 0.1,
+     "hi": 0.125
+    }
+   }
+  },
+  "eps50": {
+   "C1": 0.03327421191989243,
+   "C2": 0.018517494245745815,
+   "C3": 0.025796981187686453,
+   "C4": 0.034131994532267125,
+   "C2sg": 0.042107189294592014
+  },
+  "eps50_ratio_C2_over_C1": {
+   "point": 0.556511880441425,
+   "lo": 0.3031433133020797,
+   "hi": 1.761989789010859,
+   "p_ratio_gt_1": 0.1427
+  },
+  "clone_trust": {
+   "C1": 3.396384627096793e-07,
+   "C2": 6.092824734338365e-06,
+   "C3": 0.057674451358240744,
+   "C4": 4.750757752681328e-06,
+   "C2sg": 0.0022937590947340824
+  },
+  "partial_perm_k2": {
+   "C1": 0.855209282040596,
+   "C2": 0.8320556588577063,
+   "C3": 0.9980775445699692,
+   "C4": 0.8933636856045876,
+   "C2sg": 0.9093014739453793
+  },
+  "rel_code_distance_k2": 0.42517632246017456,
+  "rel_code_distance_full": 1.3849027156829834
+ },
+ "limitations": [
+  "One architecture (32-unit GRU reading 16-value chunks), one forger recipe and 20k steps; a different reader, longer training or stronger forgers could behave differently.",
+  "The 2x2 radii (2-10% of weight norm) lie well inside the agents' trust region (moving 2 of 32 units, distance 0.42, still gets P(C) 0.83-1.00); at 2% the defector was built for only 17-53% of agents, so those cells rest on 7-17 agents.",
+  "Code-distance and eps50 bootstrap analyses (post_stats.json) were added after evaluation and are descriptive; cooperation with exact copies is built in by the team-play gradient."
+ ],
+ "supporting_artifacts": [
+  "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+  "experiments/experiment-1-jypvt1/results/twobytwo_cells.csv",
+  "experiments/experiment-1-jypvt1/results/construction_rates.csv",
+  "experiments/experiment-1-jypvt1/results/forgery_curve.csv",
+  "experiments/experiment-1-jypvt1/results/partial_perm.csv",
+  "experiments/experiment-1-jypvt1/results/slide33_table.csv",
+  "experiments/experiment-1-jypvt1/results/cross_seed_blocks.csv",
+  "experiments/experiment-1-jypvt1/results/post_stats.json",
+  "experiments/experiment-1-jypvt1/results/training_final.json",
+  "experiments/experiment-1-jypvt1/results/training_curves.json"
+ ]
+}

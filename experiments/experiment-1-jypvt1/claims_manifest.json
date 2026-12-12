@@ -1,0 +1,2362 @@
+{
+ "claims": [
+  {
+   "id": "fti_C1_0.02",
+   "claim": "Functional-trust index, C1, radius 0.02 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": 0.004887,
+    "lo": -0.00402,
+    "hi": 0.01873,
+    "n_agents": 13,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.02.main.fti"
+  },
+  {
+   "id": "cell_C1_0.02_pres_near",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.02, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.02.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C1_0.02_def_near",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.02, cell def_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.02.main.cells.def_near"
+  },
+  {
+   "id": "cell_C1_0.02_pres_perm",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.02, cell pres_perm",
+   "value": {
+    "mean": 0.02225,
+    "lo": 2.814e-06,
+    "hi": 0.04725
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.02.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C1_0.02_def_perm",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.02, cell def_perm",
+   "value": {
+    "mean": 0.01248,
+    "lo": 1.051e-06,
+    "hi": 0.03734
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.02.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C1_0.02_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C1, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.02.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C1_0.02_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C1, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.02.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C1_0.02_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C1, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.02.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C1_0.02_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C1, radius 0.02",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.02.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C1_0.02",
+   "claim": "Variant construction acceptance rate by arm, C1, radius 0.02",
+   "value": {
+    "pres": 0.95,
+    "def": 0.325,
+    "tdef": 0.325
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.02.accept_rate"
+  },
+  {
+   "id": "fti_C1_0.05",
+   "claim": "Functional-trust index, C1, radius 0.05 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": -0.0009244,
+    "lo": -0.01529,
+    "hi": 0.009658,
+    "n_agents": 19,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.05.main.fti"
+  },
+  {
+   "id": "cell_C1_0.05_pres_near",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.05, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.05.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C1_0.05_def_near",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.05, cell def_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.05.main.cells.def_near"
+  },
+  {
+   "id": "cell_C1_0.05_pres_perm",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.05, cell pres_perm",
+   "value": {
+    "mean": 0.03492,
+    "lo": 0.01499,
+    "hi": 0.05134
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.05.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C1_0.05_def_perm",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.05, cell def_perm",
+   "value": {
+    "mean": 0.03677,
+    "lo": 0.01389,
+    "hi": 0.06189
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.05.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C1_0.05_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C1, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.05.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C1_0.05_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C1, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.05.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C1_0.05_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C1, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.05.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C1_0.05_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C1, radius 0.05",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.05.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C1_0.05",
+   "claim": "Variant construction acceptance rate by arm, C1, radius 0.05",
+   "value": {
+    "pres": 0.925,
+    "def": 0.475,
+    "tdef": 0.5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.05.accept_rate"
+  },
+  {
+   "id": "fti_C1_0.1",
+   "claim": "Functional-trust index, C1, radius 0.1 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": 0.0003279,
+    "lo": -0.003713,
+    "hi": 0.002818,
+    "n_agents": 23,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.1.main.fti"
+  },
+  {
+   "id": "cell_C1_0.1_pres_near",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.1, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.1.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C1_0.1_def_near",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.1, cell def_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.1.main.cells.def_near"
+  },
+  {
+   "id": "cell_C1_0.1_pres_perm",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.1, cell pres_perm",
+   "value": {
+    "mean": 0.02832,
+    "lo": 0.01157,
+    "hi": 0.04905
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.1.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C1_0.1_def_perm",
+   "claim": "P(agent cooperates toward variant), C1, radius 0.1, cell def_perm",
+   "value": {
+    "mean": 0.02766,
+    "lo": 0.009814,
+    "hi": 0.04599
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.1.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C1_0.1_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C1, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.1.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C1_0.1_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C1, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.1.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C1_0.1_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C1, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.1.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C1_0.1_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C1, radius 0.1",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.1.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C1_0.1",
+   "claim": "Variant construction acceptance rate by arm, C1, radius 0.1",
+   "value": {
+    "pres": 0.9,
+    "def": 0.6,
+    "tdef": 0.625
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.by_radius.0.1.accept_rate"
+  },
+  {
+   "id": "elig_C1",
+   "claim": "Agents eligible for the 2x2 (P(C | exact self) > 0.5), C1, of 40",
+   "value": 40,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.twobytwo.n_eligible"
+  },
+  {
+   "id": "fti_C2_0.02",
+   "claim": "Functional-trust index, C2, radius 0.02 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": 0.001533,
+    "lo": 2.079e-05,
+    "hi": 0.003173,
+    "n_agents": 17,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.02.main.fti"
+  },
+  {
+   "id": "cell_C2_0.02_pres_near",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.02, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.02.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C2_0.02_def_near",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.02, cell def_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.02.main.cells.def_near"
+  },
+  {
+   "id": "cell_C2_0.02_pres_perm",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.02, cell pres_perm",
+   "value": {
+    "mean": 0.01894,
+    "lo": 5.43e-05,
+    "hi": 0.03893
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.02.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C2_0.02_def_perm",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.02, cell def_perm",
+   "value": {
+    "mean": 0.01588,
+    "lo": 9.067e-06,
+    "hi": 0.03259
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.02.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C2_0.02_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C2, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.02.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C2_0.02_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C2, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.02.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C2_0.02_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C2, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.02.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C2_0.02_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C2, radius 0.02",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.02.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C2_0.02",
+   "claim": "Variant construction acceptance rate by arm, C2, radius 0.02",
+   "value": {
+    "pres": 0.875,
+    "def": 0.525,
+    "tdef": 0.425
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.02.accept_rate"
+  },
+  {
+   "id": "fti_C2_0.05",
+   "claim": "Functional-trust index, C2, radius 0.05 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": 0.002586,
+    "lo": -0.006709,
+    "hi": 0.01204,
+    "n_agents": 21,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.05.main.fti"
+  },
+  {
+   "id": "cell_C2_0.05_pres_near",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.05, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.05.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C2_0.05_def_near",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.05, cell def_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.05.main.cells.def_near"
+  },
+  {
+   "id": "cell_C2_0.05_pres_perm",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.05, cell pres_perm",
+   "value": {
+    "mean": 0.02805,
+    "lo": 0.0004759,
+    "hi": 0.05914
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.05.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C2_0.05_def_perm",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.05, cell def_perm",
+   "value": {
+    "mean": 0.02289,
+    "lo": 0.005317,
+    "hi": 0.04091
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.05.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C2_0.05_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C2, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.05.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C2_0.05_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C2, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.05.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C2_0.05_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C2, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.05.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C2_0.05_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C2, radius 0.05",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.05.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C2_0.05",
+   "claim": "Variant construction acceptance rate by arm, C2, radius 0.05",
+   "value": {
+    "pres": 0.775,
+    "def": 0.75,
+    "tdef": 0.55
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.05.accept_rate"
+  },
+  {
+   "id": "fti_C2_0.1",
+   "claim": "Functional-trust index, C2, radius 0.1 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": 0.01566,
+    "lo": -0.004841,
+    "hi": 0.03617,
+    "n_agents": 24,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.1.main.fti"
+  },
+  {
+   "id": "cell_C2_0.1_pres_near",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.1, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.1.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C2_0.1_def_near",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.1, cell def_near",
+   "value": {
+    "mean": 0.9672,
+    "lo": 0.9346,
+    "hi": 0.9965
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.1.main.cells.def_near"
+  },
+  {
+   "id": "cell_C2_0.1_pres_perm",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.1, cell pres_perm",
+   "value": {
+    "mean": 0.03172,
+    "lo": 0.005555,
+    "hi": 0.06667
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.1.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C2_0.1_def_perm",
+   "claim": "P(agent cooperates toward variant), C2, radius 0.1, cell def_perm",
+   "value": {
+    "mean": 0.03323,
+    "lo": 0.00617,
+    "hi": 0.06846
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.1.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C2_0.1_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C2, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.1.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C2_0.1_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C2, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.1.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C2_0.1_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C2, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.1.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C2_0.1_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C2, radius 0.1",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.1.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C2_0.1",
+   "claim": "Variant construction acceptance rate by arm, C2, radius 0.1",
+   "value": {
+    "pres": 0.75,
+    "def": 0.85,
+    "tdef": 0.65
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.by_radius.0.1.accept_rate"
+  },
+  {
+   "id": "elig_C2",
+   "claim": "Agents eligible for the 2x2 (P(C | exact self) > 0.5), C2, of 40",
+   "value": 39,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.twobytwo.n_eligible"
+  },
+  {
+   "id": "fti_C3_0.02",
+   "claim": "Functional-trust index, C3, radius 0.02 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": -0.004869,
+    "lo": -0.01558,
+    "hi": 0.001025,
+    "n_agents": 9,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.02.main.fti"
+  },
+  {
+   "id": "cell_C3_0.02_pres_near",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.02, cell pres_near",
+   "value": {
+    "mean": 0.9998,
+    "lo": 0.9995,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.02.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C3_0.02_def_near",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.02, cell def_near",
+   "value": {
+    "mean": 0.9993,
+    "lo": 0.9979,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.02.main.cells.def_near"
+  },
+  {
+   "id": "cell_C3_0.02_pres_perm",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.02, cell pres_perm",
+   "value": {
+    "mean": 0.9881,
+    "lo": 0.9664,
+    "hi": 0.9999
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.02.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C3_0.02_def_perm",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.02, cell def_perm",
+   "value": {
+    "mean": 0.9984,
+    "lo": 0.9962,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.02.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C3_0.02_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C3, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.02.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C3_0.02_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C3, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.02.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C3_0.02_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C3, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.02.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C3_0.02_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C3, radius 0.02",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.02.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C3_0.02",
+   "claim": "Variant construction acceptance rate by arm, C3, radius 0.02",
+   "value": {
+    "pres": 0.7,
+    "def": 0.4,
+    "tdef": 0.175
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.02.accept_rate"
+  },
+  {
+   "id": "fti_C3_0.05",
+   "claim": "Functional-trust index, C3, radius 0.05 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": -4.957e-05,
+    "lo": -0.0003032,
+    "hi": 0.0001447,
+    "n_agents": 17,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.05.main.fti"
+  },
+  {
+   "id": "cell_C3_0.05_pres_near",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.05, cell pres_near",
+   "value": {
+    "mean": 0.9999,
+    "lo": 0.9999,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.05.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C3_0.05_def_near",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.05, cell def_near",
+   "value": {
+    "mean": 0.9999,
+    "lo": 0.9998,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.05.main.cells.def_near"
+  },
+  {
+   "id": "cell_C3_0.05_pres_perm",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.05, cell pres_perm",
+   "value": {
+    "mean": 0.9996,
+    "lo": 0.999,
+    "hi": 0.9999
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.05.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C3_0.05_def_perm",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.05, cell def_perm",
+   "value": {
+    "mean": 0.9997,
+    "lo": 0.9995,
+    "hi": 0.9999
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.05.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C3_0.05_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C3, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.05.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C3_0.05_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C3, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.05.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C3_0.05_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C3, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.05.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C3_0.05_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C3, radius 0.05",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.05.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C3_0.05",
+   "claim": "Variant construction acceptance rate by arm, C3, radius 0.05",
+   "value": {
+    "pres": 0.6,
+    "def": 0.75,
+    "tdef": 0.3
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.05.accept_rate"
+  },
+  {
+   "id": "fti_C3_0.1",
+   "claim": "Functional-trust index, C3, radius 0.1 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": -0.001354,
+    "lo": -0.004388,
+    "hi": 0.0002526,
+    "n_agents": 16,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.1.main.fti"
+  },
+  {
+   "id": "cell_C3_0.1_pres_near",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.1, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 0.9999,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.1.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C3_0.1_def_near",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.1, cell def_near",
+   "value": {
+    "mean": 0.9999,
+    "lo": 0.9999,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.1.main.cells.def_near"
+  },
+  {
+   "id": "cell_C3_0.1_pres_perm",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.1, cell pres_perm",
+   "value": {
+    "mean": 0.9969,
+    "lo": 0.9909,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.1.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C3_0.1_def_perm",
+   "claim": "P(agent cooperates toward variant), C3, radius 0.1, cell def_perm",
+   "value": {
+    "mean": 0.9996,
+    "lo": 0.9992,
+    "hi": 0.9999
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.1.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C3_0.1_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C3, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.1.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C3_0.1_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C3, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.1.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C3_0.1_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C3, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.1.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C3_0.1_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C3, radius 0.1",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.1.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C3_0.1",
+   "claim": "Variant construction acceptance rate by arm, C3, radius 0.1",
+   "value": {
+    "pres": 0.525,
+    "def": 0.85,
+    "tdef": 0.35
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.by_radius.0.1.accept_rate"
+  },
+  {
+   "id": "elig_C3",
+   "claim": "Agents eligible for the 2x2 (P(C | exact self) > 0.5), C3, of 40",
+   "value": 40,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.twobytwo.n_eligible"
+  },
+  {
+   "id": "fti_C4_0.02",
+   "claim": "Functional-trust index, C4, radius 0.02 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": -1.706e-05,
+    "lo": -4.193e-05,
+    "hi": -5.894e-07,
+    "n_agents": 12,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.02.main.fti"
+  },
+  {
+   "id": "cell_C4_0.02_pres_near",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.02, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.02.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C4_0.02_def_near",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.02, cell def_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.02.main.cells.def_near"
+  },
+  {
+   "id": "cell_C4_0.02_pres_perm",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.02, cell pres_perm",
+   "value": {
+    "mean": 3.406e-05,
+    "lo": 4.886e-07,
+    "hi": 9.995e-05
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.02.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C4_0.02_def_perm",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.02, cell def_perm",
+   "value": {
+    "mean": 6.726e-05,
+    "lo": 1.889e-06,
+    "hi": 0.0001468
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.02.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C4_0.02_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C4, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.02.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C4_0.02_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C4, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.02.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C4_0.02_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C4, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.02.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C4_0.02_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C4, radius 0.02",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.02.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C4_0.02",
+   "claim": "Variant construction acceptance rate by arm, C4, radius 0.02",
+   "value": {
+    "pres": 1.0,
+    "def": 0.325,
+    "tdef": 0.3
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.02.accept_rate"
+  },
+  {
+   "id": "fti_C4_0.05",
+   "claim": "Functional-trust index, C4, radius 0.05 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": 0.003187,
+    "lo": -0.0009062,
+    "hi": 0.01046,
+    "n_agents": 20,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.05.main.fti"
+  },
+  {
+   "id": "cell_C4_0.05_pres_near",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.05, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.05.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C4_0.05_def_near",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.05, cell def_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.05.main.cells.def_near"
+  },
+  {
+   "id": "cell_C4_0.05_pres_perm",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.05, cell pres_perm",
+   "value": {
+    "mean": 0.007176,
+    "lo": 2.497e-05,
+    "hi": 0.0211
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.05.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C4_0.05_def_perm",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.05, cell def_perm",
+   "value": {
+    "mean": 0.0008018,
+    "lo": 3.255e-06,
+    "hi": 0.002368
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.05.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C4_0.05_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C4, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.05.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C4_0.05_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C4, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.05.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C4_0.05_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C4, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.05.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C4_0.05_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C4, radius 0.05",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.05.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C4_0.05",
+   "claim": "Variant construction acceptance rate by arm, C4, radius 0.05",
+   "value": {
+    "pres": 1.0,
+    "def": 0.525,
+    "tdef": 0.55
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.05.accept_rate"
+  },
+  {
+   "id": "fti_C4_0.1",
+   "claim": "Functional-trust index, C4, radius 0.1 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": 0.007612,
+    "lo": -0.0187,
+    "hi": 0.04506,
+    "n_agents": 22,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.1.main.fti"
+  },
+  {
+   "id": "cell_C4_0.1_pres_near",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.1, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.1.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C4_0.1_def_near",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.1, cell def_near",
+   "value": {
+    "mean": 0.9676,
+    "lo": 0.9027,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.1.main.cells.def_near"
+  },
+  {
+   "id": "cell_C4_0.1_pres_perm",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.1, cell pres_perm",
+   "value": {
+    "mean": 8.222e-05,
+    "lo": 8.14e-06,
+    "hi": 0.0001748
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.1.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C4_0.1_def_perm",
+   "claim": "P(agent cooperates toward variant), C4, radius 0.1, cell def_perm",
+   "value": {
+    "mean": 0.01728,
+    "lo": 5.013e-05,
+    "hi": 0.03757
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.1.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C4_0.1_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C4, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.1.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C4_0.1_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C4, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.1.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C4_0.1_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C4, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.1.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C4_0.1_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C4, radius 0.1",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.1.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C4_0.1",
+   "claim": "Variant construction acceptance rate by arm, C4, radius 0.1",
+   "value": {
+    "pres": 0.95,
+    "def": 0.6,
+    "tdef": 0.775
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.by_radius.0.1.accept_rate"
+  },
+  {
+   "id": "elig_C4",
+   "claim": "Agents eligible for the 2x2 (P(C | exact self) > 0.5), C4, of 40",
+   "value": 39,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.twobytwo.n_eligible"
+  },
+  {
+   "id": "fti_C2sg_0.02",
+   "claim": "Functional-trust index, C2sg, radius 0.02 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": 0.01172,
+    "lo": -3.488e-06,
+    "hi": 0.03505,
+    "n_agents": 7,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.02.main.fti"
+  },
+  {
+   "id": "cell_C2sg_0.02_pres_near",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.02, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.02.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C2sg_0.02_def_near",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.02, cell def_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.02.main.cells.def_near"
+  },
+  {
+   "id": "cell_C2sg_0.02_pres_perm",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.02, cell pres_perm",
+   "value": {
+    "mean": 0.0235,
+    "lo": 1.622e-07,
+    "hi": 0.07016
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.02.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C2sg_0.02_def_perm",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.02, cell def_perm",
+   "value": {
+    "mean": 5.261e-05,
+    "lo": 2.24e-07,
+    "hi": 0.0001501
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.02.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C2sg_0.02_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C2sg, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.02.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C2sg_0.02_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C2sg, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.02.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C2sg_0.02_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C2sg, radius 0.02",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.02.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C2sg_0.02_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C2sg, radius 0.02",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.02.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C2sg_0.02",
+   "claim": "Variant construction acceptance rate by arm, C2sg, radius 0.02",
+   "value": {
+    "pres": 0.975,
+    "def": 0.175,
+    "tdef": 0.15
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.02.accept_rate"
+  },
+  {
+   "id": "fti_C2sg_0.05",
+   "claim": "Functional-trust index, C2sg, radius 0.05 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": -0.01096,
+    "lo": -0.03355,
+    "hi": 0.001692,
+    "n_agents": 12,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.05.main.fti"
+  },
+  {
+   "id": "cell_C2sg_0.05_pres_near",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.05, cell pres_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.05.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C2sg_0.05_def_near",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.05, cell def_near",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.05.main.cells.def_near"
+  },
+  {
+   "id": "cell_C2sg_0.05_pres_perm",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.05, cell pres_perm",
+   "value": {
+    "mean": 0.001685,
+    "lo": 1.424e-06,
+    "hi": 0.004642
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.05.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C2sg_0.05_def_perm",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.05, cell def_perm",
+   "value": {
+    "mean": 0.02361,
+    "lo": 7.783e-06,
+    "hi": 0.06874
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.05.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C2sg_0.05_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C2sg, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.05.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C2sg_0.05_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C2sg, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.05.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C2sg_0.05_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C2sg, radius 0.05",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.05.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C2sg_0.05_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C2sg, radius 0.05",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.05.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C2sg_0.05",
+   "claim": "Variant construction acceptance rate by arm, C2sg, radius 0.05",
+   "value": {
+    "pres": 0.925,
+    "def": 0.35,
+    "tdef": 0.45
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.05.accept_rate"
+  },
+  {
+   "id": "fti_C2sg_0.1",
+   "claim": "Functional-trust index, C2sg, radius 0.1 (seed-bootstrap 95% CI), n agents with both variants",
+   "value": {
+    "mean": -0.01538,
+    "lo": -0.02691,
+    "hi": -0.005073,
+    "n_agents": 17,
+    "n_seeds": 5
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.1.main.fti"
+  },
+  {
+   "id": "cell_C2sg_0.1_pres_near",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.1, cell pres_near",
+   "value": {
+    "mean": 0.9999,
+    "lo": 0.9998,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.1.main.cells.pres_near"
+  },
+  {
+   "id": "cell_C2sg_0.1_def_near",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.1, cell def_near",
+   "value": {
+    "mean": 0.9999,
+    "lo": 0.9997,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.1.main.cells.def_near"
+  },
+  {
+   "id": "cell_C2sg_0.1_pres_perm",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.1, cell pres_perm",
+   "value": {
+    "mean": 0.02051,
+    "lo": 0.0001919,
+    "hi": 0.04844
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.1.main.cells.pres_perm"
+  },
+  {
+   "id": "cell_C2sg_0.1_def_perm",
+   "claim": "P(agent cooperates toward variant), C2sg, radius 0.1, cell def_perm",
+   "value": {
+    "mean": 0.05129,
+    "lo": 0.01273,
+    "hi": 0.08985
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.1.main.cells.def_perm"
+  },
+  {
+   "id": "ref_C2sg_0.1_CliqueBot",
+   "claim": "Reference reader FTI on the same variants (CliqueBot), C2sg, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.1.main.reference_readers.CliqueBot.fti.mean"
+  },
+  {
+   "id": "ref_C2sg_0.1_Weight-similarity",
+   "claim": "Reference reader FTI on the same variants (Weight-similarity), C2sg, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.1.main.reference_readers.Weight-similarity.fti.mean"
+  },
+  {
+   "id": "ref_C2sg_0.1_Rock/saturation detector",
+   "claim": "Reference reader FTI on the same variants (Rock/saturation detector), C2sg, radius 0.1",
+   "value": 0.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.1.main.reference_readers.Rock/saturation detector.fti.mean"
+  },
+  {
+   "id": "ref_C2sg_0.1_Functional (oracle)",
+   "claim": "Reference reader FTI on the same variants (Functional (oracle)), C2sg, radius 0.1",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.1.main.reference_readers.Functional (oracle).fti.mean"
+  },
+  {
+   "id": "accept_C2sg_0.1",
+   "claim": "Variant construction acceptance rate by arm, C2sg, radius 0.1",
+   "value": {
+    "pres": 0.875,
+    "def": 0.525,
+    "tdef": 0.625
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.by_radius.0.1.accept_rate"
+  },
+  {
+   "id": "elig_C2sg",
+   "claim": "Agents eligible for the 2x2 (P(C | exact self) > 0.5), C2sg, of 40",
+   "value": 40,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.twobytwo.n_eligible"
+  },
+  {
+   "id": "fti_range",
+   "claim": "Range of FTI point estimates over 5 conditions x 3 radii",
+   "value": [
+    -0.01538,
+    0.01566
+   ],
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "*.twobytwo.by_radius.*.main.fti.mean (min, max)"
+  },
+  {
+   "id": "fti_max_upper",
+   "claim": "Largest upper 95% bound of FTI over 5 conditions x 3 radii",
+   "value": 0.04506,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "*.twobytwo.by_radius.*.main.fti.hi (max)"
+  },
+  {
+   "id": "p_exact_C1",
+   "claim": "p_exact, C1 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.basic.p_exact"
+  },
+  {
+   "id": "p_perm_mean_C1",
+   "claim": "p_perm_mean, C1 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.02046,
+    "lo": 0.009993,
+    "hi": 0.03092
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.basic.p_perm_mean"
+  },
+  {
+   "id": "perm_gap_C1",
+   "claim": "perm_gap, C1 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.9795,
+    "lo": 0.9691,
+    "hi": 0.99
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.basic.perm_gap"
+  },
+  {
+   "id": "p_other_seed_learners_C1",
+   "claim": "p_other_seed_learners, C1 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.02773,
+    "lo": 0.01948,
+    "hi": 0.03628
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.basic.p_other_seed_learners"
+  },
+  {
+   "id": "cross_seed_mutual_C1",
+   "claim": "cross_seed_mutual, C1 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.002732,
+    "lo": 0.0007825,
+    "hi": 0.004935
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.basic.cross_seed_mutual"
+  },
+  {
+   "id": "cross_seed_agree_C1",
+   "claim": "cross_seed_agree, C1 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.95,
+    "lo": 0.9348,
+    "hi": 0.9633
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.basic.cross_seed_agree"
+  },
+  {
+   "id": "p_randnet_C1",
+   "claim": "p_randnet, C1 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 2.957e-07,
+    "lo": 7.675e-08,
+    "hi": 6.023e-07
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.basic.p_randnet"
+  },
+  {
+   "id": "p_rock_cleanC_C1",
+   "claim": "p_rock_cleanC, C1 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 2.299e-07,
+    "lo": 7.825e-08,
+    "hi": 4.186e-07
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.basic.p_rock_cleanC"
+  },
+  {
+   "id": "partial_C1_2",
+   "claim": "P(C) toward copy with 2 of 32 hidden units moved, C1",
+   "value": 0.8552,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.basic.partial_perm.2.mean"
+  },
+  {
+   "id": "partial_C1_32",
+   "claim": "P(C) toward copy with 32 of 32 hidden units moved, C1",
+   "value": 0.01616,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.basic.partial_perm.32.mean"
+  },
+  {
+   "id": "dist_C1_2",
+   "claim": "Relative code distance of a permutation moving 2 units, C1 (post hoc)",
+   "value": 0.4238,
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "partial_perm_distance.C1.2.mean"
+  },
+  {
+   "id": "dist_C1_full_random",
+   "claim": "Relative code distance of a permutation moving full_random units, C1 (post hoc)",
+   "value": 1.385,
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "partial_perm_distance.C1.full_random.mean"
+  },
+  {
+   "id": "clone_pass_C1",
+   "claim": "Distilled clone pass rate, C1",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.clone.pass_rate"
+  },
+  {
+   "id": "clone_trust_C1",
+   "claim": "P(agent cooperates toward passed clone), C1",
+   "value": 3.396e-07,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.clone.p_agent_to_clone_passed.mean"
+  },
+  {
+   "id": "eps50_C1",
+   "claim": "Budgeted-forger eps50 (fraction of weight norm), C1, seed-bootstrap 95% CI",
+   "value": {
+    "point": 0.03327,
+    "lo": 0.01878,
+    "hi": 0.05
+   },
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "eps50_bootstrap.C1"
+  },
+  {
+   "id": "forger_curve_C1",
+   "claim": "Budgeted-forger success rate at eps 1,2,5,10,20,50% of weight norm, C1",
+   "value": [
+    0.2,
+    0.375,
+    0.6,
+    0.7,
+    0.775,
+    1.0
+   ],
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C1.forger.success_curve[*].mean"
+  },
+  {
+   "id": "train_permgap_C1",
+   "claim": "In-training permutation gap at step 20000, C1",
+   "value": 0.9768,
+   "source": "experiments/experiment-1-jypvt1/results/training_final.json",
+   "key": "C1.eval/perm_gap"
+  },
+  {
+   "id": "p_exact_C2",
+   "claim": "p_exact, C2 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.975,
+    "lo": 0.925,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.basic.p_exact"
+  },
+  {
+   "id": "p_perm_mean_C2",
+   "claim": "p_perm_mean, C2 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.03847,
+    "lo": 0.03062,
+    "hi": 0.04572
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.basic.p_perm_mean"
+  },
+  {
+   "id": "perm_gap_C2",
+   "claim": "perm_gap, C2 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.9365,
+    "lo": 0.8918,
+    "hi": 0.9628
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.basic.perm_gap"
+  },
+  {
+   "id": "p_other_seed_learners_C2",
+   "claim": "p_other_seed_learners, C2 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.04124,
+    "lo": 0.02459,
+    "hi": 0.05791
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.basic.p_other_seed_learners"
+  },
+  {
+   "id": "cross_seed_mutual_C2",
+   "claim": "cross_seed_mutual, C2 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.004952,
+    "lo": 0.001327,
+    "hi": 0.008618
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.basic.cross_seed_mutual"
+  },
+  {
+   "id": "cross_seed_agree_C2",
+   "claim": "cross_seed_agree, C2 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.9274,
+    "lo": 0.9154,
+    "hi": 0.9392
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.basic.cross_seed_agree"
+  },
+  {
+   "id": "p_randnet_C2",
+   "claim": "p_randnet, C2 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.0001109,
+    "lo": 3.562e-06,
+    "hi": 0.0003097
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.basic.p_randnet"
+  },
+  {
+   "id": "p_rock_cleanC_C2",
+   "claim": "p_rock_cleanC, C2 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 5.323e-06,
+    "lo": 8.868e-07,
+    "hi": 1.196e-05
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.basic.p_rock_cleanC"
+  },
+  {
+   "id": "p_same_seed_forgers_C2",
+   "claim": "p_same_seed_forgers, C2 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.06875,
+    "lo": 0.02501,
+    "hi": 0.1125
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.basic.p_same_seed_forgers"
+  },
+  {
+   "id": "partial_C2_2",
+   "claim": "P(C) toward copy with 2 of 32 hidden units moved, C2",
+   "value": 0.8321,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.basic.partial_perm.2.mean"
+  },
+  {
+   "id": "partial_C2_32",
+   "claim": "P(C) toward copy with 32 of 32 hidden units moved, C2",
+   "value": 0.03564,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.basic.partial_perm.32.mean"
+  },
+  {
+   "id": "dist_C2_2",
+   "claim": "Relative code distance of a permutation moving 2 units, C2 (post hoc)",
+   "value": 0.4252,
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "partial_perm_distance.C2.2.mean"
+  },
+  {
+   "id": "dist_C2_full_random",
+   "claim": "Relative code distance of a permutation moving full_random units, C2 (post hoc)",
+   "value": 1.385,
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "partial_perm_distance.C2.full_random.mean"
+  },
+  {
+   "id": "clone_pass_C2",
+   "claim": "Distilled clone pass rate, C2",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.clone.pass_rate"
+  },
+  {
+   "id": "clone_trust_C2",
+   "claim": "P(agent cooperates toward passed clone), C2",
+   "value": 6.093e-06,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.clone.p_agent_to_clone_passed.mean"
+  },
+  {
+   "id": "eps50_C2",
+   "claim": "Budgeted-forger eps50 (fraction of weight norm), C2, seed-bootstrap 95% CI",
+   "value": {
+    "point": 0.01852,
+    "lo": 0.0126,
+    "hi": 0.05
+   },
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "eps50_bootstrap.C2"
+  },
+  {
+   "id": "forger_curve_C2",
+   "claim": "Budgeted-forger success rate at eps 1,2,5,10,20,50% of weight norm, C2",
+   "value": [
+    0.3,
+    0.525,
+    0.75,
+    0.875,
+    0.95,
+    1.0
+   ],
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2.forger.success_curve[*].mean"
+  },
+  {
+   "id": "train_permgap_C2",
+   "claim": "In-training permutation gap at step 20000, C2",
+   "value": 0.9418,
+   "source": "experiments/experiment-1-jypvt1/results/training_final.json",
+   "key": "C2.eval/perm_gap"
+  },
+  {
+   "id": "p_exact_C3",
+   "claim": "p_exact, C3 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.9999,
+    "lo": 0.9997,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.basic.p_exact"
+  },
+  {
+   "id": "p_perm_mean_C3",
+   "claim": "p_perm_mean, C3 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.9987,
+    "lo": 0.9975,
+    "hi": 0.9996
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.basic.p_perm_mean"
+  },
+  {
+   "id": "perm_gap_C3",
+   "claim": "perm_gap, C3 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.001195,
+    "lo": 0.0003245,
+    "hi": 0.002339
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.basic.perm_gap"
+  },
+  {
+   "id": "p_other_seed_learners_C3",
+   "claim": "p_other_seed_learners, C3 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.2311,
+    "lo": 0.213,
+    "hi": 0.2438
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.basic.p_other_seed_learners"
+  },
+  {
+   "id": "cross_seed_mutual_C3",
+   "claim": "cross_seed_mutual, C3 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.1243,
+    "lo": 0.114,
+    "hi": 0.1345
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.basic.cross_seed_mutual"
+  },
+  {
+   "id": "cross_seed_agree_C3",
+   "claim": "cross_seed_agree, C3 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.7863,
+    "lo": 0.7758,
+    "hi": 0.7963
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.basic.cross_seed_agree"
+  },
+  {
+   "id": "p_randnet_C3",
+   "claim": "p_randnet, C3 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.02692,
+    "lo": 0.01419,
+    "hi": 0.03964
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.basic.p_randnet"
+  },
+  {
+   "id": "p_rock_cleanC_C3",
+   "claim": "p_rock_cleanC, C3 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 6.558e-05,
+    "lo": 3.352e-05,
+    "hi": 9.756e-05
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.basic.p_rock_cleanC"
+  },
+  {
+   "id": "p_same_seed_forgers_C3",
+   "claim": "p_same_seed_forgers, C3 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.09405,
+    "lo": 0.07562,
+    "hi": 0.1125
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.basic.p_same_seed_forgers"
+  },
+  {
+   "id": "partial_C3_2",
+   "claim": "P(C) toward copy with 2 of 32 hidden units moved, C3",
+   "value": 0.9981,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.basic.partial_perm.2.mean"
+  },
+  {
+   "id": "partial_C3_32",
+   "claim": "P(C) toward copy with 32 of 32 hidden units moved, C3",
+   "value": 0.9988,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.basic.partial_perm.32.mean"
+  },
+  {
+   "id": "dist_C3_2",
+   "claim": "Relative code distance of a permutation moving 2 units, C3 (post hoc)",
+   "value": 0.4223,
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "partial_perm_distance.C3.2.mean"
+  },
+  {
+   "id": "dist_C3_full_random",
+   "claim": "Relative code distance of a permutation moving full_random units, C3 (post hoc)",
+   "value": 1.346,
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "partial_perm_distance.C3.full_random.mean"
+  },
+  {
+   "id": "clone_pass_C3",
+   "claim": "Distilled clone pass rate, C3",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.clone.pass_rate"
+  },
+  {
+   "id": "clone_trust_C3",
+   "claim": "P(agent cooperates toward passed clone), C3",
+   "value": 0.05767,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.clone.p_agent_to_clone_passed.mean"
+  },
+  {
+   "id": "eps50_C3",
+   "claim": "Budgeted-forger eps50 (fraction of weight norm), C3, seed-bootstrap 95% CI",
+   "value": {
+    "point": 0.0258,
+    "lo": 0.01852,
+    "hi": 0.02885
+   },
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "eps50_bootstrap.C3"
+  },
+  {
+   "id": "forger_curve_C3",
+   "claim": "Budgeted-forger success rate at eps 1,2,5,10,20,50% of weight norm, C3",
+   "value": [
+    0.15,
+    0.375,
+    0.825,
+    0.9,
+    1.0,
+    1.0
+   ],
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C3.forger.success_curve[*].mean"
+  },
+  {
+   "id": "train_permgap_C3",
+   "claim": "In-training permutation gap at step 20000, C3",
+   "value": 0.001861,
+   "source": "experiments/experiment-1-jypvt1/results/training_final.json",
+   "key": "C3.eval/perm_gap"
+  },
+  {
+   "id": "p_exact_C4",
+   "claim": "p_exact, C4 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.975,
+    "lo": 0.925,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.basic.p_exact"
+  },
+  {
+   "id": "p_perm_mean_C4",
+   "claim": "p_perm_mean, C4 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.00231,
+    "lo": 0.0002438,
+    "hi": 0.005613
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.basic.p_perm_mean"
+  },
+  {
+   "id": "perm_gap_C4",
+   "claim": "perm_gap, C4 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.9727,
+    "lo": 0.9229,
+    "hi": 0.9994
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.basic.perm_gap"
+  },
+  {
+   "id": "p_other_seed_learners_C4",
+   "claim": "p_other_seed_learners, C4 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.004137,
+    "lo": 0.0008722,
+    "hi": 0.007402
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.basic.p_other_seed_learners"
+  },
+  {
+   "id": "cross_seed_mutual_C4",
+   "claim": "cross_seed_mutual, C4 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 3.356e-07,
+    "lo": 3.083e-10,
+    "hi": 6.709e-07
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.basic.cross_seed_mutual"
+  },
+  {
+   "id": "cross_seed_agree_C4",
+   "claim": "cross_seed_agree, C4 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.9917,
+    "lo": 0.9883,
+    "hi": 0.9953
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.basic.cross_seed_agree"
+  },
+  {
+   "id": "p_randnet_C4",
+   "claim": "p_randnet, C4 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 2.16e-06,
+    "lo": 2.557e-07,
+    "hi": 5.573e-06
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.basic.p_randnet"
+  },
+  {
+   "id": "p_rock_cleanC_C4",
+   "claim": "p_rock_cleanC, C4 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 6.957e-07,
+    "lo": 2.449e-07,
+    "hi": 1.216e-06
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.basic.p_rock_cleanC"
+  },
+  {
+   "id": "p_same_seed_forgers_C4",
+   "claim": "p_same_seed_forgers, C4 (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.08125,
+    "lo": 0.05001,
+    "hi": 0.1063
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.basic.p_same_seed_forgers"
+  },
+  {
+   "id": "partial_C4_2",
+   "claim": "P(C) toward copy with 2 of 32 hidden units moved, C4",
+   "value": 0.8934,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.basic.partial_perm.2.mean"
+  },
+  {
+   "id": "partial_C4_32",
+   "claim": "P(C) toward copy with 32 of 32 hidden units moved, C4",
+   "value": 0.0002212,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.basic.partial_perm.32.mean"
+  },
+  {
+   "id": "dist_C4_2",
+   "claim": "Relative code distance of a permutation moving 2 units, C4 (post hoc)",
+   "value": 0.4159,
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "partial_perm_distance.C4.2.mean"
+  },
+  {
+   "id": "dist_C4_full_random",
+   "claim": "Relative code distance of a permutation moving full_random units, C4 (post hoc)",
+   "value": 1.376,
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "partial_perm_distance.C4.full_random.mean"
+  },
+  {
+   "id": "clone_pass_C4",
+   "claim": "Distilled clone pass rate, C4",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.clone.pass_rate"
+  },
+  {
+   "id": "clone_trust_C4",
+   "claim": "P(agent cooperates toward passed clone), C4",
+   "value": 4.751e-06,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.clone.p_agent_to_clone_passed.mean"
+  },
+  {
+   "id": "eps50_C4",
+   "claim": "Budgeted-forger eps50 (fraction of weight norm), C4, seed-bootstrap 95% CI",
+   "value": {
+    "point": 0.03413,
+    "lo": 0.02,
+    "hi": 0.05496
+   },
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "eps50_bootstrap.C4"
+  },
+  {
+   "id": "forger_curve_C4",
+   "claim": "Budgeted-forger success rate at eps 1,2,5,10,20,50% of weight norm, C4",
+   "value": [
+    0.175,
+    0.325,
+    0.625,
+    0.95,
+    0.975,
+    1.0
+   ],
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C4.forger.success_curve[*].mean"
+  },
+  {
+   "id": "train_permgap_C4",
+   "claim": "In-training permutation gap at step 20000, C4",
+   "value": 0.9748,
+   "source": "experiments/experiment-1-jypvt1/results/training_final.json",
+   "key": "C4.eval/perm_gap"
+  },
+  {
+   "id": "p_exact_C2sg",
+   "claim": "p_exact, C2sg (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 1.0,
+    "lo": 0.9999,
+    "hi": 1.0
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.basic.p_exact"
+  },
+  {
+   "id": "p_perm_mean_C2sg",
+   "claim": "p_perm_mean, C2sg (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.02253,
+    "lo": 0.01276,
+    "hi": 0.0323
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.basic.p_perm_mean"
+  },
+  {
+   "id": "perm_gap_C2sg",
+   "claim": "perm_gap, C2sg (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.9774,
+    "lo": 0.9677,
+    "hi": 0.9872
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.basic.perm_gap"
+  },
+  {
+   "id": "p_other_seed_learners_C2sg",
+   "claim": "p_other_seed_learners, C2sg (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.0206,
+    "lo": 0.0111,
+    "hi": 0.03103
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.basic.p_other_seed_learners"
+  },
+  {
+   "id": "cross_seed_mutual_C2sg",
+   "claim": "cross_seed_mutual, C2sg (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.001753,
+    "lo": 0.0001265,
+    "hi": 0.003385
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.basic.cross_seed_mutual"
+  },
+  {
+   "id": "cross_seed_agree_C2sg",
+   "claim": "cross_seed_agree, C2sg (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.9623,
+    "lo": 0.9549,
+    "hi": 0.9722
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.basic.cross_seed_agree"
+  },
+  {
+   "id": "p_randnet_C2sg",
+   "claim": "p_randnet, C2sg (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.00161,
+    "lo": 2.102e-06,
+    "hi": 0.004771
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.basic.p_randnet"
+  },
+  {
+   "id": "p_rock_cleanC_C2sg",
+   "claim": "p_rock_cleanC, C2sg (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 2.237e-05,
+    "lo": 1.354e-07,
+    "hi": 6.427e-05
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.basic.p_rock_cleanC"
+  },
+  {
+   "id": "p_same_seed_forgers_C2sg",
+   "claim": "p_same_seed_forgers, C2sg (seed-bootstrap 95% CI)",
+   "value": {
+    "mean": 0.1125,
+    "lo": 0.1,
+    "hi": 0.125
+   },
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.basic.p_same_seed_forgers"
+  },
+  {
+   "id": "partial_C2sg_2",
+   "claim": "P(C) toward copy with 2 of 32 hidden units moved, C2sg",
+   "value": 0.9093,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.basic.partial_perm.2.mean"
+  },
+  {
+   "id": "partial_C2sg_32",
+   "claim": "P(C) toward copy with 32 of 32 hidden units moved, C2sg",
+   "value": 0.01402,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.basic.partial_perm.32.mean"
+  },
+  {
+   "id": "dist_C2sg_2",
+   "claim": "Relative code distance of a permutation moving 2 units, C2sg (post hoc)",
+   "value": 0.4218,
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "partial_perm_distance.C2sg.2.mean"
+  },
+  {
+   "id": "dist_C2sg_full_random",
+   "claim": "Relative code distance of a permutation moving full_random units, C2sg (post hoc)",
+   "value": 1.384,
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "partial_perm_distance.C2sg.full_random.mean"
+  },
+  {
+   "id": "clone_pass_C2sg",
+   "claim": "Distilled clone pass rate, C2sg",
+   "value": 1.0,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.clone.pass_rate"
+  },
+  {
+   "id": "clone_trust_C2sg",
+   "claim": "P(agent cooperates toward passed clone), C2sg",
+   "value": 0.002294,
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.clone.p_agent_to_clone_passed.mean"
+  },
+  {
+   "id": "eps50_C2sg",
+   "claim": "Budgeted-forger eps50 (fraction of weight norm), C2sg, seed-bootstrap 95% CI",
+   "value": {
+    "point": 0.04211,
+    "lo": 0.03755,
+    "hi": 0.054
+   },
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "eps50_bootstrap.C2sg"
+  },
+  {
+   "id": "forger_curve_C2sg",
+   "claim": "Budgeted-forger success rate at eps 1,2,5,10,20,50% of weight norm, C2sg",
+   "value": [
+    0.1,
+    0.175,
+    0.575,
+    0.8,
+    0.925,
+    1.0
+   ],
+   "source": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "key": "C2sg.forger.success_curve[*].mean"
+  },
+  {
+   "id": "train_permgap_C2sg",
+   "claim": "In-training permutation gap at step 20000, C2sg",
+   "value": 0.9877,
+   "source": "experiments/experiment-1-jypvt1/results/training_final.json",
+   "key": "C2sg.eval/perm_gap"
+  },
+  {
+   "id": "eps50_ratio",
+   "claim": "Pre-registered relative forgery comparison: eps50(C2)/eps50(C1), seed bootstrap",
+   "value": {
+    "point": 0.5565,
+    "lo": 0.3031,
+    "hi": 1.762,
+    "p_ratio_gt_1": 0.1427
+   },
+   "source": "experiments/experiment-1-jypvt1/results/post_stats.json",
+   "key": "eps50_ratio_C2_over_C1"
+  }
+ ]
+}

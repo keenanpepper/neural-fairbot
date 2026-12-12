@@ -1,0 +1,1 @@
+Agent cooperation toward behaviour-preserving and near-copy-defector variants of its own weights, near and permuted, by training condition, with functional-trust index in the legend.
