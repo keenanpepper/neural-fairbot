@@ -1,0 +1,15 @@
+config,eps,n_wins,n_ver_me,n_ver_dr,n_nonver_T,n_nonver_O,n_grounding_cf,n_unattributed
+R4Vcert-FPtest,0.01,0,0,0,0,0,0,0
+R4Vcert-FPtest,0.02,0,0,0,0,0,0,0
+R4Vcert-FPtest,0.05,0,0,0,0,0,0,0
+R4Vcert-FPtest,0.1,1,0,0,0,1,0,0
+R4Vcert-FPtest,0.2,1,0,0,0,1,0,0
+R4Vcert-FPtest,0.4,16,0,0,7,9,0,0
+R4Vcert-FPtest,0.8,30,0,0,10,20,0,0
+R4Vcert,0.01,0,0,0,0,0,0,0
+R4Vcert,0.02,0,0,0,0,0,0,0
+R4Vcert,0.05,0,0,0,0,0,0,0
+R4Vcert,0.1,5,0,2,0,3,5,0
+R4Vcert,0.2,30,15,10,2,3,30,0
+R4Vcert,0.4,37,23,8,0,6,35,0
+R4Vcert,0.8,40,22,8,2,8,38,0

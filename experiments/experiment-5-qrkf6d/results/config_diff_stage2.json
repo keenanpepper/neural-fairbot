@@ -1,0 +1,124 @@
+{
+ "s012": {
+  "differences": {
+   "fp_eps": {
+    "round4": "<absent>",
+    "round5": 0.0001
+   },
+   "fp_kmax": {
+    "round4": "<absent>",
+    "round5": 30
+   },
+   "ground": {
+    "round4": "opt",
+    "round5": "fp"
+   },
+   "warm_opt": {
+    "round4": "<absent>",
+    "round5": 0
+   }
+  },
+  "identical": [
+   "D",
+   "chunk",
+   "ckpt_every",
+   "cold_every",
+   "device",
+   "f_burst",
+   "f_refresh",
+   "f_step_div",
+   "keep_every",
+   "lam",
+   "log_every",
+   "lr",
+   "max_minutes",
+   "mode",
+   "nl",
+   "nr_each",
+   "radii",
+   "refresh",
+   "steps",
+   "w_cross",
+   "w_def",
+   "w_fb",
+   "w_pres",
+   "w_rock",
+   "w_tdef",
+   "w_team",
+   "walk_lr_cold",
+   "walk_lr_warm",
+   "walk_steps_cold",
+   "walk_steps_warm",
+   "wandb",
+   "wandb_project",
+   "z0",
+   "zpen"
+  ],
+  "seeds_round4": "0,1,2",
+  "seeds_round5": "0,1,2"
+ },
+ "s34": {
+  "differences": {
+   "fp_eps": {
+    "round4": "<absent>",
+    "round5": 0.0001
+   },
+   "fp_kmax": {
+    "round4": "<absent>",
+    "round5": 30
+   },
+   "ground": {
+    "round4": "opt",
+    "round5": "fp"
+   },
+   "warm_opt": {
+    "round4": "<absent>",
+    "round5": 0
+   }
+  },
+  "identical": [
+   "D",
+   "chunk",
+   "ckpt_every",
+   "cold_every",
+   "device",
+   "f_burst",
+   "f_refresh",
+   "f_step_div",
+   "keep_every",
+   "lam",
+   "log_every",
+   "lr",
+   "max_minutes",
+   "mode",
+   "nl",
+   "nr_each",
+   "radii",
+   "refresh",
+   "steps",
+   "w_cross",
+   "w_def",
+   "w_fb",
+   "w_pres",
+   "w_rock",
+   "w_tdef",
+   "w_team",
+   "walk_lr_cold",
+   "walk_lr_warm",
+   "walk_steps_cold",
+   "walk_steps_warm",
+   "wandb",
+   "wandb_project",
+   "z0",
+   "zpen"
+  ],
+  "seeds_round4": "3,4",
+  "seeds_round5": "3,4"
+ },
+ "not_in_args": {
+  "grounding": "round 4: optimistic g = [+8, -8]; round 5: greatest fixed point (agent5.World5, eps 1e-4, K_max 30)",
+  "a_me_constraint": "round 4: none (all trained agents ended with a_me in [1.148, 2.168]); round 5: forward pass uses max(a_me, 0) for every code, learners projected to a_me >= 0 after each Adam step",
+  "init": "identical: learners init with generator seed 4000 + s (paired per seed); training generator seed 77000 + 100*mode + first seed, same as round 4",
+  "code": "train5.py is train4.py with the marked R5 edits only (diff: src/train4.py vs src/train5.py)"
+ }
+}

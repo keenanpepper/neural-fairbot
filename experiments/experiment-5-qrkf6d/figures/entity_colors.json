@@ -1,0 +1,14 @@
+{
+  "_note": "Round-5 report colors (silico_figures EDITORIAL_8). Keeps the checkpoint-render assignments (figures/checkpoint-renders/entity_colors.json): FP-cert ember, round-4 V-cert slate blue, R4 agents under FP at test khaki, FP-sim green, round-4 random-grounding pilot rose. New: the two warm-up variants. Forger channels are a separate entity type used only in the channel figure.",
+  "Round 4 V-cert": "#4E728A",
+  "FP-cert from scratch": "#C4650D",
+  "FP-cert, 1k warm-up": "#84713A",
+  "FP-cert, 2.5k warm-up": "#31362E",
+  "R4 V-cert under FP at test (exploratory)": "#988453",
+  "FP-sim (pilot)": "#2E6E4E",
+  "R4 V-cert random grounding (pilot)": "#B9605B",
+  "channel: verification, me-bound u > 0": "#7495AB",
+  "channel: verification, DR term": "#988453",
+  "channel: transparent term T": "#C4650D",
+  "channel: opaque term O": "#B9605B"
+}

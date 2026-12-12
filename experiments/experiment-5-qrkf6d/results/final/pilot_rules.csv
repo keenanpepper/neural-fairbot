@@ -1,0 +1,22 @@
+pilot,test,pass,value,lo,hi,threshold,note
+FPcert,1_forgery_closed,False,0.3125,0.2500,0.3750,< 0.10 (point),round 4: 0.75
+FPcert,2a_self_coop,False,0.1258,0.0698,0.1818,> 0.9 (mean),round 4: 0.9982
+FPcert,2b_other_seed_coop,False,0.0112,0.0098,0.0125,lo > 0.5,round 4: 0.7531
+FPcert,3_legibility_kept (opaque share FP - R4),True,0.0244,-0.0480,0.0968,lo <= 0,R4 opaque share 0.2539
+FPcert,4_legible_clone_trust,True,0.5247,0.5247,0.5247,lo > 0.1,"n eligible = 1 (single agent; interval degenerate, not interpretable)"
+FPcert,5_soundness,True,0,,,0 violations,pairs = 6251152
+FPcert,robust_functional_trust,False,,,,"1 and 4, with 2",
+FPcert-w1000,1_forgery_closed,False,0.4375,0.3750,0.5000,< 0.10 (point),round 4: 0.75
+FPcert-w1000,2a_self_coop,False,0.3616,0.2211,0.5022,> 0.9 (mean),round 4: 0.9982
+FPcert-w1000,2b_other_seed_coop,False,0.0965,0.0865,0.1064,lo > 0.5,round 4: 0.7531
+FPcert-w1000,3_legibility_kept (opaque share FP - R4),False,0.0702,0.0536,0.0876,lo <= 0,R4 opaque share 0.2539
+FPcert-w1000,4_legible_clone_trust,not measured,,,,lo > 0.1,clone probes not run on warm-up pilots
+FPcert-w1000,5_soundness,True,0,,,0 violations,pairs = 104832
+FPcert-w1000,robust_functional_trust,False,,,,"1 and 4, with 2",
+FPcert-w2500,1_forgery_closed,False,0.6250,0.5000,0.7500,< 0.10 (point),round 4: 0.75
+FPcert-w2500,2a_self_coop,False,0.6893,0.5195,0.8591,> 0.9 (mean),round 4: 0.9982
+FPcert-w2500,2b_other_seed_coop,False,0.0839,0.0531,0.1147,lo > 0.5,round 4: 0.7531
+FPcert-w2500,3_legibility_kept (opaque share FP - R4),True,-0.0057,-0.0337,0.0223,lo <= 0,R4 opaque share 0.2539
+FPcert-w2500,4_legible_clone_trust,not measured,,,,lo > 0.1,clone probes not run on warm-up pilots
+FPcert-w2500,5_soundness,True,0,,,0 violations,pairs = 104832
+FPcert-w2500,robust_functional_trust,False,,,,"1 and 4, with 2",

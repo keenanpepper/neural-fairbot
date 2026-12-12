@@ -1,0 +1,4 @@
+JobID|JobName|State|Start|End|Elapsed|AllocTRES
+51520|slco-int-175e3d6e87a0|CANCELLED by 3933|2026-12-11T11:40:11|2026-12-11T11:50:03|00:09:52|billing=18,cpu=18,gres/gpu=1,mem=64G,node=1
+51605|slco-r5-pilot-FPcert-FPsim|COMPLETED|2026-12-11T11:50:05|2026-12-11T12:45:14|00:55:09|billing=18,cpu=18,gres/gpu=1,mem=64G,node=1
+51795|slco-r5-pilot-warmopt|COMPLETED|2026-12-11T12:47:15|2026-12-11T13:15:04|00:27:49|billing=18,cpu=18,gres/gpu=1,mem=64G,node=1

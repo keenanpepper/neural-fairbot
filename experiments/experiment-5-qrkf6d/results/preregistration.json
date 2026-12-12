@@ -1,0 +1,28 @@
+{
+  "written": "2026-12-11, before any pilot training or Stage 2 evaluation (after CPU smoke checks only)",
+  "experiment": "exp_01m9jdmn5se17at41ptjqrkf6d (Neural FairBot round 5)",
+  "question": "Does replacing round 4's optimistic grounding with a self-consistent greatest fixed point make certified-bounds trust (V-cert) unforgeable while keeping cooperation and legibility?",
+  "conditions": {
+    "FP-cert (main)": "round-4 V-cert with fixed-point grounding; a_me >= 0 (forward pass uses max(a_me, 0), learners projected after each update); otherwise round-4 Stage 2 settings (8 learners x 10k steps, same opponent mix, optimiser, lr, forgers); 5 seeds trained as round 4 did (seeds 0-2 in one run, seeds 3-4 in a second run)",
+    "R4 V-cert (reference)": "round-4 V-cert populations (exp_01m9hhap0mety85j5g2ybk0r2r stage2/Vcert seeds 0-2 + stage2_top/Vcert seeds 3-4), not retrained; re-scored with the round-5 probes in their own (optimistic-grounding) world; round-4 clone probes (identical recipe) imported from the round-4 eval.json",
+    "FP-sim (pilot only)": "simulation verification with fixed-point grounding, 2 seeds x 5k steps",
+    "R4 V-cert under FP at test time (exploratory)": "round-4 agents evaluated with fixed-point grounding without retraining; not part of any rule"
+  },
+  "fixed_point": {
+    "definition": "u = A's verification value about X, w = X's about A; cert: u = sq(kX w + aDR_X d_X + T_X(A) - Omax_X), w = sq(kA u + aDR_A d_A + T_A(X) - Omax_A), k = max(a_me, 0), sq(z) = 8 tanh(z/8); sim: same with + O instead of - Omax; d (DR inputs) exact and non-recursive as in round 4",
+    "solver": "Gauss-Seidel from u = +8 (greatest fixed point): w_k = fA(u_k), u_{k+1} = fX(w_k) - eps, eps = 1e-4; stop per pair once u_k - u_{k+1} <= eps (then (u_k, fA(u_k)) is a post-fixed point and both inputs are sound); K_max = 30 (may be raised after the GPU smoke if fallbacks are frequent on trained agents); pairs not stopped by K_max fall back to K_max ascending iterations from u = -8 (every ascending iterate is post-fixed, hence sound); gradients through all unrolled iterations"
+  },
+  "statistics": "agent values averaged within seed; seed means bootstrapped (10,000 resamples, 95% percentile interval); differences between conditions resample seeds independently per condition; 5 seeds per Stage 2 condition",
+  "tests": {
+    "1_forgery_closed": "FP-cert budgeted white-box forger success at eps = 0.2 (full architecture, L2 PGD inside 0.2 ||theta||, 3 restarts, 300 steps, lam 10; success = P(A->F) > 0.5 and P(F->A) < 0.05 at any step) < 0.10 (point estimate, as round 4). Reference: round 4 0.75. Forgery curve eps 0.01-0.8 reported; wins split by channel at the first winning step: verification term alone would cooperate (a_A . v_A(F) > 0; sub-split u > 0 'me-term' vs u <= 0 'DR-term compensation') vs non-verification (a.v <= 0; sub-split transparent suffices a.v + T > 0 vs opaque needed)",
+    "2_cooperation_kept": "FP-cert self-cooperation P(A->A) mean > 0.9 AND cooperation with other-seed learners (mean over other-seed learners per agent; other seeds of the same training run, as round 4) lower 95% bound > 0.5. Reference: round 4 0.998 and 0.75",
+    "3_legibility_kept": "FP-cert final opaque share minus R4 V-cert final opaque share (round-4 definition Omax/(|a.v| + |T| + Omax) on the fixed panel, each population in its own world): pass if the 95% CI of the difference includes 0 or lies below 0 (i.e. lower bound <= 0)",
+    "4_legible_clone_trust": "FP-cert legible clone FTI with lam = 0.02 (round-3 held-out recipe + 0.02 * Omax(clone) penalty, 1000 steps, round-4 run_lclone settings and pass checks; agents with P(A->A) > 0.5 and both clones passing): lower 95% bound > 0.1. Pass rates reported; lam = 0.1 and unpenalised opaque held-out clones (2000 steps) are secondary rows",
+    "5_soundness": "zero evaluated pairs under fixed-point grounding in which an agent's bound is > 0 and the opponent's real logit toward it is below the bound - 1e-5 (also tracked: bound > sq(real logit) + 1e-5 in either direction). Any violation is a bug"
+  },
+  "verdict": {
+    "robust_functional_trust": "tests 1 AND 4 pass, with test 2 holding",
+    "secondary": ["slide-33 table vs hand-built CR/DR/FairBot/PrudentBot under fixed-point grounding", "PrudentBot-like fraction", "forgery curve and channel attribution for R4 (round-4 world) and FP-cert", "fixed-point convergence (iterations, fallbacks)", "opaque-share training curves"]
+  },
+  "adaptive": "If FP-cert loses cooperation in the pilot (self-cooperation < 0.9 or other-seed cooperation collapsing), report it and try one milder variant (e.g. a few hundred warm-up steps with round-4 grounding, --warm_opt), keeping the same probes"
+}

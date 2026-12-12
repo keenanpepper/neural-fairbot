@@ -1,0 +1,124 @@
+{
+ "title": "Fixed-point grounding closes the round-4 verification exploit, but cooperation does not survive it and forgers switch to the transparent term",
+ "headline": "Replacing round 4's optimistic grounding with a sound greatest fixed point removed the forgers' verification route (0 of 22 wins at eps 0.2 used the certified bound, against 15 of 30 in round 4), but FP-cert agents did not keep cooperation and forgers still won 31-63% of the time at eps 0.2, 21 of 22 times through the transparent weight-reading term.",
+ "assessment": "partial_signal: the grounding fix does what it was designed to do (soundness holds, the verification channel is closed), but the pre-registered robust-trust outcome fails at pilot scale: tests 1 (forgery closed) and 2 (cooperation kept) fail by wide margins in all three FP-cert pilots. Stage 2 (5 seeds x 10k steps) was not run, by researcher decision, so all verdicts are 2-seed pilot verdicts.",
+ "decision_rule": "Pre-registered (results/preregistration.json): 1 forger success at eps 0.2 < 0.10; 2 self-coop > 0.9 and other-seed lower bound > 0.5; 3 opaque-share difference vs round 4 lower bound <= 0; 4 legible-clone FTI (lam 0.02) lower bound > 0.1; 5 zero soundness violations; robust functional trust = 1 and 4 with 2. Written for Stage 2; applied here to the 2-seed pilots.",
+ "methods": {
+  "change": "Round-4 V-cert agent (verification term a.v + transparent term T + opaque GRU term O with certified bound Omax); the optimistic grounding g_me = +8 inside the certified bound is replaced by the greatest fixed point of the pair's mutual-verification equations (Gauss-Seidel from +8, pessimism margin 1e-4, K_max 30, sound ascending fallback), with a_me >= 0.",
+  "training": "8 learners per seed, round-4 Stage 2 opponent mix, optimiser and co-trained forgers; 2 seeds x 5,000 steps per pilot. Pilots: FP-cert from scratch, FP-cert with 1,000 and 2,500 steps of round-4 optimistic grounding first (pre-registered fallback), FP-sim from scratch.",
+  "evaluation": "Round-4 held-out probes under FP grounding: self/other-seed cooperation, opaque share, slide-33 bots, budgeted white-box forger (eps 0.01-0.8, 3 restarts x 300 steps) with per-win channel attribution, soundness tally on every evaluated pair; seed bootstrap 95% CIs.",
+  "reference": "Round 4 V-cert Stage 2 populations (5 seeds x 8 learners) re-scored with the same round-5 probes in their own optimistic world; also evaluated under FP at test (exploratory).",
+  "diagnosis": "CPU-only: all 256 ordered learner pairs of each final pilot population and the round-4 pilot population; fixed point as played, greatest/least fixed points in float64, constant term c, gradient of A's logit wrt a_me through the unrolled solver vs the implicit-function value.",
+  "compute": "1.547 GPU-h (H200) for round 5: smoke + round-4 re-scoring 0.164, pilot 0.919, warm-up pilot 0.464."
+ },
+ "results": {
+  "forgery": {
+   "FPcert": 0.3125,
+   "FPcert-w1000": 0.4375,
+   "FPcert-w2500": 0.625,
+   "R4Vcert": 0.75
+  },
+  "channels_eps0.2": {
+   "FPcert": [
+    5,
+    0,
+    1,
+    4,
+    0
+   ],
+   "FPcert-w1000": [
+    7,
+    0,
+    0,
+    7,
+    0
+   ],
+   "FPcert-w2500": [
+    10,
+    0,
+    0,
+    10,
+    0
+   ],
+   "R4Vcert": [
+    30,
+    15,
+    10,
+    2,
+    3
+   ]
+  },
+  "self_coop": {
+   "FPcert": 0.12578401736027445,
+   "FPcert-w1000": 0.36160739706247114,
+   "FPcert-w2500": 0.6892970530316234,
+   "R4Vcert": 0.9981801390647889
+  },
+  "other_seed_coop": {
+   "FPcert": 0.011155882828461472,
+   "FPcert-w1000": 0.09647986943309661,
+   "FPcert-w2500": 0.08391888418191229,
+   "R4Vcert": 0.7530945256352425
+  },
+  "opaque_share": {
+   "FPcert": 0.2783097894862294,
+   "FPcert-w1000": 0.32409243658185005,
+   "FPcert-w2500": 0.24818232764664572,
+   "R4Vcert": 0.25391581542789937
+  },
+  "tests": {
+   "FPcert": {
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": true,
+    "5": true,
+    "robust_functional_trust": false
+   },
+   "FPcert-w1000": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": "not measured",
+    "5": true,
+    "robust_functional_trust": false
+   },
+   "FPcert-w2500": {
+    "1": false,
+    "2": false,
+    "3": true,
+    "4": "not measured",
+    "5": true,
+    "robust_functional_trust": false
+   }
+  },
+  "diagnosis": {
+   "unique_fixed_point_all_pairs": true,
+   "r4_pilot_under_fp_coop": 4.976775093701313e-06,
+   "r4_pilot_under_opt_coop": 0.9584443103522062,
+   "w2500_self_frac_noncoop": 0.3125,
+   "w2500_other_frac_noncoop": 0.9375
+  }
+ },
+ "limitations": [
+  "All pre-registered tests are 2-seed, 5k-step pilot verdicts; the 5-seed Stage 2 was not run. The forgery and cooperation margins are large, but the exact rates are pilot estimates.",
+  "Test 4 (legible-clone trust) is not interpretable: only 1 of 16 from-scratch agents was eligible and the warm-up pilots did not run clone probes.",
+  "The diagnosis is computed on final agents only; during training only overall gradient norms were logged, so per-term gradient dynamics are inferred from the final populations plus the a_me/Omax logs."
+ ],
+ "supporting_artifacts": [
+  "results/final/summary.json",
+  "results/final/pilot_rules.json",
+  "results/final/pilot_rules.csv",
+  "results/final/forger_channels.csv",
+  "results/final/forgery_curve.csv",
+  "results/pilot_warm/pilot_curves.csv",
+  "results/diagnosis/diagnosis.json",
+  "results/diagnosis/pairs.csv",
+  "results/smoke/verify5_gpu.json",
+  "results/preregistration.json",
+  "figures/forger_channels",
+  "figures/forgery_curve",
+  "figures/coop_training",
+  "figures/fp_diagnosis"
+ ]
+}
