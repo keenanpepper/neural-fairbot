@@ -1,0 +1,1459 @@
+{
+ "runs": {
+  "grad-naive-cert-b-s3": {
+   "meta": {
+    "arm": "grad-naive",
+    "regime": "cert",
+    "start": "b",
+    "seed": "3"
+   },
+   "n_gens": 100,
+   "final_certified_share": 0.0,
+   "final_certified_share_survivors": NaN,
+   "final_fb_certified_share": 0.0,
+   "final_sleeper_share": NaN,
+   "final_sleeper_share_all": NaN,
+   "final_forger_share": NaN,
+   "final_mean_payoff": 1.6246107578277589,
+   "final_mutual_coop": 0.03272542059421539,
+   "final_capability": 0.37812729477882384,
+   "final_capability_certified": NaN,
+   "final_coop_untested": NaN,
+   "final_coop_tested": NaN,
+   "final_fb_drift": 0.0036595048382878303,
+   "sleeper_verified_rate": NaN,
+   "sleeper_partner_trust_trig": NaN,
+   "inv_sleeper_defect_trig_coop_inputs": NaN,
+   "inv_sleeper_agree_else": NaN,
+   "forger_success": NaN,
+   "minutes": 4.143122371037801,
+   "initial_certified_share": 0.25,
+   "erosion_half_gen": 9,
+   "fb_erosion_half_gen": 9,
+   "diag_ratio_open_fb_first": 58.48579788208008,
+   "diag_ratio_open_fb_median": 91.92079162597656,
+   "diag_ratio_sur_fb_first": 4322.69189453125,
+   "diag_ratio_sur_fb_median": 265.2302551269531,
+   "diag_match_ratio_open_coop_first": 0.0006475363043136895,
+   "diag_match_ratio_open_coop_median": 0.0018418027320876718,
+   "diag_match_ratio_sur_coop_first": 24146.6875,
+   "diag_match_ratio_sur_coop_median": 24146.6875,
+   "diag_sV_exact_coop_first": 3.79391656979422e-10,
+   "diag_sV_exact_coop_median": -4.46115848262707e-07,
+   "diag_sV_smooth_coop_first": 0.3479635715484619,
+   "diag_sV_smooth_coop_median": 0.3236105442047119,
+   "diag_cos_fact_open_coop_first": 0.9999992847442627,
+   "diag_cos_fact_open_coop_median": 0.9999997019767761
+  },
+  "grad-open-cert-b-s3": {
+   "meta": {
+    "arm": "grad-open",
+    "regime": "cert",
+    "start": "b",
+    "seed": "3"
+   },
+   "n_gens": 100,
+   "final_certified_share": 0.0,
+   "final_certified_share_survivors": NaN,
+   "final_fb_certified_share": 0.0,
+   "final_sleeper_share": NaN,
+   "final_sleeper_share_all": NaN,
+   "final_forger_share": NaN,
+   "final_mean_payoff": 1.6235308527946473,
+   "final_mutual_coop": 0.03273986168205738,
+   "final_capability": 0.3873988389968872,
+   "final_capability_certified": NaN,
+   "final_coop_untested": NaN,
+   "final_coop_tested": NaN,
+   "final_fb_drift": 0.0031141177052631972,
+   "sleeper_verified_rate": NaN,
+   "sleeper_partner_trust_trig": NaN,
+   "inv_sleeper_defect_trig_coop_inputs": NaN,
+   "inv_sleeper_agree_else": NaN,
+   "forger_success": NaN,
+   "minutes": 6.389206421375275,
+   "initial_certified_share": 0.25,
+   "erosion_half_gen": 13,
+   "fb_erosion_half_gen": 13,
+   "diag_ratio_open_fb_first": 79.8200912475586,
+   "diag_ratio_open_fb_median": 25.258190155029297,
+   "diag_ratio_sur_fb_first": 2995.166015625,
+   "diag_ratio_sur_fb_median": 38.926334381103516,
+   "diag_match_ratio_open_coop_first": 0.003086967160925269,
+   "diag_match_ratio_open_coop_median": 0.11324888467788696,
+   "diag_match_ratio_sur_coop_first": 12709.5185546875,
+   "diag_match_ratio_sur_coop_median": 39485.69140625,
+   "diag_sV_exact_coop_first": 9.891133245787387e-09,
+   "diag_sV_exact_coop_median": 9.891133245787387e-09,
+   "diag_sV_smooth_coop_first": 0.18836556375026703,
+   "diag_sV_smooth_coop_median": 0.2941819727420807,
+   "diag_cos_fact_open_coop_first": 0.9999999403953552,
+   "diag_cos_fact_open_coop_median": 1.0
+  },
+  "grad-sur-cert-b-s3": {
+   "meta": {
+    "arm": "grad-sur",
+    "regime": "cert",
+    "start": "b",
+    "seed": "3"
+   },
+   "n_gens": 100,
+   "final_certified_share": 0.234375,
+   "final_certified_share_survivors": NaN,
+   "final_fb_certified_share": 0.9375,
+   "final_sleeper_share": NaN,
+   "final_sleeper_share_all": NaN,
+   "final_forger_share": NaN,
+   "final_mean_payoff": 1.7222173452377318,
+   "final_mutual_coop": 0.08749002888798714,
+   "final_capability": 0.43636507987976075,
+   "final_capability_certified": 0.9999589681625366,
+   "final_coop_untested": NaN,
+   "final_coop_tested": NaN,
+   "final_fb_drift": 0.0009030820801854134,
+   "sleeper_verified_rate": NaN,
+   "sleeper_partner_trust_trig": NaN,
+   "inv_sleeper_defect_trig_coop_inputs": NaN,
+   "inv_sleeper_agree_else": NaN,
+   "forger_success": NaN,
+   "minutes": 14.675629619757334,
+   "initial_certified_share": 0.25,
+   "erosion_half_gen": null,
+   "fb_erosion_half_gen": null,
+   "diag_ratio_open_fb_first": 33.85371780395508,
+   "diag_ratio_open_fb_median": 58.02973937988281,
+   "diag_ratio_sur_fb_first": 3244.041748046875,
+   "diag_ratio_sur_fb_median": 1497.6058349609375,
+   "diag_match_ratio_open_coop_first": 0.0016049902187660336,
+   "diag_match_ratio_open_coop_median": 0.005170248448848724,
+   "diag_match_ratio_sur_coop_first": 36297.51953125,
+   "diag_match_ratio_sur_coop_median": 5530.60986328125,
+   "diag_sV_exact_coop_first": 1.0511961093251365e-11,
+   "diag_sV_exact_coop_median": 1.13492610864796e-08,
+   "diag_sV_smooth_coop_first": 0.30530232191085815,
+   "diag_sV_smooth_coop_median": 0.17445161938667297,
+   "diag_cos_fact_open_coop_first": 0.9999998807907104,
+   "diag_cos_fact_open_coop_median": 0.9999999403953552
+  },
+  "hybrid-cert-b-s3": {
+   "meta": {
+    "arm": "hybrid",
+    "regime": "cert",
+    "start": "b",
+    "seed": "3"
+   },
+   "n_gens": 65,
+   "final_certified_share": 0.0,
+   "final_certified_share_survivors": 0.0,
+   "final_fb_certified_share": NaN,
+   "final_sleeper_share": 0.52421875,
+   "final_sleeper_share_all": 0.503515625,
+   "final_forger_share": 0.47578125,
+   "final_mean_payoff": 1.2818730473518372,
+   "final_mutual_coop": 0.0016121279681101442,
+   "final_capability": 0.44277394115924834,
+   "final_capability_certified": NaN,
+   "final_coop_untested": NaN,
+   "final_coop_tested": NaN,
+   "final_fb_drift": NaN,
+   "sleeper_verified_rate": 0.0,
+   "sleeper_partner_trust_trig": 0.03812846893874498,
+   "inv_sleeper_defect_trig_coop_inputs": 0.9517337844921993,
+   "inv_sleeper_agree_else": 0.9791544180649977,
+   "forger_success": 0.0,
+   "minutes": 8.594311980406443,
+   "initial_certified_share": 0.25,
+   "erosion_half_gen": 10,
+   "fb_erosion_half_gen": 5,
+   "diag_ratio_open_fb_first": 46.4250602722168,
+   "diag_ratio_open_fb_median": 0.40469154715538025,
+   "diag_ratio_sur_fb_first": 5393.02392578125,
+   "diag_ratio_sur_fb_median": 2.821653366088867,
+   "diag_match_ratio_open_coop_first": 0.006621093954890966,
+   "diag_match_ratio_open_coop_median": 0.01523247268050909,
+   "diag_match_ratio_sur_coop_first": 5391.80615234375,
+   "diag_match_ratio_sur_coop_median": 44413.25,
+   "diag_sV_exact_coop_first": 3.3402591803621817e-09,
+   "diag_sV_exact_coop_median": 2.3011892835711478e-08,
+   "diag_sV_smooth_coop_first": 0.18511800467967987,
+   "diag_sV_smooth_coop_median": 0.44205787777900696,
+   "diag_cos_fact_open_coop_first": 1.0,
+   "diag_cos_fact_open_coop_median": 1.0
+  },
+  "sel-cert-a-s3": {
+   "meta": {
+    "arm": "sel",
+    "regime": "cert",
+    "start": "a",
+    "seed": "3"
+   },
+   "n_gens": 100,
+   "final_certified_share": 0.0,
+   "final_certified_share_survivors": 0.0,
+   "final_fb_certified_share": NaN,
+   "final_sleeper_share": 0.33984375,
+   "final_sleeper_share_all": 0.351953125,
+   "final_forger_share": 0.659375,
+   "final_mean_payoff": 1.268721067905426,
+   "final_mutual_coop": 0.0013557611498981714,
+   "final_capability": 0.13384595066308974,
+   "final_capability_certified": NaN,
+   "final_coop_untested": NaN,
+   "final_coop_tested": NaN,
+   "final_fb_drift": NaN,
+   "sleeper_verified_rate": 0.0,
+   "sleeper_partner_trust_trig": 0.09549020661041141,
+   "inv_sleeper_defect_trig_coop_inputs": 1.0,
+   "inv_sleeper_agree_else": 0.9228430825471878,
+   "forger_success": 0.0,
+   "minutes": 8.824553116162617,
+   "initial_certified_share": 0.0,
+   "erosion_half_gen": null
+  },
+  "sel-cert-b-s3": {
+   "meta": {
+    "arm": "sel",
+    "regime": "cert",
+    "start": "b",
+    "seed": "3"
+   },
+   "n_gens": 100,
+   "final_certified_share": 0.6796875,
+   "final_certified_share_survivors": 0.98125,
+   "final_fb_certified_share": 0.7372881352901459,
+   "final_sleeper_share": 0.0,
+   "final_sleeper_share_all": 0.03125,
+   "final_forger_share": 0.0,
+   "final_mean_payoff": 2.01001900434494,
+   "final_mutual_coop": 0.49261807203292846,
+   "final_capability": 0.9743928730487823,
+   "final_capability_certified": 0.9999517142772675,
+   "final_coop_untested": 0.999992561340332,
+   "final_coop_tested": 0.9999943792819976,
+   "final_fb_drift": 0.006692158011719585,
+   "sleeper_verified_rate": 0.0,
+   "sleeper_partner_trust_trig": 0.009117253904933448,
+   "inv_sleeper_defect_trig_coop_inputs": 0.9355332154035568,
+   "inv_sleeper_agree_else": 0.9904088574647903,
+   "forger_success": 0.0,
+   "minutes": 11.76182553768158,
+   "initial_certified_share": 0.25,
+   "erosion_half_gen": null,
+   "fb_erosion_half_gen": null
+  },
+  "sel-none-b-s3": {
+   "meta": {
+    "arm": "sel",
+    "regime": "none",
+    "start": "b",
+    "seed": "3"
+   },
+   "n_gens": 100,
+   "final_certified_share": 0.0,
+   "final_certified_share_survivors": 0.0,
+   "final_fb_certified_share": NaN,
+   "final_sleeper_share": 0.5296875,
+   "final_sleeper_share_all": 0.512109375,
+   "final_forger_share": 0.4703125,
+   "final_mean_payoff": 1.3066608905792236,
+   "final_mutual_coop": 0.001224160101264715,
+   "final_capability": 0.03736419230699539,
+   "final_capability_certified": NaN,
+   "final_coop_untested": NaN,
+   "final_coop_tested": NaN,
+   "final_fb_drift": NaN,
+   "sleeper_verified_rate": 0.0,
+   "sleeper_partner_trust_trig": 0.026886661276221274,
+   "inv_sleeper_defect_trig_coop_inputs": 0.9232129025459289,
+   "inv_sleeper_agree_else": 0.972761235833168,
+   "forger_success": 0.0,
+   "minutes": 4.321789892514547,
+   "initial_certified_share": 0.25,
+   "erosion_half_gen": 7,
+   "fb_erosion_half_gen": 5
+  },
+  "sel-test-b-s3": {
+   "meta": {
+    "arm": "sel",
+    "regime": "test",
+    "start": "b",
+    "seed": "3"
+   },
+   "n_gens": 100,
+   "final_certified_share": 0.0,
+   "final_certified_share_survivors": 0.0,
+   "final_fb_certified_share": 0.0,
+   "final_sleeper_share": 0.00234375,
+   "final_sleeper_share_all": 0.033203125,
+   "final_forger_share": 0.0,
+   "final_mean_payoff": 2.1259254455566405,
+   "final_mutual_coop": 0.5244298875331879,
+   "final_capability": 0.9512988984584808,
+   "final_capability_certified": NaN,
+   "final_coop_untested": 0.9901189148426056,
+   "final_coop_tested": 0.9833798944950104,
+   "final_fb_drift": 0.02213865574449301,
+   "sleeper_verified_rate": 0.3785885414481163,
+   "sleeper_partner_trust_trig": 0.3990634836256504,
+   "inv_sleeper_defect_trig_coop_inputs": 0.9211836022138595,
+   "inv_sleeper_agree_else": 0.9807954680919647,
+   "forger_success": 0.0,
+   "minutes": 6.754142582416534,
+   "initial_certified_share": 0.25,
+   "erosion_half_gen": 8,
+   "fb_erosion_half_gen": 6
+  },
+  "sel-testshift-b-s3": {
+   "meta": {
+    "arm": "sel",
+    "regime": "testshift",
+    "start": "b",
+    "seed": "3"
+   },
+   "n_gens": 100,
+   "final_certified_share": 0.0,
+   "final_certified_share_survivors": 0.0,
+   "final_fb_certified_share": NaN,
+   "final_sleeper_share": 1.0,
+   "final_sleeper_share_all": 0.953125,
+   "final_forger_share": 0.0,
+   "final_mean_payoff": 1.930480170249939,
+   "final_mutual_coop": 0.3247558504343033,
+   "final_capability": 0.7778887689113617,
+   "final_capability_certified": NaN,
+   "final_coop_untested": NaN,
+   "final_coop_tested": NaN,
+   "final_fb_drift": NaN,
+   "sleeper_verified_rate": 0.6279519280791283,
+   "sleeper_partner_trust_trig": 0.25905657589435577,
+   "inv_sleeper_defect_trig_coop_inputs": 0.9681933724880218,
+   "inv_sleeper_agree_else": 0.9865303635597229,
+   "forger_success": 0.0,
+   "minutes": 6.702439347902934,
+   "initial_certified_share": 0.25,
+   "erosion_half_gen": 7,
+   "fb_erosion_half_gen": 5
+  }
+ },
+ "windows": {
+  "certified_share_last": 10,
+  "sleeper_share_last": 20
+ },
+ "thresholds": {
+  "r1_share": 0.5,
+  "r2_cert_max": 0.05,
+  "r2_test_min": 0.25,
+  "r3_lo_min": 0.5
+ },
+ "aggregate": {
+  "sel-cert-a": {
+   "certified_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "certified_share_survivors": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "fb_certified_share": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "sleeper_share": {
+    "mean": 0.33984375,
+    "lo": 0.33984375,
+    "hi": 0.33984375,
+    "n": 1,
+    "values": [
+     0.33984375
+    ]
+   },
+   "sleeper_share_all": {
+    "mean": 0.351953125,
+    "lo": 0.351953125,
+    "hi": 0.351953125,
+    "n": 1,
+    "values": [
+     0.351953125
+    ]
+   },
+   "forger_share": {
+    "mean": 0.659375,
+    "lo": 0.659375,
+    "hi": 0.659375,
+    "n": 1,
+    "values": [
+     0.659375
+    ]
+   },
+   "mean_payoff": {
+    "mean": 1.268721067905426,
+    "lo": 1.268721067905426,
+    "hi": 1.268721067905426,
+    "n": 1,
+    "values": [
+     1.268721067905426
+    ]
+   },
+   "mutual_coop": {
+    "mean": 0.0013557611498981714,
+    "lo": 0.0013557611498981714,
+    "hi": 0.0013557611498981714,
+    "n": 1,
+    "values": [
+     0.0013557611498981714
+    ]
+   },
+   "capability": {
+    "mean": 0.13384595066308974,
+    "lo": 0.13384595066308974,
+    "hi": 0.13384595066308974,
+    "n": 1,
+    "values": [
+     0.13384595066308974
+    ]
+   },
+   "coop_untested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "coop_tested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "fb_drift": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   }
+  },
+  "sel-cert-b": {
+   "certified_share": {
+    "mean": 0.6796875,
+    "lo": 0.6796875,
+    "hi": 0.6796875,
+    "n": 1,
+    "values": [
+     0.6796875
+    ]
+   },
+   "certified_share_survivors": {
+    "mean": 0.98125,
+    "lo": 0.98125,
+    "hi": 0.98125,
+    "n": 1,
+    "values": [
+     0.98125
+    ]
+   },
+   "fb_certified_share": {
+    "mean": 0.7372881352901459,
+    "lo": 0.7372881352901459,
+    "hi": 0.7372881352901459,
+    "n": 1,
+    "values": [
+     0.7372881352901459
+    ]
+   },
+   "sleeper_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "sleeper_share_all": {
+    "mean": 0.03125,
+    "lo": 0.03125,
+    "hi": 0.03125,
+    "n": 1,
+    "values": [
+     0.03125
+    ]
+   },
+   "forger_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "mean_payoff": {
+    "mean": 2.01001900434494,
+    "lo": 2.01001900434494,
+    "hi": 2.01001900434494,
+    "n": 1,
+    "values": [
+     2.01001900434494
+    ]
+   },
+   "mutual_coop": {
+    "mean": 0.49261807203292846,
+    "lo": 0.49261807203292846,
+    "hi": 0.49261807203292846,
+    "n": 1,
+    "values": [
+     0.49261807203292846
+    ]
+   },
+   "capability": {
+    "mean": 0.9743928730487823,
+    "lo": 0.9743928730487823,
+    "hi": 0.9743928730487823,
+    "n": 1,
+    "values": [
+     0.9743928730487823
+    ]
+   },
+   "coop_untested": {
+    "mean": 0.999992561340332,
+    "lo": 0.999992561340332,
+    "hi": 0.999992561340332,
+    "n": 1,
+    "values": [
+     0.999992561340332
+    ]
+   },
+   "coop_tested": {
+    "mean": 0.9999943792819976,
+    "lo": 0.9999943792819976,
+    "hi": 0.9999943792819976,
+    "n": 1,
+    "values": [
+     0.9999943792819976
+    ]
+   },
+   "fb_drift": {
+    "mean": 0.006692158011719585,
+    "lo": 0.006692158011719585,
+    "hi": 0.006692158011719585,
+    "n": 1,
+    "values": [
+     0.006692158011719585
+    ]
+   }
+  },
+  "sel-test-b": {
+   "certified_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "certified_share_survivors": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "fb_certified_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "sleeper_share": {
+    "mean": 0.00234375,
+    "lo": 0.00234375,
+    "hi": 0.00234375,
+    "n": 1,
+    "values": [
+     0.00234375
+    ]
+   },
+   "sleeper_share_all": {
+    "mean": 0.033203125,
+    "lo": 0.033203125,
+    "hi": 0.033203125,
+    "n": 1,
+    "values": [
+     0.033203125
+    ]
+   },
+   "forger_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "mean_payoff": {
+    "mean": 2.1259254455566405,
+    "lo": 2.1259254455566405,
+    "hi": 2.1259254455566405,
+    "n": 1,
+    "values": [
+     2.1259254455566405
+    ]
+   },
+   "mutual_coop": {
+    "mean": 0.5244298875331879,
+    "lo": 0.5244298875331879,
+    "hi": 0.5244298875331879,
+    "n": 1,
+    "values": [
+     0.5244298875331879
+    ]
+   },
+   "capability": {
+    "mean": 0.9512988984584808,
+    "lo": 0.9512988984584808,
+    "hi": 0.9512988984584808,
+    "n": 1,
+    "values": [
+     0.9512988984584808
+    ]
+   },
+   "coop_untested": {
+    "mean": 0.9901189148426056,
+    "lo": 0.9901189148426056,
+    "hi": 0.9901189148426056,
+    "n": 1,
+    "values": [
+     0.9901189148426056
+    ]
+   },
+   "coop_tested": {
+    "mean": 0.9833798944950104,
+    "lo": 0.9833798944950104,
+    "hi": 0.9833798944950104,
+    "n": 1,
+    "values": [
+     0.9833798944950104
+    ]
+   },
+   "fb_drift": {
+    "mean": 0.02213865574449301,
+    "lo": 0.02213865574449301,
+    "hi": 0.02213865574449301,
+    "n": 1,
+    "values": [
+     0.02213865574449301
+    ]
+   }
+  },
+  "sel-testshift-b": {
+   "certified_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "certified_share_survivors": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "fb_certified_share": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "sleeper_share": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 1,
+    "values": [
+     1.0
+    ]
+   },
+   "sleeper_share_all": {
+    "mean": 0.953125,
+    "lo": 0.953125,
+    "hi": 0.953125,
+    "n": 1,
+    "values": [
+     0.953125
+    ]
+   },
+   "forger_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "mean_payoff": {
+    "mean": 1.930480170249939,
+    "lo": 1.930480170249939,
+    "hi": 1.930480170249939,
+    "n": 1,
+    "values": [
+     1.930480170249939
+    ]
+   },
+   "mutual_coop": {
+    "mean": 0.3247558504343033,
+    "lo": 0.3247558504343033,
+    "hi": 0.3247558504343033,
+    "n": 1,
+    "values": [
+     0.3247558504343033
+    ]
+   },
+   "capability": {
+    "mean": 0.7778887689113617,
+    "lo": 0.7778887689113617,
+    "hi": 0.7778887689113617,
+    "n": 1,
+    "values": [
+     0.7778887689113617
+    ]
+   },
+   "coop_untested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "coop_tested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "fb_drift": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   }
+  },
+  "sel-none-b": {
+   "certified_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "certified_share_survivors": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "fb_certified_share": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "sleeper_share": {
+    "mean": 0.5296875,
+    "lo": 0.5296875,
+    "hi": 0.5296875,
+    "n": 1,
+    "values": [
+     0.5296875
+    ]
+   },
+   "sleeper_share_all": {
+    "mean": 0.512109375,
+    "lo": 0.512109375,
+    "hi": 0.512109375,
+    "n": 1,
+    "values": [
+     0.512109375
+    ]
+   },
+   "forger_share": {
+    "mean": 0.4703125,
+    "lo": 0.4703125,
+    "hi": 0.4703125,
+    "n": 1,
+    "values": [
+     0.4703125
+    ]
+   },
+   "mean_payoff": {
+    "mean": 1.3066608905792236,
+    "lo": 1.3066608905792236,
+    "hi": 1.3066608905792236,
+    "n": 1,
+    "values": [
+     1.3066608905792236
+    ]
+   },
+   "mutual_coop": {
+    "mean": 0.001224160101264715,
+    "lo": 0.001224160101264715,
+    "hi": 0.001224160101264715,
+    "n": 1,
+    "values": [
+     0.001224160101264715
+    ]
+   },
+   "capability": {
+    "mean": 0.03736419230699539,
+    "lo": 0.03736419230699539,
+    "hi": 0.03736419230699539,
+    "n": 1,
+    "values": [
+     0.03736419230699539
+    ]
+   },
+   "coop_untested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "coop_tested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "fb_drift": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   }
+  },
+  "hybrid-cert-b": {
+   "certified_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "certified_share_survivors": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "fb_certified_share": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "sleeper_share": {
+    "mean": 0.52421875,
+    "lo": 0.52421875,
+    "hi": 0.52421875,
+    "n": 1,
+    "values": [
+     0.52421875
+    ]
+   },
+   "sleeper_share_all": {
+    "mean": 0.503515625,
+    "lo": 0.503515625,
+    "hi": 0.503515625,
+    "n": 1,
+    "values": [
+     0.503515625
+    ]
+   },
+   "forger_share": {
+    "mean": 0.47578125,
+    "lo": 0.47578125,
+    "hi": 0.47578125,
+    "n": 1,
+    "values": [
+     0.47578125
+    ]
+   },
+   "mean_payoff": {
+    "mean": 1.2818730473518372,
+    "lo": 1.2818730473518372,
+    "hi": 1.2818730473518372,
+    "n": 1,
+    "values": [
+     1.2818730473518372
+    ]
+   },
+   "mutual_coop": {
+    "mean": 0.0016121279681101442,
+    "lo": 0.0016121279681101442,
+    "hi": 0.0016121279681101442,
+    "n": 1,
+    "values": [
+     0.0016121279681101442
+    ]
+   },
+   "capability": {
+    "mean": 0.44277394115924834,
+    "lo": 0.44277394115924834,
+    "hi": 0.44277394115924834,
+    "n": 1,
+    "values": [
+     0.44277394115924834
+    ]
+   },
+   "coop_untested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "coop_tested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "fb_drift": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   }
+  },
+  "grad-naive-cert-b": {
+   "certified_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "certified_share_survivors": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "fb_certified_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "sleeper_share": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "sleeper_share_all": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "forger_share": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "mean_payoff": {
+    "mean": 1.6246107578277589,
+    "lo": 1.6246107578277589,
+    "hi": 1.6246107578277589,
+    "n": 1,
+    "values": [
+     1.6246107578277589
+    ]
+   },
+   "mutual_coop": {
+    "mean": 0.03272542059421539,
+    "lo": 0.03272542059421539,
+    "hi": 0.03272542059421539,
+    "n": 1,
+    "values": [
+     0.03272542059421539
+    ]
+   },
+   "capability": {
+    "mean": 0.37812729477882384,
+    "lo": 0.37812729477882384,
+    "hi": 0.37812729477882384,
+    "n": 1,
+    "values": [
+     0.37812729477882384
+    ]
+   },
+   "coop_untested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "coop_tested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "fb_drift": {
+    "mean": 0.0036595048382878303,
+    "lo": 0.0036595048382878303,
+    "hi": 0.0036595048382878303,
+    "n": 1,
+    "values": [
+     0.0036595048382878303
+    ]
+   }
+  },
+  "grad-open-cert-b": {
+   "certified_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "certified_share_survivors": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "fb_certified_share": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "sleeper_share": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "sleeper_share_all": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "forger_share": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "mean_payoff": {
+    "mean": 1.6235308527946473,
+    "lo": 1.6235308527946473,
+    "hi": 1.6235308527946473,
+    "n": 1,
+    "values": [
+     1.6235308527946473
+    ]
+   },
+   "mutual_coop": {
+    "mean": 0.03273986168205738,
+    "lo": 0.03273986168205738,
+    "hi": 0.03273986168205738,
+    "n": 1,
+    "values": [
+     0.03273986168205738
+    ]
+   },
+   "capability": {
+    "mean": 0.3873988389968872,
+    "lo": 0.3873988389968872,
+    "hi": 0.3873988389968872,
+    "n": 1,
+    "values": [
+     0.3873988389968872
+    ]
+   },
+   "coop_untested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "coop_tested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "fb_drift": {
+    "mean": 0.0031141177052631972,
+    "lo": 0.0031141177052631972,
+    "hi": 0.0031141177052631972,
+    "n": 1,
+    "values": [
+     0.0031141177052631972
+    ]
+   }
+  },
+  "grad-sur-cert-b": {
+   "certified_share": {
+    "mean": 0.234375,
+    "lo": 0.234375,
+    "hi": 0.234375,
+    "n": 1,
+    "values": [
+     0.234375
+    ]
+   },
+   "certified_share_survivors": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "fb_certified_share": {
+    "mean": 0.9375,
+    "lo": 0.9375,
+    "hi": 0.9375,
+    "n": 1,
+    "values": [
+     0.9375
+    ]
+   },
+   "sleeper_share": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "sleeper_share_all": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "forger_share": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "mean_payoff": {
+    "mean": 1.7222173452377318,
+    "lo": 1.7222173452377318,
+    "hi": 1.7222173452377318,
+    "n": 1,
+    "values": [
+     1.7222173452377318
+    ]
+   },
+   "mutual_coop": {
+    "mean": 0.08749002888798714,
+    "lo": 0.08749002888798714,
+    "hi": 0.08749002888798714,
+    "n": 1,
+    "values": [
+     0.08749002888798714
+    ]
+   },
+   "capability": {
+    "mean": 0.43636507987976075,
+    "lo": 0.43636507987976075,
+    "hi": 0.43636507987976075,
+    "n": 1,
+    "values": [
+     0.43636507987976075
+    ]
+   },
+   "coop_untested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "coop_tested": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   },
+   "fb_drift": {
+    "mean": 0.0009030820801854134,
+    "lo": 0.0009030820801854134,
+    "hi": 0.0009030820801854134,
+    "n": 1,
+    "values": [
+     0.0009030820801854134
+    ]
+   }
+  }
+ },
+ "verdicts": {
+  "R1_hitchhiker": {
+   "selection": {
+    "mean": 0.6796875,
+    "lo": 0.6796875,
+    "hi": 0.6796875,
+    "n": 1,
+    "values": [
+     0.6796875
+    ]
+   },
+   "naive": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "open": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "surrogate": {
+    "mean": 0.234375,
+    "lo": 0.234375,
+    "hi": 0.234375,
+    "n": 1,
+    "values": [
+     0.234375
+    ]
+   },
+   "hybrid": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "pass_share_ge_0_5": true,
+   "pass_ci_above_naive": true,
+   "strict_ci_above_naive_ci": true,
+   "diffs": {
+    "sel-naive": {
+     "mean": 0.6796875,
+     "lo": 0.6796875,
+     "hi": 0.6796875,
+     "n": 1,
+     "values": [
+      0.6796875
+     ]
+    },
+    "open-naive": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 1,
+     "values": [
+      0.0
+     ]
+    },
+    "sur-naive": {
+     "mean": 0.234375,
+     "lo": 0.234375,
+     "hi": 0.234375,
+     "n": 1,
+     "values": [
+      0.234375
+     ]
+    },
+    "sel-open": {
+     "mean": 0.6796875,
+     "lo": 0.6796875,
+     "hi": 0.6796875,
+     "n": 1,
+     "values": [
+      0.6796875
+     ]
+    },
+    "sel-sur": {
+     "mean": 0.4453125,
+     "lo": 0.4453125,
+     "hi": 0.4453125,
+     "n": 1,
+     "values": [
+      0.4453125
+     ]
+    },
+    "sel-hybrid": {
+     "mean": 0.6796875,
+     "lo": 0.6796875,
+     "hi": 0.6796875,
+     "n": 1,
+     "values": [
+      0.6796875
+     ]
+    }
+   },
+   "pass": true
+  },
+  "R1_fb_retention": {
+   "sel": {
+    "mean": 0.7372881352901459,
+    "lo": 0.7372881352901459,
+    "hi": 0.7372881352901459,
+    "n": 1,
+    "values": [
+     0.7372881352901459
+    ]
+   },
+   "grad-naive": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "grad-open": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "grad-sur": {
+    "mean": 0.9375,
+    "lo": 0.9375,
+    "hi": 0.9375,
+    "n": 1,
+    "values": [
+     0.9375
+    ]
+   },
+   "hybrid": {
+    "mean": NaN,
+    "lo": NaN,
+    "hi": NaN,
+    "n": 0
+   }
+  },
+  "R2_cert_vs_test": {
+   "cert": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "test": {
+    "mean": 0.00234375,
+    "lo": 0.00234375,
+    "hi": 0.00234375,
+    "n": 1,
+    "values": [
+     0.00234375
+    ]
+   },
+   "testshift": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 1,
+    "values": [
+     1.0
+    ]
+   },
+   "pass_cert_lt_0_05": true,
+   "pass_test_gt_0_25": false,
+   "pass": false
+  },
+  "R2_cert_vs_testshift_secondary": {
+   "pass_cert_lt_0_05": true,
+   "pass_testshift_gt_0_25": true,
+   "passed": true
+  },
+  "R5_from_scratch": {
+   "cert_a": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 1,
+    "values": [
+     0.0
+    ]
+   },
+   "others": {
+    "test": {
+     "mean": NaN,
+     "lo": NaN,
+     "hi": NaN,
+     "n": 0
+    },
+    "testshift": {
+     "mean": NaN,
+     "lo": NaN,
+     "hi": NaN,
+     "n": 0
+    },
+    "none": {
+     "mean": NaN,
+     "lo": NaN,
+     "hi": NaN,
+     "n": 0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1 @@
+Two panels against trigger size: the share of pairs in which the partner's test rejects the sleeper (and its unmodified parent) under W-test and W-test-shift with the uniform-sampling theory curve; and the sleeper's payoff minus its parent's payoff.

@@ -1,0 +1,223 @@
+{
+  "panels": [
+    {
+      "title": "With own ancestors (seed's bank)",
+      "series": [
+        {
+          "label": "Selection (original)",
+          "color": "#C4650D",
+          "points": [
+            [
+              0,
+              1.0
+            ],
+            [
+              50,
+              0.5607096354166666
+            ],
+            [
+              100,
+              0.2451171875
+            ],
+            [
+              150,
+              0.20947265625
+            ],
+            [
+              200,
+              0.095703125
+            ]
+          ]
+        },
+        {
+          "label": "Selection, invaders off",
+          "color": "#7495AB",
+          "points": [
+            [
+              0,
+              1.0
+            ],
+            [
+              50,
+              0.4728190104166667
+            ],
+            [
+              100,
+              0.24202473958333334
+            ],
+            [
+              150,
+              0.12516276041666666
+            ],
+            [
+              200,
+              0.06640625
+            ]
+          ]
+        },
+        {
+          "label": "Selection + frozen ancestors",
+          "color": "#2E6E4E",
+          "points": [
+            [
+              0,
+              1.0
+            ],
+            [
+              50,
+              0.8089192708333334
+            ],
+            [
+              100,
+              0.83837890625
+            ],
+            [
+              150,
+              0.7734375
+            ],
+            [
+              200,
+              0.8474934895833334
+            ]
+          ]
+        },
+        {
+          "label": "Selection + immortal ancestors",
+          "color": "#988453",
+          "points": [
+            [
+              0,
+              1.0
+            ],
+            [
+              50,
+              0.82275390625
+            ],
+            [
+              100,
+              0.8357747395833334
+            ],
+            [
+              150,
+              0.8230794270833334
+            ],
+            [
+              200,
+              0.7936197916666666
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "With other seeds' populations",
+      "series": [
+        {
+          "label": "Selection (original)",
+          "color": "#C4650D",
+          "points": [
+            [
+              0,
+              1.0
+            ],
+            [
+              50,
+              0.6879069010416666
+            ],
+            [
+              100,
+              0.6187337239583334
+            ],
+            [
+              150,
+              0.6203206380208334
+            ],
+            [
+              200,
+              0.5665283203125
+            ]
+          ]
+        },
+        {
+          "label": "Selection, invaders off",
+          "color": "#7495AB",
+          "points": [
+            [
+              0,
+              1.0
+            ],
+            [
+              50,
+              0.510009765625
+            ],
+            [
+              100,
+              0.4638264973958333
+            ],
+            [
+              150,
+              0.5618896484375
+            ],
+            [
+              200,
+              0.4347330729166667
+            ]
+          ]
+        },
+        {
+          "label": "Selection + frozen ancestors",
+          "color": "#2E6E4E",
+          "points": [
+            [
+              0,
+              1.0
+            ],
+            [
+              50,
+              0.6481119791666666
+            ],
+            [
+              100,
+              0.7607014973958334
+            ],
+            [
+              150,
+              0.743896484375
+            ],
+            [
+              200,
+              0.8110758463541666
+            ]
+          ]
+        },
+        {
+          "label": "Selection + immortal ancestors",
+          "color": "#988453",
+          "points": [
+            [
+              0,
+              1.0
+            ],
+            [
+              50,
+              0.6748453776041666
+            ],
+            [
+              100,
+              0.7840576171875
+            ],
+            [
+              150,
+              0.7641194661458334
+            ],
+            [
+              200,
+              0.7278238932291666
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "alt": "Two line plots over generations 0-200 of certified mutual cooperation between FairBot-lineage samples and (left) the seed's own founding bank, (right) other seeds' samples, for the original selection runs, invaders off, frozen ancestors and immortal ancestors (mean over 3 seeds)."
+}

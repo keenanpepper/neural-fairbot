@@ -1,0 +1,277 @@
+{
+  "metrics": [
+    {
+      "title": "Certified share (all agents)",
+      "values": {
+        "orig": {
+          "mean": 0.7351562500000001,
+          "per_seed": [
+            0.7296875,
+            0.7453125,
+            0.73046875
+          ]
+        },
+        "noinv": {
+          "mean": 0.7450520833333334,
+          "per_seed": [
+            0.70703125,
+            0.7546875,
+            0.7734375
+          ]
+        },
+        "anc": {
+          "mean": 0.7937500000000001,
+          "per_seed": [
+            0.8265625,
+            0.76953125,
+            0.78515625
+          ]
+        },
+        "imm": {
+          "mean": 0.78671875,
+          "per_seed": [
+            0.771875,
+            0.80703125,
+            0.78125
+          ]
+        }
+      },
+      "range": [
+        0,
+        1.02
+      ]
+    },
+    {
+      "title": "FairBot lineage certified",
+      "values": {
+        "orig": {
+          "mean": 0.797457625468572,
+          "per_seed": [
+            0.7915254175662995,
+            0.8084745764732361,
+            0.7923728823661804
+          ]
+        },
+        "noinv": {
+          "mean": 0.7690860013167063,
+          "per_seed": [
+            0.7298386931419373,
+            0.7790322422981262,
+            0.7983870685100556
+          ]
+        },
+        "anc": {
+          "mean": 0.861016947031021,
+          "per_seed": [
+            0.8966101706027985,
+            0.8347457587718964,
+            0.8516949117183685
+          ]
+        },
+        "imm": {
+          "mean": 0.85338982741038,
+          "per_seed": [
+            0.8372881412506104,
+            0.8754237234592438,
+            0.847457617521286
+          ]
+        }
+      },
+      "range": [
+        0,
+        1.02
+      ]
+    },
+    {
+      "title": "Residents x own ancestors",
+      "values": {
+        "orig": {
+          "mean": 0.109375,
+          "per_seed": [
+            0.1943359375,
+            0.08642578125,
+            0.04736328125
+          ]
+        },
+        "noinv": {
+          "mean": 0.08984375,
+          "per_seed": [
+            0.2294921875,
+            0.01025390625,
+            0.02978515625
+          ]
+        },
+        "anc": {
+          "mean": 0.9977213541666666,
+          "per_seed": [
+            0.99462890625,
+            0.9990234375,
+            0.99951171875
+          ]
+        },
+        "imm": {
+          "mean": 0.9986979166666666,
+          "per_seed": [
+            0.99951171875,
+            0.99853515625,
+            0.998046875
+          ]
+        }
+      },
+      "range": [
+        0,
+        1.02
+      ]
+    },
+    {
+      "title": "Residents x other seeds",
+      "values": {
+        "orig": {
+          "mean": 0.9786376953125,
+          "per_seed": [
+            0.9677734375,
+            0.987060546875,
+            0.9810791015625
+          ]
+        },
+        "noinv": {
+          "mean": 0.720703125,
+          "per_seed": [
+            0.460205078125,
+            0.730712890625,
+            0.97119140625
+          ]
+        },
+        "anc": {
+          "mean": 0.9990641276041666,
+          "per_seed": [
+            0.9990234375,
+            0.9996337890625,
+            0.99853515625
+          ]
+        },
+        "imm": {
+          "mean": 0.9857991536458334,
+          "per_seed": [
+            0.99267578125,
+            0.971923828125,
+            0.9927978515625
+          ]
+        }
+      },
+      "range": [
+        0,
+        1.02
+      ]
+    },
+    {
+      "title": "Drift from founder",
+      "values": {
+        "orig": {
+          "mean": 0.010118088343491156,
+          "per_seed": [
+            0.010584443528205156,
+            0.010281594190746545,
+            0.009488227311521769
+          ]
+        },
+        "noinv": {
+          "mean": 0.010201279260218145,
+          "per_seed": [
+            0.007556302007287741,
+            0.01203287672251463,
+            0.01101465905085206
+          ]
+        },
+        "anc": {
+          "mean": 0.009865258059774836,
+          "per_seed": [
+            0.007590456632897258,
+            0.011197703797370196,
+            0.010807613749057055
+          ]
+        },
+        "imm": {
+          "mean": 0.00811586252724131,
+          "per_seed": [
+            0.007417061179876327,
+            0.008853423781692982,
+            0.00807710262015462
+          ]
+        }
+      },
+      "range": [
+        0,
+        0.013
+      ]
+    },
+    {
+      "title": "Payoff in population matches",
+      "values": {
+        "orig": {
+          "mean": 2.195599397023519,
+          "per_seed": [
+            2.189721393585205,
+            2.2366446256637573,
+            2.1604321718215944
+          ]
+        },
+        "noinv": {
+          "mean": 2.236789449055989,
+          "per_seed": [
+            2.0784868478775023,
+            2.321738290786743,
+            2.3101432085037232
+          ]
+        },
+        "anc": {
+          "mean": 2.3643657048543294,
+          "per_seed": [
+            2.4481386661529543,
+            2.3033364534378054,
+            2.341621994972229
+          ]
+        },
+        "imm": {
+          "mean": 2.3488671859105428,
+          "per_seed": [
+            2.3017388820648192,
+            2.402735877037048,
+            2.342126798629761
+          ]
+        }
+      },
+      "range": [
+        0,
+        3
+      ]
+    }
+  ],
+  "conds": [
+    {
+      "key": "orig",
+      "label": "Selection (original)",
+      "short": "orig",
+      "color": "#C4650D"
+    },
+    {
+      "key": "noinv",
+      "label": "Selection, invaders off",
+      "short": "no inv.",
+      "color": "#7495AB"
+    },
+    {
+      "key": "anc",
+      "label": "Selection + frozen ancestors",
+      "short": "frozen",
+      "color": "#2E6E4E"
+    },
+    {
+      "key": "imm",
+      "label": "Selection + immortal ancestors",
+      "short": "immortal",
+      "color": "#988453"
+    }
+  ],
+  "alt": "Small multiples comparing the original selection runs with invaders off, frozen ancestors and immortal ancestors on certified share, FairBot-lineage certification, residents' certified mutual cooperation with their own ancestors and with other seeds' residents, drift from the founder, and mean payoff in population matches (excluding matches against kept ancestors) (bars: mean over 3 seeds; circles: seeds, or seed pairs for the cross-seed panel)."
+}

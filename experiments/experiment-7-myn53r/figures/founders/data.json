@@ -1,0 +1,150 @@
+{
+  "cats": [
+    {
+      "label": "Selection (original)",
+      "any": {
+        "mean": 1.0,
+        "per_seed": [
+          1,
+          1,
+          1
+        ]
+      },
+      "cert": {
+        "mean": 1.0,
+        "per_seed": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "label": "Selection, invaders off",
+      "any": {
+        "mean": 1.0,
+        "per_seed": [
+          1,
+          1,
+          1
+        ]
+      },
+      "cert": {
+        "mean": 1.0,
+        "per_seed": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "label": "Selection + frozen ancestors",
+      "any": {
+        "mean": 1.0,
+        "per_seed": [
+          1,
+          1,
+          1
+        ]
+      },
+      "cert": {
+        "mean": 1.0,
+        "per_seed": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "label": "Selection + immortal ancestors",
+      "any": {
+        "mean": 2.3333333333333335,
+        "per_seed": [
+          2,
+          1,
+          4
+        ]
+      },
+      "cert": {
+        "mean": 2.3333333333333335,
+        "per_seed": [
+          2,
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "label": "Gradient, surrogate",
+      "any": {
+        "mean": 32.0,
+        "per_seed": [
+          32,
+          32,
+          32
+        ]
+      },
+      "cert": {
+        "mean": 31.333333333333332,
+        "per_seed": [
+          31,
+          31,
+          32
+        ]
+      }
+    },
+    {
+      "label": "Gradient, open-source",
+      "any": {
+        "mean": 32.0,
+        "per_seed": [
+          32,
+          32,
+          32
+        ]
+      },
+      "cert": {
+        "mean": 0.0,
+        "per_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "label": "Gradient, naive",
+      "any": {
+        "mean": 32.0,
+        "per_seed": [
+          32,
+          32,
+          32
+        ]
+      },
+      "cert": {
+        "mean": 0.0,
+        "per_seed": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "bars": [
+    [
+      "any",
+      "Lineages with a surviving descendant",
+      "#7495AB"
+    ],
+    [
+      "cert",
+      "Lineages with a copy-certified descendant",
+      "#C4650D"
+    ]
+  ],
+  "alt": "Grouped bars of the number of the 32 founding FairBot lineages that still have a descendant, and that have a copy-certified descendant, at the end of each selection condition and gradient arm (mean over 3 seeds, seed values as open circles)."
+}

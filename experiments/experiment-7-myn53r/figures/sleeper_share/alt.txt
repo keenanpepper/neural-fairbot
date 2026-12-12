@@ -1,0 +1,1 @@
+Line chart of the sleeper-lineage share among survivors over generations under W-cert, W-test, W-test-shift and W-none, with the pre-registered 0.05 and 0.25 thresholds.

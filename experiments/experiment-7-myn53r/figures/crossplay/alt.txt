@@ -1,0 +1,1 @@
+Heatmaps of certified mutual cooperation between the residents of independently evolved populations (rows) and opponents from each population (columns); the diagonal is within-population.

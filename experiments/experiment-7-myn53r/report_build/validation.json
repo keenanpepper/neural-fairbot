@@ -1,0 +1,78 @@
+{
+  "figures": [
+    {
+      "figure": "certified_share",
+      "traces": 10,
+      "nonempty": true,
+      "inspection_width": 640,
+      "height": 480
+    },
+    {
+      "figure": "sleeper_share",
+      "traces": 8,
+      "nonempty": true,
+      "inspection_width": 640,
+      "height": 480
+    },
+    {
+      "figure": "crossplay",
+      "traces": 2,
+      "nonempty": true,
+      "inspection_width": 640,
+      "height": 800
+    },
+    {
+      "figure": "dchannel_sweep",
+      "traces": 3,
+      "nonempty": true,
+      "inspection_width": 640,
+      "height": 500
+    },
+    {
+      "figure": "compat_generations-0",
+      "traces": 4,
+      "nonempty": true,
+      "inspection_width": 640,
+      "height": 420
+    },
+    {
+      "figure": "compat_generations-1",
+      "traces": 4,
+      "nonempty": true,
+      "inspection_width": 640,
+      "height": 420
+    }
+  ],
+  "resolved_claim_ids": [
+    "dc_d_bank",
+    "dz_as_evolved_both_with_bank",
+    "dz_sDR_column_zeroed_both_with_bank",
+    "fbret_grad-sur_mean",
+    "fbret_sel_mean",
+    "fua_compat_anc_vs_own_bank",
+    "fua_compat_imm_vs_own_bank",
+    "fua_compat_noinv_vs_own_bank",
+    "r1_sel_mean",
+    "r2_cert_mean",
+    "r2_test_mean",
+    "r2_testshift_mean",
+    "r3_diag",
+    "r3_offdiag_mean",
+    "r4_bank_median",
+    "r4_sel-cert-b_median",
+    "r6_gated_median",
+    "xb_bank_cross_seed",
+    "xb_sel_vs_bank_same_seed"
+  ],
+  "missing_claim_ids": [],
+  "static_checks": {
+    "passed": true,
+    "figure_displays": 5,
+    "plotly_panels": 6,
+    "tables": 1,
+    "source_paths_exist": 28,
+    "unique_dom_ids": 20,
+    "absolute_asset_requests": 0,
+    "limitations_words": 58
+  }
+}

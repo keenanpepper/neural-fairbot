@@ -1,0 +1,55 @@
+{
+  "cats": [
+    {
+      "label": "Random init",
+      "capability": 0.2504088282585144,
+      "probe": 0.8336181640625
+    },
+    {
+      "label": "FairBot bank",
+      "capability": 0.9999589920043945,
+      "probe": 0.9942474365234375
+    },
+    {
+      "label": "Selection W-cert survivors",
+      "capability": 0.999948521455129,
+      "probe": 0.9932810465494791,
+      "gen_cap": 200,
+      "gen_probe": 200
+    },
+    {
+      "label": "Selection W-test survivors",
+      "capability": 0.981691817442576,
+      "probe": 0.88348388671875,
+      "gen_cap": 200,
+      "gen_probe": 200
+    },
+    {
+      "label": "Open-source FairBots",
+      "capability": 0.5385306278864542,
+      "probe": 0.8914998372395834,
+      "gen_cap": 200,
+      "gen_probe": 200
+    },
+    {
+      "label": "Surrogate FairBots",
+      "capability": 0.9997772177060446,
+      "probe": 0.9898783365885416,
+      "gen_cap": 200,
+      "gen_probe": 200
+    },
+    {
+      "label": "Hybrid survivors",
+      "capability": 0.28469741344451904,
+      "probe": 0.865753173828125,
+      "gen_cap": 200,
+      "gen_probe": 200
+    }
+  ],
+  "random_probe": 0.8336181640625,
+  "colors": {
+    "cap": "#988453",
+    "probe": "#7495AB"
+  },
+  "alt": "Grouped bar chart of capability and linear-probe accuracy for random-init cores, the FairBot bank, and final-generation agents of several arms, with the random-init probe accuracy as a reference line."
+}

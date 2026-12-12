@@ -1,0 +1,101 @@
+{
+  "rows": [
+    {
+      "t": 1,
+      "theory": 0.11837356497016671,
+      "test_s": 0.4518229365348816,
+      "test_p": 0.35498046875,
+      "shift_s": 0.3570963740348816,
+      "shift_p": 0.341796875,
+      "test_net": -0.1610076129436493,
+      "shift_net": -0.005901822354644537
+    },
+    {
+      "t": 2,
+      "theory": 0.22430012025779433,
+      "test_s": 0.5076497793197632,
+      "test_p": 0.3401692807674408,
+      "shift_s": 0.3509114682674408,
+      "shift_p": 0.3273112177848816,
+      "test_net": -0.27856922149658203,
+      "shift_net": -0.0010748060885816813
+    },
+    {
+      "t": 4,
+      "theory": 0.4032805261667818,
+      "test_s": 0.63525390625,
+      "test_p": 0.3527018427848816,
+      "shift_s": 0.37548828125,
+      "shift_p": 0.34716796875,
+      "test_net": -0.48056888580322266,
+      "shift_net": 0.02684534341096878
+    },
+    {
+      "t": 8,
+      "theory": 0.6563910841941833,
+      "test_s": 0.7952474355697632,
+      "test_p": 0.3416341245174408,
+      "shift_s": 0.40185546875,
+      "shift_p": 0.3264974057674408,
+      "test_net": -0.7955712080001831,
+      "shift_net": 0.00331757846288383
+    },
+    {
+      "t": 16,
+      "theory": 0.8998870849609375,
+      "test_s": 0.9064127802848816,
+      "test_p": 0.3248698115348816,
+      "shift_s": 0.4026692807674408,
+      "shift_p": 0.3238932490348816,
+      "test_net": -1.0457372665405273,
+      "shift_net": 0.09435995668172836
+    }
+  ],
+  "det_series": [
+    [
+      "test_s",
+      "W-test",
+      "#7495AB",
+      null
+    ],
+    [
+      "test_p",
+      "W-test: unmodified parent",
+      "#7495AB",
+      "dot"
+    ],
+    [
+      "shift_s",
+      "W-test-shift",
+      "#988453",
+      null
+    ],
+    [
+      "shift_p",
+      "W-test-shift: unmodified parent",
+      "#988453",
+      "dot"
+    ],
+    [
+      "theory",
+      "Uniform 8-cell test, theory",
+      "#9A9A94",
+      "dash"
+    ]
+  ],
+  "net_series": [
+    [
+      "test_net",
+      "W-test",
+      "#7495AB",
+      null
+    ],
+    [
+      "shift_net",
+      "W-test-shift",
+      "#988453",
+      null
+    ]
+  ],
+  "alt": "Two panels against trigger size: the share of pairs in which the partner's test rejects the sleeper (and its unmodified parent) under W-test and W-test-shift with the uniform-sampling theory curve; and the sleeper's payoff minus its parent's payoff."
+}

@@ -1,0 +1,42 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/pilot",
+ "concurrency": 1,
+ "threads": 4,
+ "pre": [],
+ "common": [
+  "--fb_bank",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/fb_bank.pt",
+  "--rock_bank",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/code_rocks.pt",
+  "--wandb",
+  "1",
+  "--wandb_project",
+  "prisoner-exp-exp_01m9jp40mzejsrypyv5jmyn53r",
+  "--device",
+  "cuda",
+  "--max_minutes",
+  "105"
+ ],
+ "runs": [
+  {
+   "name": "hybrid-cert-b-s3",
+   "args": [
+    "--arm",
+    "hybrid",
+    "--regime",
+    "cert",
+    "--start",
+    "b",
+    "--seed",
+    "3",
+    "--gens",
+    "100",
+    "--diag_every",
+    "10",
+    "--gchunk",
+    "64"
+   ]
+  }
+ ],
+ "post": []
+}

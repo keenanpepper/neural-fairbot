@@ -1,0 +1,18 @@
+{
+  "sel-cert (selection, certified verifier)": "#C4650D",
+  "grad-open (gradient through open-loop fixed point)": "#4E728A",
+  "grad-sur (gradient with smoothed fixed-point surrogate)": "#B9605B",
+  "hybrid (selection + gradient steps)": "#84713A",
+  "grad-naive (round-6 gradient)": "#31362E",
+  "sel-test (sampled-test verifier)": "#7495AB",
+  "sel-testshift (shifted-test verifier)": "#988453",
+  "sel-none (no verifier)": "#31362E",
+  "certified share metric": "#2E6E4E",
+  "capability metric": "#988453",
+  "probe accuracy metric": "#7495AB",
+  "ablation: selection original (post hoc figures)": "#C4650D",
+  "ablation: invaders off": "#7495AB",
+  "ablation: frozen ancestors kept": "#2E6E4E",
+  "ablation: immortal ancestors kept": "#988453",
+  "FairBot bank (founders)": "#31362E"
+}

@@ -1,0 +1,1 @@
+Grouped bars of the number of the 32 founding FairBot lineages that still have a descendant, and that have a copy-certified descendant, at the end of each selection condition and gradient arm (mean over 3 seeds, seed values as open circles).

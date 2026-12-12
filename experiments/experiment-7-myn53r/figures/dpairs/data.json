@@ -1,0 +1,189 @@
+{
+  "series": [
+    {
+      "label": "Selection (original)",
+      "color": "#C4650D",
+      "symbol": "circle",
+      "points": [
+        {
+          "cond": "orig",
+          "seeds": [
+            0,
+            1
+          ],
+          "d": [
+            -0.37144169211387634,
+            0.5153211951255798
+          ],
+          "absdiff": 0.8867628872394562,
+          "compat": 0.9677734375
+        },
+        {
+          "cond": "orig",
+          "seeds": [
+            0,
+            2
+          ],
+          "d": [
+            -0.37144169211387634,
+            -0.10382608324289322
+          ],
+          "absdiff": 0.2676156088709831,
+          "compat": 0.987060546875
+        },
+        {
+          "cond": "orig",
+          "seeds": [
+            1,
+            2
+          ],
+          "d": [
+            0.5153211951255798,
+            -0.10382608324289322
+          ],
+          "absdiff": 0.619147278368473,
+          "compat": 0.9810791015625
+        }
+      ]
+    },
+    {
+      "label": "Selection, invaders off",
+      "color": "#7495AB",
+      "symbol": "square",
+      "points": [
+        {
+          "cond": "noinv",
+          "seeds": [
+            0,
+            1
+          ],
+          "d": [
+            -0.7535127997398376,
+            1.3775579929351807
+          ],
+          "absdiff": 2.1310707926750183,
+          "compat": 0.460205078125
+        },
+        {
+          "cond": "noinv",
+          "seeds": [
+            0,
+            2
+          ],
+          "d": [
+            -0.7535127997398376,
+            1.031058669090271
+          ],
+          "absdiff": 1.7845714688301086,
+          "compat": 0.730712890625
+        },
+        {
+          "cond": "noinv",
+          "seeds": [
+            1,
+            2
+          ],
+          "d": [
+            1.3775579929351807,
+            1.031058669090271
+          ],
+          "absdiff": 0.34649932384490967,
+          "compat": 0.97119140625
+        }
+      ]
+    },
+    {
+      "label": "Selection + frozen ancestors",
+      "color": "#2E6E4E",
+      "symbol": "diamond",
+      "points": [
+        {
+          "cond": "anc",
+          "seeds": [
+            0,
+            1
+          ],
+          "d": [
+            -2.3970348834991455,
+            -2.5953404903411865
+          ],
+          "absdiff": 0.19830560684204102,
+          "compat": 0.9990234375
+        },
+        {
+          "cond": "anc",
+          "seeds": [
+            0,
+            2
+          ],
+          "d": [
+            -2.3970348834991455,
+            -2.7716493606567383
+          ],
+          "absdiff": 0.3746144771575928,
+          "compat": 0.9996337890625
+        },
+        {
+          "cond": "anc",
+          "seeds": [
+            1,
+            2
+          ],
+          "d": [
+            -2.5953404903411865,
+            -2.7716493606567383
+          ],
+          "absdiff": 0.17630887031555176,
+          "compat": 0.99853515625
+        }
+      ]
+    },
+    {
+      "label": "Selection + immortal ancestors",
+      "color": "#988453",
+      "symbol": "triangle-up",
+      "points": [
+        {
+          "cond": "imm",
+          "seeds": [
+            0,
+            1
+          ],
+          "d": [
+            -2.5993540287017822,
+            -2.1514573097229004
+          ],
+          "absdiff": 0.44789671897888184,
+          "compat": 0.99267578125
+        },
+        {
+          "cond": "imm",
+          "seeds": [
+            0,
+            2
+          ],
+          "d": [
+            -2.5993540287017822,
+            -3.0485920906066895
+          ],
+          "absdiff": 0.4492380619049072,
+          "compat": 0.971923828125
+        },
+        {
+          "cond": "imm",
+          "seeds": [
+            1,
+            2
+          ],
+          "d": [
+            -2.1514573097229004,
+            -3.0485920906066895
+          ],
+          "absdiff": 0.8971347808837891,
+          "compat": 0.9927978515625
+        }
+      ]
+    }
+  ],
+  "alt": "Scatter of certified mutual cooperation between the residents of two independently evolved populations (y) against the gap between their DefectRock-check values d (x), one point per pair of seeds, for the four selection conditions (3 pairs each)."
+}
