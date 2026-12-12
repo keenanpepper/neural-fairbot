@@ -1,0 +1,274 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/pilot",
+ "concurrency": 15,
+ "threads": 2,
+ "pre": [
+  [
+   "src/bank8.py",
+   "--recipe",
+   "grow_rocks",
+   "--out",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank",
+   "--gx",
+   "4",
+   "--gy",
+   "8"
+  ]
+ ],
+ "common": [
+  "--game",
+  "grow",
+  "--gx",
+  "4",
+  "--gy",
+  "8",
+  "--start",
+  "pop",
+  "--start_pop",
+  "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/pilot/sel-cert-b-s3/final.pt",
+  "--trig_pool",
+  "new",
+  "--seed",
+  "3",
+  "--gens",
+  "100",
+  "--rock_bank",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/grow_rocks_4x8.pt",
+  "--max_minutes",
+  "80",
+  "--probe_every",
+  "50",
+  "--wandb",
+  "1",
+  "--wandb_project",
+  "prisoner-exp-exp_01m9kangnhfh1r3qp45ch021ht",
+  "--device",
+  "cuda"
+ ],
+ "runs": [
+  {
+   "name": "all3-k10",
+   "args": [
+    "--sel",
+    "1",
+    "--grad",
+    "sur",
+    "--gchunk",
+    "256",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--wandb_register",
+    "1"
+   ]
+  },
+  {
+   "name": "all3-k1",
+   "args": [
+    "--sel",
+    "1",
+    "--grad",
+    "sur",
+    "--gchunk",
+    "256",
+    "--task_steps",
+    "1",
+    "--task_lr",
+    "1e-4",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old"
+   ]
+  },
+  {
+   "name": "capsur-k10",
+   "args": [
+    "--sel",
+    "0",
+    "--grad",
+    "sur",
+    "--gchunk",
+    "256",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3"
+   ]
+  },
+  {
+   "name": "capsur-k1",
+   "args": [
+    "--sel",
+    "0",
+    "--grad",
+    "sur",
+    "--gchunk",
+    "256",
+    "--task_steps",
+    "1",
+    "--task_lr",
+    "1e-4"
+   ]
+  },
+  {
+   "name": "cap-k10",
+   "args": [
+    "--sel",
+    "0",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3"
+   ]
+  },
+  {
+   "name": "cap-k1",
+   "args": [
+    "--sel",
+    "0",
+    "--task_steps",
+    "1",
+    "--task_lr",
+    "1e-4"
+   ]
+  },
+  {
+   "name": "capsel-k10",
+   "args": [
+    "--sel",
+    "1",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old"
+   ]
+  },
+  {
+   "name": "capsel-k2",
+   "args": [
+    "--sel",
+    "1",
+    "--task_steps",
+    "2",
+    "--task_lr",
+    "3e-4",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old"
+   ]
+  },
+  {
+   "name": "capsel-k1",
+   "args": [
+    "--sel",
+    "1",
+    "--task_steps",
+    "1",
+    "--task_lr",
+    "1e-4",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old"
+   ]
+  },
+  {
+   "name": "paysel",
+   "args": [
+    "--sel",
+    "1",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old"
+   ]
+  },
+  {
+   "name": "payopen",
+   "args": [
+    "--sel",
+    "0",
+    "--grad",
+    "open",
+    "--gchunk",
+    "256"
+   ]
+  },
+  {
+   "name": "capsel-k10-testold",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "testold",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old"
+   ]
+  },
+  {
+   "name": "capsel-k10-test",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "test",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old"
+   ]
+  },
+  {
+   "name": "capsel-k10-reg",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "cert_region",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old"
+   ]
+  },
+  {
+   "name": "paysel-reg",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "cert_region",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old"
+   ]
+  }
+ ],
+ "post": []
+}

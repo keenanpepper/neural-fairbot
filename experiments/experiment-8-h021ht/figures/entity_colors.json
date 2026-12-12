@@ -1,0 +1,70 @@
+{
+ "_note": "Report entity colors (Part C conditions from src/figdata8.py COND_STYLE; Part P series; grown-game FairBot reference). Dash styles distinguish variants that share a base color.",
+ "C:cap": {
+  "label": "capability training only",
+  "color": "#C4650D",
+  "dash": "solid"
+ },
+ "C:capsel": {
+  "label": "capability + selection",
+  "color": "#4E728A",
+  "dash": "solid"
+ },
+ "C:capsur": {
+  "label": "capability + surrogate gradient",
+  "color": "#2E6E4E",
+  "dash": "solid"
+ },
+ "C:all3": {
+  "label": "all three",
+  "color": "#988453",
+  "dash": "solid"
+ },
+ "C:paysel": {
+  "label": "payoff only, selection",
+  "color": "#7495AB",
+  "dash": "solid"
+ },
+ "C:payopen": {
+  "label": "payoff only, open gradient",
+  "color": "#B9605B",
+  "dash": "solid"
+ },
+ "C:capsel-test": {
+  "label": "capability + selection, sampled test",
+  "color": "#4E728A",
+  "dash": "dash"
+ },
+ "C:capsel-testold": {
+  "label": "capability + selection, old-region test",
+  "color": "#4E728A",
+  "dash": "dot"
+ },
+ "C:capsel-reg": {
+  "label": "capability + selection, per-region cert (fallback)",
+  "color": "#4E728A",
+  "dash": "dashdot"
+ },
+ "C:paysel-reg": {
+  "label": "payoff only, selection, per-region cert (fallback)",
+  "color": "#7495AB",
+  "dash": "dash"
+ },
+ "C:capcert-sel": {
+  "label": "certified-loss training + selection (exploratory)",
+  "color": "#84713A",
+  "dash": "solid"
+ },
+ "C:grow_fb": {
+  "label": "FairBots trained from scratch on the grown game (reference)",
+  "color": "#31362E"
+ },
+ "P:P-cr1": {
+  "label": "CooperateRock weight 1",
+  "color": "#4E728A"
+ },
+ "P:P-cr11": {
+  "label": "CooperateRock weight 11",
+  "color": "#C4650D"
+ }
+}

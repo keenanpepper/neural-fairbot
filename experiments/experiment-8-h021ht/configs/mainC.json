@@ -1,0 +1,718 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC",
+ "concurrency": 18,
+ "threads": 2,
+ "pre": [],
+ "common": [
+  "--game",
+  "grow",
+  "--gx",
+  "4",
+  "--gy",
+  "8",
+  "--start",
+  "pop",
+  "--trig_pool",
+  "new",
+  "--gens",
+  "200",
+  "--rock_bank",
+  "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/grow_rocks_4x8.pt",
+  "--max_minutes",
+  "270.0",
+  "--probe_every",
+  "50",
+  "--sur_K",
+  "8",
+  "--wandb",
+  "1",
+  "--wandb_project",
+  "prisoner-exp-exp_01m9kangnhfh1r3qp45ch021ht",
+  "--device",
+  "cuda"
+ ],
+ "runs": [
+  {
+   "name": "grow_fb",
+   "cmd": [
+    "src/bank8.py",
+    "--recipe",
+    "grow_fb",
+    "--out",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank",
+    "--n",
+    "64",
+    "--gx",
+    "4",
+    "--gy",
+    "8"
+   ]
+  },
+  {
+   "name": "C-all3-s0",
+   "args": [
+    "--sel",
+    "1",
+    "--grad",
+    "sur",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--gchunk",
+    "256",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "0",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt"
+   ]
+  },
+  {
+   "name": "C-all3-s1",
+   "args": [
+    "--sel",
+    "1",
+    "--grad",
+    "sur",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--gchunk",
+    "256",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "1",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s1/final.pt"
+   ]
+  },
+  {
+   "name": "C-all3-s2",
+   "args": [
+    "--sel",
+    "1",
+    "--grad",
+    "sur",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--gchunk",
+    "256",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "2",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s2/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsur-s0",
+   "args": [
+    "--sel",
+    "0",
+    "--grad",
+    "sur",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--gchunk",
+    "256",
+    "--seed",
+    "0",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt",
+    "--wandb_register",
+    "1"
+   ]
+  },
+  {
+   "name": "C-capsur-s1",
+   "args": [
+    "--sel",
+    "0",
+    "--grad",
+    "sur",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--gchunk",
+    "256",
+    "--seed",
+    "1",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s1/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsur-s2",
+   "args": [
+    "--sel",
+    "0",
+    "--grad",
+    "sur",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--gchunk",
+    "256",
+    "--seed",
+    "2",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s2/final.pt"
+   ]
+  },
+  {
+   "name": "C-capcert-sel-s0",
+   "args": [
+    "--sel",
+    "1",
+    "--task_loss",
+    "cert",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "0",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt"
+   ]
+  },
+  {
+   "name": "C-capcert-sel-s1",
+   "args": [
+    "--sel",
+    "1",
+    "--task_loss",
+    "cert",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "1",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s1/final.pt"
+   ]
+  },
+  {
+   "name": "C-capcert-sel-s2",
+   "args": [
+    "--sel",
+    "1",
+    "--task_loss",
+    "cert",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "2",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s2/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-reg-s0",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "cert_region",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "0",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-reg-s1",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "cert_region",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "1",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s1/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-reg-s2",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "cert_region",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "2",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s2/final.pt"
+   ]
+  },
+  {
+   "name": "C-paysel-reg-s0",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "cert_region",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "0",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt"
+   ]
+  },
+  {
+   "name": "C-paysel-reg-s1",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "cert_region",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "1",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s1/final.pt"
+   ]
+  },
+  {
+   "name": "C-paysel-reg-s2",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "cert_region",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "2",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s2/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-s0",
+   "args": [
+    "--sel",
+    "1",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "0",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-s1",
+   "args": [
+    "--sel",
+    "1",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "1",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s1/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-s2",
+   "args": [
+    "--sel",
+    "1",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "2",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s2/final.pt"
+   ]
+  },
+  {
+   "name": "C-paysel-s0",
+   "args": [
+    "--sel",
+    "1",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "0",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt"
+   ]
+  },
+  {
+   "name": "C-paysel-s1",
+   "args": [
+    "--sel",
+    "1",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "1",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s1/final.pt"
+   ]
+  },
+  {
+   "name": "C-paysel-s2",
+   "args": [
+    "--sel",
+    "1",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "2",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s2/final.pt"
+   ]
+  },
+  {
+   "name": "C-payopen-s0",
+   "args": [
+    "--sel",
+    "0",
+    "--grad",
+    "open",
+    "--gchunk",
+    "256",
+    "--seed",
+    "0",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt"
+   ]
+  },
+  {
+   "name": "C-payopen-s1",
+   "args": [
+    "--sel",
+    "0",
+    "--grad",
+    "open",
+    "--gchunk",
+    "256",
+    "--seed",
+    "1",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s1/final.pt"
+   ]
+  },
+  {
+   "name": "C-payopen-s2",
+   "args": [
+    "--sel",
+    "0",
+    "--grad",
+    "open",
+    "--gchunk",
+    "256",
+    "--seed",
+    "2",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s2/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-test-s0",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "test",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "0",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-test-s1",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "test",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "1",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s1/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-test-s2",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "test",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "2",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s2/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-testold-s0",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "testold",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "0",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-testold-s1",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "testold",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "1",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s1/final.pt"
+   ]
+  },
+  {
+   "name": "C-capsel-testold-s2",
+   "args": [
+    "--sel",
+    "1",
+    "--regime",
+    "testold",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "old",
+    "--seed",
+    "2",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s2/final.pt"
+   ]
+  },
+  {
+   "name": "C-cap-s0",
+   "args": [
+    "--sel",
+    "0",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--seed",
+    "0",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s0/final.pt"
+   ]
+  },
+  {
+   "name": "C-cap-s1",
+   "args": [
+    "--sel",
+    "0",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--seed",
+    "1",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s1/final.pt"
+   ]
+  },
+  {
+   "name": "C-cap-s2",
+   "args": [
+    "--sel",
+    "0",
+    "--task_steps",
+    "10",
+    "--task_lr",
+    "1e-3",
+    "--seed",
+    "2",
+    "--start_pop",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s2/final.pt"
+   ]
+  }
+ ],
+ "tasks": [
+  [
+   "grow_fb",
+   "C-all3-s1",
+   "C-capsur-s0",
+   "C-capsur-s1",
+   "C-capcert-sel-s0",
+   "C-capcert-sel-s2",
+   "C-capsel-reg-s2",
+   "C-paysel-reg-s1",
+   "C-capsel-s0",
+   "C-capsel-s2",
+   "C-paysel-s1",
+   "C-payopen-s0",
+   "C-payopen-s1",
+   "C-capsel-test-s0",
+   "C-capsel-test-s2",
+   "C-capsel-testold-s1",
+   "C-cap-s0",
+   "C-cap-s2"
+  ],
+  [
+   "C-all3-s0",
+   "C-all3-s2",
+   "C-capsur-s2",
+   "C-capcert-sel-s1",
+   "C-capsel-reg-s0",
+   "C-capsel-reg-s1",
+   "C-paysel-reg-s0",
+   "C-paysel-reg-s2",
+   "C-capsel-s1",
+   "C-paysel-s0",
+   "C-paysel-s2",
+   "C-payopen-s2",
+   "C-capsel-test-s1",
+   "C-capsel-testold-s0",
+   "C-capsel-testold-s2",
+   "C-cap-s1"
+  ]
+ ],
+ "post": [],
+ "k": 10,
+ "lr": "1e-3"
+}

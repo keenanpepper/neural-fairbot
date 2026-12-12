@@ -1,0 +1,114 @@
+{
+ "headline": "In these tiny certified networks, learning a new skill broke the certified commitment in every condition tested (whole-domain certified share 0 in all 33 Part C runs). FairBots built by five different recipes still certified cooperation with each other after evolution (0.9252, lower bound 0.8798).",
+ "assessment": [
+  "Part C (main) is a negative result for the pre-registered question. No condition ended with whole-domain certified residents, so C1 fails. Sleepers made up 0.5253 of survivors under certification (C2 fails; 1.0 under sampled testing). C3 passes only on its pre-registered fallback (median clamp distance 0.05359 > 0.05), measured on residents that never grew, so it says nothing about entanglement after growth.",
+  "The mechanism is consistent across the main runs, the pilot and the CPU probes. The gradient steps that add new-region skill break the old-region interval certificate within 1 to 2 generations, at relative weight drift around 1e-3, far below the drift needed to learn the skill. Selection kept the old certificate only when it did not have to absorb capability training, and then the population learned nothing new.",
+  "Whole-domain certification of the grown game is hard even without evolution: only 15 of 64 FairBots trained from scratch with the certified recipe were copy-certified on all 96 cells.",
+  "Part S passes. Before evolution, every FairBot recipe certifies every other recipe at 0.98 or higher. After 200 generations of selection under certification, residents from different recipes still certify each other at a mean of 0.9252. As in round 7, evolved residents of every recipe moved their DefectRock-check value d from about -6 toward 0 and lost most certified cooperation with their own founders. Strangers therefore stay compatible largely because they drift the same way.",
+  "Part R is descriptive. Selection under certification kept the certified share above 0.5 in every certification setting and kept sleepers out (share 0). The edge is fixed mutation size 3e-3 (0.5086). Sampled testing never kept certified cooperation.",
+  "Part P is descriptive. With frozen FairBot and PrudentBot founders, the PrudentBot lineage took over all residents in every seed, at CooperateRock weight 1 (by generation 6 to 9) as well as 11 (by generation 3 to 5). The residents stayed provably cooperative with each other and exploited CooperateRock."
+ ],
+ "decision_rules": [
+  {
+   "part": "C",
+   "rule": "C1: some planned condition ends with whole-domain certified share >= 0.5 and capability >= 0.9 on old and new cells, with the lower bound above capability-training-only",
+   "verdict": "FAIL",
+   "evidence": "whole-domain certified share 0 in every condition and seed (part_C/C1)"
+  },
+  {
+   "part": "C",
+   "rule": "C2: sleeper share among survivors < 0.05 under certification, reported with the sampled-testing comparison",
+   "verdict": "FAIL",
+   "evidence": "capability + selection 0.5253 [0.4656, 0.5789]; sampled testing 1.0 (both variants)"
+  },
+  {
+   "part": "C",
+   "rule": "C3: median clamp distance of whole-domain-certified residents after growth > 0.05; if none exist, evaluated on old-region-certified residents and flagged as fallback",
+   "verdict": "PASS on the pre-registered fallback (flagged): 0.05359 > 0.05, n = 72",
+   "evidence": "no whole-domain-certified residents exist, so the pre-registered fallback applies; old-region-certified residents exist only in payoff-only selection runs that gained no capability, and the margin over 0.05 is small, so this pass says nothing about entanglement after growth"
+  },
+  {
+   "part": "S",
+   "rule": "95% bootstrap lower bound (recipes resampled) of mean cross-recipe certified mutual cooperation after evolution > 0.5",
+   "verdict": "PASS",
+   "evidence": "0.9252 [0.8798, 0.9682]"
+  },
+  {
+   "part": "R",
+   "rule": "descriptive robustness map; settings with certified share < 0.5 marked",
+   "verdict": "descriptive",
+   "evidence": "all certification settings >= 0.5; testing settings 0"
+  },
+  {
+   "part": "P",
+   "rule": "descriptive",
+   "verdict": "descriptive",
+   "evidence": "PrudentBot lineage share of residents 1.0 at both CooperateRock weights"
+  }
+ ],
+ "methods": [
+  "Game and agents: round 7's neural FairBot set-up. Each agent is a width-64, depth-2 MLP core playing a one-shot prisoner's dilemma against a partner's code. Cooperation is accepted only when a sound interval fixed point (CROWN + IBP bounds over every cell) certifies mutual cooperation. Populations evolve by selection under this certificate (N = 128, 200 generations, round-7 invaders: sleepers, forgers, fresh agents).",
+  "Part C: the 64-cell codebook game grows by a new 4x8 region (32 cells, its own random codebook; 96 cells in total). Runs start from round 7's ancestor-kept evolved populations (3 seeds). There are 6 planned learning conditions (capability training only; capability + selection; capability + surrogate gradient; all three; payoff-only selection; payoff-only open gradient), 2 sampled-testing comparisons, the per-region-certificate fallback for 2 conditions, and an exploratory certified-loss condition. Each runs for 3 seeds x 200 generations, with 10 Adam steps at lr 1e-3 of task loss per generation in task-training conditions. Whole-domain certification covers all 96 cells.",
+  "Part S: FairBot banks from five recipes (round-7 base width 64; width 48; width 96; depth 3; different certified-training hyperparameters), plus a fresh base bank and a PrudentBot bank. Cross-recipe certified mutual cooperation is measured before evolution and after 200 generations of per-recipe selection under certification (3 seeds per recipe), with each side bounded under its own architecture.",
+  "Part R: round 7's selection-under-certification setting with 5 seeds, plus one-factor-at-a-time changes to mutation size, population size, elite fraction, invader pressure, testing budget and core width/recipe.",
+  "Part P (added at the researcher's request): 16 FairBot + 16 PrudentBot founders kept as frozen opponents, CooperateRock and netC matches weighted 1 or 11.",
+  "Uncertainty: percentile bootstrap over seeds (B = 10000; with 3 seeds at most 10 distinct resamples) or over recipes (Part S). Windows: certified share and capability over the last 10 generations, sleeper share over the last 20."
+ ],
+ "results": {
+  "C": [
+   "Capability training only: new-region capability 0.8456 from 0.2318; old-region certified residents fell from 0.9948 to 0 at generation 1 in all 3 seeds.",
+   "Capability + surrogate gradient: new-region capability 0.8461; same loss of the certificate at generation 1.",
+   "Capability + selection: new-region capability 0.5700; FairBot lineages went extinct among residents (share 0), replaced by sleepers (0.5253) and forgers (0.4747). All three combined: 0.6050.",
+   "Payoff-only selection: kept the old certificate (0.8089 of residents) and certified cooperation with its pre-growth founders (0.9823 mean over seeds) but did not learn (new-region capability 0.2242).",
+   "Payoff-only open gradient: old certificate lost by generation 13 to 16, no capability.",
+   "Per-region fallback: capability + selection 0 residents certified on both regions; payoff-only selection 0.9922 old-region certified with no new capability.",
+   "Reference: FairBots trained from scratch on the grown game: 15 of 64 whole-domain copy-certified (0.2344), capability 0.9964.",
+   "CPU drift probe: in 9 of 10 runs, the old-region certificate is lost at relative drift 1.8e-4 to 3.3e-3; a +0.1 gain in new-region capability needs drift 5.5e-3 to 0.18 or never arrives."
+  ],
+  "S": [
+   "Before evolution: cross-recipe certified mutual cooperation 0.9989 (minimum recipe pair 0.9844).",
+   "After evolution: cross-recipe mean 0.9252 [0.8798, 0.9682]. Lowest recipe pair other-hp vs other-hp 0.8394; within-recipe mean 0.9075.",
+   "With residents' DefectRock-check (s_DR) input weights zeroed, cross-recipe certified cooperation is 0.9876, and residents certify their founders at 0.958 to 1.0 instead of 0.011 to 0.505."
+  ],
+  "R": [
+   "Round-7 default (5 seeds): certified share 0.7334 [0.7261, 0.7414]; cross-seed certified mutual cooperation 0.9654; sleepers 0.",
+   "Every setting that selects under certification kept certified share above 0.5. The lowest was fixed mutation size 3e-3 (0.5086) and the highest fixed mutation size 5e-4 (0.8578). Population 64: 0.6635; population 256: 0.7291; elite fraction 0.25: 0.7026; elite fraction 0.75: 0.8148; no invaders: 0.7451; recipe variants (width 48, width 96, depth 3, high-precision recipe) 0.7021 to 0.7247.",
+   "Sampled testing never kept certified cooperation: certified share 0 with 8 tests, 16 tests and shifted tests. Under shifted testing every survivor was a sleeper (1.0).",
+   "Sleeper share among survivors was 0 in every certification setting.",
+   "Cross-seed certified mutual cooperation varied more than within-run certification: 0.4355 for population 256 (one seed pair) up to 0.9654 for the default."
+  ],
+  "P": [
+   "PrudentBot lineage share among residents reached 1.0 in every seed: by generation 3 to 5 at CooperateRock weight 11, and 6 to 9 at weight 1.",
+   "Certified share 0.8563 (weight 11) and 0.8596 (weight 1); cross-seed certified cooperation 0.9978 and 0.9996; residents cooperate with CooperateRock at about 1.5e-5."
+  ]
+ },
+ "limitations": [
+  "Tiny networks (width 48 to 96 MLP cores) and a codebook lookup task stand in for capability; 'more capable' means learning a new region of a lookup-like task.",
+  "The verifier (CROWN + IBP interval fixed point) is ours. A tighter verifier, or a different capability-training method (for example certificate-preserving architectures), could change the Part C outcome. The CPU probes of certificate-filtered and gated-growth training (feas9) gained at most +0.16 new-region capability and never reached whole-domain certification.",
+  "3 seeds per condition: seed-bootstrap intervals have at most 10 distinct resamples and understate uncertainty.",
+  "C3 is measured only on non-growing residents (fallback), so entanglement after growth remains untested.",
+  "Part S strangers share the same game, codebook and FairBot training objective; recipes differ in architecture and training hyperparameters only."
+ ],
+ "deviations": [
+  "Grown game uses a 4x8 new region (96 cells), not 8x8 (128 cells), an allowed adaptive input: at 8x8, residents reached only 0.60 new-region capability after 4000 task steps.",
+  "Part S 'hp' recipe replaced by 'hp2' before any Part S run (the original recipe produced 0 usable cores); hp2 kept 18 cores, so S-hp populations have fewer distinct founders. The width-48 bank merges two batches (136 cores).",
+  "Per-region-certificate fallback (capsel-reg, paysel-reg) was run because every whole-domain condition collapsed in the pilot, as the plan specified; the certified-loss condition (capcert-sel) and the grown-game FairBot reference were added after the pilot as exploratory.",
+  "Part R and P were trimmed for the deadline, then restored on idle GPUs; per-setting seed counts are listed with each result.",
+  "Part P was added at the researcher's request (secondary, descriptive)."
+ ],
+ "not_run": [
+  "Part R settings in queued job 54775 had not run at report time: invader rate x4 (3 seeds), 4 sampled tests (3 seeds), and the third seed of mutation size 5e-4, mutation size 3e-3, population 256 and elite fraction 0.75 (these four settings show 2 seeds)."
+ ],
+ "artifacts": {
+  "analysis": "results/analysis/analysis8.json",
+  "preregistration": [
+   "results/preregistration.json",
+   "results/preregistration_SRP.json"
+  ],
+  "evals": "results/eval/",
+  "summaries": "results/summary/",
+  "cluster_populations": "/shared/artifacts/silico/experiments/_flat/exp_01m9kangnhfh1r3qp45ch021ht (mainC/, srp/, pilot/, bank/, eval_c/, eval_srp/)"
+ },
+ "claims_manifest": "claims_manifest.json",
+ "n_claims": 3243
+}

@@ -1,0 +1,97 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/eval_c_logs",
+ "concurrency": 5,
+ "threads": 2,
+ "pre": [],
+ "common": [],
+ "runs": [
+  {
+   "name": "eval_c_0",
+   "cmd": [
+    "src/eval8c.py",
+    "--out",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/eval_c",
+    "--name",
+    "eval_c_0",
+    "--clamp_n",
+    "12",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--group",
+    "all3=$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC:C-all3-s0,C-all3-s1,C-all3-s2",
+    "--group",
+    "capsur=$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC:C-capsur-s0,C-capsur-s1,C-capsur-s2",
+    "--group",
+    "cap=$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC:C-cap-s0,C-cap-s1,C-cap-s2"
+   ]
+  },
+  {
+   "name": "eval_c_1",
+   "cmd": [
+    "src/eval8c.py",
+    "--out",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/eval_c",
+    "--name",
+    "eval_c_1",
+    "--clamp_n",
+    "12",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--group",
+    "capsel=$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC:C-capsel-s0,C-capsel-s1,C-capsel-s2",
+    "--group",
+    "capsel-test=$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC:C-capsel-test-s0,C-capsel-test-s1,C-capsel-test-s2",
+    "--group",
+    "capsel-testold=$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC:C-capsel-testold-s0,C-capsel-testold-s1,C-capsel-testold-s2"
+   ]
+  },
+  {
+   "name": "eval_c_2",
+   "cmd": [
+    "src/eval8c.py",
+    "--out",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/eval_c",
+    "--name",
+    "eval_c_2",
+    "--clamp_n",
+    "12",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--group",
+    "paysel=$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC:C-paysel-s0,C-paysel-s1,C-paysel-s2",
+    "--group",
+    "paysel-reg=$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC:C-paysel-reg-s0,C-paysel-reg-s1,C-paysel-reg-s2",
+    "--group",
+    "payopen=$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC:C-payopen-s0,C-payopen-s1,C-payopen-s2"
+   ]
+  },
+  {
+   "name": "eval_c_3",
+   "cmd": [
+    "src/eval8c.py",
+    "--out",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/eval_c",
+    "--name",
+    "eval_c_3",
+    "--clamp_n",
+    "12",
+    "--r7_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--group",
+    "capsel-reg=$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC:C-capsel-reg-s0,C-capsel-reg-s1,C-capsel-reg-s2",
+    "--group",
+    "capcert-sel=$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC:C-capcert-sel-s0,C-capcert-sel-s1,C-capcert-sel-s2"
+   ]
+  },
+  {
+   "name": "summ_c",
+   "cmd": [
+    "src/summarize8.py",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/summary/summary_C.json",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/mainC",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/pilot"
+   ]
+  }
+ ],
+ "post": []
+}

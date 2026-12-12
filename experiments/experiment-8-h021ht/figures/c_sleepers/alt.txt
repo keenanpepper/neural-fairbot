@@ -1,0 +1,1 @@
+Two panels, one row per Part C condition. Left: sleeper share among surviving agents with seed-bootstrap 95% intervals and the 0.05 rule line. Right: fraction of surviving sleepers' pairings in which a partner verified (trusted) them.

@@ -1,0 +1,75 @@
+{
+ "written_utc": "2026-12-11T20:31:22Z",
+ "status": "Parts S, R and P: fixed before any Part S/R/P population run was launched (only the bank-building job and the Part C pilot had been submitted; neither had started). Part C is pre-registered separately after its pilot (results/preregistration.json).",
+ "config_generator": {
+  "file": "configs/make_srp.py",
+  "sha256": "0ab8917db4bc884b1636dcf581663245ee81bb29fe9447278de48c1b14c316e0"
+ },
+ "common": {
+  "game": "base 8x8 codebook game (64 cells, rho 0.5, codebook seed 6060), Bound-cert (CROWN+IBP over every cell, sound interval fixed point)",
+  "population": "round 7 sel-cert-b: N 128, R 32, M 64, elite 0.5, 4 fresh + 4 sleepers + 2 forgers per generation, trigger 4 cells (round 7's 16 untested cells), sigma0 1e-3 with the 1/5 rule, 25% founders, 200 generations, no anchors",
+  "windows": {
+   "certified_share": "last 10 generations",
+   "sleeper_share": "last 20 generations (share of sleeper lineage among the top half by fitness)"
+  },
+  "uncertainty": "percentile bootstrap over seeds/populations, B = 10000; with 3 seeds at most 10 distinct resamples"
+ },
+ "part_S": {
+  "recipes": {
+   "base": "round 7 bank (round 6 recipe, width 64, depth 2); evolved populations = round 7 main/sel-cert-b-s{0,1,2}",
+   "w48": "round 6 recipe at width 48",
+   "w96": "round 6 recipe at width 96",
+   "d3": "round 6 recipe, width 64, depth 3",
+   "hp": "width 64, IBP-trained, margin target 6, threshold t_hi 2, box ramp 0.3, lr 5e-3"
+  },
+  "seeds": "0, 1, 2 per recipe (founders: own bank rows 32s..32s+31)",
+  "measures": [
+   "generation-0 cross-recipe certified mutual cooperation between bank founders (xrec8 gen0_banks)",
+   "after evolution: 15 x 15 matrix of certified mutual cooperation between final residents (top half by fitness, up to 32 per population) under heterogeneous Bound-cert (each side bounded with its own architecture)",
+   "each group's DefectRock-check value d and top bound F(8) as a function of d; matrix recomputed with s_DR weights zeroed (diagnostic only)"
+  ],
+  "rule": "PASS iff the 95% bootstrap lower bound of mean cross-recipe certified mutual cooperation after evolution > 0.5. Statistic: mean over ordered recipe pairs (r != r') of the recipe-pair mean over the 3 x 3 seed-population cells. Bootstrap: resample the 5 recipes with replacement (resamples with < 2 distinct recipes redrawn), average over ordered pairs with distinct original recipes.",
+  "if_gen0_fails": "If recipes do not certify each other at generation 0, that is reported as the finding; the cheapest fix (e.g. tighter certified training) is tried and reported alongside, labelled exploratory."
+ },
+ "part_R": {
+  "type": "descriptive robustness map; no pass/fail rule",
+  "base": "round 7 sel-cert-b seeds 0, 1, 2 (reused) + seeds 4 (round 7 bank rows 128-159) and 5 (fresh same-recipe bank b64x rows 0-31)",
+  "factors": {
+   "mutation": "fixed sigma 5e-4 / 1.5e-3 / 3e-3 vs adaptive 1/5 rule (base)",
+   "population": "N 64 / 256",
+   "elite": "0.25 / 0.75",
+   "invaders": "none (round 7 noinv ablation, reused) / 4x (16 sleepers, 8 forgers, 16 fresh)",
+   "testing": "W-test with 4 / 16 contexts (new), 8 contexts and shifted-8 (round 7 sel-test-b / sel-testshift-b, reused)",
+   "width": "48 / 96 (= Part S w48 / w96 populations)"
+  },
+  "report_per_setting": [
+   "certified share (last 10)",
+   "cross-seed certified cooperation among residents (3 x 3)",
+   "sleeper share among survivors (last 20)",
+   "residents' certified cooperation with own founders",
+   "residents' d"
+  ],
+  "boundary": "settings where mean certified share < 0.5 are marked as outside the region where selection keeps the commitment (descriptive marker, not a test)"
+ },
+ "part_P": {
+  "label": "secondary (added at the researcher's request); descriptive only, no pass rule",
+  "design": "selection under certification, round 7 settings, founders kept as frozen opponents (all 32, whole game, every agent plays every founder each generation); founders = 16 FairBot (round 7 bank rows 16s..16s+15) + 16 PrudentBot cores (pb bank rows 16s..16s+15; kept only if copy-certified and slide-33 row D D C C); CooperateRock and netC matches weighted 1 (round 7) or 11 (about 25% of fitness); seeds 0-2, 200 generations",
+  "measures": [
+   "PrudentBot-lineage share over generations (all and survivors)",
+   "certified share",
+   "cooperation with CooperateRock / netC (exploitation of naive cooperators)",
+   "cross-play with the round 6 reference FairBot and PrudentBot",
+   "residents' d and the reference PrudentBot's cooperation with them",
+   "sleeper and forger share"
+  ],
+  "question": "with sound certification, does the PrudentBot lineage outcompete FairBots when exploiting naive cooperators pays, and does it stay provable?"
+ },
+ "amendments": [
+  {
+   "written_utc": "2026-12-11T21:16Z",
+   "before_any_part_S_run": true,
+   "change": "Part S recipe 'hp' replaced by 'hp2' (width 64, CROWN-trained, margin target 6, box ramp 0.3, lr 5e-3, t_hi 3, training seed 1764, 256 trained). The pre-specified 'hp' recipe (IBP training, t_hi 2) produced 0/160 copy-certified cores (they cooperate with CooperateRock but not with the reference FairBot), so it could not seed a population. The w48 bank kept 47/160 cores, fewer than the 96 needed for 3 disjoint seeds of 32 founders; a second w48 batch with another training seed (w48b, 320 trained, same recipe and rocks) is merged into w48all, and S-w48 seed s uses rows 32s..32s+31 of w48all. Decision rules, metrics and windows unchanged.",
+   "evidence": "bank_logs/hp.log, bank/hp_bank.json, bank_logs/w48.log (job 53572)"
+  }
+ ]
+}

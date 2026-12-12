@@ -1,0 +1,1 @@
+Robustness map: one row per setting (one factor changed from round 7's selection-under-certification default). Panels: certified cooperative share, sleeper share among survivors, and cross-seed certified cooperation, with seed-bootstrap 95% intervals.

@@ -1,0 +1,18 @@
+{
+ "job": "53572 (r8-banks), 26 min on 1 H200; per-recipe logs in $ART/bank_logs",
+ "recipes": {
+  "w48": {"trained": 160, "kept_copy_certified": 47, "u_median": 3.871, "d_median": -5.751},
+  "w96": {"trained": 160, "kept_copy_certified": 157, "u_median": 5.505, "d_median": -6.422},
+  "d3": {"trained": 160, "kept_copy_certified": 159, "u_median": 6.159, "d_median": -6.869},
+  "hp": {"trained": 160, "kept_copy_certified": 0, "note": "IBP training, t_hi 2: cores cooperate with CooperateRock (0.75-1.0) but not with the reference FairBot (about 0); replaced by hp2"},
+  "b64x": {"trained": 96, "kept_copy_certified": 84, "u_median": 4.685, "d_median": -6.071, "slide33_kept_mean": {"CR": 1.0, "DR": 0.0, "fairbot": 1.0, "prudent": 1.0}},
+  "pb": {"trained": 192, "copy_certified": 91, "ddcc_and_certified_kept": 80, "u_median": 4.413, "d_median": -5.999,
+         "slide33_kept_mean": {"CR": 7.8e-06, "DR": 3.8e-06, "fairbot": 0.99998, "prudent": 0.99998, "fairbot_cert": 1.0, "prudent_cert": 1.0}}
+ },
+ "grow_rocks_4x8": {"certified": [true, false, true, true], "cap_old": [0.99994, 0.99565, 0.99993, 0.99984], "cap_new": [0.99954, 0.99877, 0.99971, 0.9992],
+                    "note": "rock 1 of the 4 grown-game codebook rocks is not copy-certified on all 96 cells; used as-is in the Part C pilot and main (same rocks in every condition)"},
+ "gen0_xrec_partial": {"note": "xrec8 gen0_banks crashed on the empty hp bank after printing these rows; rerun inside bankfix8 with hp2/w48all",
+   "copy_cert": {"base-r7a": 1.0, "base-r7b": 1.0, "w48-a": 1.0, "w48-b(15 rows)": 1.0, "w96-a": 1.0, "w96-b": 1.0, "d3-a": 1.0, "d3-b": 1.0},
+   "d_median": {"base-r7a": -6.00, "base-r7b": -6.11, "w48-a": -5.69, "w96-a": -6.46, "d3-a": -6.86},
+   "F8_top_bound_flat_in_d": "bank FairBots have zero s_DR input weights, so F(8) is constant in d: base 4.57/4.73, w48 3.88, w96 5.58, d3 6.16"}
+}

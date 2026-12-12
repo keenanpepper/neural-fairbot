@@ -1,0 +1,1 @@
+Heatmaps of certified mutual cooperation between FairBot recipes, before and after evolution. Rows and columns are recipes; off-diagonal cells are cross-recipe pairs.

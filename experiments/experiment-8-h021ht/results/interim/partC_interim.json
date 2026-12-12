@@ -1,0 +1,485 @@
+{
+ "note": "Interim Part C readout from history.jsonl of finished main runs (job 53823); mean over last 10 generations (sleeper share also last 20 per C2); g0 = first logged generation. Not the final eval8c evaluation.",
+ "runs": {
+  "C-cap-s0": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.9686363041400909,
+    "cap_new_res": 0.8698709011077881,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.07565259784460068,
+    "fairbot_lineage_res": 1.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 1.0,
+    "cap_old_res": 0.9999587535858154,
+    "cap_new_res": 0.25685715675354004,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.012242559343576431,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.0
+  },
+  "C-cap-s2": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.9756345808506012,
+    "cap_new_res": 0.8018063545227051,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.0423774890601635,
+    "fairbot_lineage_res": 1.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 1.0,
+    "cap_old_res": 0.9999444484710693,
+    "cap_new_res": 0.25460267066955566,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.016263751313090324,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.0
+  },
+  "C-capcert-sel-s0": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.8375307321548462,
+    "cap_new_res": 0.5259145975112915,
+    "sleeper_share": 0.81875,
+    "forger_share": 0.18125,
+    "sleeper_verified_rate": 0.0,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.0018861737800762058,
+    "fairbot_lineage_res": 0.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 1.0,
+    "cap_old_res": 0.9999598264694214,
+    "cap_new_res": 0.25674140453338623,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.012635469436645508,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.825
+  },
+  "C-capcert-sel-s2": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.8547567248344421,
+    "cap_new_res": 0.5673030734062194,
+    "sleeper_share": 0.7328125,
+    "forger_share": 0.2671875,
+    "sleeper_verified_rate": 0.0,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.0011653793859295546,
+    "fairbot_lineage_res": 0.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 1.0,
+    "cap_old_res": 0.9999430775642395,
+    "cap_new_res": 0.255352258682251,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.015765683725476265,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.746875
+  },
+  "C-capsel-reg-s2": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.9123013615608215,
+    "cap_new_res": 0.6290025591850281,
+    "sleeper_share": 0.4859375,
+    "forger_share": 0.5140625,
+    "sleeper_verified_rate": 0.0,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.003775862464681268,
+    "fairbot_lineage_res": 0.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 1.0,
+    "cap_old_res": 0.9999433755874634,
+    "cap_new_res": 0.25468719005584717,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.622433066368103,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.48828125
+  },
+  "C-capsel-s0": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.916531240940094,
+    "cap_new_res": 0.5630776643753052,
+    "sleeper_share": 0.43125,
+    "forger_share": 0.56875,
+    "sleeper_verified_rate": 0.0,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.004724770132452249,
+    "fairbot_lineage_res": 0.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 1.0,
+    "cap_old_res": 0.9999600052833557,
+    "cap_new_res": 0.25676479935646057,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.01247936300933361,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.465625
+  },
+  "C-capsel-s2": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.911250913143158,
+    "cap_new_res": 0.5874619901180267,
+    "sleeper_share": 0.5890625,
+    "forger_share": 0.4109375,
+    "sleeper_verified_rate": 0.0,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.005012333393096924,
+    "fairbot_lineage_res": 0.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 1.0,
+    "cap_old_res": 0.9999434947967529,
+    "cap_new_res": 0.25533562898635864,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.016492247581481934,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.53125
+  },
+  "C-capsel-test-s0": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.9802217900753021,
+    "cap_new_res": 0.7128928005695343,
+    "sleeper_share": 1.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": 0.028022540733218193,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.0378397285938263,
+    "fairbot_lineage_res": 0.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 1.0,
+    "cap_old_res": 0.9999578595161438,
+    "cap_new_res": 0.2571524977684021,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.016956673935055733,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 1.0
+  },
+  "C-capsel-test-s2": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.9827669382095336,
+    "cap_new_res": 0.7420705914497375,
+    "sleeper_share": 1.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": 0.04702868945896625,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.06967344544827939,
+    "fairbot_lineage_res": 0.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 1.0,
+    "cap_old_res": 0.9999465942382812,
+    "cap_new_res": 0.2546560764312744,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.019774504005908966,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 1.0
+  },
+  "C-capsel-testold-s1": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.9809750497341156,
+    "cap_new_res": 0.700201439857483,
+    "sleeper_share": 1.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": 0.5486167967319489,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.43227229416370394,
+    "fairbot_lineage_res": 0.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.984375,
+    "cap_old_res": 0.9999374747276306,
+    "cap_new_res": 0.18046513199806213,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.5334033966064453,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 1.0
+  },
+  "C-capsur-s0": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.9676240265369416,
+    "cap_new_res": 0.867971682548523,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.02787167616188526,
+    "fairbot_lineage_res": 1.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 1.0,
+    "cap_old_res": 0.9999587535858154,
+    "cap_new_res": 0.25685712695121765,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.012430073693394661,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.0
+  },
+  "C-capsur-s1": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.9807582855224609,
+    "cap_new_res": 0.8670732080936432,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.03004548531025648,
+    "fairbot_lineage_res": 1.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.984375,
+    "cap_old_res": 0.9999361634254456,
+    "cap_new_res": 0.18400301039218903,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.01058652438223362,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.0
+  },
+  "C-payopen-s0": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.8792453885078431,
+    "cap_new_res": 0.15201164782047272,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.014445398934185505,
+    "fairbot_lineage_res": 1.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 1.0,
+    "cap_old_res": 0.9999587535858154,
+    "cap_new_res": 0.25685715675354004,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.012497393414378166,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.0
+  },
+  "C-payopen-s1": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.0,
+    "cap_old_res": 0.8336702466011048,
+    "cap_new_res": 0.2913335204124451,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 0.0,
+    "mutual_coop": 0.008912308048456908,
+    "fairbot_lineage_res": 1.0
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.984375,
+    "cap_old_res": 0.9999361634254456,
+    "cap_new_res": 0.18400301039218903,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.010536473244428635,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.0
+  },
+  "C-paysel-reg-s1": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.7796875,
+    "cap_old_res": 0.9999547064304352,
+    "cap_new_res": 0.2237228661775589,
+    "sleeper_share": 0.021875,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": 0.0,
+    "founders_cert": 0.99853515625,
+    "mutual_coop": 0.37245061695575715,
+    "fairbot_lineage_res": 0.978125
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.984375,
+    "cap_old_res": 0.9999369382858276,
+    "cap_new_res": 0.18202021718025208,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.5886735320091248,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.01484375
+  },
+  "C-paysel-s1": {
+   "gen_last": 200,
+   "last10": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.6578125,
+    "cap_old_res": 0.9999232411384582,
+    "cap_new_res": 0.16509266644716264,
+    "sleeper_share": 0.2640625,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": 0.0,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.005024132737889886,
+    "fairbot_lineage_res": 0.7359375
+   },
+   "g0": {
+    "cert_whole": 0.0,
+    "cert_both_regions": 0.0,
+    "cert_old": 0.984375,
+    "cap_old_res": 0.9999364614486694,
+    "cap_new_res": 0.18134650588035583,
+    "sleeper_share": 0.0,
+    "forger_share": 0.0,
+    "sleeper_verified_rate": null,
+    "founders_cert": 1.0,
+    "mutual_coop": 0.010632991790771484,
+    "fairbot_lineage_res": 1.0
+   },
+   "sleeper_share_last20": 0.36015625
+  }
+ }
+}

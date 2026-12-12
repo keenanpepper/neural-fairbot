@@ -1,0 +1,13 @@
+sgd lr=0.0001 one t=0 capO=1.000 capN=0.258 certO=1.00 certW=0.00 dO=-2.06 F8old@d0=3.76 drift=0.00000
+sgd lr=0.0001 one t=1 capO=1.000 capN=0.256 certO=0.88 certW=0.00 dO=-2.01 F8old@d0=3.71 drift=0.00003
+sgd lr=0.0001 one t=2 capO=1.000 capN=0.254 certO=0.88 certW=0.00 dO=-2.03 F8old@d0=3.70 drift=0.00007
+sgd lr=0.0001 one t=5 capO=1.000 capN=0.250 certO=0.38 certW=0.00 dO=-2.10 F8old@d0=2.77 drift=0.00018
+sgd lr=0.0001 one t=10 capO=1.000 capN=0.242 certO=0.00 certW=0.00 dO=-1.43 F8old@d0=0.32 drift=0.00036
+sgd lr=0.0001 one t=20 capO=0.999 capN=0.231 certO=0.00 certW=0.00 dO=0.68 F8old@d0=-2.67 drift=0.00066
+sgd lr=0.0001 one t=50 capO=0.987 capN=0.246 certO=0.00 certW=0.00 dO=6.29 F8old@d0=-6.21 drift=0.00143
+sgd lr=0.0001 one t=60 capO=0.983 capN=0.254 certO=0.00 certW=0.00 dO=6.68 F8old@d0=-6.27 drift=0.00162
+sgd lr=0.0001 one t=100 capO=0.973 capN=0.272 certO=0.00 certW=0.00 dO=6.79 F8old@d0=-6.80 drift=0.00218
+sgd lr=0.0001 one t=120 capO=0.970 capN=0.277 certO=0.00 certW=0.00 dO=7.14 F8old@d0=-7.04 drift=0.00245
+sgd lr=0.0001 one t=180 capO=0.970 capN=0.299 certO=0.00 certW=0.00 dO=7.51 F8old@d0=-7.55 drift=0.00311
+sgd lr=0.0001 one t=240 capO=0.968 capN=0.309 certO=0.00 certW=0.00 dO=7.72 F8old@d0=-7.83 drift=0.00365
+sgd lr=0.0001 one t=300 capO=0.960 capN=0.334 certO=0.00 certW=0.00 dO=7.81 F8old@d0=-7.99 drift=0.00415

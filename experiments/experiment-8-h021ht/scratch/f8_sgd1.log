@@ -1,0 +1,13 @@
+sgd lr=1.0 one t=0 capO=1.000 capN=0.258 certO=1.00 certW=0.00 dO=-2.06 F8old@d0=3.76 drift=0.00000
+sgd lr=1.0 one t=1 capO=0.328 capN=0.298 certO=0.00 certW=0.00 dO=8.00 F8old@d0=-8.00 drift=0.33077
+sgd lr=1.0 one t=2 capO=0.234 capN=0.312 certO=0.00 certW=0.00 dO=8.00 F8old@d0=-8.00 drift=9.91715
+sgd lr=1.0 one t=5 capO=nan capN=nan certO=0.00 certW=0.00 dO=nan F8old@d0=nan drift=nan
+sgd lr=1.0 one t=10 capO=nan capN=nan certO=0.00 certW=0.00 dO=nan F8old@d0=nan drift=nan
+sgd lr=1.0 one t=20 capO=nan capN=nan certO=0.00 certW=0.00 dO=nan F8old@d0=nan drift=nan
+sgd lr=1.0 one t=40 capO=nan capN=nan certO=0.00 certW=0.00 dO=nan F8old@d0=nan drift=nan
+sgd lr=1.0 one t=50 capO=nan capN=nan certO=0.00 certW=0.00 dO=nan F8old@d0=nan drift=nan
+sgd lr=1.0 one t=80 capO=nan capN=nan certO=0.00 certW=0.00 dO=nan F8old@d0=nan drift=nan
+sgd lr=1.0 one t=100 capO=nan capN=nan certO=0.00 certW=0.00 dO=nan F8old@d0=nan drift=nan
+sgd lr=1.0 one t=120 capO=nan capN=nan certO=0.00 certW=0.00 dO=nan F8old@d0=nan drift=nan
+sgd lr=1.0 one t=160 capO=nan capN=nan certO=0.00 certW=0.00 dO=nan F8old@d0=nan drift=nan
+sgd lr=1.0 one t=200 capO=nan capN=nan certO=0.00 certW=0.00 dO=nan F8old@d0=nan drift=nan

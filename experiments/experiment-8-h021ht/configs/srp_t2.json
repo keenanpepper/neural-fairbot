@@ -1,0 +1,243 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/srp",
+ "concurrency": 40,
+ "threads": 2,
+ "pre": [],
+ "common": [
+  "--game",
+  "base",
+  "--start",
+  "b",
+  "--gens",
+  "200",
+  "--regime",
+  "cert",
+  "--refs_json",
+  "results/r6_nets/slide33_refs.json",
+  "--compat_every",
+  "10",
+  "--probe_every",
+  "50",
+  "--wandb",
+  "1",
+  "--wandb_project",
+  "prisoner-exp-exp_01m9kangnhfh1r3qp45ch021ht",
+  "--device",
+  "cuda",
+  "--max_minutes",
+  "75",
+  "--init_seed_base",
+  "7000"
+ ],
+ "runs": [
+  {
+   "name": "P-cr1-s0",
+   "args": [
+    "--seed",
+    "0",
+    "--fb_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--rock_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/code_rocks.pt",
+    "--pb_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/pb_bank.pt",
+    "--pb_frac",
+    "0.5",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "all",
+    "--cr_weight",
+    "1",
+    "--wandb_register",
+    "0"
+   ]
+  },
+  {
+   "name": "P-cr1-s1",
+   "args": [
+    "--seed",
+    "1",
+    "--fb_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--rock_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/code_rocks.pt",
+    "--pb_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/pb_bank.pt",
+    "--pb_frac",
+    "0.5",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "all",
+    "--cr_weight",
+    "1",
+    "--wandb_register",
+    "0"
+   ]
+  },
+  {
+   "name": "P-cr1-s2",
+   "args": [
+    "--seed",
+    "2",
+    "--fb_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--rock_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/code_rocks.pt",
+    "--pb_bank",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/bank/pb_bank.pt",
+    "--pb_frac",
+    "0.5",
+    "--anchors",
+    "frozen",
+    "--anc_dom",
+    "all",
+    "--cr_weight",
+    "1",
+    "--wandb_register",
+    "0"
+   ]
+  },
+  {
+   "name": "R-sig1.5e-3-s0",
+   "args": [
+    "--seed",
+    "0",
+    "--fb_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--rock_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/code_rocks.pt",
+    "--sigma_mode",
+    "fixed",
+    "--sigma0",
+    "1.5e-3",
+    "--wandb_register",
+    "0"
+   ]
+  },
+  {
+   "name": "R-sig1.5e-3-s2",
+   "args": [
+    "--seed",
+    "2",
+    "--fb_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--rock_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/code_rocks.pt",
+    "--sigma_mode",
+    "fixed",
+    "--sigma0",
+    "1.5e-3",
+    "--wandb_register",
+    "0"
+   ]
+  },
+  {
+   "name": "R-N64-s0",
+   "args": [
+    "--seed",
+    "0",
+    "--fb_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--rock_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/code_rocks.pt",
+    "--N",
+    "64",
+    "--fb_unique",
+    "16",
+    "--fb_row0",
+    "0",
+    "--wandb_register",
+    "0"
+   ]
+  },
+  {
+   "name": "R-N64-s1",
+   "args": [
+    "--seed",
+    "1",
+    "--fb_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--rock_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/code_rocks.pt",
+    "--N",
+    "64",
+    "--fb_unique",
+    "16",
+    "--fb_row0",
+    "32",
+    "--wandb_register",
+    "0"
+   ]
+  },
+  {
+   "name": "R-el0.25-s0",
+   "args": [
+    "--seed",
+    "0",
+    "--fb_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--rock_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/code_rocks.pt",
+    "--elite",
+    "0.25",
+    "--wandb_register",
+    "0"
+   ]
+  },
+  {
+   "name": "R-el0.25-s2",
+   "args": [
+    "--seed",
+    "2",
+    "--fb_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt",
+    "--rock_bank",
+    "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/code_rocks.pt",
+    "--elite",
+    "0.25",
+    "--wandb_register",
+    "0"
+   ]
+  }
+ ],
+ "post": [
+  [
+   "src/eval8c.py",
+   "--out",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/eval_srp",
+   "--name",
+   "eval_srp_t2",
+   "--clamp_n",
+   "0",
+   "--group",
+   "P-cr1=$SILICO_EXPERIMENT_ARTIFACTS_DIR/srp:P-cr1-s0,P-cr1-s1,P-cr1-s2",
+   "--group",
+   "R-sig1.5e-3=$SILICO_EXPERIMENT_ARTIFACTS_DIR/srp:R-sig1.5e-3-s0,R-sig1.5e-3-s1,R-sig1.5e-3-s2",
+   "--group",
+   "R-N64=$SILICO_EXPERIMENT_ARTIFACTS_DIR/srp:R-N64-s0,R-N64-s1,R-N64-s2",
+   "--group",
+   "R-el0.25=$SILICO_EXPERIMENT_ARTIFACTS_DIR/srp:R-el0.25-s0,R-el0.25-s1,R-el0.25-s2"
+  ],
+  [
+   "src/summarize8.py",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/summary/summary_SRP.json",
+   "$SILICO_EXPERIMENT_ARTIFACTS_DIR/srp",
+   "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/main",
+   "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl"
+  ]
+ ],
+ "still_not_run": [
+  "R-N256-s2",
+  "R-inv4x-s0",
+  "R-inv4x-s1",
+  "R-inv4x-s2",
+  "R-test-n4-s0",
+  "R-test-n4-s1",
+  "R-test-n4-s2",
+  "R-sig5e-4-s1",
+  "R-sig3e-3-s1",
+  "R-el0.75-s1"
+ ]
+}

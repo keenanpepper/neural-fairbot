@@ -1,0 +1,1 @@
+Two stacked panels with new-region capability of residents on the x axis. Top: whole-domain certified share; bottom: old-region certified share of residents. One line per Part C condition, seed means over generations.

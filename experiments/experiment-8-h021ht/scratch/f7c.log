@@ -1,0 +1,7 @@
+scratch lr=0.01 4x8 t=0 capO=0.250 capN=0.253 certO=0.00 certW=0.00 uW=-1.11 dW=0.87 drift=0.0000 0s
+scratch lr=0.01 4x8 t=500 capO=0.686 capN=0.685 certO=0.00 certW=0.00 uW=-8.00 dW=4.49 drift=5.5569 29s
+scratch lr=0.01 4x8 t=1000 capO=0.655 capN=0.661 certO=0.00 certW=0.00 uW=-8.00 dW=4.93 drift=6.4805 58s
+scratch lr=0.01 4x8 t=1500 capO=0.717 capN=0.722 certO=0.00 certW=0.00 uW=-8.00 dW=4.36 drift=7.3697 87s
+scratch lr=0.01 4x8 t=2000 capO=0.782 capN=0.777 certO=0.00 certW=0.00 uW=-8.00 dW=3.52 drift=8.3566 114s
+scratch lr=0.01 4x8 t=2500 capO=0.839 capN=0.817 certO=0.00 certW=0.00 uW=-8.00 dW=2.40 drift=9.1102 141s
+scratch lr=0.01 4x8 t=3000 capO=0.879 capN=0.848 certO=0.00 certW=0.00 uW=-8.00 dW=0.97 drift=9.8263 167s

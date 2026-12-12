@@ -1,0 +1,44 @@
+experiment: 8
+eid: "exp_01m9kangnhfh1r3qp45ch021ht"
+title: "Neural FairBot round 8: does a certified commitment survive the agent getting more capable?"
+date: "2026-12-11"
+status: complete
+data:
+  round7_populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/abl/sel-cert-b-anc-s{0,1,2}/final.pt (Part C start); main/, abl/ (Part R reuse)"
+  round7_bank: "/shared/artifacts/silico/experiments/_flat/exp_01m9jp40mzejsrypyv5jmyn53r/bank/fb_bank.pt, code_rocks.pt"
+  round6_refs: "results/r6_nets/slide33_refs.json"
+outputs:
+  artifact_root: "/shared/artifacts/silico/experiments/_flat/exp_01m9kangnhfh1r3qp45ch021ht"
+  part_C_populations: "mainC/C-<cond>-s<seed>/ (33 runs: final.pt, snap_g*.pt, history.jsonl)"
+  part_SRP_populations: "srp/<S|R|P>-<setting>-s<seed>/"
+  banks: "bank/ (w48all, w96, d3, hp2, b64x, pb, grow_fb, grown-game rocks)"
+  evals: "eval_c/, eval_srp/ (copied to results/eval/)"
+  summaries: "summary/summary_C.json, summary/summary_SRP.json (copied to results/summary/)"
+  analysis: "results/analysis/analysis8.json"
+  evidence: "report_summary.json, claims_manifest.json"
+  report: "published Results app (apps/index.html); build scripts in report_build/"
+  figures: "figures/{c_slide,c_sleepers,c_drift_budget,s_heat,r_map,p_lineage}/"
+  wandb_project: "prisoner-exp-exp_01m9kangnhfh1r3qp45ch021ht"
+results:
+  C1: "FAIL - whole-domain certified share 0 in all 33 Part C runs"
+  C2: "FAIL - sleeper share among survivors 0.5253 [0.4656, 0.5789] under certification; 1.0 under sampled testing"
+  C3: "PASS on the pre-registered fallback (flagged) - old-region-certified, non-growing residents, median clamp distance 0.05359 > 0.05, n = 72; uninformative about growth"
+  S: "PASS - cross-recipe certified mutual cooperation after evolution 0.9252 [0.8798, 0.9682]"
+  R: "descriptive - certified share >= 0.5 in every completed certification setting (min 0.5086 at mutation 3e-3); sleepers 0 under certification; sampled testing 0"
+  P: "descriptive - PrudentBot lineage share of residents 1.0 at CooperateRock weight 1 and 11"
+slurm_jobs:
+  - {id: 53571, what: "Part C pilot", state: COMPLETED}
+  - {id: 53572, what: "FairBot / PrudentBot banks", state: COMPLETED}
+  - {id: 53730, what: "Part S/R/P task 0 + bank repair", state: COMPLETED}
+  - {id: 53823, what: "Part C main task 0 (17 runs + grown-game FairBot reference)", state: COMPLETED}
+  - {id: 53824, what: "Part C main task 1 (16 runs)", state: COMPLETED}
+  - {id: 53849, what: "Part S/R/P task 1 (replaced before start)", state: CANCELLED}
+  - {id: 54174, what: "srp_t1b (replaced before start)", state: CANCELLED}
+  - {id: 54218, what: "srp_t1c (replaced before start)", state: CANCELLED}
+  - {id: 54272, what: "srp_t1d (replaced before start)", state: CANCELLED}
+  - {id: 54167, what: "feas9 CPU probes", state: COMPLETED}
+  - {id: 54440, what: "Part S/R 9 runs (S-w48, S-hp, S-d3-s1, R-base-s4/s5)", state: COMPLETED}
+  - {id: 54516, what: "Part S/R/P evaluation", state: COMPLETED}
+  - {id: 54584, what: "restored runs P-cr1, R-sig1.5e-3, R-N64, R-el0.25 + eval", state: COMPLETED}
+  - {id: 54677, what: "Part C evaluation", state: COMPLETED}
+  - {id: 54775, what: "restored runs R-N256-s2, R-inv4x, R-test-n4, R-sig5e-4-s1, R-sig3e-3-s1, R-el0.75-s1 + eval", state: "PENDING (queued, Priority) when the report was published"}
