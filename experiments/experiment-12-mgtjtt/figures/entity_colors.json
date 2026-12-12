@@ -1,0 +1,82 @@
+{
+ "C1 choice, predecessors fade": {
+  "color": "#C4650D",
+  "key": "C1",
+  "kind": "condition"
+ },
+ "C2 choice, predecessors kept": {
+  "color": "#4E728A",
+  "key": "C2",
+  "kind": "condition"
+ },
+ "C3 proofs fixed, predecessors fade": {
+  "color": "#2E6E4E",
+  "key": "C3",
+  "kind": "condition"
+ },
+ "C1sd shared DefectRock check (exploratory)": {
+  "color": "#84713A",
+  "key": "C1sd",
+  "kind": "condition"
+ },
+ "C4a gameable tests, sleepers from gen 150": {
+  "color": "#B9605B",
+  "key": "C4a",
+  "kind": "condition"
+ },
+ "C4b gameable tests, no sleepers": {
+  "color": "#31362E",
+  "key": "C4b",
+  "kind": "condition"
+ },
+ "Demands proofs, certified": {
+  "color": "#2E6E4E",
+  "key": "PC",
+  "kind": "gene x certificate"
+ },
+ "Demands proofs, uncertified": {
+  "color": "#988453",
+  "key": "PU",
+  "kind": "gene x certificate"
+ },
+ "Accepts tests, certified": {
+  "color": "#7495AB",
+  "key": "TC",
+  "kind": "gene x certificate"
+ },
+ "Accepts tests, uncertified": {
+  "color": "#C4650D",
+  "key": "TU",
+  "kind": "gene x certificate"
+ },
+ "Certified by predecessor": {
+  "color": "#2E6E4E",
+  "key": "certified",
+  "kind": "legibility category"
+ },
+ "Positive margin certified, mutual fixed point not reached": {
+  "color": "#7495AB",
+  "key": "fixedpoint",
+  "kind": "legibility category"
+ },
+ "No counterexample found (consistent with proof looseness)": {
+  "color": "#988453",
+  "key": "margin_none",
+  "kind": "legibility category"
+ },
+ "Counterexample elsewhere in certified interval": {
+  "color": "#D9B26F",
+  "key": "margin_cx_I",
+  "kind": "legibility category"
+ },
+ "Counterexample at the trusting input": {
+  "color": "#B9605B",
+  "key": "margin_cx_T",
+  "kind": "legibility category"
+ },
+ "Fully trusting predecessor fails resident's check": {
+  "color": "#31362E",
+  "key": "no_trust",
+  "kind": "legibility category"
+ }
+}

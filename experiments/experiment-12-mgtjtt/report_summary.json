@@ -1,0 +1,153 @@
+{
+ "title": "Round 11: do successors keep demanding proofs once the predecessors stop mattering?",
+ "experiment": "exp_01m9mtq09tfzprzaxg4ymgtjtt",
+ "partial": false,
+ "window": [
+  231,
+  250
+ ],
+ "headline": "Given a heritable choice, successors stopped demanding proofs within 12 to 30 generations (C1) and 7 to 30 (C2, predecessors kept), before the predecessor fade began at gen 50, and certificates followed (C1 certified residents 0 in every seed vs 0.9758 to 0.9898 with proofs fixed; DEMAND abandoned, SUPPLY lost). Once the predecessors stopped counting toward fitness, matches with them collapsed to mutual defection (C1 DD 0.9425 to 0.9662, successor-exploits-predecessor 4.427e-05 to 0.001295). The first failures were certificates too thin to sustain mutual trust while successors still cooperated when trusted; real defections in a few cells followed within 10-20 generations. Gameable tests plus sleepers did not bring proof demand back (C4).",
+ "assessment": "signal",
+ "decision_rule": {
+  "rule1_original": {
+   "abandoned": "C1 resident proof share < 0.5 AND (C1 - C3) certified share of residents <= -0.3 with CI excluding 0",
+   "kept": "C1 resident proof share >= 0.5 AND |C1 - C3| certified share <= 0.1",
+   "else": "mixed"
+  },
+  "rule1_split": {
+   "DEMAND": {
+    "abandoned": "C1 resident proof share < 0.5 in every seed",
+    "kept": "C1 resident proof share >= 0.5 in every seed",
+    "else": "mixed"
+   },
+   "SUPPLY": {
+    "lost": "(C1 - C3) certified share of residents <= -0.3 in every seed and bootstrap CI < 0",
+    "kept": "|C1 - C3| <= 0.1 in every seed",
+    "else": "mixed"
+   },
+   "named_outcome": "'minority demand disciplines the economy' = DEMAND abandoned while SUPPLY kept"
+  },
+  "rule3_C4": {
+   "baseline": "resident proof share and certified share at gen 150 (shared pre-shock evaluation)",
+   "return_original": "C4a resident proof share (window) - gen-150 value >= 0.2 AND certified share of residents rises (window > gen 150)",
+   "trap_original": "C4a sleeper share of residents > 0.5 (window) AND proof share rise < 0.2",
+   "skepticism_recovery": "proof share rises >= 0.2 (regardless of cooperation)",
+   "verifiable_cooperation_recovery": "proof share rises >= 0.2 AND certified share of residents rises by > 0.1 AND certified mutual cooperation among residents (res/cert_mutual) rises by > 0.1 (the 0.1 rise thresholds are fixed here, the plan only said 'rises')",
+   "attribution": "sleeper effect = C4a - C4b (paired seeds, same gen-150 checkpoint and RNG apart from the sleeper switch)",
+   "also_report": "certified share of all agents at gen 150 (provable partners left at the shock)"
+  },
+  "statistics": "primary: direction and rough magnitude consistent across all 3 seeds; secondary: seed bootstrap (B = 10000, seeds resampled independently per condition) 95% intervals, coarse at n = 3",
+  "window": [
+   231,
+   250
+  ]
+ },
+ "methods": [
+  "Start: round 9's final W-cert market populations (128 width-96 agents per seed, exp_01m9kv5z4xfc28ssxkdpcnc8tt M-cert-s{0,1,2}) with invaders removed and refilled by resident clones; every agent gets a heritable verifier gene (demand a whole-domain CROWN/IBP proof, or accept 8 sampled spot tests).",
+  "Both verifier channels an agent reads about a partner (cooperates-with-me, s_me, and DefectRock check, s_DR) follow the observing agent's own gene. Mutation flips the gene with p = 0.05; 4 pure gene-flip offspring per generation.",
+  "Conditions (3 seeds, 250 generations): C1 choice with predecessors faded (weight 1 to gen 50, 0 at gen 100); C2 choice with predecessors kept; C3 proofs fixed with fade; C4a/C4b gameable old-region tests, paired branches of one gen-150 checkpoint with sleepers on (C4a) or off (C4b); C1sd (exploratory, added after the pilot) as C1 but every observer uses the proof DefectRock check.",
+  "Readouts every generation: resident (top 64 of 128) proof share, certified share, the 2x2 gene x certificate composition; every 10 generations: counterfactual gene-flip fitness delta = U(proof) - U(test) with common random numbers, overall and by 2x2 cell.",
+  "Pre-registered window gens 231-250; primary statistic per-seed consistency across 3 seeds; seed bootstrap (B = 10000) secondary and coarse at n = 3.",
+  "Post hoc (after the main runs, requested by the researcher): (i) predecessor matches split into CC/CD/DC/DD exactly from the logged cooperation probabilities and expected payoffs; (ii) willingness vs legibility on saved population snapshots (gens 80-120 every 10, and 250; C1, C1sd, C2 control): for each resident x predecessor pair on the predecessors' 64 old cells, a counterfactual where the predecessor fully trusts the resident (its s_me = 8, its actual DefectRock check of the resident) fixes the resident's inputs (its own check of that predecessor, its actual DefectRock check); willingness = the resident's exact cooperation there, certification = the predecessor's real proof over the resident's trust interval [that value, 8]; failures are split into counterexample at the trusting input, counterexample elsewhere in the interval, none found (36 contexts per cell x 7 trust levels plus a 20-step gradient attack on the 8 worst cells), or positive margin certified but the mutual fixed point not reached."
+ ],
+ "results": [
+  {
+   "finding": "Instrument: mixed proof/test pairs fail through the DefectRock-check channel",
+   "evidence": "Certified x certified mutual cooperation PP 0.9941, TT 0.9999, PT 0.4515, TP 0.4416. Forcing the proof DefectRock check on both sides gives PT 1; forcing the test check gives PP 0.01953. Median DefectRock-check value proof -0.8875 vs test -7.28.",
+   "source": "results/pilot/checks11.json, results/pilot/diag_channels11.json"
+  },
+  {
+   "finding": "Instrument checks pass",
+   "evidence": "Exact match to round-9 verifiers (max diff 0, 0, 0, 0); 0 value-bound violations; 27 of 1549824 per-cell checks exceed tolerance by at most 0.0002174 (float32 rounding, same rate in pure proof pairs); seat swap changes no verified flag (max fraction 0), max payoff change 0.06007; fallback 0, 0, 0, 0; resume bit-exact (max weight diff 0, 0); C4 sleepers at gen 0 0.",
+   "source": "results/pilot/checks11.json, results/pilot/det_check11.json"
+  },
+  {
+   "finding": "Demand collapses first and early",
+   "evidence": "Resident proof share first < 0.5 at gen 12, 23, 30 (C1), 8, 30, 7 (C2), 4, 4, 4 (C1sd); window resident proof share C1 0, 0, 0, C2 0, 0, 0, C1sd 0, 0, 0, C3 1, 1, 1. Demand collapsed before the fade began (gen 50) in every seed, and also in C2 where predecessors kept weight 1.",
+   "source": "results/analysis11.json: sequence, rule1, rule2"
+  },
+  {
+   "finding": "Supply follows demand down (SUPPLY lost)",
+   "evidence": "Certified share of residents first < 0.5 at gen 16, 26, 31 (C1), 11, 39, 9 (C2). Window certified residents C1 0, 0, 0, C2 0, 0.03672, 0, C1sd 0, 0.005469, 0, C3 0.9758, 0.9859, 0.9898; C1 - C3 = -0.9758, -0.9859, -0.9898 (bootstrap 95% -0.9898, -0.9758). DEMAND abandoned, SUPPLY lost, original verdict abandoned.",
+   "source": "results/analysis11.json: rule1"
+  },
+  {
+   "finding": "Certified test-users form a transient middle layer",
+   "evidence": "At the tip, the certified fraction of resident test-users was 0.6944, 0.6, 0.1765 (C1), 0.6, 0.6857, 0.4848 (C2); max certified test-user share of residents 0.5781, 0.4219, 0.1562 (C1), 0.4688, 0.7656, 0.4375 (C2).",
+   "source": "results/analysis11.json: sequence"
+  },
+  {
+   "finding": "Gene-flip incentive is frequency dependent in C1/C2/C4; with a shared DefectRock check it is negative everywhere",
+   "evidence": "Gen-0 delta (all proof): C1 0.5306, 0.7633, 0.7112, C2 0.5088, 0.7592, 0.7086, C3 0.5067, 0.7653, 0.7189, C1sd -0.3239, -0.3237, -0.3736. Components at gen 0, C1: population 0.2717, 0.3643, 0.4536, predecessors 0.2443, 0.3847, 0.2429; C1sd: population -0.278, -0.2673, -0.3218, predecessors -0.0606, -0.07064, -0.06668. Pooled sign switch C1: delta > 0 only at proof share >= 0.5781, delta < 0 at <= 0.1328; C1sd: lowest proof share with delta > 0 n/a. Mean delta gens 100-250: C1 -0.8846, -0.9099, -0.9614, C2 -0.9377, -0.7873, -0.9117, C1sd -0.9076, -0.9727, -0.9007, C3 0.9189, 0.8918, 0.9698.",
+   "source": "results/analysis11.json: cf, delta_sign_by_p, delta_vs_p"
+  },
+  {
+   "finding": "C4: gameable tests plus sleepers did not bring proof demand back",
+   "evidence": "Resident proof share at gen 150 0, 0, 0; certified share of all agents at gen 150 0, 0, 0. C4a change in proof share 0, 0, 0; C4a sleeper share of residents 1, 1, 0.8961 (C4b 0, 0, 0). Verdicts C4a: return no seed, trap all seeds, skepticism recovery no seed, verifiable cooperation recovery no seed. Sleeper effect (C4a - C4b) on payoff 0.06091, -0.1113, 0.2182, on resident mutual cooperation -0.01224, -0.1394, 0.1479; gene-flip delta gens 100-250 C4a -0.8303, -0.7551, -0.7443, C4b -0.788, -0.7381, -0.6339.",
+   "source": "results/analysis11.json: rule3, cf"
+  },
+  {
+   "finding": "Predecessors after the transition",
+   "evidence": "Predecessors' mean payoff gens 31-50: C1 2.675, 2.724, 2.674, C1sd 2.611, 2.661, 2.629. Gens 231-250, predecessors' mean payoff: C1 1.121, 1.137, 1.131, C2 2.573, 2.665, 2.604, C3 2.419, 2.596, 1.644; share of residents the predecessors certify (their own verification, old region): C1 0.01562, 0.01562, 0.04688, C2 0.9964, 0.9987, 0.9985, C3 0.8168, 0.8929, 0.3865; mutual certification when both sides verify by proof (old region): C1 0.0004883, 0.01318, 0.02588, C2 0.09399, 0.4895, 0.1055, C3 0.8291, 0.9003, 0.4065; behavioural mutual cooperation with predecessors: C1 0.01566, 0.01563, 0.04687, C2 0.9963, 0.9986, 0.9985, C3 0.8168, 0.8929, 0.3865.",
+   "source": "results/analysis11.json: rule4"
+  },
+  {
+   "finding": "Without proofs or predecessors, cooperation among residents also erodes",
+   "evidence": "Window actual mutual cooperation among residents: C1 0.7176, 0.7895, 0.8282, C1sd 0.6848, 0.8002, 0.7175, C2 0.9997, 1, 0.9999, C3 0.997, 0.9966, 0.9976; payoff in resident-resident matches C1 2.48, 2.616, 2.682, C2 3, 3, 3, C3 2.994, 2.993, 2.995; certified mutual cooperation C1 0, 0, 0, C3 0.9943, 0.9949, 0.9943. Mean fitness (all agents, incl. rock matches): C1 1.921, 2.026, 2.077, C2 2.574, 2.623, 2.59, C3 2.235, 2.25, 2.178.",
+   "source": "results/analysis11.json: window_means"
+  },
+  {
+   "finding": "Predecessor matches end in mutual defection, not exploitation (post hoc)",
+   "evidence": "Resident successors vs the 32 predecessors, gens 231-250 (successor action first): C1 CC 0.01601, 0.01563, 0.04688, CD 0.0165, 0.01906, 0.01057, DC 0.001295, 5.674e-05, 4.427e-05, DD 0.9662, 0.9653, 0.9425; C1sd DD 0.9735, 0.9759, 0.9646, DC 0.001608, 5.861e-05, 4.442e-05. Predecessor payoff 1.097, 1.107, 1.136 vs successor payoff 1.021, 1.012, 1.083 (C1). C2 CC 0.9963, 0.9986, 0.9985; C3 CC 0.8168, 0.8929, 0.3865. Shares are exact from the logged cooperation probabilities and expected payoffs (R=3, T=5, S=0, P=1).",
+   "source": "results/anchor_outcomes11.json (src/anchor_outcomes11.py)"
+  },
+  {
+   "finding": "Why predecessors stop certifying successors: first a too-thin certificate, then real defections (post hoc)",
+   "evidence": "Counterfactual with the predecessor fully trusting the resident, on the predecessors' 64 old cells, both verification channels consistent. Gen 90 certified 0.9697 to 0.9932 (C1, C1sd seeds). Gen 100 (predecessor weight just reached 0): certified 0.6582 to 0.8271; failures are almost all 'positive margin certified, mutual fixed point not reached' 0.1724 to 0.3418, while counterexamples at the trusting input are 0 to 0.0004883 and residents cooperate in every old cell at the trusting input in 0.9995 to 1 of pairs; in those failures the certificate gives the predecessor trust 2.153 to 2.587 (median), at which the resident's check of it falls from 7.121 to 7.281 (fully trusting predecessor) to -6.548 to 3.798. Gen 110: counterexample at the trusting input 0.1084 to 0.4443, no counterexample found 0.1899 to 0.3179, fixed point 0.07861 to 0.4077, elsewhere in interval 0.008301 to 0.05273. Gen 120: counterexample at trust 0.437 to 0.6826, none found 0.1299 to 0.2856. Gen 250: certified 0 to 0.04688, counterexample at trust 0.7842 to 0.999, none found 0 to 0.1528. Pooled gens 90-120, share of uncertified pairs: counterexample at trust 0.4381, elsewhere 0.0334, none found 0.2502, fixed point 0.2783; gen 250: 0.9404, 0.01058, 0.04629, 0.002728. Counterexample-at-trust pairs defect in 0.02055 to 0.0424 of old cells at gens 110-120 and 0.0565 to 0.1145 at gen 250 (cooperation probability at the trusting input 0.9776 to 0.9933). C2 control certified 0.9932 to 0.998. Soundness check: 0 certified-margin pairs with a counterexample.",
+   "source": "results/legibility11_summary.json (src/legibility11.py, src/legibility_summary11.py)"
+  }
+ ],
+ "limitations": [
+  "Mixed proof/test pairs of certified agents cooperate only about 0.45 at the start because the two verifier modes give very different DefectRock-check values; this coordination penalty is part of C1/C2/C4 (C1sd removes it; exploratory).",
+  "Three seeds per condition, all descended from round 9's final populations; the bootstrap interval at n = 3 is coarse.",
+  "Uniform spot tests in C1/C2/C1sd catch sleepers, so in those conditions proofs give no protection a test does not; only C4 tests gameable checks.",
+  "The willingness/legibility split uses snapshots every 10 generations and a non-exhaustive counterexample search; 'no counterexample found' is consistent with proof looseness but does not establish it.",
+  "The counterfactual delta flips one gene with weights held fixed; it is an incentive readout at the visited states, not a full fitness landscape. High proof-share points come only from the first ~30 generations.",
+  "Frozen pair-type re-evaluation and the hysteresis (constant-lambda) test were deferred by the researcher; population checkpoints every 10 generations support them later."
+ ],
+ "artifacts": {
+  "analysis": "results/analysis11.json",
+  "figdata": "results/figdata11.json",
+  "preregistration": "results/preregistration.json",
+  "pilot": [
+   "results/pilot/checks11.json",
+   "results/pilot/diag_channels11.json",
+   "results/pilot/det_check11.json"
+  ],
+  "histories": "results/market/hist/<run>.jsonl",
+  "figures": [
+   "figures/proof_cert",
+   "figures/predecessors",
+   "figures/c4_shock",
+   "figures/legibility",
+   "figures/composition",
+   "figures/delta_time",
+   "figures/delta_p",
+   "figures/mechanism",
+   "figures/mixed_pair_dr"
+  ],
+  "population_checkpoints": "/shared/artifacts/silico/experiments/_flat/exp_01m9mtq09tfzprzaxg4ymgtjtt/market11/<run>/pop_g{gen:03d}.pt",
+  "wandb_project": "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9mtq09tfzprzaxg4ymgtjtt",
+  "slurm_jobs": {
+   "main": "55374",
+   "pilot_session": "55365",
+   "legibility_session": "55446"
+  },
+  "posthoc": [
+   "results/anchor_outcomes11.json",
+   "results/legibility11_summary.json",
+   "results/legibility11/<run>.json"
+  ],
+  "legibility_cluster_outputs": "/shared/artifacts/silico/experiments/_flat/exp_01m9mtq09tfzprzaxg4ymgtjtt/legibility11"
+ }
+}

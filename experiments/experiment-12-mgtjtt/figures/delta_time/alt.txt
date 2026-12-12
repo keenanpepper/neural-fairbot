@@ -1,0 +1,1 @@
+Line chart of the counterfactual gene-flip fitness difference (proof minus test, mean over all agents) every 10 generations, one line per seed and condition, with a zero reference and the fade window shaded.

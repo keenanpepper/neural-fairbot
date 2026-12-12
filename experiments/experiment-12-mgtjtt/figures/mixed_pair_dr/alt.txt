@@ -1,0 +1,1 @@
+Heatmap of mutual cooperation between certified agents by gene pairing (columns) and DefectRock-check source (rows): mixed P x T and T x P pairs reach about 0.43-0.45 when the check follows each observer's gene, 1.00 when the proof check is forced on both, and P x P falls to 0.02 when the test check is forced.

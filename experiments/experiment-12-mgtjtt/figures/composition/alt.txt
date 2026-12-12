@@ -1,0 +1,1 @@
+Grid of stacked-area panels, one row per condition and one column per seed, showing the resident shares of four groups: demands proofs and certified, demands proofs and uncertified, accepts tests and certified, accepts tests and uncertified, over 250 generations.

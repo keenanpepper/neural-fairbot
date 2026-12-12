@@ -1,0 +1,1 @@
+Scatter of the mean counterfactual gene-flip fitness difference against the population's current proof-demand share, one point per condition, seed and evaluated generation, with a zero reference.

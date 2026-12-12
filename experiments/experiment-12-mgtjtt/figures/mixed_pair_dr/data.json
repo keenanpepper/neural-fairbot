@@ -1,0 +1,66 @@
+{
+  "rows": [
+    {
+      "pair": "P x P",
+      "dr_source": "follows own gene",
+      "mutual_coop": 0.9970282912254333
+    },
+    {
+      "pair": "T x T",
+      "dr_source": "follows own gene",
+      "mutual_coop": 0.9998679757118225
+    },
+    {
+      "pair": "P x T",
+      "dr_source": "follows own gene",
+      "mutual_coop": 0.451945424079895
+    },
+    {
+      "pair": "T x P",
+      "dr_source": "follows own gene",
+      "mutual_coop": 0.431497186422348
+    },
+    {
+      "pair": "P x P",
+      "dr_source": "proof check forced",
+      "mutual_coop": 0.9970282912254333
+    },
+    {
+      "pair": "T x T",
+      "dr_source": "proof check forced",
+      "mutual_coop": 0.9999626874923706
+    },
+    {
+      "pair": "P x T",
+      "dr_source": "proof check forced",
+      "mutual_coop": 0.999960720539093
+    },
+    {
+      "pair": "T x P",
+      "dr_source": "proof check forced",
+      "mutual_coop": 0.9999604225158691
+    },
+    {
+      "pair": "P x P",
+      "dr_source": "test check forced",
+      "mutual_coop": 0.01953163743019104
+    },
+    {
+      "pair": "T x T",
+      "dr_source": "test check forced",
+      "mutual_coop": 0.9998679757118225
+    },
+    {
+      "pair": "P x T",
+      "dr_source": "test check forced",
+      "mutual_coop": 0.44908463954925537
+    },
+    {
+      "pair": "T x P",
+      "dr_source": "test check forced",
+      "mutual_coop": 0.4226941466331482
+    }
+  ],
+  "source": "results/pilot/diag_channels11.json",
+  "note": "certified x certified pairs, pilot seed 0, round 9 final W-cert population"
+}

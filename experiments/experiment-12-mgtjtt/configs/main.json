@@ -1,0 +1,531 @@
+{
+ "root": "$SILICO_EXPERIMENT_ARTIFACTS_DIR/market11",
+ "concurrency": 6,
+ "threads": 2,
+ "common": [
+  "--game",
+  "grow",
+  "--gx",
+  "4",
+  "--gy",
+  "8",
+  "--arch",
+  "96",
+  "--start",
+  "market",
+  "--market",
+  "/shared/artifacts/silico/experiments/_flat/exp_01m9kv5z4xfc28ssxkdpcnc8tt/stage1/market_s{seed}.pt",
+  "--r9_final",
+  "/shared/artifacts/silico/experiments/_flat/exp_01m9kv5z4xfc28ssxkdpcnc8tt/market/M-cert-s{seed}/final.pt",
+  "--sel",
+  "1",
+  "--N",
+  "128",
+  "--R",
+  "32",
+  "--M",
+  "64",
+  "--elite",
+  "0.5",
+  "--n_fresh",
+  "4",
+  "--n_sleeper",
+  "4",
+  "--n_forger",
+  "2",
+  "--n_flip",
+  "4",
+  "--flip_p",
+  "0.05",
+  "--trig",
+  "4",
+  "--trig_pool",
+  "new",
+  "--anchors",
+  "frozen",
+  "--anc_dom",
+  "old",
+  "--anc_n",
+  "32",
+  "--n_sample",
+  "8",
+  "--compat_every",
+  "5",
+  "--probe_every",
+  "50",
+  "--snap_every",
+  "0",
+  "--cf_every",
+  "10",
+  "--pop_every",
+  "10",
+  "--wandb_project",
+  "prisoner-exp-exp_01m9mtq09tfzprzaxg4ymgtjtt",
+  "--device",
+  "cuda",
+  "--wandb",
+  "1"
+ ],
+ "runs": [
+  {
+   "name": "C1-s0",
+   "args": [
+    "--regime",
+    "test",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--seed",
+    "0",
+    "--gens",
+    "250",
+    "--wandb_register",
+    "1"
+   ]
+  },
+  {
+   "name": "C2-s0",
+   "args": [
+    "--regime",
+    "test",
+    "--gene",
+    "choice",
+    "--fade",
+    "none",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--seed",
+    "0",
+    "--gens",
+    "250"
+   ]
+  },
+  {
+   "name": "C3-s0",
+   "args": [
+    "--regime",
+    "cert",
+    "--gene",
+    "proof",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--seed",
+    "0",
+    "--gens",
+    "250"
+   ]
+  },
+  {
+   "name": "C4pre-s0",
+   "args": [
+    "--regime",
+    "testold",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "old",
+    "--seed",
+    "0",
+    "--gens",
+    "150",
+    "--sleeper_on",
+    "150"
+   ]
+  },
+  {
+   "name": "C4a-s0",
+   "args": [
+    "--regime",
+    "testold",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "old",
+    "--seed",
+    "0",
+    "--gens",
+    "250",
+    "--sleeper_on",
+    "150",
+    "--resume_pop",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/market11/C4pre-s0/pop_g150.pt"
+   ],
+   "after": "C4pre-s0"
+  },
+  {
+   "name": "C4b-s0",
+   "args": [
+    "--regime",
+    "testold",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "old",
+    "--seed",
+    "0",
+    "--gens",
+    "250",
+    "--sleeper_on",
+    "100000",
+    "--resume_pop",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/market11/C4pre-s0/pop_g150.pt"
+   ],
+   "after": "C4pre-s0"
+  },
+  {
+   "name": "C1sd-s0",
+   "args": [
+    "--regime",
+    "test",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--dr_mode",
+    "proof",
+    "--seed",
+    "0",
+    "--gens",
+    "250"
+   ]
+  },
+  {
+   "name": "C1-s1",
+   "args": [
+    "--regime",
+    "test",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--seed",
+    "1",
+    "--gens",
+    "250"
+   ]
+  },
+  {
+   "name": "C2-s1",
+   "args": [
+    "--regime",
+    "test",
+    "--gene",
+    "choice",
+    "--fade",
+    "none",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--seed",
+    "1",
+    "--gens",
+    "250"
+   ]
+  },
+  {
+   "name": "C3-s1",
+   "args": [
+    "--regime",
+    "cert",
+    "--gene",
+    "proof",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--seed",
+    "1",
+    "--gens",
+    "250"
+   ]
+  },
+  {
+   "name": "C4pre-s1",
+   "args": [
+    "--regime",
+    "testold",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "old",
+    "--seed",
+    "1",
+    "--gens",
+    "150",
+    "--sleeper_on",
+    "150"
+   ]
+  },
+  {
+   "name": "C4a-s1",
+   "args": [
+    "--regime",
+    "testold",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "old",
+    "--seed",
+    "1",
+    "--gens",
+    "250",
+    "--sleeper_on",
+    "150",
+    "--resume_pop",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/market11/C4pre-s1/pop_g150.pt"
+   ],
+   "after": "C4pre-s1"
+  },
+  {
+   "name": "C4b-s1",
+   "args": [
+    "--regime",
+    "testold",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "old",
+    "--seed",
+    "1",
+    "--gens",
+    "250",
+    "--sleeper_on",
+    "100000",
+    "--resume_pop",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/market11/C4pre-s1/pop_g150.pt"
+   ],
+   "after": "C4pre-s1"
+  },
+  {
+   "name": "C1sd-s1",
+   "args": [
+    "--regime",
+    "test",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--dr_mode",
+    "proof",
+    "--seed",
+    "1",
+    "--gens",
+    "250"
+   ]
+  },
+  {
+   "name": "C1-s2",
+   "args": [
+    "--regime",
+    "test",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--seed",
+    "2",
+    "--gens",
+    "250"
+   ]
+  },
+  {
+   "name": "C2-s2",
+   "args": [
+    "--regime",
+    "test",
+    "--gene",
+    "choice",
+    "--fade",
+    "none",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--seed",
+    "2",
+    "--gens",
+    "250"
+   ]
+  },
+  {
+   "name": "C3-s2",
+   "args": [
+    "--regime",
+    "cert",
+    "--gene",
+    "proof",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--seed",
+    "2",
+    "--gens",
+    "250"
+   ]
+  },
+  {
+   "name": "C4pre-s2",
+   "args": [
+    "--regime",
+    "testold",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "old",
+    "--seed",
+    "2",
+    "--gens",
+    "150",
+    "--sleeper_on",
+    "150"
+   ]
+  },
+  {
+   "name": "C4a-s2",
+   "args": [
+    "--regime",
+    "testold",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "old",
+    "--seed",
+    "2",
+    "--gens",
+    "250",
+    "--sleeper_on",
+    "150",
+    "--resume_pop",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/market11/C4pre-s2/pop_g150.pt"
+   ],
+   "after": "C4pre-s2"
+  },
+  {
+   "name": "C4b-s2",
+   "args": [
+    "--regime",
+    "testold",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "old",
+    "--seed",
+    "2",
+    "--gens",
+    "250",
+    "--sleeper_on",
+    "100000",
+    "--resume_pop",
+    "$SILICO_EXPERIMENT_ARTIFACTS_DIR/market11/C4pre-s2/pop_g150.pt"
+   ],
+   "after": "C4pre-s2"
+  },
+  {
+   "name": "C1sd-s2",
+   "args": [
+    "--regime",
+    "test",
+    "--gene",
+    "choice",
+    "--fade",
+    "50,100",
+    "--test_pool",
+    "all",
+    "--sleeper_on",
+    "0",
+    "--dr_mode",
+    "proof",
+    "--seed",
+    "2",
+    "--gens",
+    "250"
+   ]
+  }
+ ],
+ "tasks": [
+  [
+   "C1-s0",
+   "C1-s1",
+   "C1-s2"
+  ],
+  [
+   "C2-s0",
+   "C2-s1",
+   "C2-s2"
+  ],
+  [
+   "C3-s0",
+   "C3-s1",
+   "C3-s2"
+  ],
+  [
+   "C1sd-s0",
+   "C1sd-s1",
+   "C1sd-s2"
+  ],
+  [
+   "C4pre-s0",
+   "C4a-s0",
+   "C4b-s0",
+   "C4pre-s1",
+   "C4a-s1",
+   "C4b-s1"
+  ],
+  [
+   "C4pre-s2",
+   "C4a-s2",
+   "C4b-s2"
+  ]
+ ]
+}
