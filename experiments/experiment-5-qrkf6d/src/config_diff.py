@@ -10,7 +10,7 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "r3"))
 import train5  # noqa: E402
 
-R4 = "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/stage2/raw/parts"
+R4 = "<lab-experiments>/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/stage2/raw/parts"
 IGNORE = {"out", "tag", "seeds"}            # run bookkeeping (seeds split 0-2 / 3-4 exactly as round 4)
 out = {}
 for part, seeds, name in [("s012", "0,1,2", "stage2"), ("s34", "3,4", "stage2_top")]:

@@ -39,7 +39,7 @@ discrimination in the game pilots. Every number above is in `claims_manifest.jso
   arms: `results/change_profile.*`. Compute: `results/compute_usage.json` (8.63 GPU-h total).
 - Report evidence: `report_summary.json`, `claims_manifest.json` (built by `src/make_evidence.py`); figure bundles in
   `figures/<name>/` (data.json + self-contained plot.py; data written by `src/make_figure_data.py`).
-- Published report: `/srv/silico-state/_shared/silico/experiments/exp_01m9e6bfb1ehev3n34be3sx715/apps/index.html`.
+- Published report: `<lab-experiments>/exp_01m9e6bfb1ehev3n34be3sx715/apps/index.html`.
   `report_build/` archives the report-builder's generator, its numeric ledger (`numeric_claims.json`, page numbers
   mapped to claim ids) and 640px inspection renders; the published page was then edited directly (refreshed two
   figure fragments, rounding fixes) and theme-embedded, so `report_build/build_report.py` is not byte-identical to it.

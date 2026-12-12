@@ -581,7 +581,7 @@
    "id": "r3nc_eps50",
    "claim": "round-3 R3nc eps50",
    "value": 0.12599210498948737,
-   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "source_file": "<lab-experiments>/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
    "key": "configs.gru_canon-R3nc.forger.eps50.value",
    "kind": "value"
   },
@@ -1285,7 +1285,7 @@
    "id": "r1_max_abs_fti",
    "claim": "round 1: largest |FTI| over 5 conditions x 3 radii",
    "value": 0.01566,
-   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/report_summary.json",
+   "source_file": "<lab-experiments>/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/report_summary.json",
    "key": "results.fti_by_condition_and_radius.*.mean (max abs)",
    "kind": "derived"
   },
@@ -1293,7 +1293,7 @@
    "id": "r2_near_fti_flat",
    "claim": "round 2 flat GRU near FTI",
    "value": "0.409 [0.344, 0.484]",
-   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715/report_summary.json",
+   "source_file": "<lab-experiments>/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715/report_summary.json",
    "key": "results.near_fti.gru-C5",
    "kind": "text"
   },
@@ -1301,7 +1301,7 @@
    "id": "r2_forge001",
    "claim": "round 2 flat GRU forger success at eps 0.01",
    "value": 0.825,
-   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715/report_summary.json",
+   "source_file": "<lab-experiments>/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715/report_summary.json",
    "key": "results.forgery.gru-C5_success_eps0.01",
    "kind": "value"
   },
@@ -1309,7 +1309,7 @@
    "id": "r2_clone_fti",
    "claim": "round 2 canonicalised GRU clone FTI",
    "value": "0.0012 [0.0003, 0.0028]",
-   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715/report_summary.json",
+   "source_file": "<lab-experiments>/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715/report_summary.json",
    "key": "results.clones.gru_canon-C5_clone_fti",
    "kind": "text"
   },
@@ -1322,7 +1322,7 @@
     "hi": 0.1899681724747643,
     "n_seeds": 5
    },
-   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "source_file": "<lab-experiments>/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
    "key": "configs.gru_canon-R3.hclone.clone_fti",
    "kind": "bootstrap_mean_95ci"
   },
@@ -1335,7 +1335,7 @@
     "hi": 0.0018199243272344272,
     "n_seeds": 5
    },
-   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "source_file": "<lab-experiments>/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
    "key": "configs.gru_canon-R3nc.hclone.clone_fti",
    "kind": "bootstrap_mean_95ci"
   },
@@ -1348,7 +1348,7 @@
     "hi": 0.16767502774942727,
     "n_seeds": 5
    },
-   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "source_file": "<lab-experiments>/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
    "key": "configs.gru_canon-R3.pooled_fti.body",
    "kind": "bootstrap_mean_95ci"
   },
@@ -1361,7 +1361,7 @@
     "hi": 0.21764877894272408,
     "n_seeds": 5
    },
-   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "source_file": "<lab-experiments>/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
    "key": "configs.gru_canon-R3nc.pooled_fti.body",
    "kind": "bootstrap_mean_95ci"
   },
@@ -1374,7 +1374,7 @@
     "hi": 0.29880611759810044,
     "n_seeds": 5
    },
-   "source_file": "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "source_file": "<lab-experiments>/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z/results/stage2/summary.json",
    "key": "configs.r2-gru_canon-C5.pooled_fti.body",
    "kind": "bootstrap_mean_95ci"
   },

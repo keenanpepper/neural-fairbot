@@ -15,7 +15,7 @@ from decimal import Decimal, ROUND_HALF_UP
 import os
 EXP = Path(__file__).resolve().parents[1]
 PREFIX = 'experiments/experiment-9-cnc8tt/'
-APP = Path(os.environ.get('SILICO_APP_DIR', '/srv/silico-state/_shared/silico/experiments/exp_01m9kv5z4xfc28ssxkdpcnc8tt/apps'))
+APP = Path(os.environ.get('SILICO_APP_DIR', '<lab-experiments>/exp_01m9kv5z4xfc28ssxkdpcnc8tt/apps'))
 summary = json.loads((EXP / 'report_summary.json').read_text())
 claims = {c['id']: c for c in json.loads((EXP / 'claims_manifest.json').read_text())['claims']}
 used = set()

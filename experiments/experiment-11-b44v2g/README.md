@@ -6,7 +6,7 @@ A plain-language synthesis of all ten Neural FairBot rounds, written for a low-c
 
 | Output | Location |
 |---|---|
-| Synthesis Report (single self-contained HTML, Plotly from CDN) | `/srv/silico-state/_shared/silico/experiments/exp_01m9mh4mw2e8j9gp2dkeb44v2g/apps/index.html` |
+| Synthesis Report (single self-contained HTML, Plotly from CDN) | `<lab-experiments>/exp_01m9mh4mw2e8j9gp2dkeb44v2g/apps/index.html` |
 | Figure pack: 8 figures, 16:9 PNG (3200x1800) and SVG (1600x900) | `figure_pack/` (zip: `artifact://ae-studio/experiments/exp_01m9mh4mw2e8j9gp2dkeb44v2g/figure_pack.zip`) |
 | One-line captions for the pack | `figure_pack/CAPTIONS.md` |
 | Draft 2-page PDF text (about 900 words) | `draft_2page.md` (also `artifact://ae-studio/experiments/exp_01m9mh4mw2e8j9gp2dkeb44v2g/draft_2page.md`) |

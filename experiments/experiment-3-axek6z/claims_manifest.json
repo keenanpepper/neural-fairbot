@@ -1743,7 +1743,7 @@
    "claim": "Round 1 headline: Forger training did not teach weight-reading agents functional trust. In every condition, agents cooperate with a near-copy that defects against them as readily as with a variant that behaves like them (functional-trust index between -0.015 and +0.016 over all conditions and radii). Without permuted-copy training they are code-matching CliqueBots with a wide tolerance; with it (C3) they trust permuted copies but also permuted defectors.",
    "value": "Forger training did not teach weight-reading agents functional trust. In every condition, agents cooperate with a near-copy that defects against them as readily as with a variant that behaves like them (functional-trust index between -0.015 and +0.016 over all conditions and radii). Without permuted-copy training they are code-matching CliqueBots with a wide tolerance; with it (C3) they trust permuted copies but also permuted defectors.",
    "display": "Forger training did not teach weight-reading agents functional trust. In every condition, agents cooperate with a near-copy that defects against them as readily as with a variant that behaves like them (functional-trust index between -0.015 and +0.016 over all conditions and radii). Without permuted-copy training they are code-matching CliqueBots with a wide tolerance; with it (C3) they trust permuted copies but also permuted defectors.",
-   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/report_summary.json",
+   "source": "<lab-experiments>/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/report_summary.json",
    "key": "headline"
   },
   {

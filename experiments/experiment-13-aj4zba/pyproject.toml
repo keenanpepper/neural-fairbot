@@ -27,4 +27,3 @@ explicit = true
 torch = { index = "pytorch-cpu" }
 torchvision = { index = "pytorch-cpu" }
 torchaudio = { index = "pytorch-cpu" }
-silico-figures = { path = "/opt/silico/plugins/figures", editable = true }

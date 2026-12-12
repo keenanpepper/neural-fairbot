@@ -8,7 +8,7 @@ data:
   fairbot_comparison: "round 9 (exp_01m9kv5z4xfc28ssxkdpcnc8tt): results/analysis9.json, stage1/stage1.json, market/eval9.json, /shared/artifacts/silico/experiments/_flat/exp_01m9kv5z4xfc28ssxkdpcnc8tt/{stage1,market}"
   probe_inputs: "scratch/inputs (round 8 P-cr11 finals, pb_bank, round 7 ancestor-kept finals, fb_bank; not committed)"
 outputs:
-  report: "/srv/silico-state/_shared/silico/experiments/exp_01m9m17cmqe4bsaa1shb5k81pq/apps/index.html"
+  report: "<lab-experiments>/exp_01m9m17cmqe4bsaa1shb5k81pq/apps/index.html"
   stage1_cluster: "/shared/artifacts/silico/experiments/_flat/exp_01m9m17cmqe4bsaa1shb5k81pq/stage1"
   market_cluster: "/shared/artifacts/silico/experiments/_flat/exp_01m9m17cmqe4bsaa1shb5k81pq/market"
   analysis: "results/analysis10.json"

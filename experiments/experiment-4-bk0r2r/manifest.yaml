@@ -14,7 +14,7 @@ outputs:
   topup_probes: /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/eval_stage2_top
   pilot: /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/pilot
   rank_control: /shared/artifacts/silico/experiments/_flat/exp_01m9hhap0mety85j5g2ybk0r2r/rank_control
-  report: /srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/apps/index.html
+  report: <lab-experiments>/exp_01m9hhap0mety85j5g2ybk0r2r/apps/index.html
   wandb: https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9hhap0mety85j5g2ybk0r2r
 results:
   report_summary: report_summary.json

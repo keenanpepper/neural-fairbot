@@ -9,7 +9,7 @@ data:
 outputs:
   populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9jdmn5se17at41ptjqrkf6d/{pilot/FPcert,pilot/FPsim,pilot_w1000/FPcert,pilot_w2500/FPcert}/final.pt"
   evals: "/shared/artifacts/silico/experiments/_flat/exp_01m9jdmn5se17at41ptjqrkf6d/{eval_pilot,eval_pilot_w1000,eval_pilot_w2500,eval_r4ref}"
-  report: "/srv/silico-state/_shared/silico/experiments/exp_01m9jdmn5se17at41ptjqrkf6d/apps/index.html"
+  report: "<lab-experiments>/exp_01m9jdmn5se17at41ptjqrkf6d/apps/index.html"
   summary: "report_summary.json"
   claims: "claims_manifest.json"
 results:

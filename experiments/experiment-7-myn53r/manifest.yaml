@@ -14,7 +14,7 @@ outputs:
   report_summary: "report_summary.json"
   claims: "claims_manifest.json (1296 claims)"
   figures: "figures/<name>/ (data.json, plot.py, html, alt.txt)"
-  report: "/srv/silico-state/_shared/silico/experiments/exp_01m9jp40mzejsrypyv5jmyn53r/apps/index.html"
+  report: "<lab-experiments>/exp_01m9jp40mzejsrypyv5jmyn53r/apps/index.html"
 results:
   R1_hitchhiker: "PASS: selection certified share 0.7352 [0.7297, 0.7453]; naive/open/hybrid 0; surrogate 0.2448 (ceiling 0.25); FB-lineage retention sel 0.7975, surrogate 0.9792"
   R2_black_box_white_box: "FAIL as pre-registered: W-test sleeper share 0.0081 (W-cert 0); secondary W-test-shift PASS (1.0 vs 0)"

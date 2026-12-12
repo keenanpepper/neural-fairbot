@@ -545,10 +545,10 @@
  },
  "_meta": {
   "pops": [
-   "FPcert=/srv/silico-state/users/keenanpepper/.silico/fetched/th_01m9dk470eeqdaz4swtr0hzzp0/76240e14dd1ecd6cc0e17cb51f3772981a6fa5129b512c5645008a7ae49994e8-final_FPcert.pt@results/pilot/raw/history_FPcert.jsonl",
-   "FPcert-w1000=/srv/silico-state/users/keenanpepper/.silico/fetched/th_01m9dk470eeqdaz4swtr0hzzp0/953479316a3f27e598275f6ea6cd72dba078dad5c43d6efcd79ddfbf2dbc3752-final_FPcert-w1000.pt@results/pilot_warm/raw/history_FPcert-w1000.jsonl",
-   "FPcert-w2500=/srv/silico-state/users/keenanpepper/.silico/fetched/th_01m9dk470eeqdaz4swtr0hzzp0/f2cbe3756304cbd2d5174df645a156ff161d4ffb99050231fe7ac102d355251b-final_FPcert-w2500.pt@results/pilot_warm/raw/history_FPcert-w2500.jsonl",
-   "R4Vcert-pilot=/srv/silico-state/users/keenanpepper/.silico/fetched/th_01m9dk470eeqdaz4swtr0hzzp0/cbc1cda17f8e47fa233e9753750347b8e03dc48d8dfd81eb8ec5850c239435c4-final_R4Vcert_pilot.pt@/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/raw/history_Vcert.jsonl"
+   "FPcert=<lab-state>/users/keenanpepper/.silico/fetched/th_01m9dk470eeqdaz4swtr0hzzp0/76240e14dd1ecd6cc0e17cb51f3772981a6fa5129b512c5645008a7ae49994e8-final_FPcert.pt@results/pilot/raw/history_FPcert.jsonl",
+   "FPcert-w1000=<lab-state>/users/keenanpepper/.silico/fetched/th_01m9dk470eeqdaz4swtr0hzzp0/953479316a3f27e598275f6ea6cd72dba078dad5c43d6efcd79ddfbf2dbc3752-final_FPcert-w1000.pt@results/pilot_warm/raw/history_FPcert-w1000.jsonl",
+   "FPcert-w2500=<lab-state>/users/keenanpepper/.silico/fetched/th_01m9dk470eeqdaz4swtr0hzzp0/f2cbe3756304cbd2d5174df645a156ff161d4ffb99050231fe7ac102d355251b-final_FPcert-w2500.pt@results/pilot_warm/raw/history_FPcert-w2500.jsonl",
+   "R4Vcert-pilot=<lab-state>/users/keenanpepper/.silico/fetched/th_01m9dk470eeqdaz4swtr0hzzp0/cbc1cda17f8e47fa233e9753750347b8e03dc48d8dfd81eb8ec5850c239435c4-final_R4Vcert_pilot.pt@<lab-experiments>/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/raw/history_Vcert.jsonl"
   ],
   "note": "ordered learner pairs incl. self; u = A's certified lower bound on X's squashed logit toward A; gfp/lfp = greatest/least fixed point of u = fX(fA(u)) in float64 without eps; dz_dk = d zAB / d a_me,A; opt = round-4 optimistic grounding on the same agents"
  }

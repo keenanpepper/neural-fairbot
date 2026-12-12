@@ -13,8 +13,8 @@ import re
 import shutil
 from pathlib import Path
 
-EXP = Path('/srv/silico-state/_shared/silico/experiments/exp_01m9n042wkfk6bvh4hf8aj4zba/worktree/experiments/experiment-13-aj4zba')
-DEFAULT_OUT = Path('/srv/silico-state/_shared/silico/experiments/exp_01m9n042wkfk6bvh4hf8aj4zba/apps')
+EXP = Path('<lab-experiments>/exp_01m9n042wkfk6bvh4hf8aj4zba/worktree/experiments/experiment-13-aj4zba')
+DEFAULT_OUT = Path('<lab-experiments>/exp_01m9n042wkfk6bvh4hf8aj4zba/apps')
 REL = 'experiments/experiment-13-aj4zba/'
 FIGURES = ['trajectory', 'final_recovery', 'early_purged', 'ancestry', 'willing_legible', 'sigma_compat', 'mutants']
 
@@ -215,7 +215,7 @@ def main():
     assert '—' not in re.sub(r'<script\b.*?</script>', '', document, flags=re.S)
     assert not re.search(r'(?:src|href)=[\"\"]/|<base\b|<iframe\b', document)
     (out/'index.html').write_text(document)
-    (Path('/srv/silico-state/_shared/silico/experiments/exp_01m9n042wkfk6bvh4hf8aj4zba/worktree/experiments/experiment-13-aj4zba/results/report_validation.json')).write_text(json.dumps({'claims_checked': len(claims['claims']), 'runs': n_runs, 'figures': figure_checks,
+    (Path('<lab-experiments>/exp_01m9n042wkfk6bvh4hf8aj4zba/worktree/experiments/experiment-13-aj4zba/results/report_validation.json')).write_text(json.dumps({'claims_checked': len(claims['claims']), 'runs': n_runs, 'figures': figure_checks,
         'figure_layout_review': 'Embedded traces and layouts inspected; browser viewport inspection unavailable in this runtime.',
         'untraceable_numbers': [], 'source_files': sorted(cache)}, indent=2))
     print(f'Built {out / "index.html"}; checked {len(claims["claims"])} claims; {len(figure_checks)} nonempty Plotly figures.')

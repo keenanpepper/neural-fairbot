@@ -13,7 +13,7 @@ import math
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXP = "/srv/silico-state/_shared/silico/experiments"
+EXP = "<lab-experiments>"
 R1 = f"{EXP}/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1"
 R2 = f"{EXP}/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715"
 R3 = f"{EXP}/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z"
