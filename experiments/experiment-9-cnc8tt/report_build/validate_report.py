@@ -8,7 +8,7 @@ import re
 import os
 EXP = Path(__file__).resolve().parents[1]
 ROOT = EXP.parents[1]
-APP = Path(os.environ.get('SILICO_APP_DIR', '/srv/silico-state/_shared/silico/experiments/exp_01m9kv5z4xfc28ssxkdpcnc8tt/apps'))
+APP = Path(os.environ.get('SILICO_APP_DIR', '<lab-experiments>/exp_01m9kv5z4xfc28ssxkdpcnc8tt/apps'))
 VAL = EXP / 'report_build' / 'validation'
 page = (APP/'index.html').read_text()
 

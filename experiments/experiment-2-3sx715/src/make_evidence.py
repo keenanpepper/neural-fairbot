@@ -18,7 +18,7 @@ FCV = "results/compare/forgery_curve.csv"
 TAB = "results/compare/table.csv"
 S0 = "results/stage0_table.json"
 CU = "results/compute_usage.json"
-R1S = "/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/results/summary_by_condition.json"
+R1S = "<lab-experiments>/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/results/summary_by_condition.json"
 
 
 def get(d, path):

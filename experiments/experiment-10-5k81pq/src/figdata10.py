@@ -13,7 +13,7 @@ import json
 import os
 
 EXP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-R9W = "/srv/silico-state/_shared/silico/experiments/exp_01m9kv5z4xfc28ssxkdpcnc8tt/worktree/experiments/experiment-9-cnc8tt"
+R9W = "<lab-experiments>/exp_01m9kv5z4xfc28ssxkdpcnc8tt/worktree/experiments/experiment-9-cnc8tt"
 # lineage colours: round 9's map (thread-wide); agent types: FairBot keeps round 8/9's grown-FairBot reference colour,
 # PrudentBot takes the certified-from-scratch green (every round-10 lineage is a PrudentBot)
 COLORS = {

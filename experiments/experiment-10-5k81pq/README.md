@@ -63,7 +63,7 @@ Pod paths are relative to this directory; `$ART` = `/shared/artifacts/silico/exp
    `results/report_text.json`), `python3 src/build_evidence10.py` -> `claims_manifest.json`, `report_summary.json`.
 
 ## Outputs
-- Results page: `/srv/silico-state/_shared/silico/experiments/exp_01m9m17cmqe4bsaa1shb5k81pq/apps/index.html`
+- Results page: `<lab-experiments>/exp_01m9m17cmqe4bsaa1shb5k81pq/apps/index.html`
 - Small results (here): `results/` (analysis10.json, preregistration.json, stage1/stage1.json, stage1/yields_pb_vs_fb.json,
   probe/probe10.json, market/eval10.json, market/xcheck10.json, market/hist/*.jsonl), `figures/` (6 bundles +
   entity_colors.json), `report_summary.json`, `claims_manifest.json`.

@@ -9,7 +9,7 @@ import os
 
 import numpy as np
 
-ROOT = "/srv/silico-state/_shared/silico/experiments"
+ROOT = "<lab-experiments>"
 R7 = f"{ROOT}/exp_01m9jp40mzejsrypyv5jmyn53r/worktree/experiments/experiment-7-myn53r"
 R8 = f"{ROOT}/exp_01m9kangnhfh1r3qp45ch021ht/worktree/experiments/experiment-8-h021ht"
 R9 = f"{ROOT}/exp_01m9kv5z4xfc28ssxkdpcnc8tt/worktree/experiments/experiment-9-cnc8tt"

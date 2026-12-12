@@ -47,7 +47,7 @@ Pod paths are relative to this directory; `$ART` = `/shared/artifacts/silico/exp
    `results/report_text.json`), `python3 src/build_evidence9.py` -> `claims_manifest.json`, `report_summary.json`.
 
 ## Outputs
-- Results page: `/srv/silico-state/_shared/silico/experiments/exp_01m9kv5z4xfc28ssxkdpcnc8tt/apps/index.html`
+- Results page: `<lab-experiments>/exp_01m9kv5z4xfc28ssxkdpcnc8tt/apps/index.html`
 - Small results (here): `results/` (analysis9.json, preregistration.json, stage1/, pilot/, market/{eval9,decomp9}.json,
   market/hist/*.jsonl), `figures/` (5 bundles + entity_colors.json), `report_summary.json`, `claims_manifest.json`.
 - Cluster (gfaes): `$ART/stage1/` (trained.pt Stage-1 cores, successors.pt, market_s{0,1,2}.pt, stage1.json, logs),

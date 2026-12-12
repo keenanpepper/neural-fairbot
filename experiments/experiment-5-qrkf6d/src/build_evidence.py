@@ -6,7 +6,7 @@ import json
 import os
 
 EXP = "experiments/experiment-5-qrkf6d"
-R4 = "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r"
+R4 = "<lab-experiments>/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r"
 summ = json.load(open("results/final/summary.json"))
 cfg = summ["configs"]
 rules = json.load(open("results/final/pilot_rules.json"))

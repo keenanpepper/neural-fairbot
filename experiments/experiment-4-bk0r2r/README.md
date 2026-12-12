@@ -19,7 +19,7 @@ Part 3 is an evaluation-only control. It re-runs round 3's body-only trust index
 
 ## Results
 
-The full summary with every number and its source is in `report_summary.json`, and `claims_manifest.json` lists each claim with its source file and key. The published report is the experiment's Results page (`/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/apps/index.html`, built by `build_report.py` in the app dir; a copy of the builder and its static checks is in `report_build/`).
+The full summary with every number and its source is in `report_summary.json`, and `claims_manifest.json` lists each claim with its source file and key. The published report is the experiment's Results page (`<lab-experiments>/exp_01m9hhap0mety85j5g2ybk0r2r/apps/index.html`, built by `build_report.py` in the app dir; a copy of the builder and its static checks is in `report_build/`).
 
 Results at the final scale (V-cert 5 seeds x 8 learners, V-sim 3 seeds x 8 learners, 10k steps; seed-bootstrap 95% intervals):
 

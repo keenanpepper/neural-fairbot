@@ -16,7 +16,7 @@ outputs:
   report_summary: report_summary.json
   claims_manifest: claims_manifest.json
   figures: figures/
-  report: "/srv/silico-state/_shared/silico/experiments/exp_01m9jf6zhhfs9a4rzazk52j55v/apps/index.html"
+  report: "<lab-experiments>/exp_01m9jf6zhhfs9a4rzazk52j55v/apps/index.html"
   cluster_artifacts: "/shared/artifacts/silico/experiments/_flat/exp_01m9jf6zhhfs9a4rzazk52j55v"
   stage2_populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9jf6zhhfs9a4rzazk52j55v/stage2/<run>/"
   erosion_runs: "/shared/artifacts/silico/experiments/_flat/exp_01m9jf6zhhfs9a4rzazk52j55v/erosion/<run>/"

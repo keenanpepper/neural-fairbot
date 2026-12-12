@@ -5,7 +5,7 @@ date: "2026-12-09"
 status: complete
 follows: "exp_01m9dt4yd2fz194cqq3hjypvt1"
 data:
-  round1_results: "/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/results"
+  round1_results: "<lab-experiments>/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/results"
   round1_populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9dt4yd2fz194cqq3hjypvt1/runs"
 outputs:
   stage2_populations: "/shared/artifacts/silico/experiments/_flat/exp_01m9e6bfb1ehev3n34be3sx715/stage2/{gru-C5,gru_canon-C5}/final.pt"
@@ -15,7 +15,7 @@ outputs:
   results: "results/ (stage0_table.*, stage1/, stage2/, compare/, change_profile.*, compute_usage.json)"
   figures: "figures/{fti_by_config,near_fti_by_radius,trust_by_distance,forgery_curve_rounds}/"
   evidence: "report_summary.json, claims_manifest.json"
-  report: "/srv/silico-state/_shared/silico/experiments/exp_01m9e6bfb1ehev3n34be3sx715/apps/index.html"
+  report: "<lab-experiments>/exp_01m9e6bfb1ehev3n34be3sx715/apps/index.html"
   wandb: "https://wandb.ai/keenanpepper/prisoner-exp-exp_01m9e6bfb1ehev3n34be3sx715"
 results:
   assessment: partial_signal

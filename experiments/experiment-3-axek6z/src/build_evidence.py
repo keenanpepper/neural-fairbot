@@ -13,8 +13,8 @@ SN = "results/snaps/summary.json"
 T3 = "results/compare/table3.csv"
 SM = "results/smoke/smoke_summary.json"
 CU = "results/compute_usage.json"
-R1 = "/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/report_summary.json"
-R2T = "/srv/silico-state/_shared/silico/experiments/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715/results/compare/table.csv"
+R1 = "<lab-experiments>/exp_01m9dt4yd2fz194cqq3hjypvt1/worktree/experiments/experiment-1-jypvt1/report_summary.json"
+R2T = "<lab-experiments>/exp_01m9e6bfb1ehev3n34be3sx715/worktree/experiments/experiment-2-3sx715/results/compare/table.csv"
 
 _cache = {}
 

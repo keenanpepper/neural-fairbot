@@ -21,7 +21,7 @@ import json
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-R3 = "/srv/silico-state/_shared/silico/experiments/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z"
+R3 = "<lab-experiments>/exp_01m9g1bbmgef3rtgj5g8axek6z/worktree/experiments/experiment-3-axek6z"
 OUT = os.path.join(ROOT, "results", "report")
 NAMES = {"Vcert": "V-cert", "Vsim": "V-sim", "Vnone": "V0"}
 

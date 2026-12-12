@@ -1,19 +1,19 @@
-/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
+<lab-experiments>/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
 Support for Kaleido versions less than 1.0.0 is deprecated and will be removed after September 2025.
 Please upgrade Kaleido to version 1.0.0 or greater (`pip install 'kaleido>=1.0.0'` or `pip install 'plotly[kaleido]'`).
 
   fig.write_image(str(REVIEW/(name+'.png')),width=640,height=height,scale=1)
-/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
+<lab-experiments>/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
 Support for Kaleido versions less than 1.0.0 is deprecated and will be removed after September 2025.
 Please upgrade Kaleido to version 1.0.0 or greater (`pip install 'kaleido>=1.0.0'` or `pip install 'plotly[kaleido]'`).
 
   fig.write_image(str(REVIEW/(name+'.png')),width=640,height=height,scale=1)
-/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
+<lab-experiments>/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
 Support for Kaleido versions less than 1.0.0 is deprecated and will be removed after September 2025.
 Please upgrade Kaleido to version 1.0.0 or greater (`pip install 'kaleido>=1.0.0'` or `pip install 'plotly[kaleido]'`).
 
   fig.write_image(str(REVIEW/(name+'.png')),width=640,height=height,scale=1)
-/srv/silico-state/_shared/silico/experiments/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
+<lab-experiments>/exp_01m9dt4yd2fz194cqq3hjypvt1/apps/render_report_figures.py:54: DeprecationWarning: 
 Support for Kaleido versions less than 1.0.0 is deprecated and will be removed after September 2025.
 Please upgrade Kaleido to version 1.0.0 or greater (`pip install 'kaleido>=1.0.0'` or `pip install 'plotly[kaleido]'`).
 

@@ -5,7 +5,7 @@ import re
 from html.parser import HTMLParser
 from pathlib import Path
 
-ROOT = Path('/srv/silico-state/_shared/silico/experiments/exp_01m9n042wkfk6bvh4hf8aj4zba/apps')
+ROOT = Path('<lab-experiments>/exp_01m9n042wkfk6bvh4hf8aj4zba/apps')
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()

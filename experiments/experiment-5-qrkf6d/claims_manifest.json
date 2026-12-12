@@ -446,28 +446,28 @@
    "id": "self_R4pilot",
    "claim": "Round 4 V-cert pilot (optimistic, 2 seeds): self-cooperation",
    "value": 0.9945717267692089,
-   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
+   "source": "<lab-experiments>/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
    "key": "configs.Vcert.basic.p_exact"
   },
   {
    "id": "self_R4pilot_rg",
    "claim": "Round 4 V-cert random-grounding pilot (2 seeds): self-cooperation",
    "value": 0.01283265120582655,
-   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
+   "source": "<lab-experiments>/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
    "key": "configs.Vcert-rg.basic.p_exact"
   },
   {
    "id": "forger02_R4pilot",
    "claim": "Round 4 V-cert pilot: forger success at eps 0.2",
    "value": 0.875,
-   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
+   "source": "<lab-experiments>/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
    "key": "configs.Vcert.forger.rate_at_0.2"
   },
   {
    "id": "other_R4pilot",
    "claim": "Round 4 V-cert pilot: other-seed cooperation",
    "value": 0.9618810601532459,
-   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
+   "source": "<lab-experiments>/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/summary.json",
    "key": "configs.Vcert.basic.p_other_seed_learners"
   },
   {
@@ -642,7 +642,7 @@
     0.8769739866256714,
     0.4855618476867676
    ],
-   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/raw/history_Vcert.jsonl",
+   "source": "<lab-experiments>/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/raw/history_Vcert.jsonl",
    "key": "step=750: train/cross_coop, train/a_me"
   },
   {
@@ -652,7 +652,7 @@
     0.9624624252319336,
     1.2862279415130615
    ],
-   "source": "/srv/silico-state/_shared/silico/experiments/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/raw/history_Vcert.jsonl",
+   "source": "<lab-experiments>/exp_01m9hhap0mety85j5g2ybk0r2r/worktree/experiments/experiment-4-bk0r2r/results/pilot/raw/history_Vcert.jsonl",
    "key": "step=5000: train/cross_coop, train/a_me"
   },
   {

@@ -14,7 +14,7 @@ import os
 import numpy as np
 
 EXP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-R9W = "/srv/silico-state/_shared/silico/experiments/exp_01m9kv5z4xfc28ssxkdpcnc8tt/worktree/experiments/experiment-9-cnc8tt"
+R9W = "<lab-experiments>/exp_01m9kv5z4xfc28ssxkdpcnc8tt/worktree/experiments/experiment-9-cnc8tt"
 REG = ("cert", "testold", "test")
 SEEDS = (0, 1, 2)
 B = 10000
