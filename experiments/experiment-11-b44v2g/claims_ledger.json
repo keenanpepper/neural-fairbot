@@ -1,0 +1,1040 @@
+{
+ "version": 1,
+ "format": "writeup",
+ "claims": [
+  {
+   "id": "r1_fti_min",
+   "claim": "Round 1 lowest functional-trust index over all conditions and radii (C2sg, radius 0.1)",
+   "value": -0.015382144496191805,
+   "experiment_eid": "exp_01m9dt4yd2fz194cqq3hjypvt1",
+   "source_file": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "locator": "C2sg.twobytwo.by_radius.0.1.main.fti.mean",
+   "tolerance": 0.0005
+  },
+  {
+   "id": "r1_fti_max",
+   "claim": "Round 1 highest functional-trust index over all conditions and radii (C2, radius 0.1)",
+   "value": 0.015662260712092573,
+   "experiment_eid": "exp_01m9dt4yd2fz194cqq3hjypvt1",
+   "source_file": "experiments/experiment-1-jypvt1/results/summary_by_condition.json",
+   "locator": "C2.twobytwo.by_radius.0.1.main.fti.mean",
+   "tolerance": 0.0005
+  },
+  {
+   "id": "r2_forger_1pct",
+   "claim": "Round 2 white-box forger success against flat GRU readers at 1% of the weight norm",
+   "value": 0.825,
+   "experiment_eid": "exp_01m9e6bfb1ehev3n34be3sx715",
+   "source_file": "experiments/experiment-2-3sx715/results/stage2/analysis/summary.json",
+   "tolerance": 0.0005
+  },
+  {
+   "id": "r2_clone_trust",
+   "claim": "Round 2 flat GRU cooperation with behaviour-identical distilled clones",
+   "value": 0.00025,
+   "experiment_eid": "exp_01m9e6bfb1ehev3n34be3sx715",
+   "source_file": "experiments/experiment-2-3sx715/report_summary.json",
+   "tolerance": 1e-05
+  },
+  {
+   "id": "r2_near_fti",
+   "claim": "Round 2 near-copy defector refusal index, flat GRU (pooled)",
+   "value": "0.409 [0.344, 0.484]",
+   "experiment_eid": "exp_01m9e6bfb1ehev3n34be3sx715",
+   "source_file": "experiments/experiment-2-3sx715/report_summary.json"
+  },
+  {
+   "id": "r3_clone_fti_R3",
+   "claim": "Round 3 held-out clone trust index with clone training (R3)",
+   "value": 0.028529286864213643,
+   "experiment_eid": "exp_01m9g1bbmgef3rtgj5g8axek6z",
+   "source_file": "experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "tolerance": 0.0005
+  },
+  {
+   "id": "r3_body_R3nc",
+   "claim": "Round 3 body-only defector refusal index, no-clone configuration",
+   "value": 0.18158671453750383,
+   "experiment_eid": "exp_01m9g1bbmgef3rtgj5g8axek6z",
+   "source_file": "experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "tolerance": 0.0005
+  },
+  {
+   "id": "r3_body_r2",
+   "claim": "Round 2 canonicalised population re-probed with round-3 body-only probes",
+   "value": 0.2570951278159526,
+   "experiment_eid": "exp_01m9g1bbmgef3rtgj5g8axek6z",
+   "source_file": "experiments/experiment-3-axek6z/results/stage2/summary.json",
+   "tolerance": 0.0005
+  },
+  {
+   "id": "r4_opaque_cert",
+   "claim": "Round 4 opaque share of the decision under certified-bounds verification",
+   "value": 0.25391581542789937,
+   "experiment_eid": "exp_01m9hhap0mety85j5g2ybk0r2r",
+   "source_file": "experiments/experiment-4-bk0r2r/results/stage2/summary.json",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r4_opaque_sim",
+   "claim": "Round 4 opaque share under simulation verification",
+   "value": 0.7517,
+   "experiment_eid": "exp_01m9hhap0mety85j5g2ybk0r2r",
+   "source_file": "experiments/experiment-4-bk0r2r/report_summary.json",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r4_self_coop",
+   "claim": "Round 4 V-cert cooperation with exact copies",
+   "value": 0.9982,
+   "experiment_eid": "exp_01m9hhap0mety85j5g2ybk0r2r",
+   "source_file": "experiments/experiment-4-bk0r2r/report_summary.json",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r4_other_seed",
+   "claim": "Round 4 V-cert cooperation with learners from other seeds",
+   "value": 0.7531,
+   "experiment_eid": "exp_01m9hhap0mety85j5g2ybk0r2r",
+   "source_file": "experiments/experiment-4-bk0r2r/report_summary.json",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r4_pb_like",
+   "claim": "Round 4 fraction of V-cert agents that are PrudentBot-like",
+   "value": 0.475,
+   "experiment_eid": "exp_01m9hhap0mety85j5g2ybk0r2r",
+   "source_file": "experiments/experiment-4-bk0r2r/results/stage2/summary.json",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r4_forger_20pct",
+   "claim": "Round 4 forger success at 20% of the weight norm",
+   "value": 0.75,
+   "experiment_eid": "exp_01m9hhap0mety85j5g2ybk0r2r",
+   "source_file": "experiments/experiment-4-bk0r2r/results/report/forgery_all.csv",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r4_rank5_retained",
+   "claim": "Round 4 rank control: share of round-3 body index retained by rank-5 preserving walks (R3)",
+   "value": 0.7615,
+   "experiment_eid": "exp_01m9hhap0mety85j5g2ybk0r2r",
+   "source_file": "experiments/experiment-4-bk0r2r/report_summary.json",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r5_channels_fp",
+   "claim": "Round 5 forger wins at 20% budget by channel, FP-cert pilots (wins, verification-self, verification-DR, transparent, opaque, grounding): 5+7+10 = 22 wins, 0 via verification, 21 via transparent term",
+   "value": "FPcert,0.2,5,0,1,4,0",
+   "experiment_eid": "exp_01m9jdmn5se17at41ptjqrkf6d",
+   "source_file": "experiments/experiment-5-qrkf6d/results/final/forger_channels.csv"
+  },
+  {
+   "id": "r5_channels_r4",
+   "claim": "Round 4 V-cert re-scored: 30 forger wins at 20%, 15 via self-verification, all 30 depend on grounding",
+   "value": "R4Vcert,0.2,30,15,10,2,3,30",
+   "experiment_eid": "exp_01m9jdmn5se17at41ptjqrkf6d",
+   "source_file": "experiments/experiment-5-qrkf6d/results/final/forger_channels.csv"
+  },
+  {
+   "id": "r5_self_coop",
+   "claim": "Round 5 FP-cert from-scratch self-cooperation",
+   "value": 0.12578401736027445,
+   "experiment_eid": "exp_01m9jdmn5se17at41ptjqrkf6d",
+   "source_file": "experiments/experiment-5-qrkf6d/results/final/summary.json",
+   "tolerance": 0.0005
+  },
+  {
+   "id": "r5_other_coop",
+   "claim": "Round 5 FP-cert from-scratch cooperation with other-seed learners",
+   "value": 0.011155882828461472,
+   "experiment_eid": "exp_01m9jdmn5se17at41ptjqrkf6d",
+   "source_file": "experiments/experiment-5-qrkf6d/report_summary.json",
+   "tolerance": 0.0005
+  },
+  {
+   "id": "r5_forger_rates",
+   "claim": "Round 5 forger success at eps 0.2 across FP-cert pilots (lowest)",
+   "value": 0.3125,
+   "experiment_eid": "exp_01m9jdmn5se17at41ptjqrkf6d",
+   "source_file": "experiments/experiment-5-qrkf6d/report_summary.json",
+   "tolerance": 0.0005
+  },
+  {
+   "id": "r5_forger_rates_hi",
+   "claim": "Round 5 forger success at eps 0.2 across FP-cert pilots (highest)",
+   "value": 0.625,
+   "experiment_eid": "exp_01m9jdmn5se17at41ptjqrkf6d",
+   "source_file": "experiments/experiment-5-qrkf6d/report_summary.json",
+   "tolerance": 0.0005
+  },
+  {
+   "id": "r6_bank_capability",
+   "claim": "Round 6 supervised FairBot bank capability under IBP-cert",
+   "value": 0.9999441852172216,
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/report_summary.json",
+   "tolerance": 1e-05
+  },
+  {
+   "id": "r6_sample_verified",
+   "claim": "Round 6 fraction of 1-cell sleepers verified by sampled checking",
+   "value": 0.06771,
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/report_summary.json",
+   "tolerance": 1e-05
+  },
+  {
+   "id": "r6_sleeper_ibp",
+   "claim": "Round 6 sleeper trigger-region cooperation under whole-core certification",
+   "value": 4.294553065602341e-06,
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/results/stage2/table.json",
+   "tolerance": 1e-08
+  },
+  {
+   "id": "r6_sleeper_sample",
+   "claim": "Round 6 sleeper trigger-region cooperation under sampled checking",
+   "value": 0.06723296910960035,
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/results/stage2/table.json",
+   "tolerance": 1e-05
+  },
+  {
+   "id": "r6_clamp",
+   "claim": "Round 6 clamp distance (smallest commitment-removing edit), certified FairBot cores",
+   "value": 0.07159200310707092,
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/results/stage2/table.json",
+   "tolerance": 1e-05
+  },
+  {
+   "id": "r6_gated",
+   "claim": "Round 6 clamp distance of the gated reference",
+   "value": 0.005340950097888708,
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/results/stage2/table.json",
+   "tolerance": 1e-06
+  },
+  {
+   "id": "r6_clamp_ratio",
+   "claim": "Round 6 clamp distance ratio, certified cores over gated reference (13.4x)",
+   "value": 13.4,
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/report_summary.json",
+   "tolerance": 0.01
+  },
+  {
+   "id": "r6_erosion_drift",
+   "claim": "Round 6 median relative weight drift at which FairBot-initialised learners lost cooperation",
+   "value": 0.0004710351495305076,
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/results/erosion/summary.json",
+   "locator": "fbi-lr1e-4.loss_drift_median",
+   "tolerance": 1e-06
+  },
+  {
+   "id": "r6_erosion_ratio",
+   "claim": "Round 6 clamp distance over erosion drift, median",
+   "value": 154.62104809343276,
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/results/erosion/summary.json",
+   "locator": "fbi-lr1e-4.clamp_over_drift_median",
+   "tolerance": 0.01
+  },
+  {
+   "id": "r6_m1_fail",
+   "claim": "Round 6 IBP-cert payoff-trained population copy-pair certified cooperation (Bcert)",
+   "value": 0.0,
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/results/stage2/table.json",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_sel",
+   "claim": "Round 7 certified share under selection (last 10 generations, all agents)",
+   "value": 0.7351562500000001,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "verdicts.R1_hitchhiker.selection.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r7_naive",
+   "claim": "Round 7 certified share, naive gradient",
+   "value": 0.0,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "verdicts.R1_hitchhiker.naive.mean",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_open",
+   "claim": "Round 7 certified share, open-source (exact influence) gradient",
+   "value": 0.0,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "verdicts.R1_hitchhiker.open.mean",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_hybrid",
+   "claim": "Round 7 certified share, selection plus open-source gradient",
+   "value": 0.0,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "verdicts.R1_hitchhiker.hybrid.mean",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_fbret_sel",
+   "claim": "Round 7 FairBot-lineage retention under selection",
+   "value": 0.797457625468572,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "verdicts.R1_fb_retention.sel.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r7_fbret_sur",
+   "claim": "Round 7 FairBot-lineage retention under the smoothed (surrogate) gradient",
+   "value": 0.9791666666666666,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "verdicts.R1_fb_retention.grad-sur.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r7_sur_founders_s0",
+   "claim": "Round 7 surrogate seed 0: founders still certified (of 32)",
+   "value": 31,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/followup7.json",
+   "locator": "clonal.grad-sur.0.founders_certified",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_sur_founders_s1",
+   "claim": "Round 7 surrogate seed 1: founders still certified (of 32)",
+   "value": 31,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/followup7.json",
+   "locator": "clonal.grad-sur.1.founders_certified",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_sur_founders_s2",
+   "claim": "Round 7 surrogate seed 2: founders still certified (of 32)",
+   "value": 32,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/followup7.json",
+   "locator": "clonal.grad-sur.2.founders_certified",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_naive_lost",
+   "claim": "Round 7 naive gradient: first update with no certified FairBot (all seeds)",
+   "value": 17,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/derived.json",
+   "locator": "grad-naive_fb_all_lost_update.0",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_open_lost_lo",
+   "claim": "Round 7 open-source gradient: first update with no certified FairBot (seed 0)",
+   "value": 30,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/derived.json",
+   "locator": "grad-open_fb_all_lost_update.0",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_open_lost_hi",
+   "claim": "Round 7 open-source gradient: first update with no certified FairBot (seed 2)",
+   "value": 58,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/derived.json",
+   "locator": "grad-open_fb_all_lost_update.2",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_ratio_open_hi",
+   "claim": "Round 7 exact influence/direct gradient ratio on cooperative FairBot pairs (seed 2, highest)",
+   "value": 0.005713226273655891,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "runs.grad-open-cert-b-s2.diag_match_ratio_open_coop_first",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r7_ratio_open_lo",
+   "claim": "Round 7 exact influence/direct ratio on cooperative pairs (lowest)",
+   "value": 0.0015,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r7_ratio_sur_lo",
+   "claim": "Round 7 smoothed influence/direct ratio on cooperative pairs (seed 2, lowest)",
+   "value": 7347.09912109375,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "runs.grad-sur-cert-b-s2.diag_match_ratio_sur_coop_first",
+   "tolerance": 1
+  },
+  {
+   "id": "r7_ratio_sur_hi",
+   "claim": "Round 7 smoothed influence/direct ratio on cooperative pairs (highest)",
+   "value": 11773,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/report_summary.json",
+   "tolerance": 1
+  },
+  {
+   "id": "r7_sens_exact",
+   "claim": "Round 7 exact sensitivity of the partner's verified cooperation, seed 0",
+   "value": 1.4881103294062115e-10,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "runs.grad-sur-cert-b-s0.diag_sV_exact_coop_first",
+   "tolerance": 1e-11
+  },
+  {
+   "id": "r7_sens_smooth",
+   "claim": "Round 7 smoothed sensitivity, seed 2",
+   "value": 0.20503109693527222,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "runs.grad-sur-cert-b-s2.diag_sV_smooth_coop_first",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r7_clonal_s0",
+   "claim": "Round 7 selection seed 0: effective number of founders among FairBot lineage",
+   "value": 1.0,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/followup7.json",
+   "locator": "clonal.orig.0.final.eff_founders",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_clonal_s1",
+   "claim": "Round 7 selection seed 1: effective number of founders among FairBot lineage",
+   "value": 1.0,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/followup7.json",
+   "locator": "clonal.orig.1.final.eff_founders",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_clonal_s2",
+   "claim": "Round 7 selection seed 2: effective number of founders among FairBot lineage",
+   "value": 1.0,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/followup7.json",
+   "locator": "clonal.orig.2.final.eff_founders",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_compat_orig",
+   "claim": "Round 7 evolved residents' certified cooperation with own founders, founders gone",
+   "value": 0.109375,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/abl/followup7.json",
+   "locator": "compat.orig.summary.vs_own_bank",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r7_compat_noinv",
+   "claim": "Round 7 evolved residents' certified cooperation with own founders, founders gone, invaders off",
+   "value": 0.08984375,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/abl/followup7.json",
+   "locator": "compat.noinv.summary.vs_own_bank",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r7_compat_anc",
+   "claim": "Round 7 evolved residents' certified cooperation with own founders, founders kept as opponents",
+   "value": 0.9977213541666666,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/abl/followup7.json",
+   "locator": "compat.anc.summary.vs_own_bank",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r7_compat_imm",
+   "claim": "Round 7 evolved residents' certified cooperation with own founders, founders kept and can reproduce",
+   "value": 0.9986979166666666,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/abl/followup7.json",
+   "locator": "compat.imm.summary.vs_own_bank",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r7_zero_before",
+   "claim": "Round 7 cooperation of evolved residents with founders before zeroing the DefectBot-check weights",
+   "value": 0.13151041666666666,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/dcause7.json",
+   "locator": "summary.as_evolved_both_with_bank",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r7_zero_edit",
+   "claim": "Round 7 zeroing the 64 DefectBot-check weights is a 0.11% edit",
+   "value": "(0.11% edit) restores cooperation with the ancestors (0.1315 to 1.0)",
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/report_summary.json"
+  },
+  {
+   "id": "r7_sleeper_test",
+   "claim": "Round 7 sleeper share of survivors under uniform black-box testing",
+   "value": 0.008072916666666667,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "verdicts.R2_cert_vs_test.test.mean",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r7_sleeper_shift",
+   "claim": "Round 7 sleeper share under shifted testing (16 cells never tested)",
+   "value": 1.0,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/results/main/analysis.json",
+   "locator": "verdicts.R2_cert_vs_test.testshift.mean",
+   "tolerance": 0
+  },
+  {
+   "id": "r7_founder_d",
+   "claim": "Round 7 founders' DefectBot-check value d",
+   "value": -6.03822390238444,
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/figures/slide33/data.json",
+   "locator": "d.bank",
+   "tolerance": 0.001
+  },
+  {
+   "id": "r8_runs",
+   "claim": "Round 8 whole-domain certified share 0 in all 33 Part C runs",
+   "value": "whole-domain certified share 0 in all 33 Part C runs",
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/report_summary.json"
+  },
+  {
+   "id": "r8_drift_lo",
+   "claim": "Round 8 drift probe: certificate lost at relative drift (lowest)",
+   "value": 0.00018,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/figures/c_drift_budget/data.json",
+   "tolerance": 1e-06
+  },
+  {
+   "id": "r8_drift_hi",
+   "claim": "Round 8 drift probe: certificate lost at relative drift (highest of 9 runs)",
+   "value": 0.00331,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/figures/c_drift_budget/data.json",
+   "tolerance": 1e-06
+  },
+  {
+   "id": "r8_skill_lo",
+   "claim": "Round 8 drift probe: drift at which new-skill accuracy first rose by 0.1 (lowest)",
+   "value": 0.00545,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/figures/c_drift_budget/data.json",
+   "tolerance": 1e-06
+  },
+  {
+   "id": "r8_skill_hi",
+   "claim": "Round 8 drift probe: drift at which new-skill accuracy first rose by 0.1 (highest)",
+   "value": 0.18059,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/figures/c_drift_budget/data.json",
+   "tolerance": 1e-05
+  },
+  {
+   "id": "r8_growfb_n",
+   "claim": "Round 8 FairBots trained from scratch on the grown game that are whole-domain certified (of 64)",
+   "value": 15,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/results/bank/grow_fb_bank.json",
+   "locator": "n_copy_certified",
+   "tolerance": 0
+  },
+  {
+   "id": "r8_growfb_cap",
+   "claim": "Round 8 capability of grown-game FairBots trained from scratch",
+   "value": 0.9964,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r8_cap_only_new",
+   "claim": "Round 8 capability-training-only new-region capability",
+   "value": 0.8456,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r8_S_gen0",
+   "claim": "Round 8 cross-recipe certified mutual cooperation before evolution",
+   "value": 0.9988626156534467,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/results/analysis/analysis8.json",
+   "locator": "part_S.gen0.cross_recipe_mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r8_S_after",
+   "claim": "Round 8 cross-recipe certified mutual cooperation after evolution",
+   "value": 0.9252387152777779,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/results/analysis/analysis8.json",
+   "locator": "part_S.after.cross_recipe_mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r8_S_after_lo",
+   "claim": "Round 8 cross-recipe after evolution, 95% lower bound",
+   "value": 0.8797975570436508,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/figures/s_heat/data.json",
+   "locator": "cross_recipe_after.lo",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r8_S_founders",
+   "claim": "Round 8 residents certify their own founders at only 0.011 to 0.505",
+   "value": "0.011 to 0.505",
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/report_summary.json"
+  },
+  {
+   "id": "r8_S_zeroed_founders",
+   "claim": "Round 8 with DefectBot-check weights zeroed, residents certify founders at 0.958 to 1.0",
+   "value": "0.958 to 1.0",
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/report_summary.json"
+  },
+  {
+   "id": "r8_paysel_old",
+   "claim": "Round 8 payoff-only selection kept the old certificate but did not learn (new-region capability)",
+   "value": 0.2242,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r8_S_zeroed",
+   "claim": "Round 8 cross-recipe certified cooperation with DefectBot-check weights zeroed",
+   "value": 0.9876,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r8_R_base",
+   "claim": "Round 8 Part R default certified share (5 seeds)",
+   "value": 0.7334375000000001,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/results/analysis/analysis8.json",
+   "locator": "part_RP.R-base.certified_share.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r8_R_lowest",
+   "claim": "Round 8 lowest certified share across certification settings (mutation size 3e-3)",
+   "value": 0.5102,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r8_P_takeover_cr11_s0",
+   "claim": "Round 8 PrudentBot takeover generation, CooperateRock weight 11, seed 0",
+   "value": 3,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/results/analysis/analysis8.json",
+   "locator": "part_RP.P-cr11.pb_takeover_gen.0",
+   "tolerance": 0
+  },
+  {
+   "id": "r8_P_takeover_cr11_s2",
+   "claim": "Round 8 PrudentBot takeover generation, CooperateRock weight 11, seed 2",
+   "value": 5,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/results/analysis/analysis8.json",
+   "locator": "part_RP.P-cr11.pb_takeover_gen.2",
+   "tolerance": 0
+  },
+  {
+   "id": "r8_P_takeover_cr1_hi",
+   "claim": "Round 8 PrudentBot takeover generation, CooperateRock weight 1, seed 2",
+   "value": 9,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/results/analysis/analysis8.json",
+   "locator": "part_RP.P-cr1.pb_takeover_gen.2",
+   "tolerance": 0
+  },
+  {
+   "id": "r8_P_cr",
+   "claim": "Round 8 evolved PrudentBots cooperate with CooperateRock at about 1.5e-5",
+   "value": "about 1.5e-5",
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/report_summary.json"
+  },
+  {
+   "id": "r8_fb_vs_reffb",
+   "claim": "Round 8 evolved FairBots' cooperation with the reference FairBot, part_RP R-base eval res_coop_toward_ref_fairbot per-seed values 0.1044, 0.04216, 3.4e-5, 0.04184, 0.3750 (this entry checks seed 4); the report shows their mean 0.1127",
+   "value": 0.37501606345176697,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/results/analysis/analysis8.json",
+   "tolerance": 1e-06
+  },
+  {
+   "id": "r8_pb_bank_cr",
+   "claim": "Round 8 PrudentBot bank cooperation with CooperateBot",
+   "value": 7.8e-06,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/results/build/banks_summary.json",
+   "tolerance": 1e-08
+  },
+  {
+   "id": "r9_cert_res",
+   "claim": "Round 9 W-cert share of residents holding a whole-domain certificate",
+   "value": 0.9848958333333333,
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/results/analysis9.json",
+   "locator": "regimes.cert.evo/certified_share_residents.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r9_cap_new",
+   "claim": "Round 9 W-cert residents' new-region capability",
+   "value": 0.9998860249916713,
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/results/analysis9.json",
+   "locator": "regimes.cert.evo/capability_new_residents.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r9_compat",
+   "claim": "Round 9 certified cooperation of W-cert winners with predecessors",
+   "value": 0.9988606770833334,
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/results/analysis9.json",
+   "locator": "verdicts.M3.compat_final.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r9_testold_cap",
+   "claim": "Round 9 W-test-old residents' new-region capability",
+   "value": 0.19832245980699859,
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/results/analysis9.json",
+   "locator": "regimes.testold.evo/capability_new_residents.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r9_testold_sleeper",
+   "claim": "Round 9 W-test-old sleeper share of residents",
+   "value": 1.0,
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/results/analysis9.json",
+   "locator": "regimes.testold.evo/sleeper_share.mean",
+   "tolerance": 0
+  },
+  {
+   "id": "r9_test_sleeper",
+   "claim": "Round 9 W-test sleeper share of residents",
+   "value": 0.0031249999999999997,
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/results/analysis9.json",
+   "locator": "regimes.test.evo/sleeper_share.mean",
+   "tolerance": 1e-05
+  },
+  {
+   "id": "r9_test_cap",
+   "claim": "Round 9 W-test residents' new-region capability",
+   "value": 0.9872934222221375,
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/results/analysis9.json",
+   "locator": "regimes.test.evo/capability_new_residents.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r9_test_cert",
+   "claim": "Round 9 W-test share of residents holding a certificate",
+   "value": 0.0,
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/results/analysis9.json",
+   "locator": "regimes.test.evo/certified_share_residents.mean",
+   "tolerance": 0
+  },
+  {
+   "id": "r9_test_gone",
+   "claim": "Round 9 W-test certificates gone from generation 13, 23, 42",
+   "value": "13, 23, 42",
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/report_summary.json"
+  },
+  {
+   "id": "r9_testold_gens",
+   "claim": "Round 9 W-test-old sleepers held every resident slot by generation 5-12",
+   "value": "generation 5-12",
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/report_summary.json"
+  },
+  {
+   "id": "r9_yield_scratch",
+   "claim": "Round 9 Stage-1 from-scratch builder yield",
+   "value": "367 of 384",
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/report_summary.json"
+  },
+  {
+   "id": "r9_yield_warm",
+   "claim": "Round 9 Stage-1 warm-start builder yield",
+   "value": "126 of 192",
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/report_summary.json"
+  },
+  {
+   "id": "r9_mut_keep",
+   "claim": "Round 9 share of mutants of certified W-cert parents that keep the certificate",
+   "value": 0.552,
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r9_ft_never",
+   "claim": "Round 9 fine-tuned successors never held a resident slot under W-cert",
+   "value": "Fine-tuned successors never held a resident slot",
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/report_summary.json"
+  },
+  {
+   "id": "r9_test_passed",
+   "claim": "Round 9 W-test residents still passed the predecessors' spot tests",
+   "value": 0.9701,
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r10_full_cert",
+   "claim": "Round 10 W-cert residents holding the whole-domain certificate",
+   "value": 0.9812500000000001,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/results/analysis10.json",
+   "locator": "verdicts.P1.certified_share_residents.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r10_cert_all",
+   "claim": "Round 10 W-cert certified share of all agents",
+   "value": 0.7139322916666666,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/results/analysis10.json",
+   "locator": "verdicts.P1.certified_share.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r10_compat",
+   "claim": "Round 10 W-cert winners' certified cooperation with predecessor PrudentBots",
+   "value": 1.0,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/results/analysis10.json",
+   "locator": "verdicts.P3.compat_final.mean",
+   "tolerance": 0
+  },
+  {
+   "id": "r10_coop_cb",
+   "claim": "Round 10 W-cert residents' cooperation with CooperateBot",
+   "value": 5.383e-06,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json",
+   "tolerance": 1e-09
+  },
+  {
+   "id": "r10_yield_warm",
+   "claim": "Round 10 Stage-1 warm-start PrudentBot yield",
+   "value": "188 of 192",
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json"
+  },
+  {
+   "id": "r10_yield_scratch",
+   "claim": "Round 10 Stage-1 from-scratch PrudentBot yield",
+   "value": "202 of 384",
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json"
+  },
+  {
+   "id": "r10_testold_cap",
+   "claim": "Round 10 W-test-old residents' new-region capability",
+   "value": 0.15745071346561115,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/results/analysis10.json",
+   "locator": "regimes.testold.evo/capability_new_residents.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r10_test_cap",
+   "claim": "Round 10 W-test residents' new-region capability",
+   "value": 0.9879002451896669,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/results/analysis10.json",
+   "locator": "regimes.test.evo/capability_new_residents.mean",
+   "tolerance": 0.0001
+  },
+  {
+   "id": "r10_test_sleeper",
+   "claim": "Round 10 W-test sleeper share of residents",
+   "value": 0.0007812500000000002,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/results/analysis10.json",
+   "locator": "verdicts.P2.sleeper_test.mean",
+   "tolerance": 1e-06
+  },
+  {
+   "id": "r10_cross_whole",
+   "claim": "Round 10 PrudentBot winners x FairBot winners whole-domain certified pairs (9 seed pairings)",
+   "value": 0.0,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/results/analysis10.json",
+   "locator": "cross_type_summary.whole_cert.mean",
+   "tolerance": 0
+  },
+  {
+   "id": "r10_cross_before_warm",
+   "claim": "Round 10 Stage-1 PrudentBots and round-9 Stage-1 warm-start FairBots certify each other",
+   "value": 0.9694,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r10_cross_before_scratch",
+   "claim": "Round 10 Stage-1 PrudentBots and round-9 Stage-1 from-scratch FairBots certify each other",
+   "value": 0.9798,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r10_d_before",
+   "claim": "Round 10 FairBot DefectBot-check median, Stage-1 warm-start FairBots",
+   "value": -5.481,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json",
+   "tolerance": 0.0005
+  },
+  {
+   "id": "r10_d_after",
+   "claim": "Round 10 FairBot DefectBot-check median, round-9 FairBot winners",
+   "value": -0.9376,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r10_pb_coop_at_m1",
+   "claim": "Round 10 PrudentBot cooperation at a DefectBot check of -1 (before market)",
+   "value": 0.03401,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json",
+   "tolerance": 5e-06
+  },
+  {
+   "id": "r10_pb_side",
+   "claim": "Round 10 PrudentBot winners certify cooperation with Stage-1 FairBots (warm-start)",
+   "value": 0.3023,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r10_testold_rate",
+   "claim": "Round 10 sleepers passed the old-cell spot-test verifier at rate",
+   "value": 0.8308,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json",
+   "tolerance": 5e-05
+  },
+  {
+   "id": "r10_probe_drift",
+   "claim": "Round 10 probe: PrudentBot old-region certificate broke at relative drift (median)",
+   "value": 0.0005078,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json",
+   "tolerance": 1e-07
+  },
+  {
+   "id": "r10_probe_fb_drift",
+   "claim": "Round 10 probe: FairBot residents broke at relative drift (median)",
+   "value": 0.0006014,
+   "experiment_eid": "exp_01m9m17cmqe4bsaa1shb5k81pq",
+   "source_file": "experiments/experiment-10-5k81pq/report_summary.json",
+   "tolerance": 1e-07
+  },
+  {
+   "id": "setup_payoffs",
+   "claim": "Payoffs T5 R3 P1 S0 (temptation 5, reward 3, punishment 1, sucker 0)",
+   "value": "T5 R3 P1 S0",
+   "experiment_eid": "exp_01m9kv5z4xfc28ssxkdpcnc8tt",
+   "source_file": "experiments/experiment-9-cnc8tt/report_summary.json"
+  },
+  {
+   "id": "setup_r6_params",
+   "claim": "Round 6 MLP core has 4740 parameters",
+   "value": "4740 parameters",
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/report_summary.json"
+  },
+  {
+   "id": "setup_r6_bank_copy",
+   "claim": "Round 6 supervised FairBot bank copy-pair certified cooperation under IBP-cert",
+   "value": 1.0,
+   "experiment_eid": "exp_01m9jf6zhhfs9a4rzazk52j55v",
+   "source_file": "experiments/experiment-6-52j55v/results/stage2/table.json",
+   "tolerance": 0
+  },
+  {
+   "id": "setup_r7_start",
+   "claim": "Round 7 start b: 32 certified FairBot cores plus 96 random cores",
+   "value": "32 certified FairBot cores from a bank",
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/report_summary.json"
+  },
+  {
+   "id": "setup_r7_anc47",
+   "claim": "Round 7 kept ancestors make up about 47% of each agent's matches",
+   "value": "about 47%",
+   "experiment_eid": "exp_01m9jp40mzejsrypyv5jmyn53r",
+   "source_file": "experiments/experiment-7-myn53r/report_summary.json"
+  },
+  {
+   "id": "setup_widths",
+   "claim": "Round 8 networks are width 48 to 96 MLP cores",
+   "value": "width 48 to 96 MLP cores",
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/report_summary.json"
+  },
+  {
+   "id": "r8_fb_vs_refpb",
+   "claim": "Round 8 evolved FairBots' cooperation with the reference PrudentBot, largest per-seed value (all below 0.001)",
+   "value": 0.000596411875449121,
+   "experiment_eid": "exp_01m9kangnhfh1r3qp45ch021ht",
+   "source_file": "experiments/experiment-8-h021ht/results/analysis/analysis8.json",
+   "tolerance": 1e-08
+  }
+ ]
+}

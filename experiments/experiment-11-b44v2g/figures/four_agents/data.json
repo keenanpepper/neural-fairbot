@@ -1,0 +1,97 @@
+{
+  "cols": [
+    "CooperateBot",
+    "DefectBot",
+    "FairBot",
+    "PrudentBot"
+  ],
+  "panels": [
+    {
+      "title": "The theory (L\u00f6bian bots)",
+      "rows": [
+        "CooperateBot",
+        "DefectBot",
+        "FairBot",
+        "PrudentBot"
+      ],
+      "z": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "exact": true
+    },
+    {
+      "title": "Our certified networks, as built",
+      "rows": [
+        "FairBot network",
+        "PrudentBot network"
+      ],
+      "z": [
+        [
+          0.9999892115592957,
+          6.330666716773218e-07,
+          0.9999914169311523,
+          0.9791591564814249
+        ],
+        [
+          7.8e-06,
+          3.8e-06,
+          0.99998,
+          0.99998
+        ]
+      ],
+      "exact": false
+    },
+    {
+      "title": "After 200 generations of selection under certification",
+      "rows": [
+        "Evolved FairBots",
+        "Evolved PrudentBots"
+      ],
+      "z": [
+        [
+          0.9999794483184814,
+          3.5398752197579596e-05,
+          0.11269187769066775,
+          0.0002590952004538849
+        ],
+        [
+          1.4874409468272157e-05,
+          7.986904468756014e-06,
+          0.986105720202128,
+          0.9999955296516418
+        ]
+      ],
+      "exact": false
+    }
+  ],
+  "sources": {
+    "FairBot network": "round 7 figures/slide33/data.json, row 'FairBot bank (founders)' (32 founders x 3 seeds)",
+    "PrudentBot network": "round 8 results/build/banks_summary.json recipes.pb.slide33_kept_mean (80 kept cores)",
+    "Evolved FairBots": "round 8 analysis8.json part_RP['R-base'].eval, mean of 5 seeds' final residents",
+    "Evolved PrudentBots": "round 8 analysis8.json part_RP['P-cr11'].eval, mean of 3 seeds' final residents",
+    "opponents": "FairBot and PrudentBot columns are the round-6 hand-built certified reference networks"
+  }
+}

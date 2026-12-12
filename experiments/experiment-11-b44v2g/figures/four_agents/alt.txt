@@ -1,0 +1,1 @@
+Heatmap of cooperate (C) or defect (D) for eight player rows against CooperateBot, DefectBot, FairBot and PrudentBot: theory rows, the certified FairBot and PrudentBot networks as built, and the lineages after 200 generations of selection.

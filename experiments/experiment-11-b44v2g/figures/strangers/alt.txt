@@ -1,0 +1,1 @@
+Two heatmaps of certified mutual cooperation between FairBots built by five different recipes, before and after 200 generations of selection; all cells are between 0.84 and 1.

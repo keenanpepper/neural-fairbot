@@ -1,0 +1,1 @@
+Six small line charts over 200 generations: rows are FairBot (round 9) and PrudentBot (round 10) markets, columns are three evaluators; lines show the residents' share descended from certified rebuilds, the sleeper share, and the share holding a proof.
